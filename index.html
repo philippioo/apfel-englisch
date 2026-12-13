@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>Apfel Englisch</title>
-<meta name="description" content="Englisch lernen mit Schwerpunkt Aussprache. Ohne Abo, ohne Limit.">
+<title>Apfel Sprachen</title>
+<meta name="description" content="Englisch, Spanisch und Japanisch lernen mit Mr. Apfel – Schwerpunkt Aussprache, ohne Abo, ohne Limit.">
 <meta name="theme-color" content="#fbf7ee">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Apfel Englisch">
+<meta name="apple-mobile-web-app-title" content="Apfel Sprachen">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
@@ -138,6 +138,16 @@ input{-webkit-user-select:text;user-select:text}
 .gcap .track i{display:block;height:100%;background:var(--green);border-radius:8px;transition:width .8s}
 .grow{animation:grow 1.2s ease-out}
 @keyframes grow{0%{transform:scale(.6);opacity:.4}60%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+.langbtn{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:20px;border:2px solid var(--line);background:var(--card);font-weight:900;box-shadow:0 3px 0 var(--line)}
+#langFlag svg,.flag svg{width:28px;height:28px;display:block}
+.sheetbg{position:fixed;inset:0;background:rgba(20,15,30,.45);z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--bg);width:100%;max-width:560px;border-radius:24px 24px 0 0;padding:20px max(16px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(40%)}}
+.langrow{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:12px 14px;border-radius:18px;border:2px solid var(--line);box-shadow:0 4px 0 var(--line);background:var(--card);margin-top:10px}
+.langrow .flag svg{width:40px;height:40px}
+.langrow b{display:block;font-size:18px}.langrow small{display:block;color:var(--mut);font-size:14px}
+.langrow.sel{border-color:var(--blue);box-shadow:0 4px 0 var(--blue)}
+.romaji{color:var(--blue);font-weight:800;margin-top:2px}
 </style>
 </head>
 <body>
@@ -179,15 +189,15 @@ function gardenSVG(big,xp){const full=Math.floor(xp/XP_TREE),frac=(xp%XP_TREE)/X
  return sc+`</svg>`}
 function gardenCap(xp){const full=Math.floor(xp/XP_TREE),left=XP_TREE-(xp%XP_TREE);return `<span style="white-space:nowrap">${full===0?"Dein erster Baum":"Baum "+(full+1)}</span><div class="track"><i style="width:${(xp%XP_TREE)/XP_TREE*100}%"></i></div><b style="white-space:nowrap">noch ${left} XP</b>`}
 </script>
-
 <div class="app" id="app">
   <div class="topbar">
-    <span class="pill" title="Tage in Folge"><svg><use href="#flame"/></svg><span id="streak">0</span></span>
-    <span class="pill" title="XP gesamt"><svg><use href="#gem"/></svg><span id="xp">0</span></span>
+    <button class="langbtn" id="langBtn" aria-label="Sprache wechseln"><span id="langFlag"></span><span id="langName">Englisch</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+    <span style="display:flex;gap:14px"><span class="pill" title="Tage in Folge"><svg><use href="#flame"/></svg><span id="streak">0</span></span>
+    <span class="pill" title="XP in dieser Sprache"><svg><use href="#gem"/></svg><span id="xp">0</span></span></span>
   </div>
 
   <section id="v-learn">
-    <div class="hello"><div id="homePip"></div><div class="bubble" id="greet">Hi! Bereit für ein paar Minuten Englisch?</div></div>
+    <div class="hello"><div id="homePip"></div><div class="bubble" id="greet">Hi!</div></div>
     <div class="garden" id="gardenHome"></div>
     <div class="ring"><span style="white-space:nowrap">Tagesziel</span><div class="track"><i id="goalbar" style="width:0"></i></div><b id="goaltxt" style="white-space:nowrap">0/50</b></div>
     <div id="map"></div>
@@ -196,14 +206,14 @@ function gardenCap(xp){const full=Math.floor(xp/XP_TREE),left=XP_TREE-(xp%XP_TRE
   <section id="v-endless" hidden>
     <div class="hello"><div id="endPip"></div><div class="bubble">Endlos üben: kein Limit, keine Herzen. Jeder Satz lässt deinen Baum wachsen.</div></div>
     <div class="card"><h3>Was willst du üben?</h3><div class="chips" id="modes"></div><button class="bar3d" id="endlessGo" style="margin-top:16px;--c:var(--red);--d:var(--redD)">Los geht's</button></div>
-    <div class="card"><h3>Eigene Sätze</h3><p class="note">Schreib Sätze rein, die du wirklich brauchst. Sie kommen ab jetzt im Endlos-Modus dran.</p>
-      <input class="field" id="ownEn" placeholder="Englisch, z. B. Could you resend the invoice?" autocomplete="off">
-      <input class="field" id="ownDe" placeholder="Deutsch, z. B. Könnten Sie die Rechnung nochmal schicken?" autocomplete="off">
+    <div class="card"><h3>Eigene Sätze</h3><p class="note" id="ownHint">Schreib Sätze rein, die du wirklich brauchst. Sie kommen ab jetzt im Endlos-Modus dran.</p>
+      <input class="field" id="ownEn" autocomplete="off">
+      <input class="field" id="ownDe" placeholder="Deutsche Bedeutung" autocomplete="off">
       <button class="bar3d" id="ownAdd" style="margin-top:12px;--c:var(--blue);--d:var(--blueD)">Hinzufügen</button><p class="note" id="ownMsg"></p></div>
   </section>
 
   <section id="v-sounds" hidden>
-    <div class="hello"><div id="sndPip"></div><div class="bubble">Diese Laute verwechseln Deutsche oft. Tipp auf ein Wort und sprich es nach!</div></div>
+    <div class="hello"><div id="sndPip"></div><div class="bubble" id="sndTxt">Diese Laute sind für Deutsche schwierig. Tipp auf ein Wort und sprich es nach!</div></div>
     <div id="soundlist"></div>
   </section>
 
@@ -211,10 +221,10 @@ function gardenCap(xp){const full=Math.floor(xp/XP_TREE),left=XP_TREE-(xp%XP_TRE
     <h2 style="margin:8px 0 10px">Dein Apfelwald</h2>
     <div class="garden" id="gardenBig"></div>
     <p class="note" id="forestTxt"></p>
+    <div class="card"><h3>Deine Sprachen</h3><div id="langStats"></div></div>
     <div class="stats" id="statgrid"></div>
     <div class="card"><h3>Diese Sätze nochmal üben</h3><div id="weak" class="note"></div></div>
     <div class="card"><h3>Tagesziel</h3><div class="chips" id="goals"></div></div>
-    
   </section>
 </div>
 
@@ -222,8 +232,10 @@ function gardenCap(xp){const full=Math.floor(xp/XP_TREE),left=XP_TREE-(xp%XP_TRE
   <button data-v="learn" aria-current="true"><span class="ib"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg></span>Lernen</button>
   <button data-v="endless"><span class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 8c-3 0-4.5 2-4.5 4S4 16 7 16c4 0 6-8 10-8 3 0 4.5 2 4.5 4s-1.5 4-4.5 4c-4 0-6-8-10-8z"/></svg></span>Endlos</button>
   <button data-v="sounds"><span class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg></span>Laute</button>
-  <button data-v="stats"><span class="ib"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="12" width="4.5" height="9" rx="1.5"/><rect x="9.75" y="4" width="4.5" height="17" rx="1.5"/><rect x="16.5" y="9" width="4.5" height="12" rx="1.5"/></svg></span>Fortschritt</button>
+  <button data-v="stats"><span class="ib"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l5 8h-3l4 6h-4l3 4H7l3-4H6l4-6H7z"/><rect x="11" y="19" width="2" height="4" rx="1"/></svg></span>Wald</button>
 </nav>
+
+<div class="sheetbg" id="sheet" hidden><div class="sheet"><h2>Welche Sprache?</h2><p class="note">Jede Sprache hat ihren eigenen Lernpfad. Dein Fortschritt bleibt erhalten, wenn du wechselst.</p><div id="langList"></div></div></div>
 
 <div class="lesson" id="lesson" hidden>
   <div class="lhead"><button id="quit" aria-label="Beenden"><svg width="28" height="28" viewBox="0 0 24 24" stroke="var(--mut)" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="track"><i id="lbar"></i></div><span class="pill" id="lcount"></span></div>
@@ -234,29 +246,59 @@ function gardenCap(xp){const full=Math.floor(xp/XP_TREE),left=XP_TREE-(xp%XP_TRE
 
 <script>
 {
-const U=[
- {id:"basics",name:"Aussprache-Basics",sub:"th, w, v, -ed und Co.",c:"#e8453c",d:"#b72620",s:[
+// ---------- Inhalte ----------
+const EN=[
+ {id:"basics",name:"Aussprache-Basics",sub:"th, w, v, -ed und Co.",c:"#ff4d5e",d:"#c92542",s:[
   ["Thank you for the three things.","Danke für die drei Dinge."],["I think this is the right one.","Ich glaube, das ist der richtige."],["We went to the west wing.","Wir gingen zum Westflügel."],["The weather is very warm today.","Das Wetter ist heute sehr warm."],["I worked late and walked home.","Ich habe lange gearbeitet und bin heimgelaufen."],["Will you visit us this weekend?","Besuchst du uns dieses Wochenende?"],["My brother rarely reads the paper.","Mein Bruder liest selten die Zeitung."],["This is the third Thursday this month.","Das ist der dritte Donnerstag diesen Monat."],["I wanted to watch the video.","Ich wollte das Video ansehen."],["The bed is in the back room.","Das Bett ist im hinteren Zimmer."],["Very well, thank you.","Sehr gut, danke."],["We have three or four weeks.","Wir haben drei oder vier Wochen."],["They thought the theatre was wonderful.","Sie fanden das Theater wunderbar."],["Whose wallet is this?","Wessen Geldbörse ist das?"],["We waited for over twenty minutes.","Wir haben über zwanzig Minuten gewartet."],["Both of them are thirty.","Beide sind dreißig."],["I'd rather walk than wait.","Ich laufe lieber, als zu warten."],["The vet was very worried.","Der Tierarzt war sehr besorgt."],["Something is wrong with the window.","Mit dem Fenster stimmt etwas nicht."],["We played well and won.","Wir haben gut gespielt und gewonnen."]]},
  {id:"daily",name:"Alltag",sub:"Einkaufen, Fragen, Zuhause",c:"#2f7be0",d:"#1d57a8",s:[
   ["Could I have a coffee, please?","Könnte ich einen Kaffee haben, bitte?"],["How much does this cost?","Wie viel kostet das?"],["I'm looking for the train station.","Ich suche den Bahnhof."],["Can you say that again, please?","Kannst du das bitte nochmal sagen?"],["I don't understand the question.","Ich verstehe die Frage nicht."],["We usually cook at home.","Wir kochen normalerweise zu Hause."],["We have two cats at home.","Wir haben zu Hause zwei Katzen."],["What time does the shop open?","Wann öffnet der Laden?"],["I'd like to pay by card.","Ich möchte mit Karte zahlen."],["It's raining again.","Es regnet schon wieder."],["Let's meet tomorrow morning.","Lass uns morgen früh treffen."],["Where is the nearest pharmacy?","Wo ist die nächste Apotheke?"],["Could you speak a bit slower?","Könntest du etwas langsamer sprechen?"],["I'm sorry, I'm a bit late.","Entschuldigung, ich bin etwas spät."],["Do you have this in a bigger size?","Haben Sie das eine Nummer größer?"],["Can I get the bill, please?","Kann ich die Rechnung haben, bitte?"],["What would you recommend?","Was würden Sie empfehlen?"],["I need to go to the supermarket.","Ich muss zum Supermarkt."],["That's very kind of you.","Das ist sehr nett von dir."],["See you later!","Bis später!"]]},
- {id:"work",name:"Arbeit & IT-Service",sub:"Calls, Tickets, Meetings",c:"#2fb36d",d:"#1f8a51",s:[
+ {id:"work",name:"Arbeit & IT-Service",sub:"Calls, Tickets, Meetings",c:"#3ddc84",d:"#1fa864",s:[
   ["I'll check the ticket and call you back.","Ich prüfe das Ticket und rufe dich zurück."],["The printer is offline again.","Der Drucker ist schon wieder offline."],["Could you send me the serial number?","Könnten Sie mir die Seriennummer schicken?"],["We will pick up the old device on Monday.","Wir holen das alte Gerät am Montag ab."],["Let's schedule a meeting for next week.","Lass uns ein Meeting für nächste Woche planen."],["The service level agreement was met.","Das Service Level Agreement wurde eingehalten."],["I'm responsible for the coordination.","Ich bin für die Koordination verantwortlich."],["Thank you for your patience.","Vielen Dank für Ihre Geduld."],["Could you share your screen, please?","Könntest du bitte deinen Bildschirm teilen?"],["We need to update the price calculation.","Wir müssen die Preiskalkulation aktualisieren."],["The customer wants a quote by Friday.","Der Kunde möchte bis Freitag ein Angebot."],["I'll write a short summary after the call.","Ich schreibe nach dem Call eine kurze Zusammenfassung."],["Can everyone hear me?","Können mich alle hören?"],["Let me check with my team first.","Ich kläre das erst mit meinem Team."],["The issue has been resolved.","Das Problem wurde gelöst."],["What is the deadline for the tender?","Was ist die Frist für die Ausschreibung?"],["I'll forward the details by email.","Ich leite die Details per E-Mail weiter."],["Could we move the meeting to Thursday?","Könnten wir das Meeting auf Donnerstag verschieben?"],["The technician will arrive at ten.","Der Techniker kommt um zehn."],["Please confirm the delivery address.","Bitte bestätigen Sie die Lieferadresse."]]},
  {id:"travel",name:"Reise & Flughafen",sub:"Flug, Hotel, unterwegs",c:"#9b4fd6",d:"#7032a6",s:[
   ["Where is the check-in for this flight?","Wo ist der Check-in für diesen Flug?"],["I'd like a window seat, please.","Ich hätte gern einen Fensterplatz, bitte."],["Is this the right gate for Tokyo?","Ist das das richtige Gate für Tokio?"],["Our flight is delayed by two hours.","Unser Flug hat zwei Stunden Verspätung."],["We have a reservation under the name Miller.","Wir haben eine Reservierung auf den Namen Miller."],["How do we get to the city centre?","Wie kommen wir ins Stadtzentrum?"],["Could you recommend a good restaurant?","Können Sie ein gutes Restaurant empfehlen?"],["This is our honeymoon.","Das ist unsere Hochzeitsreise."],["Is breakfast included?","Ist das Frühstück inklusive?"],["Can we leave our luggage here?","Können wir unser Gepäck hier lassen?"],["Two tickets to Kyoto, please.","Zwei Tickets nach Kyoto, bitte."],["Excuse me, is this seat free?","Entschuldigung, ist dieser Platz frei?"],["How long does the train take?","Wie lange braucht der Zug?"],["Where can I find a taxi?","Wo finde ich ein Taxi?"],["Our room is too warm.","Unser Zimmer ist zu warm."],["Could we have an extra towel?","Könnten wir ein zusätzliches Handtuch haben?"],["What time is check-out?","Wann ist der Check-out?"],["I lost my boarding pass.","Ich habe meine Bordkarte verloren."],["Do you accept credit cards?","Nehmen Sie Kreditkarten?"],["Could you take a photo of us?","Könnten Sie ein Foto von uns machen?"]]},
  {id:"talk",name:"Smalltalk & Fußball",sub:"Kennenlernen, Hobbys, Sport",c:"#ff8a1f",d:"#cc6a0e",s:[
-  ["What do you do for a living?","Was machst du beruflich?"],["I'm getting married next summer.","Ich heirate nächsten Sommer."],["Did you watch the game last night?","Hast du gestern Abend das Spiel gesehen?"],["It was a draw, two all.","Es war ein Unentschieden, zwei zu zwei."],["The atmosphere in the stadium was amazing.","Die Stimmung im Stadion war unglaublich."],["I live near Düsseldorf in Germany.","Ich wohne in der Nähe von Düsseldorf."],["What are your plans for the weekend?","Was hast du am Wochenende vor?"],["That sounds really interesting.","Das klingt wirklich interessant."],["I've been working there for five years.","Ich arbeite dort seit fünf Jahren."],["We should do this again sometime.","Das sollten wir mal wieder machen."],["Nice to meet you.","Schön, dich kennenzulernen."],["Who is your favourite team?","Was ist dein Lieblingsteam?"],["The referee made a terrible decision.","Der Schiedsrichter hat furchtbar entschieden."],["They scored in the last minute.","Sie haben in der letzten Minute getroffen."],["I play video games with my friends.","Ich zocke mit meinen Freunden."],["How was your weekend?","Wie war dein Wochenende?"],["I'm trying to go to the gym more often.","Ich versuche, öfter ins Fitnessstudio zu gehen."],["Have you ever been to Germany?","Warst du schon mal in Deutschland?"],["What kind of music do you like?","Welche Musik magst du?"],["It was great talking to you.","Es war schön, mit dir zu reden."]]}
-];
-const PAIRS=[["think","sink"],["three","tree"],["thank","tank"],["thin","sin"],["west","vest"],["wine","vine"],["wet","vet"],["worse","verse"],["bed","bad"],["men","man"],["ship","sheep"],["live","leave"],["full","fool"],["cap","cab"],["right","light"],["walked","walk"],["they","day"],["thought","taught"],["three","free"],["wheel","veal"],["bag","back"],["feet","fit"]];
-const SOUNDS=[
- {k:"th",ipa:"th",t:"Zungenspitze leicht zwischen die Zähne und Luft vorbeiblasen. Nicht „s“ oder „d“ sagen.",ex:["think","three","the","this","thank you"]},
- {k:"w",ipa:"w",t:"Lippen rund wie bei „u“, dann öffnen. Die Zähne berühren die Lippe nicht, sonst wird es ein v.",ex:["west","weather","we","walk","will"]},
- {k:"v",ipa:"v",t:"Oberzähne auf die Unterlippe, wie das deutsche „w“. Nicht „f“ sagen.",ex:["very","visit","video","vine","over"]},
- {k:"ed",ipa:"-ed",t:"Nach t oder d ist -ed eine eigene Silbe (wanted). Sonst nur ein kurzes t oder d am Ende (walked, played).",ex:["walked","worked","wanted","played","waited"]},
- {k:"end",ipa:"b d g",t:"Am Wortende nicht hart werden lassen: bed ist nicht bet, cab ist nicht cap. Den Vokal davor etwas länger halten.",ex:["bed","cab","bag","need","card"]},
- {k:"r",ipa:"r",t:"Kein Rachen-r: Zungenspitze leicht nach hinten biegen, ohne den Gaumen zu berühren.",ex:["right","really","rarely","brother","sorry"]},
- {k:"ae",ipa:"æ",t:"bad: Mund weit offen, fast ein langes „ä“. bed: kürzer und geschlossener.",ex:["bad","bed","man","men","cat"]},
- {k:"i",ipa:"i:",t:"ship: kurz und locker. sheep: lang und gespannt. Lange Vokale wirklich lang halten.",ex:["ship","sheep","live","leave","fit"]}
-];
+  ["What do you do for a living?","Was machst du beruflich?"],["I'm getting married next summer.","Ich heirate nächsten Sommer."],["Did you watch the game last night?","Hast du gestern Abend das Spiel gesehen?"],["It was a draw, two all.","Es war ein Unentschieden, zwei zu zwei."],["The atmosphere in the stadium was amazing.","Die Stimmung im Stadion war unglaublich."],["I live near Düsseldorf in Germany.","Ich wohne in der Nähe von Düsseldorf."],["What are your plans for the weekend?","Was hast du am Wochenende vor?"],["That sounds really interesting.","Das klingt wirklich interessant."],["I've been working there for five years.","Ich arbeite dort seit fünf Jahren."],["We should do this again sometime.","Das sollten wir mal wieder machen."],["Nice to meet you.","Schön, dich kennenzulernen."],["Who is your favourite team?","Was ist dein Lieblingsteam?"],["The referee made a terrible decision.","Der Schiedsrichter hat furchtbar entschieden."],["They scored in the last minute.","Sie haben in der letzten Minute getroffen."],["I play video games with my friends.","Ich zocke mit meinen Freunden."],["How was your weekend?","Wie war dein Wochenende?"],["I'm trying to go to the gym more often.","Ich versuche, öfter ins Fitnessstudio zu gehen."],["Have you ever been to Germany?","Warst du schon mal in Deutschland?"],["What kind of music do you like?","Welche Musik magst du?"],["It was great talking to you.","Es war schön, mit dir zu reden."]]}];
+const ES=[
+ {id:"es-basics",name:"Aussprache-Basics",sub:"r und rr, j, ñ, ll",c:"#ff4d5e",d:"#c92542",s:[
+  ["Hola, ¿qué tal?","Hallo, wie geht's?"],["Muchas gracias por todo.","Vielen Dank für alles."],["El perro corre rápido.","Der Hund rennt schnell."],["La guitarra es muy cara.","Die Gitarre ist sehr teuer."],["Mi hermano trabaja en Madrid.","Mein Bruder arbeitet in Madrid."],["Mañana voy a la playa.","Morgen gehe ich an den Strand."],["El jamón está muy bueno.","Der Schinken ist sehr gut."],["Llueve mucho hoy.","Heute regnet es viel."],["El año pasado viajé a España.","Letztes Jahr bin ich nach Spanien gereist."],["Hace mucho calor.","Es ist sehr heiß."],["¿Dónde está el baño?","Wo ist die Toilette?"],["Hasta luego.","Bis später."]]},
+ {id:"es-daily",name:"Alltag",sub:"Fragen, Hilfe, Einkaufen",c:"#2f7be0",d:"#1d57a8",s:[
+  ["¿Cuánto cuesta esto?","Wie viel kostet das?"],["No entiendo.","Ich verstehe nicht."],["¿Puede repetirlo, por favor?","Können Sie das bitte wiederholen?"],["Hable más despacio, por favor.","Sprechen Sie bitte langsamer."],["¿Habla inglés?","Sprechen Sie Englisch?"],["Necesito ayuda.","Ich brauche Hilfe."],["¿Qué hora es?","Wie spät ist es?"],["Estoy buscando la farmacia.","Ich suche die Apotheke."],["Lo siento, llego tarde.","Tut mir leid, ich bin spät dran."],["¿Puedo pagar con tarjeta?","Kann ich mit Karte zahlen?"],["Vivimos cerca de Düsseldorf.","Wir wohnen in der Nähe von Düsseldorf."],["Tenemos dos gatos.","Wir haben zwei Katzen."]]},
+ {id:"es-food",name:"Restaurant",sub:"Bestellen, Zahlen, Wünsche",c:"#3ddc84",d:"#1fa864",s:[
+  ["Una mesa para dos, por favor.","Einen Tisch für zwei, bitte."],["¿Me trae la carta, por favor?","Bringen Sie mir bitte die Speisekarte?"],["¿Qué me recomienda?","Was empfehlen Sie mir?"],["Quiero una cerveza.","Ich möchte ein Bier."],["Para mí, la paella.","Für mich die Paella."],["Un agua sin gas, por favor.","Ein stilles Wasser, bitte."],["Está riquísimo.","Es ist superlecker."],["La cuenta, por favor.","Die Rechnung, bitte."],["¿Tiene platos vegetarianos?","Haben Sie vegetarische Gerichte?"],["¿Está incluida la propina?","Ist das Trinkgeld inklusive?"],["Todo estaba perfecto, gracias.","Alles war perfekt, danke."],["Otra ronda, por favor.","Noch eine Runde, bitte."]]},
+ {id:"es-travel",name:"Reise",sub:"Bahn, Hotel, unterwegs",c:"#9b4fd6",d:"#7032a6",s:[
+  ["¿Dónde está la estación de tren?","Wo ist der Bahnhof?"],["Un billete a Barcelona, por favor.","Eine Fahrkarte nach Barcelona, bitte."],["¿A qué hora sale el autobús?","Wann fährt der Bus ab?"],["Tenemos una reserva.","Wir haben eine Reservierung."],["¿El desayuno está incluido?","Ist das Frühstück inklusive?"],["¿Está lejos de aquí?","Ist es weit von hier?"],["Me he perdido.","Ich habe mich verlaufen."],["¿Puede llamar a un taxi?","Können Sie ein Taxi rufen?"],["Nuestro vuelo tiene retraso.","Unser Flug hat Verspätung."],["Quiero alquilar un coche.","Ich möchte ein Auto mieten."],["¿Nos puede hacer una foto?","Können Sie ein Foto von uns machen?"],["¿Hay una playa cerca?","Gibt es einen Strand in der Nähe?"]]},
+ {id:"es-talk",name:"Smalltalk",sub:"Kennenlernen, Hobbys",c:"#ff8a1f",d:"#cc6a0e",s:[
+  ["¿De dónde eres?","Woher kommst du?"],["Soy de Alemania.","Ich komme aus Deutschland."],["¿A qué te dedicas?","Was machst du beruflich?"],["Trabajo en una empresa de informática.","Ich arbeite in einer IT-Firma."],["Me voy a casar el próximo verano.","Ich heirate nächsten Sommer."],["Me gusta mucho el fútbol.","Ich mag Fußball sehr."],["¿Qué haces el fin de semana?","Was machst du am Wochenende?"],["Estoy aprendiendo español.","Ich lerne Spanisch."],["Hablo un poco de español.","Ich spreche ein bisschen Spanisch."],["Encantado de conocerte.","Freut mich, dich kennenzulernen."],["¡Qué bonito!","Wie schön!"],["Nos vemos pronto.","Bis bald."]]}];
+// Japanisch: [Anzeige mit Leerzeichen zwischen Bausteinen, Lesung in Hiragana (gleiche Bausteine), Romaji, Deutsch]
+const JA=[
+ {id:"ja-basics",name:"Grundlagen",sub:"Grüßen, danken, nachfragen",c:"#ff4d5e",d:"#c92542",s:[
+  ["こんにちは。","こんにちは","Konnichiwa.","Hallo / Guten Tag."],["おはよう ございます。","おはよう ございます","Ohayō gozaimasu.","Guten Morgen."],["ありがとう ございます。","ありがとう ございます","Arigatō gozaimasu.","Vielen Dank."],["すみません。","すみません","Sumimasen.","Entschuldigung."],["はじめまして。","はじめまして","Hajimemashite.","Freut mich (beim ersten Treffen)."],["私は ドイツ人です。","わたしは どいつじんです","Watashi wa Doitsujin desu.","Ich bin Deutscher."],["よろしく お願いします。","よろしく おねがいします","Yoroshiku onegaishimasu.","Freut mich, auf gute Bekanntschaft."],["はい、 分かりました。","はい、 わかりました","Hai, wakarimashita.","Ja, verstanden."],["分かりません。","わかりません","Wakarimasen.","Ich verstehe nicht."],["もう 一度 お願いします。","もう いちど おねがいします","Mō ichido onegaishimasu.","Bitte noch einmal."],["ゆっくり 話して ください。","ゆっくり はなして ください","Yukkuri hanashite kudasai.","Bitte sprechen Sie langsam."],["英語を 話せますか。","えいごを はなせますか","Eigo o hanasemasu ka?","Sprechen Sie Englisch?"]]},
+ {id:"ja-shop",name:"Alltag & Einkaufen",sub:"Konbini, Bezahlen, Fragen",c:"#2f7be0",d:"#1d57a8",s:[
+  ["これは いくらですか。","これは いくらですか","Kore wa ikura desu ka?","Wie viel kostet das?"],["これを ください。","これを ください","Kore o kudasai.","Das hier, bitte."],["カードで 払えますか。","かーどで はらえますか","Kādo de haraemasu ka?","Kann ich mit Karte zahlen?"],["トイレは どこですか。","といれは どこですか","Toire wa doko desu ka?","Wo ist die Toilette?"],["袋は いりません。","ふくろは いりません","Fukuro wa irimasen.","Ich brauche keine Tüte."],["水を ください。","みずを ください","Mizu o kudasai.","Wasser, bitte."],["コンビニは どこですか。","こんびには どこですか","Konbini wa doko desu ka?","Wo ist ein Konbini?"],["今 何時ですか。","いま なんじですか","Ima nanji desu ka?","Wie spät ist es?"],["ちょっと 待って ください。","ちょっと まって ください","Chotto matte kudasai.","Einen Moment, bitte."],["大丈夫です。","だいじょうぶです","Daijōbu desu.","Alles gut / Das passt."],["これは 何ですか。","これは なんですか","Kore wa nan desu ka?","Was ist das?"],["写真を 撮っても いいですか。","しゃしんを とっても いいですか","Shashin o tottemo ii desu ka?","Darf ich ein Foto machen?"]]},
+ {id:"ja-food",name:"Restaurant",sub:"Ramen, Sushi, Rechnung",c:"#3ddc84",d:"#1fa864",s:[
+  ["二人です。","ふたりです","Futari desu.","Wir sind zu zweit."],["メニューを ください。","めにゅーを ください","Menyū o kudasai.","Die Speisekarte, bitte."],["おすすめは 何ですか。","おすすめは なんですか","Osusume wa nan desu ka?","Was empfehlen Sie?"],["ラーメンを 二つ ください。","らーめんを ふたつ ください","Rāmen o futatsu kudasai.","Zweimal Ramen, bitte."],["ビールを 一つ お願いします。","びーるを ひとつ おねがいします","Bīru o hitotsu onegaishimasu.","Ein Bier, bitte."],["おいしいです。","おいしいです","Oishii desu.","Es ist lecker."],["お会計 お願いします。","おかいけい おねがいします","Okaikei onegaishimasu.","Die Rechnung, bitte."],["いただきます。","いただきます","Itadakimasu.","Guten Appetit (vor dem Essen)."],["ごちそうさまでした。","ごちそうさまでした","Gochisōsama deshita.","Danke für das Essen (danach)."],["肉は 食べません。","にくは たべません","Niku wa tabemasen.","Ich esse kein Fleisch."],["英語の メニューは ありますか。","えいごの めにゅーは ありますか","Eigo no menyū wa arimasu ka?","Gibt es eine englische Speisekarte?"],["辛く ないですか。","からく ないですか","Karaku nai desu ka?","Ist es nicht scharf?"]]},
+ {id:"ja-travel",name:"Reise & Bahn",sub:"Zug, Hotel, Weg finden",c:"#9b4fd6",d:"#7032a6",s:[
+  ["駅は どこですか。","えきは どこですか","Eki wa doko desu ka?","Wo ist der Bahnhof?"],["京都まで いくらですか。","きょうとまで いくらですか","Kyōto made ikura desu ka?","Was kostet es bis Kyoto?"],["この 電車は 東京に 行きますか。","この でんしゃは とうきょうに いきますか","Kono densha wa Tōkyō ni ikimasu ka?","Fährt dieser Zug nach Tokio?"],["予約して あります。","よやくして あります","Yoyaku shite arimasu.","Ich habe reserviert."],["チェックインを お願いします。","ちぇっくいんを おねがいします","Chekkuin o onegaishimasu.","Check-in, bitte."],["荷物を 預けても いいですか。","にもつを あずけても いいですか","Nimotsu o azuketemo ii desu ka?","Darf ich das Gepäck hierlassen?"],["ここから 遠いですか。","ここから とおいですか","Koko kara tōi desu ka?","Ist es weit von hier?"],["道に 迷いました。","みちに まよいました","Michi ni mayoimashita.","Ich habe mich verlaufen."],["次の 駅は 何ですか。","つぎの えきは なんですか","Tsugi no eki wa nan desu ka?","Wie heißt der nächste Bahnhof?"],["タクシーを 呼んで ください。","たくしーを よんで ください","Takushī o yonde kudasai.","Bitte rufen Sie ein Taxi."],["切符を 二枚 ください。","きっぷを にまい ください","Kippu o nimai kudasai.","Zwei Fahrkarten, bitte."],["地下鉄の 駅は どこですか。","ちかてつの えきは どこですか","Chikatetsu no eki wa doko desu ka?","Wo ist die U-Bahn-Station?"]]},
+ {id:"ja-talk",name:"Smalltalk & Hochzeitsreise",sub:"Über sich erzählen",c:"#ff8a1f",d:"#cc6a0e",s:[
+  ["ドイツから 来ました。","どいつから きました","Doitsu kara kimashita.","Ich komme aus Deutschland."],["新婚旅行です。","しんこんりょこうです","Shinkon ryokō desu.","Wir sind auf Hochzeitsreise."],["日本は 初めてです。","にほんは はじめてです","Nihon wa hajimete desu.","Ich bin zum ersten Mal in Japan."],["日本語を 勉強して います。","にほんごを べんきょうして います","Nihongo o benkyō shite imasu.","Ich lerne Japanisch."],["少しだけ 話せます。","すこしだけ はなせます","Sukoshi dake hanasemasu.","Ich spreche nur ein bisschen."],["とても きれいですね。","とても きれいですね","Totemo kirei desu ne.","Das ist wirklich schön."],["楽しかったです。","たのしかったです","Tanoshikatta desu.","Es hat Spaß gemacht."],["サッカーが 好きです。","さっかーが すきです","Sakkā ga suki desu.","Ich mag Fußball."],["猫を 二匹 飼って います。","ねこを にひき かって います","Neko o nihiki katte imasu.","Wir haben zwei Katzen."],["また 会いましょう。","また あいましょう","Mata aimashō.","Lass uns wieder treffen."],["お元気ですか。","おげんきですか","O-genki desu ka?","Wie geht es Ihnen?"],["元気です。","げんきです","Genki desu.","Mir geht es gut."]]}];
+const LANGS={
+ en:{name:"Englisch",rec:"en-US",tts:/en[-_](GB|US)/i,ttsLang:"en-GB",units:EN,hi:["Hi!","Good morning!","Good evening!"],
+  pairs:[["think","sink"],["three","tree"],["thank","tank"],["thin","sin"],["west","vest"],["wine","vine"],["wet","vet"],["worse","verse"],["bed","bad"],["men","man"],["ship","sheep"],["live","leave"],["full","fool"],["cap","cab"],["right","light"],["walked","walk"],["they","day"],["thought","taught"],["wheel","veal"],["bag","back"]].map(p=>p.map(w=>({w,say:w}))),
+  sounds:[{ipa:"th",t:"Zungenspitze leicht zwischen die Zähne und Luft vorbeiblasen. Nicht „s“ oder „d“ sagen.",ex:["think","three","the","this","thank you"]},{ipa:"w",t:"Lippen rund wie bei „u“, dann öffnen. Die Zähne berühren die Lippe nicht, sonst wird es ein v.",ex:["west","weather","we","walk","will"]},{ipa:"v",t:"Oberzähne auf die Unterlippe, wie das deutsche „w“. Nicht „f“ sagen.",ex:["very","visit","video","vine","over"]},{ipa:"-ed",t:"Nach t oder d ist -ed eine eigene Silbe (wanted). Sonst nur ein kurzes t oder d am Ende (walked, played).",ex:["walked","worked","wanted","played","waited"]},{ipa:"b d g",t:"Am Wortende nicht hart werden lassen: bed ist nicht bet, cab ist nicht cap.",ex:["bed","cab","bag","need","card"]},{ipa:"r",t:"Kein Rachen-r: Zungenspitze leicht nach hinten biegen, ohne den Gaumen zu berühren.",ex:["right","really","rarely","brother","sorry"]},{ipa:"æ",t:"bad: Mund weit offen, fast ein langes „ä“. bed: kürzer und geschlossener.",ex:["bad","bed","man","men","cat"]},{ipa:"i:",t:"ship: kurz und locker. sheep: lang und gespannt.",ex:["ship","sheep","live","leave","fit"]}],
+  tip:s=>{const t=s.toLowerCase();return /th/.test(t)?0:/\bw/.test(t)?1:/v/.test(t)?2:/\w(ed)\b/.test(t)?3:/\w[bdg]\b/.test(t)?4:/r/.test(t)?5:-1},
+  ownPh:"Englisch, z. B. Could you resend the invoice?"},
+ es:{name:"Spanisch",rec:"es-ES",tts:/es[-_]ES/i,ttsLang:"es-ES",units:ES,hi:["¡Hola!","¡Buenos días!","¡Buenas noches!"],
+  pairs:[["pero","perro"],["caro","carro"],["cero","cerro"],["para","parra"],["pena","peña"],["cana","caña"],["mesa","misa"],["peso","piso"],["casa","cosa"],["moro","morro"],["coro","corro"],["foca","boca"]].map(p=>p.map(w=>({w,say:w}))),
+  sounds:[{ipa:"r / rr",t:"r: Zungenspitze tippt einmal kurz hinter die Zähne. rr: Zungenspitze rollt mehrmals. pero (aber) ist nicht perro (Hund)!",ex:["pero","perro","caro","carro","rápido"]},{ipa:"j",t:"Wie das „ch“ in „Bach“, kräftig im Rachen.",ex:["jamón","joven","mujer","ojo","José"]},{ipa:"ñ",t:"Wie „nj“ in einem Laut, wie in „Champagner“.",ex:["mañana","España","año","niño","señor"]},{ipa:"ll / y",t:"Wie das deutsche „j“, in manchen Ländern eher wie „dsch“.",ex:["llueve","calle","playa","yo","pollo"]},{ipa:"Vokale",t:"Kurz und rein, kein Gleiten: e wie in „Bett“, o wie in „oft“. Keine langen Vokale wie im Deutschen.",ex:["mesa","todo","peso","nada","uno"]},{ipa:"h",t:"Das h ist immer stumm.",ex:["hola","hasta","hermano","hotel","hoy"]},{ipa:"b / v",t:"b und v klingen gleich. Zwischen Vokalen ganz weich, die Lippen berühren sich kaum.",ex:["vino","bueno","avión","cabeza","nuevo"]},{ipa:"z / c",t:"In Spanien wie englisches „th“ (gracias = grathias), in Lateinamerika wie „s“.",ex:["gracias","cerveza","cena","zapato","plaza"]}],
+  tip:s=>{const t=s.toLowerCase();return /rr|\br/.test(t)?0:/j/.test(t)?1:/ñ/.test(t)?2:/ll|y/.test(t)?3:/h/.test(t)?5:/c[ei]|z/.test(t)?7:-1},
+  ownPh:"Spanisch, z. B. ¿Dónde está la playa?"},
+ ja:{name:"Japanisch",rec:"ja-JP",tts:/ja[-_]JP/i,ttsLang:"ja-JP",units:JA,hi:["こんにちは！","おはよう！","こんばんは！"],
+  pairs:[["おばさん|obasan (Tante)","おばあさん|obāsan (Oma)"],["おじさん|ojisan (Onkel)","おじいさん|ojīsan (Opa)"],["きて|kite (komm)","きって|kitte (Briefmarke)"],["いえ|ie (Haus)","いいえ|iie (nein)"],["さか|saka (Hang)","さっか|sakka (Autor)"],["ゆき|yuki (Schnee)","ゆうき|yūki (Mut)"],["ここ|koko (hier)","こうこう|kōkō (Oberschule)"],["びよういん|biyōin (Friseur)","びょういん|byōin (Krankenhaus)"],["しゅじん|shujin (Ehemann)","しゅうじん|shūjin (Häftling)"],["おと|oto (Klang)","おっと|otto (Ehemann)"]].map(p=>p.map(x=>{const[w,l]=x.split("|");return{w:l,say:w}})),
+  sounds:[{ipa:"ō ū",t:"Lange Vokale doppelt so lang halten. obasan ist die Tante, obāsan die Oma.",ex:["おばあさん","とうきょう","ありがとう","すうがく","おおきい"]},{ipa:"っ",t:"Das kleine tsu ist eine kurze Pause vor dem Konsonanten: kitte = kit-te.",ex:["きって","ちょっと","きっぷ","いっしょ","がっこう"]},{ipa:"r",t:"Zwischen l und d: Die Zungenspitze tippt einmal kurz an den Gaumen. Kein deutsches Rachen-r.",ex:["ラーメン","ありがとう","よろしく","くるま","さくら"]},{ipa:"u",t:"Nach s, ts und k fällt das u oft fast weg: desu klingt wie „dess“, sukoshi wie „skoshi“.",ex:["です","ます","すこし","すき","つくえ"]},{ipa:"fu",t:"Die Lippen pusten wie beim Ausblasen einer Kerze, die Zähne berühren sie nicht.",ex:["ふたつ","ふくろ","ふじさん","ふゆ","ふね"]},{ipa:"Takt",t:"Jede Silbe ist gleich lang, ohne starke Betonung. Japanisch klingt wie ein gleichmäßiger Takt.",ex:["こんにちは","すみません","いただきます","よろしく","かわいい"]}],
+  tip:(s,k)=>/[ーおう]う|うう|おお|ー/.test(k||"")?0:/っ/.test(k||"")?1:/[らりるれろ]/.test(k||"")?2:/(す|ます|です)/.test(k||"")?3:-1,
+  ownPh:"Japanisch, z. B. えきは どこですか"}};
+
+// ---------- Hilfen ----------
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -267,139 +309,165 @@ const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 const MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
 const STAR='<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.5l2.8 6 6.6.7-5 4.5 1.4 6.5L12 17l-5.8 3.2 1.4-6.5-5-4.5 6.6-.7z"/></svg>';
 const CROWN='<svg viewBox="0 0 24 24" fill="#ffd34d"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></svg>';
-const LOCK='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V8a3 3 0 0 0-6 0z"/></svg>';
+const FLAG={en:'<svg viewBox="0 0 30 30"><clipPath id="fc1"><circle cx="15" cy="15" r="15"/></clipPath><g clip-path="url(#fc1)"><rect width="30" height="30" fill="#1d3d8f"/><path d="M0 0L30 30M30 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L30 30M30 0L0 30" stroke="#d62b3a" stroke-width="2"/><path d="M15 0V30M0 15H30" stroke="#fff" stroke-width="9"/><path d="M15 0V30M0 15H30" stroke="#d62b3a" stroke-width="5"/></g></svg>',
+ es:'<svg viewBox="0 0 30 30"><clipPath id="fc2"><circle cx="15" cy="15" r="15"/></clipPath><g clip-path="url(#fc2)"><rect width="30" height="30" fill="#c8102e"/><rect y="8" width="30" height="14" fill="#ffc400"/></g></svg>',
+ ja:'<svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="14.5" fill="#fff" stroke="#e5ddd0"/><circle cx="15" cy="15" r="7" fill="#d1002b"/></svg>'};
 
-// state
+// ---------- Zustand ----------
 const LS="pip-englisch-v1";
-let S={xp:0,days:{},streak:0,last:"",goal:50,done:{},stat:{},own:[],spoken:0,correct:0,total:0,best:0};
-try{const j=JSON.parse(localStorage.getItem(LS)||"null");if(j)S=Object.assign(S,j)}catch(e){}
+const blank=()=>({xp:0,done:{},stat:{},own:[],spoken:0,correct:0,total:0});
+let S={days:{},streak:0,last:"",goal:50,best:0,lang:"en",L:{}};
+try{const j=JSON.parse(localStorage.getItem(LS)||"null");if(j){if(!j.L){S=Object.assign(S,{days:j.days||{},streak:j.streak||0,last:j.last||"",goal:j.goal||50,best:j.best||0});S.L.en=Object.assign(blank(),{xp:j.xp||0,done:j.done||{},stat:j.stat||{},own:j.own||[],spoken:j.spoken||0,correct:j.correct||0,total:j.total||0})}else S=Object.assign(S,j)}}catch(e){}
+for(const k in LANGS)S.L[k]=Object.assign(blank(),S.L[k]||{});
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}};
 if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
+const P=()=>S.L[S.lang],LG=()=>LANGS[S.lang];
+const totalXP=()=>Object.values(S.L).reduce((a,l)=>a+(l.xp||0),0);
 
-// sound effects & haptics
+// ---------- Ton ----------
 let AC=null;
 function tone(freqs,dur=.12,type="sine",vol=.18){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();let t=AC.currentTime;freqs.forEach(f=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+dur);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+dur);t+=dur*.8})}catch(e){}}
 const sfxOk=()=>{tone([660,880,1320],.11);try{navigator.vibrate&&navigator.vibrate(30)}catch(e){}};
 const sfxBad=()=>{tone([300,220],.16,"triangle",.14);try{navigator.vibrate&&navigator.vibrate([40,40,40])}catch(e){}};
 const sfxWin=()=>tone([523,659,784,1047,1319],.14,"sine",.16);
 
-// speech out
-let voice=null;
-function loadVoices(){try{const vs=speechSynthesis.getVoices();voice=vs.find(v=>/en[-_]GB/i.test(v.lang)&&/natural|premium|enhanced|daniel|serena|kate/i.test(v.name))||vs.find(v=>/en[-_](GB|US)/i.test(v.lang)&&/natural|premium|enhanced|samantha/i.test(v.name))||vs.find(v=>/en[-_]GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}catch(e){}}
+// ---------- Sprechen & Hören ----------
+let voices=[];
+function loadVoices(){try{voices=speechSynthesis.getVoices()}catch(e){}}
 try{loadVoices();speechSynthesis.onvoiceschanged=loadVoices}catch(e){}
-function speak(text,slow){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice?voice.lang:"en-GB";if(voice)u.voice=voice;u.rate=slow?.65:.92;
+function voiceFor(){const L=LG();const vs=voices.filter(v=>L.tts.test(v.lang));return vs.find(v=>/natural|premium|enhanced|google/i.test(v.name))||vs[0]||null}
+function speak(text,slow){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text.replace(/\s+/g,S.lang==="ja"?"":" "));const v=voiceFor();u.lang=v?v.lang:LG().ttsLang;if(v)u.voice=v;u.rate=slow?.6:.92;
  const p=document.querySelector(".lbody .pip");if(p){p.classList.add("talk");u.onend=u.onerror=()=>p.classList.remove("talk")}speechSynthesis.speak(u)}catch(e){}}
-
-// speech in
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null,recOn=false;
 
-// matching
-const norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/\bi'm\b/g,"i am").replace(/\b(\w+)'re\b/g,"$1 are").replace(/\b(\w+)'ll\b/g,"$1 will").replace(/\b(\w+)'ve\b/g,"$1 have").replace(/\b(\w+)'d\b/g,"$1 would").replace(/\bcan't\b/g,"cannot").replace(/\bwon't\b/g,"will not").replace(/\b(\w+)n't\b/g,"$1 not").replace(/\b(it|that|what|there|let)'s\b/g,(m,a)=>a==="let"?"let us":a+" is").replace(/[^a-z0-9äöüß' ]+/g," ").replace(/\s+/g," ").trim();
-const words=s=>norm(s).split(" ").filter(Boolean);
+// ---------- Vergleich ----------
+const kata2hira=s=>s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
+const strip=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").normalize("NFC");
+function norm(s){s=s.toLowerCase().replace(/[’`]/g,"'");
+ if(S.lang==="en")s=s.replace(/\bi'm\b/g,"i am").replace(/\b(\w+)'re\b/g,"$1 are").replace(/\b(\w+)'ll\b/g,"$1 will").replace(/\b(\w+)'ve\b/g,"$1 have").replace(/\b(\w+)'d\b/g,"$1 would").replace(/\bcan't\b/g,"cannot").replace(/\bwon't\b/g,"will not").replace(/\b(\w+)n't\b/g,"$1 not").replace(/\b(it|that|what|there|let)'s\b/g,(m,a)=>a==="let"?"let us":a+" is");
+ if(S.lang==="es")s=strip(s).replace(/[¿¡]/g,"");
+ return s.replace(/[^a-z0-9äöüßñ' ]+/g," ").replace(/\s+/g," ").trim()}
+const jnorm=s=>kata2hira(s).replace(/[\s、。！？!?,.・「」ー]/g,"");
 function lev(a,b){const m=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=m[0];m[0]=i;for(let j=1;j<=b.length;j++){const t=m[j];m[j]=Math.min(m[j]+1,m[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return m[b.length]}
-function compare(target,heard){const T=target.split(/\s+/),H=words(heard),res=[];let hi=0,score=0,cnt=0;
+function compare(item,heard){
+ if(S.lang==="ja"){const D=item.t.split(/\s+/),K=(item.k||item.t).split(/\s+/),H=jnorm(heard);let score=0;
+  const res=D.map((d,i)=>{const a=jnorm(d),b=jnorm(K[i]||d);if(!a&&!b)return[d,"ok"];if((a&&H.includes(a))||(b&&H.includes(b))){score++;return[d,"ok"]}
+   const best=Math.max(...[a,b].filter(Boolean).map(x=>{let bestS=0;for(let st=0;st<=Math.max(0,H.length-x.length);st++){const sub=H.substr(st,x.length+1);bestS=Math.max(bestS,1-lev(sub,x)/x.length)}return bestS}));
+   if(best>=.6){score+=.5;return[d,"near"]}return[d,"miss"]});
+  return{res,pct:D.length?Math.round(score/D.length*100):0}}
+ const T=item.t.split(/\s+/),H=norm(heard).split(" ").filter(Boolean),res=[];let hi=0,score=0,cnt=0;
  T.forEach(orig=>{let st="miss";for(const w of norm(orig).split(" ")){if(!w)continue;cnt++;let f=-1,near=-1;for(let k=hi;k<Math.min(H.length,hi+4);k++){if(H[k]===w){f=k;break}if(near<0&&w.length>3&&lev(H[k],w)<=1)near=k}
   if(f>=0){hi=f+1;score++;if(st==="miss")st="ok"}else if(near>=0){hi=near+1;score+=.5;st="near"}}res.push([orig,st])});
  return{res,pct:cnt?Math.round(score/cnt*100):0}}
-function soundsOf(s){const t=s.toLowerCase(),o=[];if(/th/.test(t))o.push("th");if(/\bw/.test(t))o.push("w");if(/v/.test(t))o.push("v");if(/\w(ed)\b/.test(t))o.push("ed");if(/\w[bdg]\b/.test(t))o.push("end");if(/r/.test(t))o.push("r");return o}
-const key=s=>norm(s);
+const key=it=>S.lang+":"+(S.lang==="ja"?jnorm(it.t):norm(it.t));
 
-// progress
-function addXP(n){S.xp+=n;const d=DAY();S.days[d]=(S.days[d]||0)+n;if(S.last!==d){S.streak=S.last===YDAY()?S.streak+1:1;S.last=d;S.best=Math.max(S.best||0,S.streak)}
+// ---------- Fortschritt ----------
+function addXP(n){P().xp+=n;const d=DAY();S.days[d]=(S.days[d]||0)+n;if(S.last!==d){S.streak=S.last===YDAY()?S.streak+1:1;S.last=d;S.best=Math.max(S.best||0,S.streak)}
  const ks=Object.keys(S.days).sort();while(ks.length>200)delete S.days[ks.shift()];renderTop()}
-function mark(s,ok){const k=key(s),r=S.stat[k]||{o:0,f:0};ok?r.o++:r.f++;S.stat[k]=r;S.total++;if(ok)S.correct++}
-function all(){const a=[];U.forEach(u=>u.s.forEach(x=>a.push({en:x[0],de:x[1],u:u.id})));S.own.forEach(x=>a.push({en:x.en,de:x.de,u:"own"}));return a}
-function weighted(pool,n){const w=pool.map(x=>{const r=S.stat[key(x.en)];return r?(r.f+1)/(r.o+1)+.25:1.3});const out=[],used=new Set();
+function mark(it,ok){const k=key(it),p=P(),r=p.stat[k]||{o:0,f:0};ok?r.o++:r.f++;p.stat[k]=r;p.total++;if(ok)p.correct++}
+const item=(x,u)=>S.lang==="ja"?{t:x[0],k:x[1],r:x[2],de:x[3],u}:{t:x[0],de:x[1],u};
+function all(){const a=[];LG().units.forEach(u=>u.s.forEach(x=>a.push(item(x,u.id))));P().own.forEach(x=>a.push({t:x.t,k:x.k,de:x.de,u:"own"}));return a}
+function weighted(pool,n){const w=pool.map(x=>{const r=P().stat[key(x)];return r?(r.f+1)/(r.o+1)+.25:1.3});const out=[],used=new Set();
  for(let t=0;t<n*8&&out.length<Math.min(n,pool.length);t++){let r=Math.random()*w.reduce((a,b)=>a+b,0),i=0;for(;i<w.length;i++){r-=w[i];if(r<=0)break}i=Math.min(i,pool.length-1);if(!used.has(i)){used.add(i);out.push(pool[i])}}return out}
 
+// ---------- Startseite ----------
 function streakAlive(){return S.last===DAY()||S.last===YDAY()}
-function renderTop(){const today=S.days[DAY()]||0;$("streak").textContent=streakAlive()?S.streak:0;$("xp").textContent=S.xp;$("goaltxt").textContent=Math.min(today,S.goal)+"/"+S.goal;$("goalbar").style.width=Math.min(100,today/S.goal*100)+"%";
- const h=new Date().getHours();$("greet").textContent=today>=S.goal?"Tagesziel geschafft! Alles ab jetzt ist Bonus.":today>0?"Schön, dass du wieder da bist! Weiter geht's.":h<11?"Good morning! Fünf Minuten Englisch vor dem Kaffee?":h<18?"Hi! Bereit für ein paar Minuten Englisch?":"Good evening! Noch eine kurze Runde?"}
-
+function renderTop(){const today=S.days[DAY()]||0;$("streak").textContent=streakAlive()?S.streak:0;$("xp").textContent=P().xp;$("goaltxt").textContent=Math.min(today,S.goal)+"/"+S.goal;$("goalbar").style.width=Math.min(100,today/S.goal*100)+"%";
+ $("langFlag").innerHTML=FLAG[S.lang];$("langName").textContent=LG().name;
+ const h=new Date().getHours(),hi=LG().hi[h<11?1:h<18?0:2];
+ $("greet").textContent=today>=S.goal?hi+" Tagesziel geschafft! Alles ab jetzt ist Bonus.":today>0?hi+" Schön, dass du wieder da bist!":hi+" Bereit für ein paar Minuten "+LG().name+"?"}
 const OFF=[0,46,70,46,0,-46,-70,-46];
-function renderMap(){let found=false;
- $("map").innerHTML=U.map((u,ui)=>{const d=S.done[u.id]||0;
+function renderMap(){let found=false;const p=P();
+ $("map").innerHTML=LG().units.map((u,ui)=>{const d=p.done[u.id]||0;
   const nodes=[0,1,2,3,4].map(i=>{const done=i<d,cur=!done&&i===d&&!found;if(cur)found=true;
-   return `<div style="transform:translateX(${OFF[(i+ui*2)%8]}px);display:flex;justify-content:center"><button class="node ${cur?"cur":""}" style="--c:${u.c};--d:${u.d}" data-u="${u.id}" aria-label="${esc(u.name)} Lektion ${i+1}">${cur?'<span class="start">Start</span>':""}${done?(d>=5&&i===4?CROWN:STAR):cur?STAR:STAR}</button></div>`}).join("");
+   return `<div style="transform:translateX(${OFF[(i+ui*2)%8]}px);display:flex;justify-content:center"><button class="node ${cur?"cur":""}" style="--c:${u.c};--d:${u.d}" data-u="${u.id}" aria-label="${esc(u.name)} Lektion ${i+1}">${cur?'<span class="start">Start</span>':""}${done&&d>=5&&i===4?CROWN:STAR}</button></div>`}).join("");
   return `<div class="unit" style="--c:${u.c};--d:${u.d}"><div><h2>${esc(u.name)}</h2><p>${esc(u.sub)}</p></div><span class="num">${Math.min(d,5)}/5${d>5?" · +"+(d-5):""}</span></div><div class="path">${nodes}</div>`}).join("");
  $("map").querySelectorAll(".node").forEach(b=>b.onclick=()=>{tone([520],.06);startUnit(b.dataset.u)})}
 
-// lessons
+// ---------- Sprachwahl ----------
+function openSheet(){$("langList").innerHTML=Object.entries(LANGS).map(([k,L])=>{const p=S.L[k],les=Object.values(p.done).reduce((a,b)=>a+b,0);return `<button class="langrow ${k===S.lang?"sel":""}" data-l="${k}"><span class="flag">${FLAG[k]}</span><span><b>${L.name}</b><small>${p.xp} XP · ${les} ${les===1?"Lektion":"Lektionen"}</small></span></button>`}).join("");
+ $("langList").querySelectorAll(".langrow").forEach(b=>b.onclick=()=>{S.lang=b.dataset.l;save();$("sheet").hidden=true;renderAll();tone([520,780],.08)});$("sheet").hidden=false}
+$("langBtn").onclick=openSheet;$("sheet").onclick=e=>{if(e.target.id==="sheet")$("sheet").hidden=true};
+
+// ---------- Lektionen ----------
 let L=null,cur=null;
-function buildEx(sents,mode){const pool=all(),ex=[];const ot=(s,f)=>shuffle(pool.filter(p=>p.en!==s.en)).slice(0,2).map(f);
+const chunks=it=>it.t.replace(/[.,?!¿¡。、？！]/g,m=>S.lang==="ja"?"":"").split(/\s+/).filter(Boolean);
+function buildEx(sents,mode){const pool=all(),ex=[],pairs=LG().pairs;const ot=(s,f)=>shuffle(pool.filter(p=>p.t!==s.t)).slice(0,2).map(f);
  const pat=mode==="speak"?["speak"]:mode==="pairs"?["pair"]:["speak","build","listen","speak","pair","meaning","speak","build","listen","speak"];let si=0;
- for(let i=0;i<10;i++){const t=pat[i%pat.length];if(t==="pair"){const p=pick(PAIRS);ex.push({t,pair:shuffle(p),ans:pick(p)});continue}
+ for(let i=0;i<10;i++){const t=pat[i%pat.length];if(t==="pair"){const p=pick(pairs);ex.push({t,pair:shuffle(p),ans:pick(p)});continue}
   const s=sents[si++%sents.length];
   if(t==="speak")ex.push({t,s});
-  else if(t==="build"){const own=s.en.replace(/[.,?!]/g,"").split(/\s+/);const extra=shuffle(pool.filter(p=>p.en!==s.en)).slice(0,2).map(p=>pick(p.en.replace(/[.,?!]/g,"").split(/\s+/))).filter(w=>!own.includes(w));ex.push({t,s,tiles:shuffle(own.concat(extra))})}
-  else if(t==="listen")ex.push({t,s,opts:shuffle([s.en,...ot(s,p=>p.en)])});
+  else if(t==="build"){const own=chunks(s);const extra=shuffle(pool.filter(p=>p.t!==s.t)).slice(0,2).map(p=>pick(chunks(p))).filter(w=>w&&!own.includes(w));ex.push({t,s,tiles:shuffle(own.concat(extra))})}
+  else if(t==="listen")ex.push({t,s,opts:shuffle([s.t,...ot(s,p=>p.t)])});
   else ex.push({t,s,opts:shuffle([s.de,...ot(s,p=>p.de)])})}
  return ex}
-function startUnit(id){const u=U.find(x=>x.id===id);open({unit:id,c:u.c,ex:buildEx(weighted(u.s.map(x=>({en:x[0],de:x[1]})),6),"mixed")})}
+function startUnit(id){const u=LG().units.find(x=>x.id===id);open({unit:id,ex:buildEx(weighted(u.s.map(x=>item(x,u.id)),6),"mixed")})}
 function startEndless(mode){open({endless:true,mode,ex:buildEx(weighted(all(),10),mode)})}
-function open(o){L=Object.assign(o,{i:0,done:0,xp0:S.xp,streak0:S.streak,combo:0});$("lesson").hidden=false;showEx()}
+function open(o){L=Object.assign(o,{i:0,done:0,xp0:P().xp,tot0:totalXP(),streak0:S.streak,combo:0});$("lesson").hidden=false;showEx()}
 function close(){stopRec();try{speechSynthesis.cancel()}catch(e){}$("lesson").hidden=true;L=null;save();renderAll()}
 $("quit").onclick=close;
+window.addEventListener("popstate",()=>{if(L)close()});
 
 function setBtn(enabled,label,c,d){const b=$("checkBtn");b.disabled=!enabled;b.textContent=label||"Prüfen";b.style.setProperty("--c",c||"var(--green)");b.style.setProperty("--d",d||"var(--greenD)")}
-const ASK={speak:["Sprich mir nach!","Jetzt du! Sag diesen Satz.","Lies laut vor, ich hör zu."],build:["Wie sagt man das auf Englisch?","Bau den Satz aus den Wörtern."],listen:["Was habe ich gesagt?","Hör genau hin!"],meaning:["Was bedeutet das?"],pair:["Welches Wort hörst du?","Hör auf den einen Laut!"]};
+const ASK={speak:["Sprich mir nach!","Jetzt du! Sag diesen Satz.","Lies laut vor, ich hör zu."],build:["Bau den Satz aus den Bausteinen.","Wie sagt man das?"],listen:["Was habe ich gesagt?","Hör genau hin!"],meaning:["Was bedeutet das?"],pair:["Welches Wort hörst du?","Hör auf den einen Laut!"]};
+const sub=it=>S.lang==="ja"?`<div class="romaji">${esc(it.r||"")}</div><div class="de">${esc(it.de)}</div>`:`<div class="de">${esc(it.de)}</div>`;
 function showEx(){
  if(L.i>=L.ex.length){if(L.endless)L.ex=L.ex.concat(buildEx(weighted(all(),10),L.mode));else return finish()}
  cur=L.ex[L.i];cur.tries=cur.tries||0;$("lfoot").className="lfoot";$("verdict").innerHTML="";
- $("lbar").style.width=(L.endless?(L.done%10)*10:L.done/L.ex.length*100)+"%";$("lcount").innerHTML=L.endless?`<svg width="22" height="22"><use href="#gem"/></svg>${S.xp-L.xp0}`:"";
- const b=$("lbody");setBtn(false);const ask=`<div class="ask">${pipSVG("happy")}<div class="bubble">${pick(ASK[cur.t])}</div></div>`;
- if(cur.t==="speak"){const tip=SOUNDS.find(x=>soundsOf(cur.s.en).includes(x.k));
-  b.innerHTML=ask+`<div class="row" style="flex-wrap:nowrap;align-items:flex-start"><button class="spk" id="p1" aria-label="Anhören">${SPK}</button><button class="spk slow" id="p2" aria-label="Langsam">0,6×</button><div><div class="say">${esc(cur.s.en)}</div><div class="de">${esc(cur.s.de)}</div></div></div>
+ $("lbar").style.width=(L.endless?(L.done%10)*10:L.done/L.ex.length*100)+"%";$("lcount").innerHTML=L.endless?`<svg width="22" height="22"><use href="#gem"/></svg>${P().xp-L.xp0}`:"";
+ const b=$("lbody");setBtn(false);const ask=`<div class="ask">${pipSVG("happy")}<div class="bubble">${pick(ASK[cur.t])}</div></div>`;const lg=LG();
+ if(cur.t==="speak"){const ti=lg.tip(cur.s.t,cur.s.k),tip=ti>=0?lg.sounds[ti]:null;
+  b.innerHTML=ask+`<div class="row" style="flex-wrap:nowrap;align-items:flex-start"><button class="spk" id="p1" aria-label="Anhören">${SPK}</button><button class="spk slow" id="p2" aria-label="Langsam">0,6×</button><div><div class="say">${esc(cur.s.t)}</div>${sub(cur.s)}</div></div>
   ${SR?`<button class="mic" id="mic">${MIC}<span>Tippen und sprechen</span></button>`:""}
   <div class="heard" id="heard"></div>
   <input class="field" id="typed" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${SR?"Oder hier tippen":"Mit dem Tastatur-Mikrofon diktieren"}">
   ${tip?`<div class="tip"><b>Achte auf ${esc(tip.ipa)}:</b> ${esc(tip.t)}</div>`:""}`;
-  $("p1").onclick=()=>speak(cur.s.en);$("p2").onclick=()=>speak(cur.s.en,true);if(SR)$("mic").onclick=toggleRec;
-  $("typed").oninput=e=>{cur.heard=e.target.value;setBtn(cur.heard.trim().length>0)};setTimeout(()=>speak(cur.s.en),300)}
+  $("p1").onclick=()=>speak(cur.s.t);$("p2").onclick=()=>speak(cur.s.t,true);if(SR)$("mic").onclick=toggleRec;
+  $("typed").oninput=e=>{cur.heard=e.target.value;setBtn(cur.heard.trim().length>0)};setTimeout(()=>speak(cur.s.t),300)}
  else if(cur.t==="build"){cur.ans=[];
   b.innerHTML=ask+`<div class="say" style="font-size:21px">${esc(cur.s.de)}</div><div class="answer" id="ans"></div><div class="tiles" id="tiles">${cur.tiles.map((w,i)=>`<button class="tile" data-i="${i}">${esc(w)}</button>`).join("")}</div>`;
   const draw=()=>{$("ans").innerHTML=cur.ans.map((i,k)=>`<button class="tile" data-k="${k}">${esc(cur.tiles[i])}</button>`).join("");$("tiles").querySelectorAll(".tile").forEach(t=>t.disabled=cur.ans.includes(+t.dataset.i));
    $("ans").querySelectorAll(".tile").forEach(t=>t.onclick=()=>{cur.ans.splice(+t.dataset.k,1);draw()});setBtn(cur.ans.length>0)};
   $("tiles").querySelectorAll(".tile").forEach(t=>t.onclick=()=>{if(t.disabled)return;cur.ans.push(+t.dataset.i);speak(cur.tiles[+t.dataset.i]);draw()});draw()}
  else if(cur.t==="listen"||cur.t==="meaning"){cur.sel=null;const lis=cur.t==="listen";
-  b.innerHTML=ask+(lis?`<div class="row"><button class="spk" id="p1">${SPK}</button><button class="spk slow" id="p2">0,6×</button></div>`:`<div class="row" style="flex-wrap:nowrap"><button class="spk" id="p1">${SPK}</button><div class="say" style="font-size:21px">${esc(cur.s.en)}</div></div>`)+`<div class="opts" style="margin-top:20px">${cur.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")}</div>`;
-  $("p1").onclick=()=>speak(cur.s.en);if($("p2"))$("p2").onclick=()=>speak(cur.s.en,true);
-  b.querySelectorAll(".opt").forEach(o=>o.onclick=()=>{b.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel"));o.classList.add("sel");cur.sel=cur.opts[+o.dataset.i];setBtn(true)});setTimeout(()=>speak(cur.s.en),300)}
+  b.innerHTML=ask+(lis?`<div class="row"><button class="spk" id="p1">${SPK}</button><button class="spk slow" id="p2">0,6×</button></div>`:`<div class="row" style="flex-wrap:nowrap"><button class="spk" id="p1">${SPK}</button><div><div class="say" style="font-size:21px">${esc(cur.s.t)}</div>${S.lang==="ja"?`<div class="romaji">${esc(cur.s.r||"")}</div>`:""}</div></div>`)+`<div class="opts" style="margin-top:20px">${cur.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")}</div>`;
+  $("p1").onclick=()=>speak(cur.s.t);if($("p2"))$("p2").onclick=()=>speak(cur.s.t,true);
+  b.querySelectorAll(".opt").forEach(o=>o.onclick=()=>{b.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel"));o.classList.add("sel");cur.sel=cur.opts[+o.dataset.i];setBtn(true)});setTimeout(()=>speak(cur.s.t),300)}
  else{cur.sel=null;
-  b.innerHTML=ask+`<div class="row"><button class="spk" id="p1">${SPK}</button><button class="spk slow" id="p2">0,6×</button><span class="note">Nur ein Laut ist anders.</span></div><div class="pair" style="margin-top:20px">${cur.pair.map(w=>`<button class="opt" data-w="${esc(w)}">${esc(w)}</button>`).join("")}</div>`;
-  $("p1").onclick=()=>speak(cur.ans);$("p2").onclick=()=>speak(cur.ans,true);
-  b.querySelectorAll(".opt").forEach(o=>o.onclick=()=>{b.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel"));o.classList.add("sel");cur.sel=o.dataset.w;setBtn(true);speak(o.dataset.w)});setTimeout(()=>speak(cur.ans),300)}
+  b.innerHTML=ask+`<div class="row"><button class="spk" id="p1">${SPK}</button><button class="spk slow" id="p2">0,6×</button><span class="note">Nur ein Laut ist anders.</span></div><div class="pair" style="margin-top:20px">${cur.pair.map((p,i)=>`<button class="opt" data-i="${i}">${esc(p.w)}</button>`).join("")}</div>`;
+  $("p1").onclick=()=>speak(cur.ans.say);$("p2").onclick=()=>speak(cur.ans.say,true);
+  b.querySelectorAll(".opt").forEach(o=>o.onclick=()=>{b.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel"));o.classList.add("sel");cur.sel=cur.pair[+o.dataset.i];setBtn(true);speak(cur.sel.say)});setTimeout(()=>speak(cur.ans.say),300)}
  $("checkBtn").onclick=check}
 
 const PRAISE=["Super!","Klasse!","Genau so!","Perfekt!","Stark!","Sehr gut!"],ENC=["Fast! Nochmal?","Knapp daneben!","Nicht ganz – du schaffst das!"];
-function check(){stopRec();let ok=false,fb="";
- if(cur.t==="speak"){const r=compare(cur.s.en,cur.heard||"");ok=r.pct>=80;$("heard").innerHTML=r.res.map(([w,s])=>`<span class="w ${s}">${esc(w)}</span>`).join("");fb=`Verstanden: „${esc(cur.heard||"")}“ · ${r.pct} %`;S.spoken++}
- else if(cur.t==="build"){ok=norm(cur.ans.map(i=>cur.tiles[i]).join(" "))===norm(cur.s.en);fb=ok?esc(cur.s.en):"Richtig: "+esc(cur.s.en)}
- else if(cur.t==="listen"){ok=cur.sel===cur.s.en;fb=esc(cur.s.en)+" · "+esc(cur.s.de)}
- else if(cur.t==="meaning"){ok=cur.sel===cur.s.de;fb=esc(cur.s.en)+" · "+esc(cur.s.de)}
- else{ok=cur.sel===cur.ans;fb=`Es war „${esc(cur.ans)}“. Sag beide laut: ${esc(cur.pair[0])} – ${esc(cur.pair[1])}`}
- if(cur.s)mark(cur.s.en,ok);cur.tries++;
+function check(){stopRec();let ok=false,fb="";const full=it=>esc(it.t)+(S.lang==="ja"&&it.r?" ("+esc(it.r)+")":"");
+ if(cur.t==="speak"){const r=compare(cur.s,cur.heard||"");ok=r.pct>=(S.lang==="ja"?70:80);$("heard").innerHTML=r.res.map(([w,s])=>`<span class="w ${s}">${esc(w)}</span>`).join("");fb=`Verstanden: „${esc(cur.heard||"")}“ · ${r.pct} %`;P().spoken++}
+ else if(cur.t==="build"){const j=S.lang==="ja"?"":" ";ok=(S.lang==="ja"?jnorm:norm)(cur.ans.map(i=>cur.tiles[i]).join(j))===(S.lang==="ja"?jnorm:norm)(chunks(cur.s).join(j));fb=ok?full(cur.s):"Richtig: "+full(cur.s)}
+ else if(cur.t==="listen"){ok=cur.sel===cur.s.t;fb=full(cur.s)+" · "+esc(cur.s.de)}
+ else if(cur.t==="meaning"){ok=cur.sel===cur.s.de;fb=full(cur.s)+" · "+esc(cur.s.de)}
+ else{ok=cur.sel===cur.ans;fb=`Es war „${esc(cur.ans.w)}“. Sag beide laut: ${esc(cur.pair[0].w)} – ${esc(cur.pair[1].w)}`}
+ if(cur.s)mark(cur.s,ok);cur.tries++;
  const pip=document.querySelector(".lbody .pip");
- if(ok){L.combo++;sfxOk();addXP(cur.tries===1?10:5);L.done++;if(pip){pip.outerHTML=pipSVG("joy","jump")}
+ if(ok){L.combo++;sfxOk();addXP(cur.tries===1?10:5);L.done++;if(pip)pip.outerHTML=pipSVG("joy","jump");
   $("lfoot").className="lfoot ok";$("verdict").innerHTML=`<div class="verdict">${pipSVG("joy","face")}<div><b>${L.combo>=3?L.combo+" richtig in Folge!":pick(PRAISE)}</b><small>${fb}</small></div></div>`;
   setBtn(true,"Weiter");$("checkBtn").onclick=next}
- else{L.combo=0;sfxBad();if(pip){pip.outerHTML=pipSVG("oh","shake")}
+ else{L.combo=0;sfxBad();if(pip)pip.outerHTML=pipSVG("oh","shake");
   $("lfoot").className="lfoot bad";$("verdict").innerHTML=`<div class="verdict">${pipSVG("oh","face")}<div><b>${pick(ENC)}</b><small>${fb}</small></div></div>`;
   if(cur.t==="speak"){$("verdict").insertAdjacentHTML("beforeend",'<button class="link" id="later">Später nochmal</button>');
    $("later").onclick=()=>{L.ex.push({t:"speak",s:cur.s});next()};
-   setBtn(true,"Nochmal sprechen","var(--red)","var(--redD)");$("checkBtn").onclick=()=>{cur.heard="";$("typed").value="";$("heard").textContent="";$("lfoot").className="lfoot";$("verdict").innerHTML="";setBtn(false);$("checkBtn").onclick=check;speak(cur.s.en)}}
+   setBtn(true,"Nochmal sprechen","var(--red)","var(--redD)");$("checkBtn").onclick=()=>{cur.heard="";$("typed").value="";$("heard").textContent="";$("lfoot").className="lfoot";$("verdict").innerHTML="";setBtn(false);$("checkBtn").onclick=check;speak(cur.s.t)}}
   else{L.ex.push(Object.assign({},cur,{tries:0,sel:null,ans:cur.t==="pair"?cur.ans:[]}));setBtn(true,"Weiter","var(--red)","var(--redD)");$("checkBtn").onclick=next}}
  save()}
 function next(){L.i++;showEx()}
-function finish(){addXP(10);if(L.unit)S.done[L.unit]=(S.done[L.unit]||0)+1;save();sfxWin();confetti();
- const gained=S.xp-L.xp0,newStreak=S.streak>L.streak0;
+function finish(){addXP(10);if(L.unit)P().done[L.unit]=(P().done[L.unit]||0)+1;save();sfxWin();confetti();
+ const gained=P().xp-L.xp0,newStreak=S.streak>L.streak0,T=totalXP();
  $("lbar").style.width="100%";$("lfoot").className="lfoot";
- $("lbody").innerHTML=`<div class="done">${pipSVG("joy","jump")}<h1 style="margin-top:10px;font-size:30px">Lektion geschafft!</h1><p class="note">${L.done} Aufgaben gelöst</p><div class="xp">+${gained} XP</div><div class="garden" style="margin-top:18px;text-align:left">${gardenSVG(false,S.xp).replace('class="curtree"','class="curtree grow" style="transform-box:fill-box;transform-origin:50% 100%"')}<div class="gcap">${gardenCap(S.xp)}</div></div>${Math.floor(S.xp/XP_TREE)>Math.floor(L.xp0/XP_TREE)?'<p style="font-weight:900;color:var(--greenD)">Ein Baum ist ausgewachsen! Ein neuer Samen ist gepflanzt.</p>':'<p class="note">Dein Apfelbaum ist gewachsen.</p>'}${newStreak?`<p style="margin-top:14px;font-weight:900;color:#ff8a1f">${S.streak} ${S.streak===1?"Tag":"Tage"} in Folge!</p>`:""}</div>`;
+ $("lbody").innerHTML=`<div class="done">${pipSVG("joy","jump")}<h1 style="margin-top:10px;font-size:30px">Lektion geschafft!</h1><p class="note">${L.done} Aufgaben gelöst</p><div class="xp">+${gained} XP</div><div class="garden" style="margin-top:18px;text-align:left">${gardenSVG(false,T).replace('class="curtree"','class="curtree grow" style="transform-box:fill-box;transform-origin:50% 100%"')}<div class="gcap">${gardenCap(T)}</div></div>${Math.floor(T/XP_TREE)>Math.floor(L.tot0/XP_TREE)?'<p style="font-weight:900;color:var(--greenD)">Ein Baum ist ausgewachsen! Ein neuer Samen ist gepflanzt.</p>':'<p class="note">Dein Apfelbaum ist gewachsen.</p>'}${newStreak?`<p style="margin-top:6px;font-weight:900;color:#ff8a1f">${S.streak} ${S.streak===1?"Tag":"Tage"} in Folge!</p>`:""}</div>`;
  $("verdict").innerHTML="";setBtn(true,"Weiter");$("checkBtn").onclick=close}
 
-// recognition
+// ---------- Spracherkennung ----------
 function toggleRec(){if(recOn){stopRec();return}
- try{rec=new SR();rec.lang="en-US";rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=1;let fin="";
+ try{rec=new SR();rec.lang=LG().rec;rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=1;let fin="";
   rec.onresult=e=>{let interim="";for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=" "+t;else interim+=t}
    cur.heard=(fin+" "+interim).trim();$("heard").textContent=cur.heard;$("typed").value=cur.heard;setBtn(!!cur.heard)};
   rec.onerror=e=>{recOn=false;setMic();if(e.error==="not-allowed"||e.error==="service-not-allowed")$("heard").textContent="Mikrofon nicht erlaubt – in den Einstellungen freigeben oder unten tippen.";else if(e.error==="no-speech")$("heard").textContent="Ich habe nichts gehört. Nochmal?"};
@@ -408,35 +476,38 @@ function toggleRec(){if(recOn){stopRec();return}
 function stopRec(){if(rec&&recOn){try{rec.stop()}catch(e){}}recOn=false;setMic()}
 function setMic(){const m=$("mic");if(!m)return;m.classList.toggle("on",recOn);m.querySelector("span").textContent=recOn?"Ich höre zu …":"Tippen und sprechen"}
 
-// confetti
-function confetti(){const c=$("confetti"),x=c.getContext("2d");c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;x.scale(devicePixelRatio,devicePixelRatio);
- const cols=["#e8453c","#2f7be0","#2fb36d","#ffc93c","#9b4fd6","#ff8a1f"],P=[...Array(120)].map(()=>({x:innerWidth/2+(Math.random()-.5)*80,y:innerHeight*.35,vx:(Math.random()-.5)*12,vy:-Math.random()*12-4,r:Math.random()*6+4,c:pick(cols),a:Math.random()*6,s:(Math.random()-.5)*.3}));let n=0;
- (function f(){x.clearRect(0,0,innerWidth,innerHeight);P.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.a+=p.s;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});if(++n<150)requestAnimationFrame(f);else x.clearRect(0,0,innerWidth,innerHeight)})()}
+// ---------- Konfetti ----------
+function confetti(){const c=$("confetti"),x=c.getContext("2d");c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;x.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+ const cols=["#ff4d5e","#2f7be0","#3ddc84","#ffd23f","#9b4fd6","#ff8a1f"],Pt=[...Array(120)].map(()=>({x:innerWidth/2+(Math.random()-.5)*80,y:innerHeight*.35,vx:(Math.random()-.5)*12,vy:-Math.random()*12-4,r:Math.random()*6+4,c:pick(cols),a:Math.random()*6,s:(Math.random()-.5)*.3}));let n=0;
+ (function f(){x.clearRect(0,0,innerWidth,innerHeight);Pt.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.a+=p.s;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});if(++n<150)requestAnimationFrame(f);else x.clearRect(0,0,innerWidth,innerHeight)})()}
 
-// other views
+// ---------- weitere Ansichten ----------
 let mode="mixed";
-function renderEndless(){$("endPip").innerHTML=pipSVG("happy");$("endPip").firstChild.style.cssText="width:84px;height:84px";
- $("modes").innerHTML=[["mixed","Gemischt"],["speak","Nur sprechen"],["pairs","Minimalpaare"]].map(([k,n])=>`<button data-m="${k}" class="${k===mode?"sel":""}">${n}</button>`).join("");
+function mini(id,m){$(id).innerHTML=pipSVG(m);$(id).firstChild.style.cssText="width:84px;height:84px"}
+function renderEndless(){mini("endPip","happy");
+ $("modes").innerHTML=[["mixed","Gemischt"],["speak","Nur sprechen"],["pairs","Hör-Paare"]].map(([k,n])=>`<button data-m="${k}" class="${k===mode?"sel":""}">${n}</button>`).join("");
  $("modes").querySelectorAll("button").forEach(b=>b.onclick=()=>{mode=b.dataset.m;renderEndless()});$("endlessGo").onclick=()=>startEndless(mode);
- $("ownMsg").textContent=S.own.length?S.own.length+" eigene Sätze gespeichert.":""}
-$("ownAdd").onclick=()=>{const en=$("ownEn").value.trim(),de=$("ownDe").value.trim();if(!en){$("ownMsg").textContent="Bitte zuerst den englischen Satz eingeben.";return}
- if(all().some(x=>key(x.en)===key(en))){$("ownMsg").textContent="Den Satz gibt es schon.";return}S.own.push({en:en.slice(0,140),de:de.slice(0,160)});save();$("ownEn").value="";$("ownDe").value="";renderEndless();$("ownMsg").textContent="Gespeichert! "+S.own.length+" eigene Sätze."};
-function renderSounds(){$("sndPip").innerHTML=pipSVG("talk");$("sndPip").firstChild.style.cssText="width:84px;height:84px";
- $("soundlist").innerHTML=SOUNDS.map(s=>`<div class="sound"><div class="ipa">${esc(s.ipa)}</div><div><div>${esc(s.t)}</div><div class="chips">${s.ex.map(w=>`<button data-w="${esc(w)}">${esc(w)}</button>`).join("")}</div></div></div>`).join("");
+ $("ownEn").placeholder=LG().ownPh;$("ownHint").textContent=S.lang==="ja"?"Schreib Sätze auf Japanisch rein, am besten mit Leerzeichen zwischen den Satzbausteinen. Sie kommen ab jetzt im Endlos-Modus dran.":"Schreib Sätze rein, die du wirklich brauchst. Sie kommen ab jetzt im Endlos-Modus dran.";
+ $("ownMsg").textContent=P().own.length?P().own.length+" eigene Sätze in "+LG().name+".":""}
+$("ownAdd").onclick=()=>{const t=$("ownEn").value.trim(),de=$("ownDe").value.trim();if(!t){$("ownMsg").textContent="Bitte zuerst den Satz eingeben.";return}
+ if(all().some(x=>key(x)===key({t}))){$("ownMsg").textContent="Den Satz gibt es schon.";return}P().own.push({t:t.slice(0,140),k:S.lang==="ja"?t.slice(0,140):undefined,de:de.slice(0,160)});save();$("ownEn").value="";$("ownDe").value="";renderEndless();$("ownMsg").textContent="Gespeichert! "+P().own.length+" eigene Sätze."};
+function renderSounds(){mini("sndPip","talk");$("sndTxt").textContent=LG().name+": Diese Laute sind für Deutsche schwierig. Tipp auf ein Wort und sprich es nach!";
+ $("soundlist").innerHTML=LG().sounds.map(s=>`<div class="sound"><div class="ipa">${esc(s.ipa)}</div><div><div>${esc(s.t)}</div><div class="chips">${s.ex.map(w=>`<button data-w="${esc(w)}">${esc(w)}</button>`).join("")}</div></div></div>`).join("");
  $("soundlist").querySelectorAll("button").forEach(b=>b.onclick=()=>speak(b.dataset.w))}
-function renderStats(){const acc=S.total?Math.round(S.correct/S.total*100):0;
- const cells=[["#flame",streakAlive()?S.streak:0,"Tage in Folge"],["#gem",S.xp,"XP gesamt"],["#flame",S.best||0,"Rekord-Serie"],["#gem",S.spoken,"Sätze gesprochen"],["#gem",acc+" %","Trefferquote"],["#flame",Object.keys(S.days).length,"Lerntage"]];
- $("statgrid").innerHTML=cells.map(([i,v,l])=>`<div class="stat"><svg><use href="${i}"/></svg><div><b>${esc(v)}</b><span>${l}</span></div></div>`).join("");
- const A=all();const weak=Object.entries(S.stat).filter(([k,r])=>r.f>r.o-1&&r.f>0).sort((a,b)=>(b[1].f-b[1].o)-(a[1].f-a[1].o)).slice(0,6).map(([k])=>A.find(x=>key(x.en)===k)).filter(Boolean);
- $("weak").innerHTML=weak.length?weak.map(x=>`<button class="opt" style="width:100%;margin-top:8px;font-size:16px" data-e="${esc(x.en)}">${esc(x.en)}<br><span class="note">${esc(x.de)}</span></button>`).join(""):"Noch keine Problemsätze – stark!";
+function renderStats(){const p=P(),acc=p.total?Math.round(p.correct/p.total*100):0;
+ $("langStats").innerHTML=Object.entries(LANGS).map(([k,Lg])=>{const q=S.L[k],les=Object.values(q.done).reduce((a,b)=>a+b,0);return `<div class="langrow" style="cursor:default"><span class="flag">${FLAG[k]}</span><span><b>${Lg.name}</b><small>${q.xp} XP · ${les} ${les===1?"Lektion":"Lektionen"} · ${q.spoken} Sätze gesprochen</small></span></div>`}).join("");
+ const cells=[["#flame",streakAlive()?S.streak:0,"Tage in Folge"],["#flame",S.best||0,"Rekord-Serie"],["#gem",p.spoken,"Sätze gesprochen ("+LG().name+")"],["#gem",acc+" %","Trefferquote ("+LG().name+")"]];
+ $("statgrid").innerHTML=cells.map(([i,v,l])=>`<div class="stat"><svg><use href="${i}"/></svg><div><b>${esc(v)}</b><span>${esc(l)}</span></div></div>`).join("");
+ const A=all();const weak=Object.entries(p.stat).filter(([k,r])=>r.f>0&&r.f>=r.o).sort((a,b)=>(b[1].f-b[1].o)-(a[1].f-a[1].o)).slice(0,6).map(([k])=>A.find(x=>key(x)===k)).filter(Boolean);
+ $("weak").innerHTML=weak.length?weak.map(x=>`<button class="opt" style="width:100%;margin-top:8px;font-size:16px" data-e="${esc(x.t)}">${esc(x.t)}<br><span class="note">${esc(x.de)}</span></button>`).join(""):"Noch keine Problemsätze – stark!";
  $("weak").querySelectorAll("button").forEach(b=>b.onclick=()=>speak(b.dataset.e));
  $("goals").innerHTML=[[20,"Locker"],[50,"Normal"],[100,"Ehrgeizig"],[200,"Profi"]].map(([g,n])=>`<button class="${g===S.goal?"sel":""}" data-g="${g}">${n} · ${g} XP</button>`).join("");
- $("goals").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.goal=+b.dataset.g;save();renderAll()});
-}
-function renderGarden(){const g=$("gardenHome");g.innerHTML=gardenSVG(false,S.xp)+`<div class="gcap">${gardenCap(S.xp)}</div>`;$("gardenBig").innerHTML=gardenSVG(true,S.xp)+`<div class="gcap">${gardenCap(S.xp)}</div>`;const full=Math.floor(S.xp/XP_TREE);$("forestTxt").textContent=full===0?"Mit jedem XP wächst dein Baum. Bei "+XP_TREE+" XP trägt er 12 Äpfel und ein neuer Samen wird gepflanzt.":full+(full===1?" ausgewachsener Apfelbaum":" ausgewachsene Apfelbäume")+" – jeder steht für "+XP_TREE+" XP Englisch."}
-function renderAll(){renderGarden();$("homePip").innerHTML=pipSVG("happy");$("homePip").firstChild.style.cssText="width:84px;height:84px";renderTop();renderMap();renderEndless();renderSounds();renderStats()}
+ $("goals").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.goal=+b.dataset.g;save();renderAll()})}
+function renderGarden(){const T=totalXP();$("gardenHome").innerHTML=gardenSVG(false,T)+`<div class="gcap">${gardenCap(T)}</div>`;$("gardenBig").innerHTML=gardenSVG(true,T)+`<div class="gcap">${gardenCap(T)}</div>`;const full=Math.floor(T/XP_TREE);
+ $("forestTxt").textContent=full===0?"Jedes XP in jeder Sprache lässt deinen Baum wachsen. Bei "+XP_TREE+" XP trägt er 12 Äpfel, und ein neuer Samen wird gepflanzt.":full+(full===1?" ausgewachsener Apfelbaum":" ausgewachsene Apfelbäume")+" – jeder steht für "+XP_TREE+" XP, egal in welcher Sprache."}
+function renderAll(){renderGarden();mini("homePip","happy");renderTop();renderMap();renderEndless();renderSounds();renderStats()}
 $("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("tabs").querySelectorAll("button").forEach(x=>x.setAttribute("aria-current",x===b));["learn","endless","sounds","stats"].forEach(v=>$("v-"+v).hidden=v!==b.dataset.v);scrollTo(0,0)});
-renderAll();
+renderAll();save();
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
