@@ -1,0 +1,859 @@
+[
+{
+"topic": "Reisen",
+"title": "Galicia bajo la lluvia",
+"v": [
+{
+"t": "llover a cántaros",
+"m": "in Strömen regnen",
+"y": "Redewendung",
+"e": "Cuando llegamos llovía a cántaros.",
+"d": "Als wir ankamen, regnete es in Strömen."
+},
+{
+"t": "calarse hasta los huesos",
+"m": "bis auf die Knochen nass werden",
+"y": "Redewendung",
+"e": "Nos calamos hasta los huesos.",
+"d": "Wir wurden bis auf die Knochen nass."
+},
+{
+"t": "resguardarse",
+"m": "Schutz suchen, sich unterstellen",
+"y": "gehoben",
+"e": "Nos resguardamos en un bar.",
+"d": "Wir stellten uns in einer Bar unter."
+},
+{
+"t": "la morriña",
+"m": "das Heimweh (galicisch)",
+"y": "Umgangssprache",
+"e": "Los gallegos fuera de casa sienten morriña.",
+"d": "Galicier im Ausland haben Heimweh."
+},
+{
+"t": "no hay mal que por bien no venga",
+"m": "Alles Schlechte hat auch sein Gutes",
+"y": "Redewendung",
+"e": "Perdimos el tren, pero no hay mal que por bien no venga.",
+"d": "Wir verpassten den Zug, aber alles Schlechte hat auch sein Gutes."
+},
+{
+"t": "el temporal",
+"m": "das Unwetter",
+"y": "neutral",
+"e": "El temporal cerró el puerto.",
+"d": "Das Unwetter schloss den Hafen."
+}
+],
+"text": "Dicen que en Santiago de Compostela la lluvia es arte, y después de una semana allí lo entiendo. El primer día [[llovía a cántaros]] y, a pesar del paraguas, [[nos calamos hasta los huesos]] en el casco antiguo. Al final [[nos resguardamos]] en una taberna, donde un camarero nos sirvió pulpo a la gallega y un vino albariño. Como un [[temporal]] había cerrado el puerto, no pudimos hacer la excursión en barco a las islas Cíes. Pero [[no hay mal que por bien no venga]]: el dueño de la taberna nos habló durante horas de su tierra, de la emigración a Argentina y de la [[morriña]], esa nostalgia tan gallega que sienten quienes viven lejos. Galicia es verde precisamente por su lluvia, y su gente, aunque al principio reservada, es de una hospitalidad enorme. Después de tantas {{reseñas}} positivas, no nos decepcionó. Y si te preguntan una cosa, quizá contesten con otra pregunta: es la famosa ironía gallega, que conviene {{pillarle el truco}}.",
+"de": "Man sagt, in Santiago de Compostela sei der Regen Kunst, und nach einer Woche dort verstehe ich das. Am ersten Tag regnete es in Strömen, und trotz Regenschirm wurden wir in der Altstadt bis auf die Knochen nass. Schließlich stellten wir uns in einer Taverne unter, wo uns ein Kellner Pulpo a la gallega und einen Albariño servierte. Da ein Unwetter den Hafen geschlossen hatte, konnten wir den Bootsausflug zu den Cíes-Inseln nicht machen. Aber alles Schlechte hat auch sein Gutes: Der Wirt erzählte uns stundenlang von seiner Heimat, von der Auswanderung nach Argentinien und von der „Morriña“, dieser typisch galicischen Sehnsucht derer, die weit weg leben. Galicien ist gerade wegen seines Regens so grün, und seine Menschen sind, wenn auch anfangs zurückhaltend, enorm gastfreundlich. Nach so vielen positiven Bewertungen hat es uns nicht enttäuscht. Und wenn man sie etwas fragt, antworten sie vielleicht mit einer Gegenfrage: die berühmte galicische Ironie, bei der man besser den Dreh raushat.",
+"tasks": [
+{
+"p": "Trotz des Regenschirms wurden wir bis auf die Knochen nass.",
+"h": "a pesar de; calarse hasta los huesos",
+"a": [
+"A pesar del paraguas, nos calamos hasta los huesos.",
+"A pesar del paraguas nos calamos hasta los huesos.",
+"Pese al paraguas, nos calamos hasta los huesos."
+],
+"n": "A pesar del paraguas, nos calamos hasta los huesos.",
+"x": "„a pesar de + el = a pesar del“. „pese a“ ist ein gehobenes Synonym."
+},
+{
+"p": "Da ein Unwetter den Hafen geschlossen hatte, konnten wir nicht fahren.",
+"h": "como (= da, am Satzanfang) + Pluscuamperfecto",
+"a": [
+"Como un temporal había cerrado el puerto, no pudimos ir.",
+"Como un temporal había cerrado el puerto, no pudimos salir.",
+"Como el temporal había cerrado el puerto, no pudimos ir."
+],
+"n": "Como un temporal había cerrado el puerto, no pudimos ir.",
+"x": "„como“ am Satzanfang = da (Grund). „porque“ steht fast nie am Satzanfang."
+},
+{
+"p": "Wir verpassten den Bus, aber alles Schlechte hat auch sein Gutes.",
+"h": "perder el autobús; no hay mal que por bien no venga",
+"a": [
+"Perdimos el autobús, pero no hay mal que por bien no venga.",
+"Perdimos el bus, pero no hay mal que por bien no venga."
+],
+"n": "Perdimos el autobús, pero no hay mal que por bien no venga.",
+"x": "„perder el autobús“ = den Bus verpassen. Das Sprichwort enthält einen Subjuntivo: „venga“."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Fernando Alonso, eterno luchador",
+"v": [
+{
+"t": "la escudería",
+"m": "der Rennstall",
+"y": "Fachbegriff",
+"e": "Fichó por una escudería modesta.",
+"d": "Er unterschrieb bei einem bescheidenen Rennstall."
+},
+{
+"t": "el podio",
+"m": "das Podium",
+"y": "Fachbegriff",
+"e": "Volvió al podio a los 41 años.",
+"d": "Mit 41 Jahren stand er wieder auf dem Podium."
+},
+{
+"t": "tirar la toalla",
+"m": "das Handtuch werfen",
+"y": "Redewendung",
+"e": "Nunca ha tirado la toalla.",
+"d": "Er hat nie das Handtuch geworfen."
+},
+{
+"t": "dar guerra",
+"m": "Ärger machen, nicht nachgeben",
+"y": "Umgangssprache",
+"e": "Todavía va a dar guerra.",
+"d": "Er wird noch für Ärger sorgen."
+},
+{
+"t": "estar en racha",
+"m": "einen Lauf haben",
+"y": "Umgangssprache",
+"e": "El equipo está en racha.",
+"d": "Das Team hat einen Lauf."
+},
+{
+"t": "a sus cuarenta y tantos",
+"m": "mit über vierzig",
+"y": "Umgangssprache",
+"e": "A sus cuarenta y tantos sigue compitiendo.",
+"d": "Mit über vierzig fährt er immer noch Rennen."
+}
+],
+"text": "En 2005, con solo veinticuatro años, Fernando Alonso se convirtió en el campeón del mundo de Fórmula 1 más joven de la historia, y al año siguiente repitió título. Durante años fue el gran héroe del deporte español: las carreras batían récords de audiencia y el país entero vivía pendiente de él. Sin embargo, después vinieron decisiones desafortunadas. Cambió varias veces de [[escudería]] y casi siempre eligió el coche equivocado. Muchos pensaron que se retiraría frustrado, pero Alonso no [[tiró la toalla]]. Probó otras competiciones, ganó las 24 Horas de Le Mans y volvió a la Fórmula 1. En 2023, [[a sus cuarenta y tantos]], subió ocho veces al [[podio]] con Aston Martin y sus aficionados volvieron a soñar con la victoria número treinta y tres. Cuando [[está en racha]], es capaz de adelantar a pilotos veinte años más jóvenes. Él mismo dice que seguirá [[dando guerra]] mientras disfrute. Como los indies que avanzan {{contra viento y marea}}, su carrera demuestra que el talento no caduca.",
+"de": "2005 wurde Fernando Alonso mit gerade einmal vierundzwanzig Jahren der jüngste Formel-1-Weltmeister der Geschichte, und im Jahr darauf holte er den Titel erneut. Jahrelang war er der große Held des spanischen Sports: Die Rennen brachen Zuschauerrekorde, und das ganze Land fieberte mit ihm. Doch danach kamen unglückliche Entscheidungen. Er wechselte mehrmals den Rennstall und wählte fast immer das falsche Auto. Viele dachten, er würde frustriert aufhören, aber Alonso warf nicht das Handtuch. Er probierte andere Rennserien aus, gewann die 24 Stunden von Le Mans und kehrte in die Formel 1 zurück. 2023, mit über vierzig, stand er mit Aston Martin achtmal auf dem Podium, und seine Fans träumten wieder vom 33. Sieg. Wenn er einen Lauf hat, kann er Fahrer überholen, die zwanzig Jahre jünger sind. Er selbst sagt, er werde weiter für Ärger sorgen, solange es ihm Spaß macht. Wie die Indie-Entwickler, die allen Widrigkeiten zum Trotz weitermachen, beweist seine Karriere, dass Talent kein Verfallsdatum hat.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué muchos pensaron que Alonso se retiraría frustrado?",
+"h": "escudería, decisiones desafortunadas",
+"kw": [
+"escudería",
+"coche",
+"equivoc"
+],
+"n": "Porque cambió varias veces de escudería y casi siempre eligió el coche equivocado, así que no volvió a ganar el título.",
+"x": "„cambiar de + Nomen“ = wechseln (ohne Artikel): cambiar de equipo."
+},
+{
+"q": 1,
+"p": "¿Qué demuestra la temporada 2023 de Alonso?",
+"h": "a sus cuarenta y tantos, el podio, tirar la toalla",
+"kw": [
+"podio",
+"cuarenta",
+"edad"
+],
+"n": "Demuestra que, a sus cuarenta y tantos, todavía puede competir al máximo nivel: subió ocho veces al podio porque nunca tiró la toalla.",
+"x": "„subir al podio“ = aufs Podium steigen."
+},
+{
+"q": 1,
+"p": "¿En qué situación de tu vida estuviste a punto de tirar la toalla?",
+"h": "tirar la toalla, estar a punto de, dar guerra",
+"kw": [
+"toalla",
+"punto"
+],
+"n": "Cuando mis deudas crecían cada mes, estuve a punto de tirar la toalla. Pero hice un plan, y ahora voy pagando poco a poco.",
+"x": "„estar a punto de + Infinitiv“ = kurz davor sein. „ir + Gerundium“ = nach und nach."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Discutir sin romper la relación",
+"v": [
+{
+"t": "echar en cara",
+"m": "vorwerfen, vorhalten",
+"y": "Umgangssprache",
+"e": "Siempre me echa en cara lo que pasó.",
+"d": "Er hält mir immer vor, was passiert ist."
+},
+{
+"t": "dar su brazo a torcer",
+"m": "nachgeben",
+"y": "Redewendung",
+"e": "Ninguno quería dar su brazo a torcer.",
+"d": "Keiner wollte nachgeben."
+},
+{
+"t": "sacar de quicio",
+"m": "auf die Palme bringen",
+"y": "Redewendung",
+"e": "Su desorden me saca de quicio.",
+"d": "Seine Unordnung bringt mich auf die Palme."
+},
+{
+"t": "ponerse en el lugar de",
+"m": "sich in jemanden hineinversetzen",
+"y": "neutral",
+"e": "Intenta ponerte en su lugar.",
+"d": "Versuch, dich in ihn hineinzuversetzen."
+},
+{
+"t": "hacer las paces",
+"m": "sich versöhnen",
+"y": "neutral",
+"e": "Al final hicimos las paces.",
+"d": "Am Ende haben wir uns versöhnt."
+},
+{
+"t": "estar de morros",
+"m": "schmollen, eingeschnappt sein",
+"y": "Umgangssprache",
+"e": "Lleva dos días de morros.",
+"d": "Er schmollt seit zwei Tagen."
+}
+],
+"text": "Todas las parejas discuten; lo importante es cómo. Los psicólogos que estudian las relaciones han observado que las parejas felices no discuten menos, sino de otra manera. Un error muy común es [[echar en cara]] problemas antiguos: si discutís por los platos sucios, no tiene sentido sacar lo que pasó hace tres años. Tampoco ayuda generalizar con frases como 'siempre' o 'nunca', que [[sacan de quicio]] a cualquiera. Es mejor hablar de cómo te sientes que atacar al otro. Otra clave es [[ponerse en el lugar del]] otro antes de responder. Muchas discusiones se alargan porque ninguno quiere [[dar su brazo a torcer]], cuando en realidad ceder en algo pequeño no es perder. Y si uno [[está de morros]], el silencio no resuelve nada; es mejor decir 'necesito una hora para calmarme' y luego volver a hablar. Lo ideal es no irse a dormir sin [[hacer las paces]]. Como en el fútbol, se trata de jugar {{partido a partido}} y no {{sufrir}} más de la cuenta.",
+"de": "Alle Paare streiten; wichtig ist, wie. Psychologen, die Beziehungen erforschen, haben beobachtet, dass glückliche Paare nicht weniger streiten, sondern anders. Ein sehr häufiger Fehler ist, alte Probleme vorzuwerfen: Wenn ihr wegen des schmutzigen Geschirrs streitet, ist es sinnlos, hervorzuholen, was vor drei Jahren passiert ist. Auch Verallgemeinerungen mit Wörtern wie „immer“ oder „nie“ helfen nicht – sie bringen jeden auf die Palme. Besser ist es, darüber zu sprechen, wie man sich fühlt, statt den anderen anzugreifen. Ein weiterer Schlüssel ist, sich vor der Antwort in den anderen hineinzuversetzen. Viele Streits ziehen sich in die Länge, weil keiner nachgeben will, obwohl es eigentlich keine Niederlage ist, bei etwas Kleinem einzulenken. Und wenn einer schmollt, löst Schweigen nichts; besser ist es zu sagen: „Ich brauche eine Stunde, um mich zu beruhigen“, und dann wieder zu reden. Ideal ist es, nicht schlafen zu gehen, ohne sich versöhnt zu haben. Wie im Fußball geht es darum, von Spiel zu Spiel zu denken und nicht mehr zu leiden als nötig.",
+"tasks": [
+{
+"p": "Keiner wollte nachgeben.",
+"h": "ninguno + dar su brazo a torcer",
+"a": [
+"Ninguno quería dar su brazo a torcer.",
+"Ninguno de los dos quería dar su brazo a torcer.",
+"Nadie quería dar su brazo a torcer."
+],
+"n": "Ninguno de los dos quería dar su brazo a torcer.",
+"x": "„ninguno de los dos“ = keiner von beiden. Imperfecto für den Zustand."
+},
+{
+"p": "Seine Unordnung bringt mich auf die Palme.",
+"h": "sacar de quicio",
+"a": [
+"Su desorden me saca de quicio.",
+"Me saca de quicio su desorden."
+],
+"n": "Su desorden me saca de quicio.",
+"x": "„quicio“ = Türangel: wörtlich „aus der Angel heben“."
+},
+{
+"p": "Es ist besser zu sagen, wie man sich fühlt, als den anderen anzugreifen.",
+"h": "Es mejor … que …",
+"a": [
+"Es mejor decir cómo te sientes que atacar al otro.",
+"Es mejor decir cómo te sientes que atacar a la otra persona.",
+"Es mejor hablar de cómo te sientes que atacar al otro."
+],
+"n": "Es mejor decir cómo te sientes que atacar al otro.",
+"x": "Vergleich zweier Infinitive: „Es mejor X que Y“. „cómo“ mit Akzent in indirekten Fragen."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "¿Los videojuegos hacen violentos?",
+"v": [
+{
+"t": "el chivo expiatorio",
+"m": "der Sündenbock",
+"y": "gehoben",
+"e": "Los videojuegos son el chivo expiatorio perfecto.",
+"d": "Videospiele sind der perfekte Sündenbock."
+},
+{
+"t": "fomentar",
+"m": "fördern",
+"y": "gehoben",
+"e": "Algunos juegos fomentan la cooperación.",
+"d": "Manche Spiele fördern die Zusammenarbeit."
+},
+{
+"t": "carecer de fundamento",
+"m": "jeder Grundlage entbehren",
+"y": "gehoben",
+"e": "Esa afirmación carece de fundamento.",
+"d": "Diese Behauptung entbehrt jeder Grundlage."
+},
+{
+"t": "a la ligera",
+"m": "leichtfertig",
+"y": "neutral",
+"e": "No hay que juzgar a la ligera.",
+"d": "Man sollte nicht leichtfertig urteilen."
+},
+{
+"t": "el vínculo",
+"m": "die Verbindung, der Zusammenhang",
+"y": "gehoben",
+"e": "No hay un vínculo claro entre juegos y violencia.",
+"d": "Es gibt keinen klaren Zusammenhang zwischen Spielen und Gewalt."
+},
+{
+"t": "desmentir",
+"m": "widerlegen, dementieren",
+"y": "gehoben",
+"e": "Los estudios desmienten ese mito.",
+"d": "Die Studien widerlegen diesen Mythos."
+}
+],
+"text": "Cada vez que ocurre un acto de violencia cometido por un joven, aparece la misma pregunta: ¿tienen la culpa los videojuegos? Durante décadas, políticos y medios han convertido los juegos en el [[chivo expiatorio]] perfecto. Sin embargo, la mayoría de los estudios científicos [[desmienten]] esa idea. Las grandes investigaciones de los últimos veinte años no han encontrado un [[vínculo]] claro entre jugar a juegos violentos y cometer delitos. De hecho, mientras las ventas de videojuegos se dispararon, la violencia juvenil disminuyó en muchos países. Algunos estudios observan un ligero aumento de la agresividad justo después de jugar, pero comparable al de ver un partido de fútbol emocionante. Por eso, muchos expertos opinan que la acusación [[carece de fundamento]]. Eso no significa que haya que tomarse el tema [[a la ligera]]: es importante respetar las recomendaciones de edad y vigilar cuánto tiempo pasan los niños frente a la pantalla. Además, muchos juegos [[fomentan]] la cooperación y la resolución de problemas. Como con la Inquisición, buscar culpables fáciles {{difumina}} las causas reales.",
+"de": "Jedes Mal, wenn ein Jugendlicher eine Gewalttat begeht, taucht dieselbe Frage auf: Sind die Videospiele schuld? Jahrzehntelang haben Politiker und Medien Spiele zum perfekten Sündenbock gemacht. Die meisten wissenschaftlichen Studien widerlegen diese Idee jedoch. Die großen Untersuchungen der letzten zwanzig Jahre haben keinen klaren Zusammenhang zwischen gewalttätigen Spielen und Straftaten gefunden. Tatsächlich ging die Jugendgewalt in vielen Ländern zurück, während die Verkäufe von Videospielen in die Höhe schossen. Manche Studien beobachten unmittelbar nach dem Spielen einen leichten Anstieg der Aggressivität, vergleichbar mit dem nach einem spannenden Fußballspiel. Deshalb meinen viele Experten, dass der Vorwurf jeder Grundlage entbehrt. Das heißt nicht, dass man das Thema leichtfertig nehmen sollte: Es ist wichtig, die Altersempfehlungen zu beachten und darauf zu achten, wie viel Zeit Kinder vor dem Bildschirm verbringen. Außerdem fördern viele Spiele Zusammenarbeit und Problemlösung. Wie bei der Inquisition verwischt die Suche nach einfachen Schuldigen die wahren Ursachen.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué dicen la mayoría de los estudios sobre videojuegos y violencia?",
+"h": "desmentir, el vínculo",
+"kw": [
+"vínculo",
+"desmienten",
+"no han encontrado"
+],
+"n": "Desmienten la idea: no han encontrado un vínculo claro entre jugar a juegos violentos y cometer delitos.",
+"x": "Perfekt „no han encontrado“ – Ergebnis bis heute."
+},
+{
+"q": 1,
+"p": "¿Por qué el texto dice que no hay que tomarse el tema a la ligera?",
+"h": "recomendaciones de edad, tiempo de pantalla",
+"kw": [
+"edad",
+"tiempo",
+"pantalla"
+],
+"n": "Porque, aunque no haya un vínculo con la violencia, es importante respetar las recomendaciones de edad y controlar el tiempo de pantalla de los niños.",
+"x": "„aunque + Subjuntivo“ = selbst wenn (Einräumung)."
+},
+{
+"q": 1,
+"p": "¿Crees que los videojuegos son un chivo expiatorio? Da tu opinión.",
+"h": "el chivo expiatorio, carecer de fundamento, fomentar",
+"kw": [
+"chivo",
+"creo",
+"causas"
+],
+"n": "Sí, creo que a menudo son un chivo expiatorio. Es más fácil culpar a un juego que hablar de las causas reales, como la soledad o los problemas familiares.",
+"x": "„culpar a“ = die Schuld geben. „Es más fácil X que Y“."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Cervantes y el Siglo de Oro",
+"v": [
+{
+"t": "el Siglo de Oro",
+"m": "das Goldene Zeitalter (Kultur, 16./17. Jh.)",
+"y": "Fachbegriff",
+"e": "El Siglo de Oro produjo grandes escritores.",
+"d": "Das Goldene Zeitalter brachte große Schriftsteller hervor."
+},
+{
+"t": "burlarse de",
+"m": "sich lustig machen über",
+"y": "neutral",
+"e": "Cervantes se burla de las novelas de caballerías.",
+"d": "Cervantes macht sich über die Ritterromane lustig."
+},
+{
+"t": "luchar contra molinos de viento",
+"m": "gegen Windmühlen kämpfen",
+"y": "Redewendung",
+"e": "Reformar la burocracia es luchar contra molinos de viento.",
+"d": "Die Bürokratie zu reformieren heißt, gegen Windmühlen zu kämpfen."
+},
+{
+"t": "quijotesco",
+"m": "donquijotesk, idealistisch-weltfremd",
+"y": "gehoben",
+"e": "Fue un proyecto quijotesco.",
+"d": "Es war ein donquijoteskes Projekt."
+},
+{
+"t": "pasar penurias",
+"m": "Not leiden",
+"y": "gehoben",
+"e": "Cervantes pasó penurias toda su vida.",
+"d": "Cervantes litt sein ganzes Leben lang Not."
+},
+{
+"t": "cautivo",
+"m": "gefangen",
+"y": "gehoben",
+"e": "Estuvo cautivo cinco años en Argel.",
+"d": "Er war fünf Jahre in Algier gefangen."
+}
+],
+"text": "Entre mediados del siglo XVI y finales del XVII, España vivió su [[Siglo de Oro]] cultural, con pintores como Velázquez y escritores como Lope de Vega y Quevedo. La figura más famosa, sin embargo, es Miguel de Cervantes. Su vida parece una novela: luchó en la batalla de Lepanto, donde perdió la movilidad de la mano izquierda, estuvo [[cautivo]] cinco años en Argel y más tarde fue a la cárcel por problemas con las cuentas de su trabajo como recaudador. [[Pasó penurias]] casi toda su vida. En 1605 publicó la primera parte de Don Quijote, la historia de un hidalgo que se vuelve loco leyendo novelas de caballerías y sale a recorrer el mundo como caballero. Cervantes [[se burla de]] esos libros, pero también crea un personaje profundamente humano. La escena en la que Don Quijote ataca unos molinos creyendo que son gigantes dio origen a la expresión '[[luchar contra molinos de viento]]'. Hoy llamamos [[quijotesco]] a quien persigue ideales imposibles. Como Picasso, supo {{plasmar}} su época, y su {{legado}} es universal.",
+"de": "Zwischen Mitte des 16. und Ende des 17. Jahrhunderts erlebte Spanien sein kulturelles Goldenes Zeitalter, mit Malern wie Velázquez und Schriftstellern wie Lope de Vega und Quevedo. Die berühmteste Gestalt ist jedoch Miguel de Cervantes. Sein Leben wirkt wie ein Roman: Er kämpfte in der Seeschlacht von Lepanto, wo er die Beweglichkeit der linken Hand verlor, war fünf Jahre in Algier gefangen und kam später ins Gefängnis wegen Problemen mit den Abrechnungen bei seiner Arbeit als Steuereintreiber. Fast sein ganzes Leben litt er Not. 1605 veröffentlichte er den ersten Teil des Don Quijote, die Geschichte eines Landadligen, der beim Lesen von Ritterromanen verrückt wird und als Ritter in die Welt hinauszieht. Cervantes macht sich über diese Bücher lustig, erschafft aber auch eine zutiefst menschliche Figur. Die Szene, in der Don Quijote Windmühlen angreift, weil er sie für Riesen hält, ist der Ursprung der Redewendung „gegen Windmühlen kämpfen“. Heute nennen wir donquijotesk, wer unmögliche Ideale verfolgt. Wie Picasso verstand er es, seine Epoche festzuhalten, und sein Erbe ist universell.",
+"tasks": [
+{
+"p": "Er wurde verrückt, weil er so viele Ritterromane las.",
+"h": "volverse loco; de tanto + Infinitiv",
+"a": [
+"Se volvió loco de tanto leer novelas de caballerías.",
+"Se volvió loco por leer tantas novelas de caballerías.",
+"Se volvió loco porque leía tantas novelas de caballerías."
+],
+"n": "Se volvió loco de tanto leer novelas de caballerías.",
+"x": "„volverse“ = werden (dauerhafte Veränderung). „de tanto + Infinitiv“ = vor lauter …"
+},
+{
+"p": "Die Bürokratie zu reformieren heißt, gegen Windmühlen zu kämpfen.",
+"h": "Infinitiv als Subjekt; luchar contra molinos de viento",
+"a": [
+"Reformar la burocracia es luchar contra molinos de viento.",
+"Reformar la burocracia significa luchar contra molinos de viento."
+],
+"n": "Reformar la burocracia es luchar contra molinos de viento.",
+"x": "Infinitiv als Subjekt ohne Artikel: „Reformar … es …“."
+},
+{
+"p": "Er litt fast sein ganzes Leben lang Not.",
+"h": "pasar penurias; casi toda su vida",
+"a": [
+"Pasó penurias casi toda su vida.",
+"Pasó penurias durante casi toda su vida.",
+"Casi toda su vida pasó penurias."
+],
+"n": "Pasó penurias casi toda su vida.",
+"x": "„toda su vida“ ohne Präposition = sein ganzes Leben lang."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "El euríbor y las hipotecas",
+"v": [
+{
+"t": "el euríbor",
+"m": "der Euribor (Referenzzinssatz)",
+"y": "Fachbegriff",
+"e": "El euríbor subió por encima del 4 %.",
+"d": "Der Euribor stieg über 4 %."
+},
+{
+"t": "a tipo variable",
+"m": "mit variablem Zins",
+"y": "Fachbegriff",
+"e": "Firmaron una hipoteca a tipo variable.",
+"d": "Sie schlossen einen Kredit mit variablem Zins ab."
+},
+{
+"t": "llegar a fin de mes",
+"m": "bis zum Monatsende über die Runden kommen",
+"y": "Redewendung",
+"e": "Muchas familias no llegan a fin de mes.",
+"d": "Viele Familien kommen nicht bis zum Monatsende hin."
+},
+{
+"t": "apretarse el cinturón",
+"m": "den Gürtel enger schnallen",
+"y": "Redewendung",
+"e": "Tuvimos que apretarnos el cinturón.",
+"d": "Wir mussten den Gürtel enger schnallen."
+},
+{
+"t": "la cuota mensual",
+"m": "die Monatsrate",
+"y": "Fachbegriff",
+"e": "La cuota mensual subió 300 euros.",
+"d": "Die Monatsrate stieg um 300 Euro."
+},
+{
+"t": "el poder adquisitivo",
+"m": "die Kaufkraft",
+"y": "Fachbegriff",
+"e": "Hemos perdido poder adquisitivo.",
+"d": "Wir haben Kaufkraft verloren."
+}
+],
+"text": "A diferencia de Alemania, donde la mayoría de las hipotecas tienen el interés fijo durante diez o quince años, en España muchas familias firmaron hipotecas [[a tipo variable]], ligadas al [[euríbor]]. Mientras los tipos estuvieron por debajo de cero, nadie se preocupaba. Pero en 2022, para frenar la inflación, el Banco Central Europeo subió los tipos rápidamente, y el euríbor pasó de casi el cero al cuatro por ciento en un año. Para una hipoteca media, la [[cuota mensual]] subió entre doscientos y trescientos euros. Al mismo tiempo, los precios de la comida y la energía se disparaban, así que las familias perdieron [[poder adquisitivo]] por partida doble. Muchos tuvieron que [[apretarse el cinturón]]: menos cenas fuera, vacaciones más cortas y ninguna compra innecesaria. Según varias encuestas, más de un tercio de los hogares tenía dificultades para [[llegar a fin de mes]]. La lección para quien vaya a comprar casa: calcula si podrías pagar la cuota aunque los tipos subieran. Igual que en la época de la {{burbuja inmobiliaria}}, endeudarse sin colchón es {{quijotesco}}.",
+"de": "Anders als in Deutschland, wo die meisten Immobilienkredite zehn oder fünfzehn Jahre Zinsbindung haben, schlossen in Spanien viele Familien Kredite mit variablem Zins ab, gekoppelt an den Euribor. Solange die Zinsen unter null lagen, machte sich niemand Sorgen. Doch 2022 erhöhte die Europäische Zentralbank die Zinsen rasch, um die Inflation zu bremsen, und der Euribor stieg in einem Jahr von fast null auf vier Prozent. Bei einem durchschnittlichen Kredit stieg die Monatsrate um zwei- bis dreihundert Euro. Gleichzeitig schossen die Preise für Lebensmittel und Energie in die Höhe, sodass die Familien doppelt Kaufkraft verloren. Viele mussten den Gürtel enger schnallen: weniger Essen gehen, kürzere Urlaube und keine unnötigen Käufe. Mehreren Umfragen zufolge hatte mehr als ein Drittel der Haushalte Schwierigkeiten, bis zum Monatsende über die Runden zu kommen. Die Lehre für alle, die ein Haus kaufen wollen: Rechne nach, ob du die Rate auch zahlen könntest, wenn die Zinsen stiegen. Wie zur Zeit der Immobilienblase ist es weltfremd, sich ohne Polster zu verschulden.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué subió tanto la cuota de muchas hipotecas españolas en 2022?",
+"h": "a tipo variable, el euríbor, el BCE",
+"kw": [
+"variable",
+"euríbor",
+"tipos"
+],
+"n": "Porque eran hipotecas a tipo variable ligadas al euríbor, y cuando el BCE subió los tipos, el euríbor pasó de casi cero al cuatro por ciento.",
+"x": "„ligado a“ = gekoppelt an."
+},
+{
+"q": 1,
+"p": "¿Qué significa perder poder adquisitivo 'por partida doble'?",
+"h": "hipoteca, precios, doble",
+"kw": [
+"hipoteca",
+"precios",
+"dos"
+],
+"n": "Significa que las familias perdieron dinero por dos lados: pagaban más hipoteca y, al mismo tiempo, todo era más caro.",
+"x": "„por partida doble“ = doppelt, in zweifacher Hinsicht."
+},
+{
+"q": 1,
+"p": "¿Cómo te apretarías el cinturón si tus gastos subieran 300 euros al mes?",
+"h": "apretarse el cinturón, llegar a fin de mes",
+"kw": [
+"menos",
+"ahorr",
+"gast"
+],
+"n": "Primero revisaría todas mis suscripciones, cocinaría más en casa y compraría marca blanca. Si no llegara a fin de mes, buscaría ingresos extra antes de endeudarme.",
+"x": "Konditional + „si + Subjuntivo Imperfecto“: „Si no llegara …, buscaría …“."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Medellín, la ciudad que se reinventó",
+"v": [
+{
+"t": "dar un giro",
+"m": "eine Wende nehmen",
+"y": "Redewendung",
+"e": "La ciudad dio un giro de 180 grados.",
+"d": "Die Stadt vollzog eine Kehrtwende."
+},
+{
+"t": "la mala fama",
+"m": "der schlechte Ruf",
+"y": "neutral",
+"e": "Medellín tenía muy mala fama.",
+"d": "Medellín hatte einen sehr schlechten Ruf."
+},
+{
+"t": "dejar atrás",
+"m": "hinter sich lassen",
+"y": "neutral",
+"e": "La ciudad ha dejado atrás su pasado.",
+"d": "Die Stadt hat ihre Vergangenheit hinter sich gelassen."
+},
+{
+"t": "el teleférico",
+"m": "die Seilbahn",
+"y": "neutral",
+"e": "El teleférico conecta los barrios altos.",
+"d": "Die Seilbahn verbindet die hoch gelegenen Viertel."
+},
+{
+"t": "a día de hoy",
+"m": "heutzutage, bis heute",
+"y": "neutral",
+"e": "A día de hoy es una ciudad moderna.",
+"d": "Heute ist sie eine moderne Stadt."
+},
+{
+"t": "glorificar",
+"m": "verherrlichen",
+"y": "gehoben",
+"e": "Las series glorifican a los narcos.",
+"d": "Die Serien verherrlichen die Drogenbosse."
+}
+],
+"text": "En los años noventa, Medellín tenía fama de ser la ciudad más peligrosa del mundo. El cartel de Pablo Escobar controlaba el narcotráfico, y la violencia formaba parte de la vida diaria. Sin embargo, en las últimas tres décadas la ciudad ha [[dado un giro]] espectacular. Los gobiernos locales invirtieron en los barrios más pobres, construidos en las laderas de las montañas. Instalaron un [[teleférico]] conectado al metro y escaleras mecánicas al aire libre en la Comuna 13, antes uno de los barrios más violentos. [[A día de hoy]], Medellín es un destino popular por su clima primaveral, su arte urbano y su ambiente creativo. Muchos habitantes, sin embargo, se quejan de que el turismo [[glorifica]] el pasado: hay tours sobre Escobar y camisetas con su cara, algo que hiere a las familias de las víctimas. La ciudad quiere [[dejar atrás]] esa [[mala fama]], y le pide a los visitantes respeto. Como en Buenos Aires, lo mejor es {{perderse por}} sus barrios con curiosidad y sin prejuicios, y quizá {{toparse con}} su gente.",
+"de": "In den Neunzigern galt Medellín als gefährlichste Stadt der Welt. Das Kartell von Pablo Escobar kontrollierte den Drogenhandel, und Gewalt gehörte zum Alltag. Doch in den letzten drei Jahrzehnten hat die Stadt eine spektakuläre Wende vollzogen. Die Stadtregierungen investierten in die ärmsten Viertel, die an den Berghängen gebaut sind. Sie installierten eine an die U-Bahn angeschlossene Seilbahn und Rolltreppen unter freiem Himmel in der Comuna 13, früher eines der gewalttätigsten Viertel. Heute ist Medellín wegen seines frühlingshaften Klimas, seiner Straßenkunst und seiner kreativen Atmosphäre ein beliebtes Reiseziel. Viele Einwohner beklagen jedoch, dass der Tourismus die Vergangenheit verherrlicht: Es gibt Touren über Escobar und T-Shirts mit seinem Gesicht, was die Familien der Opfer verletzt. Die Stadt will diesen schlechten Ruf hinter sich lassen und bittet die Besucher um Respekt. Wie in Buenos Aires ist es am besten, neugierig und ohne Vorurteile durch die Viertel zu streifen und vielleicht ihren Menschen zu begegnen.",
+"tasks": [
+{
+"p": "Die Stadt hat eine spektakuläre Wende vollzogen.",
+"h": "dar un giro – Perfecto",
+"a": [
+"La ciudad ha dado un giro espectacular.",
+"La ciudad dio un giro espectacular."
+],
+"n": "La ciudad ha dado un giro espectacular.",
+"x": "„dar un giro de 180 grados“ = eine Kehrtwende machen."
+},
+{
+"p": "Heute ist Medellín ein beliebtes Reiseziel.",
+"h": "a día de hoy",
+"a": [
+"A día de hoy, Medellín es un destino popular.",
+"A día de hoy Medellín es un destino popular.",
+"Hoy en día, Medellín es un destino popular."
+],
+"n": "A día de hoy, Medellín es un destino popular.",
+"x": "„a día de hoy“ und „hoy en día“ sind Synonyme."
+},
+{
+"p": "Die Stadt will ihren schlechten Ruf hinter sich lassen.",
+"h": "querer + dejar atrás",
+"a": [
+"La ciudad quiere dejar atrás su mala fama.",
+"La ciudad quiere dejar su mala fama atrás."
+],
+"n": "La ciudad quiere dejar atrás su mala fama.",
+"x": "„dejar atrás“ – „atrás“ kann vor oder nach dem Objekt stehen."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "La Operación Puerto",
+"v": [
+{
+"t": "la trama",
+"m": "das Netzwerk, die Machenschaft",
+"y": "gehoben",
+"e": "La policía descubrió una trama de dopaje.",
+"d": "Die Polizei deckte ein Dopingnetzwerk auf."
+},
+{
+"t": "salir a la luz",
+"m": "ans Licht kommen",
+"y": "Redewendung",
+"e": "Los nombres nunca salieron a la luz.",
+"d": "Die Namen kamen nie ans Licht."
+},
+{
+"t": "hacer la vista gorda",
+"m": "ein Auge zudrücken",
+"y": "Redewendung",
+"e": "Las autoridades hicieron la vista gorda.",
+"d": "Die Behörden drückten ein Auge zu."
+},
+{
+"t": "manchar",
+"m": "beflecken",
+"y": "gehoben",
+"e": "El escándalo manchó la imagen del deporte.",
+"d": "Der Skandal befleckte das Image des Sports."
+},
+{
+"t": "la sanción",
+"m": "die Sperre, Strafe",
+"y": "Fachbegriff",
+"e": "Recibió una sanción de dos años.",
+"d": "Er erhielt eine Zweijahressperre."
+},
+{
+"t": "las bolsas de sangre",
+"m": "die Blutbeutel",
+"y": "Fachbegriff",
+"e": "Encontraron más de doscientas bolsas de sangre.",
+"d": "Man fand über zweihundert Blutbeutel."
+}
+],
+"text": "En mayo de 2006, la Guardia Civil registró varios pisos en Madrid y descubrió una [[trama]] de dopaje dirigida por un médico. Encontraron más de doscientas [[bolsas de sangre]] congelada, con nombres en clave, además de hormonas y otras sustancias prohibidas. Era la llamada Operación Puerto. El escándalo sacudió el ciclismo: varios favoritos fueron expulsados del Tour de Francia pocos días antes de la salida, y algunos recibieron [[sanciones]] de dos años. Sin embargo, muchos interrogantes nunca se resolvieron. El médico aseguró que también tenía clientes de otros deportes, como el fútbol y el tenis, pero esos nombres nunca [[salieron a la luz]]. Durante años, un juez se negó a entregar las bolsas a las agencias antidopaje, y en el extranjero muchos acusaron a España de [[hacer la vista gorda]]. El caso [[manchó]] la imagen del deporte español justo cuando vivía su mejor época. Igual que el escándalo de Rubiales {{eclipsó}} el título mundial, Puerto dejó una sombra difícil de borrar. Muchos aficionados todavía {{sospechan de}} todo.",
+"de": "Im Mai 2006 durchsuchte die Guardia Civil mehrere Wohnungen in Madrid und deckte ein von einem Arzt geleitetes Dopingnetzwerk auf. Man fand über zweihundert Beutel mit gefrorenem Blut, mit Decknamen versehen, dazu Hormone und andere verbotene Substanzen. Es war die sogenannte Operación Puerto. Der Skandal erschütterte den Radsport: Mehrere Favoriten wurden wenige Tage vor dem Start von der Tour de France ausgeschlossen, und einige erhielten zweijährige Sperren. Viele Fragen wurden jedoch nie geklärt. Der Arzt versicherte, er habe auch Kunden aus anderen Sportarten wie Fußball und Tennis, aber diese Namen kamen nie ans Licht. Jahrelang weigerte sich ein Richter, die Beutel an die Anti-Doping-Agenturen herauszugeben, und im Ausland warfen viele Spanien vor, ein Auge zuzudrücken. Der Fall befleckte das Image des spanischen Sports genau in seiner besten Zeit. So wie der Rubiales-Skandal den WM-Titel überschattete, hinterließ Puerto einen schwer zu tilgenden Schatten. Viele Fans misstrauen bis heute allem.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué descubrió la Guardia Civil en 2006?",
+"h": "la trama, las bolsas de sangre",
+"kw": [
+"trama",
+"sangre",
+"dopaje"
+],
+"n": "Descubrió una trama de dopaje dirigida por un médico, con más de doscientas bolsas de sangre y sustancias prohibidas.",
+"x": "„dirigido por“ = geleitet von. Passivpartizip passt sich an: „una trama dirigida“."
+},
+{
+"q": 1,
+"p": "¿Por qué muchos acusaron a España de hacer la vista gorda?",
+"h": "nombres, juez, bolsas",
+"kw": [
+"nombres",
+"juez",
+"luz"
+],
+"n": "Porque los nombres de otros deportistas nunca salieron a la luz y un juez se negó durante años a entregar las bolsas a las agencias antidopaje.",
+"x": "„negarse a + Infinitiv“ = sich weigern."
+},
+{
+"q": 1,
+"p": "¿Qué sanción te parecería justa para un deportista dopado? Argumenta.",
+"h": "la sanción, manchar",
+"kw": [
+"sanción",
+"años",
+"justo"
+],
+"n": "Me parecería justa una sanción de cuatro años para la primera vez y de por vida si repite. Quien se dopa mancha el deporte y engaña a los rivales honestos.",
+"x": "„de por vida“ = lebenslang. „Me parecería justo/a“ – Konditional für vorsichtige Meinung."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Vivir con los padres a los 30",
+"v": [
+{
+"t": "emanciparse",
+"m": "von zu Hause ausziehen, selbstständig werden",
+"y": "gehoben",
+"e": "Los jóvenes se emancipan a los 30.",
+"d": "Die Jungen ziehen mit 30 aus."
+},
+{
+"t": "bajo el mismo techo",
+"m": "unter einem Dach",
+"y": "Redewendung",
+"e": "Tres generaciones viven bajo el mismo techo.",
+"d": "Drei Generationen leben unter einem Dach."
+},
+{
+"t": "a regañadientes",
+"m": "widerwillig",
+"y": "Umgangssprache",
+"e": "Aceptó a regañadientes.",
+"d": "Er stimmte widerwillig zu."
+},
+{
+"t": "echar una mano",
+"m": "mithelfen, unter die Arme greifen",
+"y": "Umgangssprache",
+"e": "Mis padres me echan una mano con el alquiler.",
+"d": "Meine Eltern helfen mir bei der Miete."
+},
+{
+"t": "estar a gusto",
+"m": "sich wohlfühlen",
+"y": "neutral",
+"e": "Estoy muy a gusto en casa.",
+"d": "Ich fühle mich zu Hause sehr wohl."
+},
+{
+"t": "el nido",
+"m": "das Nest",
+"y": "neutral",
+"e": "Le cuesta dejar el nido.",
+"d": "Es fällt ihm schwer, das Nest zu verlassen."
+}
+],
+"text": "En Alemania, los jóvenes dejan la casa de sus padres de media con unos veintitrés años. En España, la edad media para [[emanciparse]] supera los treinta, una de las más altas de Europa. Detrás de esta diferencia hay sobre todo razones económicas: sueldos bajos, contratos temporales y alquileres que se han disparado. Muchos jóvenes viven [[bajo el mismo techo]] que sus padres no porque quieran, sino porque no pueden pagar un piso. Algunos lo aceptan [[a regañadientes]] y se sienten frustrados por no tener intimidad. Otros, sin embargo, reconocen que [[están a gusto]]: la familia mediterránea es muy unida, y vivir juntos no se considera un fracaso. También es habitual que los padres [[echen una mano]] incluso después de que los hijos dejen el [[nido]], por ejemplo con la fianza o la entrada de un piso. Los sociólogos advierten, no obstante, que el retraso de la emancipación tiene consecuencias: los españoles tienen hijos cada vez más tarde. Como con la {{fuga de cerebros}}, la {{precariedad}} marca a toda una generación.",
+"de": "In Deutschland verlassen junge Leute das Elternhaus im Schnitt mit etwa dreiundzwanzig Jahren. In Spanien liegt das Durchschnittsalter beim Auszug über dreißig, eines der höchsten in Europa. Hinter diesem Unterschied stehen vor allem wirtschaftliche Gründe: niedrige Gehälter, befristete Verträge und explodierende Mieten. Viele junge Leute leben mit ihren Eltern unter einem Dach, nicht weil sie wollen, sondern weil sie sich keine Wohnung leisten können. Manche akzeptieren das widerwillig und sind frustriert, weil sie keine Privatsphäre haben. Andere geben dagegen zu, dass sie sich wohlfühlen: Die mediterrane Familie hält eng zusammen, und zusammenzuleben gilt nicht als Versagen. Üblich ist auch, dass die Eltern selbst dann noch helfen, wenn die Kinder das Nest verlassen haben, etwa bei der Kaution oder der Anzahlung für eine Wohnung. Soziologen warnen allerdings, dass der späte Auszug Folgen hat: Die Spanier bekommen immer später Kinder. Wie beim Braindrain prägt die prekäre Lage eine ganze Generation.",
+"tasks": [
+{
+"p": "Viele leben mit ihren Eltern zusammen, nicht weil sie wollen, sondern weil sie müssen.",
+"h": "no porque + Subjuntivo, sino porque + Indikativ",
+"a": [
+"Muchos viven con sus padres no porque quieran, sino porque tienen que hacerlo.",
+"Muchos viven con sus padres, no porque quieran, sino porque tienen que.",
+"Muchos viven con sus padres no porque quieran sino porque no tienen otra opción."
+],
+"n": "Muchos viven con sus padres no porque quieran, sino porque tienen que hacerlo.",
+"x": "Verneinter Grund „no porque“ → Subjuntivo (quieran); der echte Grund „sino porque“ → Indikativ."
+},
+{
+"p": "Meine Eltern helfen mir mit der Kaution.",
+"h": "echar una mano con",
+"a": [
+"Mis padres me echan una mano con la fianza.",
+"Mis padres me ayudan con la fianza."
+],
+"n": "Mis padres me echan una mano con la fianza.",
+"x": "„echar una mano a alguien“ – indirektes Objekt „me“."
+},
+{
+"p": "Er stimmte widerwillig zu.",
+"h": "aceptar a regañadientes",
+"a": [
+"Aceptó a regañadientes.",
+"Lo aceptó a regañadientes.",
+"Estuvo de acuerdo a regañadientes."
+],
+"n": "Aceptó a regañadientes.",
+"x": "„regañadientes“: wörtlich „mit knirschenden Zähnen“."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Videojuegos que son arte",
+"v": [
+{
+"t": "la obra de arte",
+"m": "das Kunstwerk",
+"y": "neutral",
+"e": "Para mí, ese juego es una obra de arte.",
+"d": "Für mich ist das Spiel ein Kunstwerk."
+},
+{
+"t": "transmitir",
+"m": "vermitteln, übertragen",
+"y": "neutral",
+"e": "El juego transmite tristeza sin palabras.",
+"d": "Das Spiel vermittelt Trauer ohne Worte."
+},
+{
+"t": "la banda sonora",
+"m": "der Soundtrack",
+"y": "neutral",
+"e": "La banda sonora es preciosa.",
+"d": "Der Soundtrack ist wunderschön."
+},
+{
+"t": "dejar huella",
+"m": "Spuren hinterlassen, prägen",
+"y": "Redewendung",
+"e": "Ese juego me dejó huella.",
+"d": "Dieses Spiel hat mich geprägt."
+},
+{
+"t": "a flor de piel",
+"m": "(Gefühle) ganz nah an der Oberfläche",
+"y": "Redewendung",
+"e": "Terminé el juego con las emociones a flor de piel.",
+"d": "Ich beendete das Spiel mit Gefühlen ganz nah an der Oberfläche."
+},
+{
+"t": "provocar",
+"m": "hervorrufen, auslösen",
+"y": "neutral",
+"e": "El final provoca muchas preguntas.",
+"d": "Das Ende wirft viele Fragen auf."
+}
+],
+"text": "¿Pueden los videojuegos ser arte? Durante mucho tiempo, críticos de cine y museos respondieron que no. Hoy, sin embargo, cada vez más voces opinan lo contrario. El Museo de Arte Moderno de Nueva York incluye videojuegos en su colección, y títulos como Journey o el español Gris se estudian en escuelas de diseño. Gris, por ejemplo, cuenta la historia de una chica que atraviesa el duelo, pero lo hace sin una sola palabra: los colores, que van apareciendo poco a poco, y la [[banda sonora]] [[transmiten]] lo que siente. Muchos jugadores lo terminan con las emociones [[a flor de piel]]. Lo que diferencia a los juegos de otras artes es la participación: no solo miras la [[obra de arte]], formas parte de ella, y eso puede [[provocar]] una conexión más profunda. Es normal que esos juegos [[dejen huella]]. Igual que las {{exclusivas}} de Sony, a veces son los juegos pequeños, creados casi {{en solitario}}, los que más emocionan.",
+"de": "Können Videospiele Kunst sein? Lange Zeit antworteten Filmkritiker und Museen mit Nein. Heute meinen jedoch immer mehr Stimmen das Gegenteil. Das Museum of Modern Art in New York nimmt Videospiele in seine Sammlung auf, und Titel wie Journey oder das spanische Gris werden an Designschulen studiert. Gris zum Beispiel erzählt die Geschichte eines Mädchens, das durch die Trauer geht, aber ohne ein einziges Wort: Die Farben, die nach und nach erscheinen, und der Soundtrack vermitteln, was sie fühlt. Viele Spieler beenden es mit Gefühlen ganz nah an der Oberfläche. Was Spiele von anderen Künsten unterscheidet, ist die Teilnahme: Man betrachtet das Kunstwerk nicht nur, man ist Teil davon, und das kann eine tiefere Verbindung hervorrufen. Kein Wunder, dass solche Spiele Spuren hinterlassen. Wie bei Sonys Exklusivtiteln sind es manchmal gerade die kleinen, fast im Alleingang entstandenen Spiele, die am meisten berühren.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Cómo transmite Gris las emociones sin palabras?",
+"h": "los colores, la banda sonora, transmitir",
+"kw": [
+"colores",
+"banda sonora",
+"música"
+],
+"n": "Las transmite con los colores, que aparecen poco a poco, y con la banda sonora, que expresa lo que siente la protagonista.",
+"x": "„lo que“ = das, was. Pronomen „las“ ersetzt „las emociones“."
+},
+{
+"q": 1,
+"p": "Según el texto, ¿qué diferencia a los videojuegos de otras artes?",
+"h": "la participación, formar parte",
+"kw": [
+"particip",
+"formas parte",
+"vivir"
+],
+"n": "La participación: el jugador no solo mira la obra, sino que forma parte de ella y vive la historia.",
+"x": "„no solo …, sino que …“ – vor einem konjugierten Verb steht „sino que“."
+},
+{
+"q": 1,
+"p": "¿Qué juego, película o libro te ha dejado huella? ¿Por qué?",
+"h": "dejar huella, a flor de piel, transmitir",
+"kw": [
+"huella",
+"porque"
+],
+"n": "'The Last of Us' me dejó huella. La relación entre Joel y Ellie transmite tanto amor y miedo que terminé el juego con las emociones a flor de piel.",
+"x": "„tanto/a … que“ = so viel …, dass."
+}
+]
+}
+]
