@@ -1,0 +1,870 @@
+[
+{
+"topic": "Geschichte",
+"title": "La memoria histórica",
+"v": [
+{
+"t": "pasar página",
+"m": "ein Kapitel abschließen",
+"y": "Redewendung",
+"e": "Algunos quieren pasar página cuanto antes.",
+"d": "Manche wollen das Kapitel so schnell wie möglich abschließen."
+},
+{
+"t": "la fosa común",
+"m": "das Massengrab",
+"y": "Fachbegriff",
+"e": "Todavía hay miles de fosas comunes.",
+"d": "Es gibt immer noch Tausende Massengräber."
+},
+{
+"t": "exhumar",
+"m": "exhumieren",
+"y": "Fachbegriff",
+"e": "Exhumaron los restos de su abuelo.",
+"d": "Man exhumierte die sterblichen Überreste seines Großvaters."
+},
+{
+"t": "reabrir viejas heridas",
+"m": "alte Wunden aufreißen",
+"y": "Redewendung",
+"e": "Temen reabrir viejas heridas.",
+"d": "Sie fürchten, alte Wunden aufzureißen."
+},
+{
+"t": "el olvido",
+"m": "das Vergessen",
+"y": "gehoben",
+"e": "El pacto del olvido marcó la Transición.",
+"d": "Der Pakt des Vergessens prägte die Transición."
+},
+{
+"t": "saldar una deuda",
+"m": "eine Schuld begleichen",
+"y": "gehoben",
+"e": "Es una deuda que el Estado debe saldar.",
+"d": "Es ist eine Schuld, die der Staat begleichen muss."
+}
+],
+"text": "Casi noventa años después del inicio de la Guerra Civil, España sigue debatiendo cómo recordar su pasado. Durante la Transición, los partidos acordaron no exigir responsabilidades por los crímenes de la dictadura, algo que muchos historiadores llaman el pacto del [[olvido]]. Fue el precio de una transición pacífica. Pero miles de familias nunca pudieron enterrar a sus muertos: se calcula que más de cien mil personas desaparecidas siguen en [[fosas comunes]] junto a carreteras o en cementerios. En las últimas décadas, asociaciones de nietos han impulsado su búsqueda, y en muchos lugares se han [[exhumado]] restos que, gracias al ADN, por fin han sido identificados. Para unos, se trata de [[saldar una deuda]] histórica con las víctimas; para otros, de [[reabrir viejas heridas]] innecesariamente y sería mejor [[pasar página]]. El traslado de los restos de Franco desde el Valle de los Caídos en 2019 mostró lo dividida que sigue la sociedad. Quizás no se trate de elegir entre memoria y reconciliación, sino de entender que la segunda necesita la primera. Como La Pepa, la democracia fue {{efímera}} antes; hoy debe {{servir de modelo}} para cerrar el capítulo con dignidad.",
+"de": "Fast neunzig Jahre nach Beginn des Bürgerkriegs debattiert Spanien noch immer, wie es an seine Vergangenheit erinnern soll. Während der Transición einigten sich die Parteien darauf, für die Verbrechen der Diktatur niemanden zur Verantwortung zu ziehen, was viele Historiker den Pakt des Vergessens nennen. Das war der Preis für einen friedlichen Übergang. Doch Tausende Familien konnten ihre Toten nie begraben: Man schätzt, dass über hunderttausend Verschwundene noch in Massengräbern neben Straßen oder auf Friedhöfen liegen. In den letzten Jahrzehnten haben Enkelvereinigungen die Suche vorangetrieben, und vielerorts wurden Überreste exhumiert, die dank DNA endlich identifiziert wurden. Für die einen geht es darum, eine historische Schuld gegenüber den Opfern zu begleichen; für die anderen darum, unnötig alte Wunden aufzureißen, und es wäre besser, das Kapitel abzuschließen. Die Umbettung Francos aus dem Tal der Gefallenen 2019 zeigte, wie gespalten die Gesellschaft noch ist. Vielleicht geht es nicht darum, zwischen Erinnerung und Versöhnung zu wählen, sondern zu verstehen, dass Letztere Erstere braucht. Wie La Pepa war die Demokratie früher kurzlebig; heute muss sie als Vorbild dienen, um das Kapitel würdevoll zu schließen.",
+"tasks": [
+{
+"p": "Die Umbettung zeigte, wie gespalten die Gesellschaft noch ist.",
+"h": "lo + Adjektiv + que (= wie …)",
+"a": [
+"El traslado mostró lo dividida que sigue la sociedad.",
+"El traslado mostró lo dividida que está todavía la sociedad.",
+"El traslado mostró lo dividida que sigue estando la sociedad."
+],
+"n": "El traslado mostró lo dividida que sigue la sociedad.",
+"x": "C2-Struktur „lo + Adjektiv + que“ = wie sehr. Das Adjektiv passt sich an („dividida“ → sociedad)."
+},
+{
+"p": "Es geht nicht darum zu wählen, sondern zu verstehen.",
+"h": "no se trata de …, sino de …",
+"a": [
+"No se trata de elegir, sino de entender.",
+"No se trata de elegir sino de entender.",
+"No se trata de escoger, sino de entender."
+],
+"n": "No se trata de elegir, sino de entender.",
+"x": "„tratarse de“ = sich handeln um, gehen um. Unpersönlich: immer „se trata“."
+},
+{
+"p": "Für die einen ist es Gerechtigkeit, für die anderen alte Wunden.",
+"h": "para unos …, para otros …",
+"a": [
+"Para unos es justicia; para otros, reabrir viejas heridas.",
+"Para unos es justicia, para otros es reabrir viejas heridas.",
+"Para unos es justicia; para otros, viejas heridas."
+],
+"n": "Para unos es justicia; para otros, reabrir viejas heridas.",
+"x": "„unos … otros“ = die einen … die anderen. Komma ersetzt das wiederholte Verb."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "La economía sumergida",
+"v": [
+{
+"t": "la economía sumergida",
+"m": "die Schattenwirtschaft",
+"y": "Fachbegriff",
+"e": "La economía sumergida supera el 15 % del PIB.",
+"d": "Die Schattenwirtschaft übersteigt 15 % des BIP."
+},
+{
+"t": "cobrar en negro",
+"m": "schwarz bezahlt werden",
+"y": "Umgangssprache",
+"e": "Muchos camareros cobran en negro.",
+"d": "Viele Kellner werden schwarz bezahlt."
+},
+{
+"t": "Hacienda",
+"m": "das Finanzamt (Spanien)",
+"y": "neutral",
+"e": "Hacienda somos todos.",
+"d": "Das Finanzamt sind wir alle."
+},
+{
+"t": "defraudar",
+"m": "hinterziehen, betrügen; enttäuschen",
+"y": "gehoben",
+"e": "Defraudó un millón a Hacienda.",
+"d": "Er hinterzog dem Finanzamt eine Million."
+},
+{
+"t": "aflorar",
+"m": "ans Licht bringen, legalisieren",
+"y": "gehoben",
+"e": "El gobierno quiere aflorar el empleo oculto.",
+"d": "Die Regierung will die versteckte Beschäftigung legalisieren."
+},
+{
+"t": "el IVA",
+"m": "die Mehrwertsteuer",
+"y": "neutral",
+"e": "¿Con IVA o sin IVA?",
+"d": "Mit oder ohne Mehrwertsteuer?"
+}
+],
+"text": "'¿Se lo hago con IVA o sin IVA?' Muchos españoles han oído esta pregunta de un fontanero o un electricista. Detrás de ella se esconde la [[economía sumergida]], el conjunto de actividades que escapan al control de [[Hacienda]]. Según diversos estudios, representa entre el quince y el veinte por ciento del PIB, más que en Alemania o Francia. Tiene muchas caras: empleados que [[cobran en negro]], pequeños negocios que no declaran parte de sus ventas o pisos alquilados sin contrato. Para quien paga, ahorrarse el [[IVA]] parece una ventaja; para quien trabaja así, significa no cotizar y quedarse sin pensión ni protección si enferma. Y, sobre todo, cada euro que no se declara es un euro menos para hospitales y escuelas: quien [[defrauda]] traslada la carga a los demás. Las razones son complejas: impuestos elevados para los autónomos, burocracia y, en algunos sectores, una cierta tolerancia social. El gobierno intenta [[aflorar]] ese empleo con más inspecciones y con el fomento del pago con tarjeta. Como en las {{estafas piramidales}}, el beneficio inmediato esconde un coste colectivo, y quien {{pica el anzuelo}} del 'sin IVA' paga después por otro lado.",
+"de": "„Mache ich es Ihnen mit oder ohne Mehrwertsteuer?“ Viele Spanier haben diese Frage schon von einem Klempner oder Elektriker gehört. Dahinter verbirgt sich die Schattenwirtschaft, die Gesamtheit der Tätigkeiten, die sich der Kontrolle des Finanzamts entziehen. Verschiedenen Studien zufolge macht sie zwischen fünfzehn und zwanzig Prozent des BIP aus, mehr als in Deutschland oder Frankreich. Sie hat viele Gesichter: Angestellte, die schwarz bezahlt werden, kleine Betriebe, die einen Teil ihrer Umsätze nicht angeben, oder Wohnungen, die ohne Vertrag vermietet werden. Für den, der zahlt, scheint es ein Vorteil, die Mehrwertsteuer zu sparen; für den, der so arbeitet, heißt es, keine Beiträge zu zahlen und ohne Rente oder Schutz dazustehen, wenn er krank wird. Und vor allem ist jeder Euro, der nicht angegeben wird, ein Euro weniger für Krankenhäuser und Schulen: Wer hinterzieht, verlagert die Last auf die anderen. Die Gründe sind vielschichtig: hohe Abgaben für Selbstständige, Bürokratie und in manchen Branchen eine gewisse gesellschaftliche Toleranz. Die Regierung versucht, diese Beschäftigung mit mehr Kontrollen und der Förderung von Kartenzahlungen ans Licht zu bringen. Wie bei Schneeballsystemen verbirgt der sofortige Vorteil gemeinsame Kosten, und wer beim „ohne Mehrwertsteuer“ anbeißt, zahlt später an anderer Stelle.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué consecuencias tiene cobrar en negro para el trabajador?",
+"h": "cotizar, pensión, protección",
+"kw": [
+"pensión",
+"cotiz",
+"protección"
+],
+"n": "No cotiza a la Seguridad Social, así que se queda sin pensión y sin protección si enferma o pierde el trabajo.",
+"x": "„cotizar“ = Sozialbeiträge zahlen."
+},
+{
+"q": 1,
+"p": "¿Por qué el texto dice que quien defrauda traslada la carga a los demás?",
+"h": "hospitales, escuelas, impuestos",
+"kw": [
+"hospitales",
+"escuelas",
+"demás",
+"impuestos"
+],
+"n": "Porque el dinero que no se declara falta para hospitales y escuelas, y los que sí pagan impuestos tienen que compensarlo.",
+"x": "„los que sí pagan“ – „sí“ betont den Gegensatz."
+},
+{
+"q": 1,
+"p": "Si un fontanero te ofreciera un precio 'sin IVA', ¿qué harías? Argumenta.",
+"h": "Irrealis; defraudar, Hacienda",
+"kw": [
+"factura",
+"IVA",
+"haría"
+],
+"n": "Le pediría la factura con IVA. Aunque me ahorraría dinero, si algo sale mal no tendría garantía, y además no me parece justo con quienes sí pagan.",
+"x": "„Si … ofreciera …, ¿qué harías?“ – Irrealis. „quienes sí pagan“ = die, die tatsächlich zahlen."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Volver al pueblo de la infancia",
+"v": [
+{
+"t": "reencontrarse con",
+"m": "wiederbegegnen, sich wiederfinden mit",
+"y": "gehoben",
+"e": "Me reencontré con amigos de la infancia.",
+"d": "Ich traf Kindheitsfreunde wieder."
+},
+{
+"t": "irreconocible",
+"m": "nicht wiederzuerkennen",
+"y": "neutral",
+"e": "La plaza estaba irreconocible.",
+"d": "Der Platz war nicht wiederzuerkennen."
+},
+{
+"t": "agolparse",
+"m": "sich drängen, sich überschlagen",
+"y": "gehoben",
+"e": "Los recuerdos se agolpaban en mi cabeza.",
+"d": "Die Erinnerungen überschlugen sich in meinem Kopf."
+},
+{
+"t": "el paso del tiempo",
+"m": "der Lauf der Zeit",
+"y": "neutral",
+"e": "Nadie escapa al paso del tiempo.",
+"d": "Niemand entkommt dem Lauf der Zeit."
+},
+{
+"t": "echar raíces",
+"m": "Wurzeln schlagen",
+"y": "Redewendung",
+"e": "Nunca eché raíces en la ciudad.",
+"d": "Ich habe in der Stadt nie Wurzeln geschlagen."
+},
+{
+"t": "quedarse con",
+"m": "behalten (in Erinnerung); sich entscheiden für",
+"y": "Umgangssprache",
+"e": "Me quedo con los buenos momentos.",
+"d": "Ich behalte die guten Momente."
+}
+],
+"text": "Después de veinte años viviendo en Alemania, Javier volvió en verano al pueblo de Extremadura donde había pasado su infancia. Al bajar del coche, los recuerdos [[se agolparon]] en su cabeza: el olor a pan de la panadería, las tardes en bicicleta, las siestas obligatorias en agosto. Pero muchas cosas estaban [[irreconocibles]]. La escuela había cerrado, la mitad de las casas estaban vacías y en la plaza solo quedaban algunos ancianos sentados a la sombra. El [[paso del tiempo]] y la emigración habían dejado su huella. En el bar [[se reencontró con]] Toni, su mejor amigo del colegio, que nunca se fue. Hablaron durante horas, y Javier sintió algo extraño: en Alemania nunca había llegado a [[echar raíces]] del todo, pero tampoco aquí se sentía ya en casa. 'Supongo que soy de dos lugares y de ninguno', le dijo a Toni. Al despedirse, decidió [[quedarse con]] lo bueno: volver cada año y enseñar el pueblo a sus hijos. Como la {{España vaciada}}, su pueblo luchaba por sobrevivir, y Javier supo que no quería que {{pasara desapercibido}}. Esta vez, el viaje fue {{sobre la marcha}}, pero el sentimiento venía de muy lejos.",
+"de": "Nach zwanzig Jahren in Deutschland kehrte Javier im Sommer in das Dorf in Extremadura zurück, in dem er seine Kindheit verbracht hatte. Als er aus dem Auto stieg, überschlugen sich die Erinnerungen in seinem Kopf: der Brotgeruch der Bäckerei, die Nachmittage auf dem Fahrrad, die obligatorischen Siestas im August. Doch vieles war nicht wiederzuerkennen. Die Schule hatte geschlossen, die Hälfte der Häuser stand leer, und auf dem Platz saßen nur noch ein paar alte Leute im Schatten. Der Lauf der Zeit und die Auswanderung hatten ihre Spuren hinterlassen. In der Bar traf er Toni wieder, seinen besten Schulfreund, der nie weggegangen war. Sie redeten stundenlang, und Javier spürte etwas Seltsames: In Deutschland hatte er nie ganz Wurzeln geschlagen, aber auch hier fühlte er sich nicht mehr zu Hause. „Ich glaube, ich bin von zwei Orten und von keinem“, sagte er zu Toni. Beim Abschied beschloss er, das Gute zu behalten: jedes Jahr wiederzukommen und seinen Kindern das Dorf zu zeigen. Wie das entvölkerte Spanien kämpfte sein Dorf ums Überleben, und Javier wusste, dass er nicht wollte, dass es unbemerkt blieb. Diesmal war die Reise spontan, aber das Gefühl kam von weit her.",
+"tasks": [
+{
+"p": "In Deutschland hatte er nie ganz Wurzeln geschlagen.",
+"h": "llegar a + Infinitiv; echar raíces; del todo",
+"a": [
+"En Alemania nunca había llegado a echar raíces del todo.",
+"En Alemania nunca había echado raíces del todo.",
+"Nunca había echado raíces del todo en Alemania."
+],
+"n": "En Alemania nunca había llegado a echar raíces del todo.",
+"x": "„llegar a + Infinitiv“ = es schaffen, so weit kommen. „del todo“ = ganz, völlig."
+},
+{
+"p": "Ich bin von zwei Orten und von keinem.",
+"h": "ser de; ninguno",
+"a": [
+"Soy de dos lugares y de ninguno.",
+"Soy de dos sitios y de ninguno."
+],
+"n": "Soy de dos lugares y de ninguno.",
+"x": "„ser de“ = stammen aus. „ninguno“ steht allein (ohne Nomen) in der vollen Form."
+},
+{
+"p": "Er wollte nicht, dass sein Dorf in Vergessenheit gerät.",
+"h": "no querer que + Subjuntivo Imperfecto",
+"a": [
+"No quería que su pueblo cayera en el olvido.",
+"No quería que su pueblo quedara en el olvido.",
+"No quería que su pueblo cayese en el olvido."
+],
+"n": "No quería que su pueblo cayera en el olvido.",
+"x": "Wunsch mit Subjektwechsel → „que + Subjuntivo“; Vergangenheit → Imperfecto (-ara/-ase)."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "La Superliga: el fútbol en pie de guerra",
+"v": [
+{
+"t": "estar en pie de guerra",
+"m": "auf Kriegsfuß stehen",
+"y": "Redewendung",
+"e": "Los aficionados estaban en pie de guerra.",
+"d": "Die Fans standen auf Kriegsfuß."
+},
+{
+"t": "desvirtuar",
+"m": "verfälschen, entwerten",
+"y": "gehoben",
+"e": "La Superliga desvirtuaría la competición.",
+"d": "Die Superliga würde den Wettbewerb verfälschen."
+},
+{
+"t": "el desequilibrio",
+"m": "das Ungleichgewicht",
+"y": "gehoben",
+"e": "El desequilibrio económico es enorme.",
+"d": "Das wirtschaftliche Ungleichgewicht ist enorm."
+},
+{
+"t": "abrir una brecha",
+"m": "eine Kluft aufreißen",
+"y": "gehoben",
+"e": "El dinero abre una brecha entre clubes.",
+"d": "Das Geld reißt eine Kluft zwischen Vereinen auf."
+},
+{
+"t": "el mérito deportivo",
+"m": "die sportliche Leistung (als Kriterium)",
+"y": "Fachbegriff",
+"e": "Defienden el mérito deportivo.",
+"d": "Sie verteidigen das Leistungsprinzip."
+},
+{
+"t": "el club-Estado",
+"m": "der staatlich finanzierte Verein",
+"y": "Fachbegriff",
+"e": "Los clubes-Estado tienen recursos ilimitados.",
+"d": "Staatlich finanzierte Vereine haben unbegrenzte Mittel."
+}
+],
+"text": "En abril de 2021, doce de los clubes más ricos de Europa, liderados por el Real Madrid, anunciaron la creación de la Superliga, una competición casi cerrada en la que participarían siempre, sin necesidad de clasificarse. Su argumento era económico: generar más ingresos para competir con el dinero de los [[clubes-Estado]] y atraer a los jóvenes con más partidos de élite. La reacción fue inmediata. Aficionados, jugadores, entrenadores y gobiernos se pusieron [[en pie de guerra]]; en Londres, miles de seguidores del Chelsea protestaron frente al estadio. Criticaban que el proyecto [[desvirtuaría]] el fútbol al eliminar el [[mérito deportivo]] y que [[abriría una brecha]] aún mayor con los demás clubes. En menos de cuarenta y ocho horas, los equipos ingleses {{dieron marcha atrás}} y el proyecto se hundió. Sin embargo, el problema de fondo sigue ahí: el [[desequilibrio]] económico entre los grandes y el resto no deja de crecer. Para muchos aficionados, la Superliga fue un aviso. Clubes como el Athletic, que se {{mantiene fiel a}} sus raíces, son la otra cara de la moneda; y su {{seña de identidad}} demuestra que el fútbol también es sentimiento.",
+"de": "Im April 2021 kündigten zwölf der reichsten Vereine Europas unter Führung von Real Madrid die Gründung der Superliga an, eines fast geschlossenen Wettbewerbs, an dem sie immer teilnehmen würden, ohne sich qualifizieren zu müssen. Ihr Argument war wirtschaftlich: mehr Einnahmen zu erzielen, um mit dem Geld der Staatsvereine mitzuhalten, und junge Leute mit mehr Spitzenspielen anzuziehen. Die Reaktion kam sofort. Fans, Spieler, Trainer und Regierungen gingen auf die Barrikaden; in London protestierten Tausende Chelsea-Anhänger vor dem Stadion. Sie kritisierten, dass das Projekt den Fußball verfälschen würde, indem es das Leistungsprinzip abschaffte, und eine noch größere Kluft zu den übrigen Vereinen aufreißen würde. In weniger als achtundvierzig Stunden ruderten die englischen Vereine zurück, und das Projekt brach zusammen. Doch das grundlegende Problem bleibt: Das wirtschaftliche Ungleichgewicht zwischen den Großen und dem Rest wächst unaufhörlich. Für viele Fans war die Superliga eine Warnung. Vereine wie Athletic, die ihren Wurzeln treu bleiben, sind die andere Seite der Medaille; und ihr Erkennungsmerkmal beweist, dass Fußball auch Gefühl ist.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué argumentos tenían los clubes que impulsaron la Superliga?",
+"h": "ingresos, clubes-Estado, jóvenes",
+"kw": [
+"ingresos",
+"dinero",
+"jóvenes"
+],
+"n": "Querían generar más ingresos para competir con los clubes financiados por Estados y atraer a los jóvenes con más partidos de élite.",
+"x": "„impulsar“ = vorantreiben."
+},
+{
+"q": 1,
+"p": "¿Por qué los aficionados se pusieron en pie de guerra?",
+"h": "desvirtuar, el mérito deportivo, abrir una brecha",
+"kw": [
+"mérito",
+"brecha",
+"desvirtu"
+],
+"n": "Porque el proyecto desvirtuaba el fútbol: eliminaba el mérito deportivo y abría una brecha aún mayor con los clubes pequeños.",
+"x": "„aún mayor“ = noch größer. „aún“ (mit Akzent) = noch."
+},
+{
+"q": 1,
+"p": "¿Qué medidas tomarías para reducir el desequilibrio económico en el fútbol?",
+"h": "el desequilibrio, repartir, Konditional",
+"kw": [
+"repartir",
+"dinero",
+"tope",
+"límite"
+],
+"n": "Repartiría los ingresos de televisión de forma más equitativa y pondría un límite salarial, como en la NBA. Así los clubes pequeños podrían competir y el mérito deportivo seguiría siendo lo más importante.",
+"x": "„de forma más equitativa“ = gerechter. „el límite salarial“ = Gehaltsobergrenze."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "El arte de conversar",
+"v": [
+{
+"t": "ir al grano",
+"m": "zur Sache kommen",
+"y": "Redewendung",
+"e": "Vamos al grano, que no tengo tiempo.",
+"d": "Kommen wir zur Sache, ich habe keine Zeit."
+},
+{
+"t": "andarse por las ramas",
+"m": "um den heißen Brei herumreden",
+"y": "Redewendung",
+"e": "Deja de andarte por las ramas.",
+"d": "Hör auf, um den heißen Brei herumzureden."
+},
+{
+"t": "hablar por los codos",
+"m": "wie ein Wasserfall reden",
+"y": "Redewendung",
+"e": "Mi tía habla por los codos.",
+"d": "Meine Tante redet wie ein Wasserfall."
+},
+{
+"t": "morderse la lengua",
+"m": "sich auf die Zunge beißen",
+"y": "Redewendung",
+"e": "Tuve que morderme la lengua.",
+"d": "Ich musste mir auf die Zunge beißen."
+},
+{
+"t": "dar la razón a alguien",
+"m": "jemandem recht geben",
+"y": "neutral",
+"e": "Al final tuve que darle la razón.",
+"d": "Am Ende musste ich ihm recht geben."
+},
+{
+"t": "pisarse",
+"m": "sich ins Wort fallen",
+"y": "Umgangssprache",
+"e": "En España la gente se pisa al hablar.",
+"d": "In Spanien fallen sich die Leute beim Reden ins Wort."
+}
+],
+"text": "Los alemanes que viven en España suelen comentar dos cosas sobre las conversaciones: que se habla muy alto y que la gente [[se pisa]] constantemente. Para un español, interrumpir no siempre es de mala educación; a menudo demuestra interés y entusiasmo. Al mismo tiempo, en muchas situaciones los españoles tienden a [[andarse por las ramas]] antes de decir algo desagradable, mientras que los alemanes prefieren [[ir al grano]]. Ninguno de los dos estilos es mejor; simplemente funcionan con reglas distintas. Lo que sí parece universal es que pocas personas escuchan de verdad. Muchos, en lugar de atender, preparan su respuesta mientras el otro habla. Los psicólogos recomiendan practicar la escucha activa: hacer preguntas, resumir lo que ha dicho la otra persona y, a veces, [[morderse la lengua]] en lugar de opinar enseguida. Quien [[habla por los codos]] sin dejar espacio puede resultar agotador, por muy simpático que sea. Y una de las frases más poderosas en cualquier idioma sigue siendo: 'Tienes razón', es decir, saber [[dar la razón]]. Como en una discusión de pareja, conviene {{ponerse en el lugar del}} otro, y no {{hacerse esperar}} con respuestas eternas.",
+"de": "Deutsche, die in Spanien leben, merken meist zwei Dinge über Gespräche an: dass sehr laut gesprochen wird und dass sich die Leute ständig ins Wort fallen. Für einen Spanier ist Unterbrechen nicht immer unhöflich; oft zeigt es Interesse und Begeisterung. Gleichzeitig neigen Spanier in vielen Situationen dazu, um den heißen Brei herumzureden, bevor sie etwas Unangenehmes sagen, während Deutsche lieber zur Sache kommen. Keiner der beiden Stile ist besser; sie funktionieren einfach nach anderen Regeln. Was jedoch universell zu sein scheint: Nur wenige Menschen hören wirklich zu. Viele bereiten, statt aufmerksam zu sein, ihre Antwort vor, während der andere spricht. Psychologen empfehlen, aktives Zuhören zu üben: Fragen stellen, zusammenfassen, was die andere Person gesagt hat, und sich manchmal auf die Zunge beißen, statt sofort seine Meinung zu sagen. Wer wie ein Wasserfall redet, ohne Raum zu lassen, kann anstrengend wirken, so sympathisch er auch sein mag. Und einer der stärksten Sätze in jeder Sprache bleibt: „Du hast recht“, also anderen recht geben zu können. Wie bei einem Paarstreit sollte man sich in den anderen hineinversetzen und nicht mit endlosen Antworten auf sich warten lassen.",
+"tasks": [
+{
+"p": "So sympathisch er auch sein mag, er redet wie ein Wasserfall.",
+"h": "por muy + Adjektiv + que + Subjuntivo",
+"a": [
+"Por muy simpático que sea, habla por los codos.",
+"Por muy simpático que sea, él habla por los codos.",
+"Por más simpático que sea, habla por los codos."
+],
+"n": "Por muy simpático que sea, habla por los codos.",
+"x": "C2: „por muy + Adjektiv + que + Subjuntivo“ = so … auch immer."
+},
+{
+"p": "Hör auf, um den heißen Brei herumzureden, und komm zur Sache.",
+"h": "dejar de + andarse por las ramas; ir al grano (Imperativ)",
+"a": [
+"Deja de andarte por las ramas y ve al grano.",
+"Deja de irte por las ramas y ve al grano.",
+"Deja de andarte por las ramas y vete al grano."
+],
+"n": "Deja de andarte por las ramas y ve al grano.",
+"x": "Imperativ von „ir“ (tú) = „ve“. Reflexivpronomen am Infinitiv: „andarte“."
+},
+{
+"p": "Am Ende musste ich ihm recht geben.",
+"h": "tener que + dar la razón a alguien",
+"a": [
+"Al final tuve que darle la razón.",
+"Al final le tuve que dar la razón.",
+"Al final tuve que darle la razón a él."
+],
+"n": "Al final tuve que darle la razón.",
+"x": "Das Pronomen kann an den Infinitiv („darle“) oder vor das konjugierte Verb („le tuve que dar“)."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Lo que aprendí jugando",
+"v": [
+{
+"t": "el ensayo y error",
+"m": "Versuch und Irrtum",
+"y": "neutral",
+"e": "Aprendí el juego por ensayo y error.",
+"d": "Ich lernte das Spiel durch Versuch und Irrtum."
+},
+{
+"t": "la perseverancia",
+"m": "die Beharrlichkeit",
+"y": "gehoben",
+"e": "La perseverancia tiene su recompensa.",
+"d": "Beharrlichkeit wird belohnt."
+},
+{
+"t": "superarse",
+"m": "über sich hinauswachsen, sich steigern",
+"y": "neutral",
+"e": "Cada partida es una oportunidad de superarse.",
+"d": "Jede Partie ist eine Chance, sich zu steigern."
+},
+{
+"t": "la frustración",
+"m": "der Frust",
+"y": "neutral",
+"e": "Aprender a gestionar la frustración es clave.",
+"d": "Mit Frust umgehen zu lernen ist entscheidend."
+},
+{
+"t": "sacar lecciones de",
+"m": "Lehren ziehen aus",
+"y": "neutral",
+"e": "Hay que sacar lecciones de cada derrota.",
+"d": "Man muss aus jeder Niederlage Lehren ziehen."
+},
+{
+"t": "la recompensa",
+"m": "die Belohnung",
+"y": "neutral",
+"e": "La recompensa llega al final.",
+"d": "Die Belohnung kommt am Ende."
+}
+],
+"text": "Quien ha jugado a Dark Souls o a cualquier juego difícil conoce la sensación: mueres veinte, treinta, cincuenta veces contra el mismo enemigo. La [[frustración]] crece, el mando casi vuela por la habitación. Y entonces, de repente, lo consigues. Esa alegría tiene una explicación psicológica: la [[recompensa]] es mayor cuanto más esfuerzo cuesta. Muchos jugadores dicen que los videojuegos les han enseñado cosas útiles para la vida. La primera es el [[ensayo y error]]: cada fallo te da información, y no pasa nada por equivocarse. La segunda es la [[perseverancia]]: el progreso llega poco a poco, no de golpe. La tercera es [[sacar lecciones de]] las derrotas en lugar de culpar a los demás o al azar. Y la cuarta, quizá la más importante, es que la única persona con la que conviene compararse es uno mismo: el objetivo es [[superarse]], no ser el mejor del mundo. Por supuesto, nada de esto sustituye la vida real. Pero quien aplica estas lecciones a su trabajo, su salud o sus finanzas descubre que la vida también tiene niveles difíciles. Como en una {{rehabilitación}}, cada paso cuenta, y conviene ir paso a paso.",
+"de": "Wer Dark Souls oder ein anderes schweres Spiel gespielt hat, kennt das Gefühl: Man stirbt zwanzig, dreißig, fünfzig Mal gegen denselben Gegner. Der Frust wächst, der Controller fliegt fast durchs Zimmer. Und dann, plötzlich, schafft man es. Diese Freude hat eine psychologische Erklärung: Die Belohnung ist umso größer, je mehr Anstrengung sie kostet. Viele Spieler sagen, Videospiele hätten ihnen nützliche Dinge fürs Leben beigebracht. Das Erste ist Versuch und Irrtum: Jeder Fehler gibt dir Informationen, und es ist nicht schlimm, sich zu irren. Das Zweite ist Beharrlichkeit: Fortschritt kommt nach und nach, nicht auf einen Schlag. Das Dritte ist, aus Niederlagen Lehren zu ziehen, statt anderen oder dem Zufall die Schuld zu geben. Und das Vierte, vielleicht Wichtigste: Der einzige Mensch, mit dem man sich vergleichen sollte, ist man selbst; das Ziel ist, über sich hinauszuwachsen, nicht der Beste der Welt zu sein. Natürlich ersetzt nichts davon das echte Leben. Aber wer diese Lehren auf seine Arbeit, seine Gesundheit oder seine Finanzen anwendet, merkt, dass auch das Leben schwere Level hat. Wie in einer Reha zählt jeder Schritt, und man geht am besten Schritt für Schritt voran.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué la alegría es tan grande cuando por fin vences a un enemigo difícil?",
+"h": "la recompensa, cuanto más …",
+"kw": [
+"recompensa",
+"esfuerzo",
+"cuanto"
+],
+"n": "Porque la recompensa es mayor cuanto más esfuerzo cuesta: después de tantos intentos, el éxito se siente como un logro real.",
+"x": "„cuanto más …, más/mayor …“ = je mehr …, desto …"
+},
+{
+"q": 1,
+"p": "¿Cuáles son las cuatro lecciones que menciona el texto?",
+"h": "ensayo y error, perseverancia, sacar lecciones, superarse",
+"kw": [
+"ensayo",
+"perseverancia",
+"lecciones",
+"superar"
+],
+"n": "El ensayo y error, la perseverancia, sacar lecciones de las derrotas y compararse solo con uno mismo para superarse.",
+"x": "Aufzählung mit Nomen und Infinitiven ist im Spanischen möglich."
+},
+{
+"q": 1,
+"p": "¿Qué lección de los videojuegos aplicas a tu vida? Da un ejemplo concreto.",
+"h": "la perseverancia, superarse, sacar lecciones de",
+"kw": [
+"aplico",
+"perseverancia",
+"ejemplo",
+"deudas",
+"peso"
+],
+"n": "Aplico la perseverancia a mis finanzas y a mi salud. Pagar deudas y perder peso es como un nivel difícil: cada mes avanzo un poco, saco lecciones de los errores y me comparo solo con mi yo de antes.",
+"x": "„mi yo de antes“ = mein früheres Ich."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "España entra en Europa",
+"v": [
+{
+"t": "ingresar en",
+"m": "beitreten",
+"y": "gehoben",
+"e": "España ingresó en la Comunidad Europea en 1986.",
+"d": "Spanien trat 1986 der Europäischen Gemeinschaft bei."
+},
+{
+"t": "los fondos europeos",
+"m": "die EU-Fördermittel",
+"y": "Fachbegriff",
+"e": "Las autovías se construyeron con fondos europeos.",
+"d": "Die Autobahnen wurden mit EU-Mitteln gebaut."
+},
+{
+"t": "ponerse al día",
+"m": "aufholen, auf den neuesten Stand kommen",
+"y": "Umgangssprache",
+"e": "El país tenía que ponerse al día.",
+"d": "Das Land musste aufholen."
+},
+{
+"t": "el despegue",
+"m": "der Aufschwung, Abheben",
+"y": "gehoben",
+"e": "Fue el despegue de la economía española.",
+"d": "Es war der Aufschwung der spanischen Wirtschaft."
+},
+{
+"t": "el aislamiento internacional",
+"m": "die internationale Isolation",
+"y": "gehoben",
+"e": "Durante la dictadura vivió en aislamiento internacional.",
+"d": "Während der Diktatur lebte es in internationaler Isolation."
+},
+{
+"t": "el europeísmo",
+"m": "die Europabegeisterung",
+"y": "gehoben",
+"e": "El europeísmo español sigue siendo alto.",
+"d": "Die spanische Europabegeisterung ist weiterhin hoch."
+}
+],
+"text": "El 1 de enero de 1986, España [[ingresó en]] la Comunidad Económica Europea junto con Portugal. Para muchos españoles fue un momento emocionante: después de décadas de [[aislamiento internacional]] durante la dictadura, el país volvía a formar parte de Europa. Como decía el filósofo Ortega y Gasset, 'España es el problema; Europa, la solución'. Los años siguientes supusieron un auténtico [[despegue]]. Gracias a los [[fondos europeos]], se construyeron miles de kilómetros de autovías, líneas de alta velocidad, hospitales y universidades. La agricultura se modernizó y las empresas españolas tuvieron que [[ponerse al día]] para competir en un mercado mucho mayor. En 1992, con los Juegos de Barcelona y la Expo de Sevilla, el mundo descubrió una España nueva. También hubo costes: algunas industrias tradicionales y la pesca sufrieron la competencia. Aun así, el [[europeísmo]] sigue siendo muy alto: los españoles están entre los ciudadanos más favorables a la Unión. Hoy, programas como Erasmus permiten a millones de jóvenes estudiar en otro país. Como La Pepa, Europa {{sirvió de modelo}}; y como Barcelona 92, {{marcó un antes y un después}}.",
+"de": "Am 1. Januar 1986 trat Spanien zusammen mit Portugal der Europäischen Wirtschaftsgemeinschaft bei. Für viele Spanier war es ein bewegender Moment: Nach Jahrzehnten internationaler Isolation während der Diktatur gehörte das Land wieder zu Europa. Wie der Philosoph Ortega y Gasset sagte: „Spanien ist das Problem; Europa die Lösung.“ Die folgenden Jahre brachten einen echten Aufschwung. Dank der EU-Mittel wurden Tausende Kilometer Autobahnen, Hochgeschwindigkeitsstrecken, Krankenhäuser und Universitäten gebaut. Die Landwirtschaft modernisierte sich, und spanische Firmen mussten aufholen, um auf einem viel größeren Markt zu bestehen. 1992, mit den Spielen in Barcelona und der Expo in Sevilla, entdeckte die Welt ein neues Spanien. Es gab auch Kosten: Einige traditionelle Industrien und die Fischerei litten unter der Konkurrenz. Trotzdem ist die Europabegeisterung weiterhin sehr hoch: Die Spanier gehören zu den EU-freundlichsten Bürgern. Heute ermöglichen Programme wie Erasmus Millionen junger Menschen, in einem anderen Land zu studieren. Wie La Pepa diente Europa als Vorbild; und wie Barcelona 92 markierte es einen Wendepunkt.",
+"tasks": [
+{
+"p": "Nach Jahrzehnten der Isolation gehörte das Land wieder zu Europa.",
+"h": "volver a + Infinitiv (= wieder); formar parte de",
+"a": [
+"Después de décadas de aislamiento, el país volvía a formar parte de Europa.",
+"Tras décadas de aislamiento, el país volvía a formar parte de Europa.",
+"Después de décadas de aislamiento, el país volvió a formar parte de Europa."
+],
+"n": "Tras décadas de aislamiento, el país volvía a formar parte de Europa.",
+"x": "„tras“ = nach (gehoben). „volver a“ (L71) = wieder."
+},
+{
+"p": "Die Firmen mussten aufholen, um konkurrieren zu können.",
+"h": "tener que + ponerse al día; para + Infinitiv",
+"a": [
+"Las empresas tuvieron que ponerse al día para poder competir.",
+"Las empresas tuvieron que ponerse al día para competir."
+],
+"n": "Las empresas tuvieron que ponerse al día para poder competir.",
+"x": "„ponerse al día“ auch im Alltag: „Tengo que ponerme al día con los correos“."
+},
+{
+"p": "Spanien ist das Problem; Europa die Lösung.",
+"h": "Ellipse mit Semikolon und Komma",
+"a": [
+"España es el problema; Europa, la solución.",
+"España es el problema, Europa la solución.",
+"España es el problema y Europa es la solución."
+],
+"n": "España es el problema; Europa, la solución.",
+"x": "Das Komma ersetzt das ausgelassene Verb „es“ – elegante Ellipse."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Salir de deudas, paso a paso",
+"v": [
+{
+"t": "salir de deudas",
+"m": "schuldenfrei werden",
+"y": "neutral",
+"e": "Mi objetivo es salir de deudas en dos años.",
+"d": "Mein Ziel ist, in zwei Jahren schuldenfrei zu sein."
+},
+{
+"t": "el método bola de nieve",
+"m": "die Schneeballmethode",
+"y": "Fachbegriff",
+"e": "Uso el método bola de nieve.",
+"d": "Ich nutze die Schneeballmethode."
+},
+{
+"t": "el interés compuesto",
+"m": "der Zinseszins",
+"y": "Fachbegriff",
+"e": "El interés compuesto trabaja a tu favor o en tu contra.",
+"d": "Der Zinseszins arbeitet für oder gegen dich."
+},
+{
+"t": "sin prisa pero sin pausa",
+"m": "langsam, aber stetig",
+"y": "Redewendung",
+"e": "Voy pagando sin prisa pero sin pausa.",
+"d": "Ich zahle langsam, aber stetig ab."
+},
+{
+"t": "la libertad financiera",
+"m": "die finanzielle Freiheit",
+"y": "neutral",
+"e": "Sueño con la libertad financiera.",
+"d": "Ich träume von finanzieller Freiheit."
+},
+{
+"t": "tirar de tarjeta",
+"m": "mit Karte zahlen (auf Pump)",
+"y": "Umgangssprache",
+"e": "Dejé de tirar de tarjeta de crédito.",
+"d": "Ich hörte auf, mit der Kreditkarte zu zahlen."
+}
+],
+"text": "Las deudas no solo pesan en el bolsillo, también en la cabeza: quitan el sueño, generan estrés y dificultan cualquier plan. Pero [[salir de deudas]] es posible con un método claro. El primer paso es hacer una lista con todas: cantidad, tipo de interés y cuota mensual. El segundo, dejar de [[tirar de tarjeta]] de crédito para gastos corrientes; de lo contrario, es como intentar vaciar una bañera con el grifo abierto. Después hay dos estrategias populares. Con el [[método bola de nieve]], pagas primero la deuda más pequeña mientras mantienes el mínimo en las demás; cada deuda saldada da motivación y libera dinero para la siguiente. Con el método avalancha, empiezas por la de interés más alto, lo que ahorra más dinero, aunque la motivación llega más tarde. Hay que recordar que el [[interés compuesto]] trabaja en tu contra mientras debes y a tu favor cuando ahorras. Lo importante es avanzar [[sin prisa pero sin pausa]]: cada mes, un pequeño paso. Al final del camino está la [[libertad financiera]]. Como recomendaban los expertos, primero un {{colchón}} para {{imprevistos}}, y luego, nada de {{gastar a lo loco}}.",
+"de": "Schulden lasten nicht nur auf dem Geldbeutel, sondern auch auf dem Kopf: Sie rauben den Schlaf, erzeugen Stress und erschweren jeden Plan. Doch schuldenfrei zu werden ist mit einer klaren Methode möglich. Der erste Schritt ist, eine Liste aller Schulden zu machen: Betrag, Zinssatz und Monatsrate. Der zweite: aufhören, laufende Ausgaben mit der Kreditkarte zu bezahlen; sonst ist es, als wollte man eine Badewanne bei laufendem Hahn leeren. Danach gibt es zwei beliebte Strategien. Bei der Schneeballmethode zahlt man zuerst die kleinste Schuld ab, während man bei den übrigen das Minimum zahlt; jede beglichene Schuld motiviert und setzt Geld für die nächste frei. Bei der Lawinenmethode beginnt man mit der Schuld mit dem höchsten Zinssatz, was mehr Geld spart, auch wenn die Motivation später kommt. Man muss bedenken, dass der Zinseszins gegen einen arbeitet, solange man Schulden hat, und für einen, wenn man spart. Wichtig ist, langsam, aber stetig voranzukommen: jeden Monat ein kleiner Schritt. Am Ende des Weges steht die finanzielle Freiheit. Wie die Experten empfahlen: zuerst ein Polster für Unvorhergesehenes und danach kein Geld zum Fenster hinauswerfen.",
+"tasks": [
+{
+"q": 1,
+"p": "¿En qué se diferencian el método bola de nieve y el método avalancha?",
+"h": "la deuda más pequeña, el interés más alto",
+"kw": [
+"pequeña",
+"interés",
+"motivación"
+],
+"n": "Con la bola de nieve pagas primero la deuda más pequeña, lo que motiva; con la avalancha, la de interés más alto, lo que ahorra más dinero.",
+"x": "„lo que“ bezieht sich auf den ganzen vorherigen Satz (= was)."
+},
+{
+"q": 1,
+"p": "¿Por qué el texto compara usar la tarjeta de crédito con vaciar una bañera con el grifo abierto?",
+"h": "tirar de tarjeta, nuevas deudas",
+"kw": [
+"nuevas",
+"deudas",
+"nunca"
+],
+"n": "Porque si sigues pagando con tarjeta de crédito, creas nuevas deudas mientras pagas las antiguas, y nunca terminas.",
+"x": "„mientras“ = während (gleichzeitig)."
+},
+{
+"q": 1,
+"p": "Describe tu propio plan para salir de deudas o mejorar tus finanzas.",
+"h": "salir de deudas, sin prisa pero sin pausa, la libertad financiera",
+"kw": [
+"plan",
+"deuda",
+"mes"
+],
+"n": "Tengo una lista con todas mis deudas y uso el método bola de nieve. Cada mes pago un poco más de la más pequeña y he dejado de tirar de tarjeta. Voy sin prisa pero sin pausa hacia la libertad financiera.",
+"x": "Perfekt „he dejado de“ für eine bis heute geltende Änderung."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "¿Para qué viajamos?",
+"v": [
+{
+"t": "ampliar horizontes",
+"m": "den Horizont erweitern",
+"y": "Redewendung",
+"e": "Viajar amplía horizontes.",
+"d": "Reisen erweitert den Horizont."
+},
+{
+"t": "el choque cultural",
+"m": "der Kulturschock",
+"y": "neutral",
+"e": "Al llegar sufrí un choque cultural.",
+"d": "Bei meiner Ankunft erlebte ich einen Kulturschock."
+},
+{
+"t": "salir de la zona de confort",
+"m": "die Komfortzone verlassen",
+"y": "neutral",
+"e": "Viajar solo te obliga a salir de tu zona de confort.",
+"d": "Allein zu reisen zwingt dich, die Komfortzone zu verlassen."
+},
+{
+"t": "con otros ojos",
+"m": "mit anderen Augen",
+"y": "Redewendung",
+"e": "Volví y vi mi ciudad con otros ojos.",
+"d": "Ich kam zurück und sah meine Stadt mit anderen Augen."
+},
+{
+"t": "relativizar",
+"m": "relativieren, ins Verhältnis setzen",
+"y": "gehoben",
+"e": "Viajar te ayuda a relativizar los problemas.",
+"d": "Reisen hilft dir, Probleme zu relativieren."
+},
+{
+"t": "la curiosidad",
+"m": "die Neugier",
+"y": "neutral",
+"e": "La curiosidad es la mejor compañera de viaje.",
+"d": "Neugier ist die beste Reisebegleiterin."
+}
+],
+"text": "Después de recorrer Andalucía, Patagonia, Cuba o Ibiza en estas lecciones, quizá merezca la pena hacerse una pregunta sencilla: ¿para qué viajamos? Descansar y ver lugares bonitos es una respuesta válida, pero no la única. Viajar sirve para [[ampliar horizontes]]: cenar a las diez de la noche en Madrid o bailar tango en Buenos Aires nos recuerda que nuestra manera de vivir no es la única posible. A veces llega el [[choque cultural]], y con él la incomodidad, pero precisamente ahí aprendemos más, porque nos obliga a [[salir de la zona de confort]]. Lejos de la rutina, los problemas del trabajo se ven más pequeños y es más fácil [[relativizar]]. Y, curiosamente, uno de los mayores regalos llega al volver a casa, cuando miramos nuestra ciudad [[con otros ojos]]. Por supuesto, viajar también tiene un precio para el planeta y para los lugares masificados; por eso cada vez más gente elige viajar despacio y cerca. Al fin y al cabo, no importa tanto la distancia como la actitud: la [[curiosidad]] convierte cualquier escapada en una aventura. Como Javier en su pueblo, a veces hay que {{reencontrarse con}} lo propio, y dejar que los recuerdos se {{agolpen}}.",
+"de": "Nachdem wir in diesen Lektionen Andalusien, Patagonien, Kuba oder Ibiza bereist haben, lohnt es sich vielleicht, eine einfache Frage zu stellen: Wozu reisen wir? Sich zu erholen und schöne Orte zu sehen, ist eine gültige Antwort, aber nicht die einzige. Reisen erweitert den Horizont: In Madrid um zehn Uhr abends zu essen oder in Buenos Aires Tango zu tanzen, erinnert uns daran, dass unsere Lebensweise nicht die einzig mögliche ist. Manchmal kommt der Kulturschock und mit ihm das Unbehagen, aber gerade da lernen wir am meisten, weil er uns zwingt, die Komfortzone zu verlassen. Fern der Routine wirken die Probleme im Job kleiner, und es fällt leichter, die Dinge ins Verhältnis zu setzen. Und seltsamerweise kommt eines der größten Geschenke bei der Rückkehr, wenn wir unsere Stadt mit anderen Augen sehen. Natürlich hat Reisen auch einen Preis für den Planeten und für überlaufene Orte; deshalb entscheiden sich immer mehr Menschen, langsam und in der Nähe zu reisen. Letztlich kommt es weniger auf die Entfernung an als auf die Haltung: Neugier macht jeden Kurztrip zum Abenteuer. Wie Javier in seinem Dorf muss man sich manchmal mit dem Eigenen wiederfinden und die Erinnerungen sich überschlagen lassen.",
+"tasks": [
+{
+"p": "Es kommt weniger auf die Entfernung an als auf die Haltung.",
+"h": "no importa tanto … como …",
+"a": [
+"No importa tanto la distancia como la actitud.",
+"Lo importante no es tanto la distancia como la actitud.",
+"Importa menos la distancia que la actitud."
+],
+"n": "No importa tanto la distancia como la actitud.",
+"x": "„no tanto … como …“ = weniger … als (vielmehr) …"
+},
+{
+"p": "Gerade da lernen wir am meisten.",
+"h": "precisamente; es ahí donde …",
+"a": [
+"Precisamente ahí aprendemos más.",
+"Es precisamente ahí donde más aprendemos.",
+"Justo ahí es donde más aprendemos."
+],
+"n": "Es precisamente ahí donde más aprendemos.",
+"x": "Spaltsatz „es ahí donde …“ betont den Ort – wie im Englischen „it is there that …“."
+},
+{
+"p": "Als ich zurückkam, sah ich meine Stadt mit anderen Augen.",
+"h": "al + Infinitiv; con otros ojos",
+"a": [
+"Al volver, vi mi ciudad con otros ojos.",
+"Al volver vi mi ciudad con otros ojos.",
+"Cuando volví, vi mi ciudad con otros ojos."
+],
+"n": "Al volver, vi mi ciudad con otros ojos.",
+"x": "„al + Infinitiv“ (L13) – ein letztes Mal zur Wiederholung."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Lo que el deporte nos enseña",
+"v": [
+{
+"t": "el juego limpio",
+"m": "das Fairplay",
+"y": "neutral",
+"e": "El juego limpio es más importante que ganar.",
+"d": "Fairplay ist wichtiger als Gewinnen."
+},
+{
+"t": "saber perder",
+"m": "verlieren können",
+"y": "neutral",
+"e": "Hay que saber perder.",
+"d": "Man muss verlieren können."
+},
+{
+"t": "levantarse tras caer",
+"m": "nach dem Fallen wieder aufstehen",
+"y": "neutral",
+"e": "Lo importante es levantarse tras caer.",
+"d": "Wichtig ist, nach dem Fallen wieder aufzustehen."
+},
+{
+"t": "el espíritu de equipo",
+"m": "der Teamgeist",
+"y": "neutral",
+"e": "Sin espíritu de equipo no se gana nada.",
+"d": "Ohne Teamgeist gewinnt man nichts."
+},
+{
+"t": "cerrar el círculo",
+"m": "den Kreis schließen",
+"y": "Redewendung",
+"e": "Con esta lección cerramos el círculo.",
+"d": "Mit dieser Lektion schließen wir den Kreis."
+},
+{
+"t": "la deportividad",
+"m": "die Sportlichkeit, der Sportsgeist",
+"y": "neutral",
+"e": "Felicitó al rival con deportividad.",
+"d": "Er gratulierte dem Gegner mit Sportsgeist."
+}
+],
+"text": "Después de cien lecciones llenas de clásicos, remontadas, campeones y escándalos, vale la pena preguntarse qué nos enseña realmente el deporte. La primera lección es [[levantarse tras caer]]. Nadal perdió muchas finales, Alonso pasó años sin ganar y el Athletic esperó cuarenta años un título; lo que los define no son las derrotas, sino cómo respondieron a ellas. La segunda es [[saber perder]]. Felicitar al rival, reconocer sus méritos y no culpar al árbitro de todo es una forma de [[deportividad]] que dice mucho de una persona. La tercera es el [[juego limpio]]: los casos de dopaje y amaños nos recuerdan que una victoria tramposa no vale nada. La cuarta es el [[espíritu de equipo]]: incluso en deportes individuales, nadie llega lejos solo; detrás de cada campeón hay entrenadores, familia y compañeros. Estas lecciones sirven en el campo, pero también en el trabajo, en las finanzas y en la vida. Y así [[cerramos el círculo]]: igual que en el deporte, aprender un idioma es un partido largo. Has llegado hasta aquí {{sin prisa pero sin pausa}}, con {{perseverancia}}. ¡Enhorabuena! Ahora, a seguir {{superándose}}.",
+"de": "Nach hundert Lektionen voller Clásicos, Aufholjagden, Meister und Skandale lohnt es sich zu fragen, was uns der Sport wirklich lehrt. Die erste Lektion ist, nach dem Fallen wieder aufzustehen. Nadal verlor viele Endspiele, Alonso blieb jahrelang ohne Sieg, und Athletic wartete vierzig Jahre auf einen Titel; was sie ausmacht, sind nicht die Niederlagen, sondern wie sie darauf reagiert haben. Die zweite ist, verlieren zu können. Dem Gegner zu gratulieren, seine Leistung anzuerkennen und nicht dem Schiedsrichter an allem die Schuld zu geben, ist eine Form von Sportsgeist, die viel über einen Menschen sagt. Die dritte ist Fairplay: Doping- und Manipulationsfälle erinnern uns daran, dass ein erschummelter Sieg nichts wert ist. Die vierte ist Teamgeist: Selbst in Einzelsportarten kommt niemand allein weit; hinter jedem Champion stehen Trainer, Familie und Mitstreiter. Diese Lektionen gelten auf dem Platz, aber auch im Job, bei den Finanzen und im Leben. Und so schließen wir den Kreis: Wie im Sport ist das Lernen einer Sprache ein langes Spiel. Du bist langsam, aber stetig und mit Beharrlichkeit bis hierher gekommen. Herzlichen Glückwunsch! Jetzt heißt es: weiter über sich hinauswachsen.",
+"tasks": [
+{
+"q": 1,
+"p": "Según el texto, ¿qué define a deportistas como Nadal o Alonso?",
+"h": "levantarse tras caer, responder a las derrotas",
+"kw": [
+"derrotas",
+"respond",
+"levant"
+],
+"n": "No los definen las derrotas, sino cómo respondieron a ellas: siempre supieron levantarse tras caer.",
+"x": "„no …, sino …“ ein letztes Mal: sondern."
+},
+{
+"q": 1,
+"p": "¿Cuál de las cuatro lecciones es la más importante para ti y por qué?",
+"h": "saber perder, el juego limpio, el espíritu de equipo",
+"kw": [
+"lección",
+"porque",
+"importante"
+],
+"n": "Para mí, la más importante es levantarse tras caer, porque en la vida, igual que en el deporte, los errores son inevitables. Lo que cuenta es seguir adelante.",
+"x": "„igual que“ = genauso wie. „lo que cuenta“ = was zählt."
+},
+{
+"q": 1,
+"p": "Mirando atrás después de cien lecciones, ¿qué has aprendido y cuál es tu próximo objetivo en español?",
+"h": "cerrar el círculo, la perseverancia, superarse",
+"kw": [
+"aprendido",
+"objetivo",
+"próximo"
+],
+"n": "He aprendido cientos de expresiones y ahora entiendo textos que antes me parecían imposibles. Mi próximo objetivo es hablar con más fluidez, así que quiero practicar con nativos y ver series en español sin subtítulos.",
+"x": "Perfekt „he aprendido“ für Ergebnisse bis heute. „con fluidez“ = fließend."
+}
+]
+}
+]
