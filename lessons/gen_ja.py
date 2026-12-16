@@ -6,20 +6,26 @@ cut = cutlet.Cutlet(); cut.use_foreign_spelling = False
 KATA = re.compile(r'^[ァ-ヶー・]+$'); HAS_KANJI = re.compile(r'[一-龯々〆ヵヶ]')
 FIX = {"わたくし": "わたし"}
 def h(s): return ''.join(chr(ord(c) - 0x60) if 'ァ' <= c <= 'ヶ' else c for c in s)
+PRE = {"曜日":("ようび","youbi"),"日本":("にほん","Nihon"),"二本":("にほん","nihon"),"一本":("いっぽん","ippon"),"三本":("さんぼん","sanbon"),"四時":("よじ","yoji"),"七時":("しちじ","shichiji"),"九時":("くじ","kuji"),"四月":("しがつ","shigatsu"),"七月":("しちがつ","shichigatsu"),"九月":("くがつ","kugatsu"),"八月六日":("はちがつむいか","hachigatsu muika"),"六日":("むいか","muika"),"八日":("ようか","youka"),"二十日":("はつか","hatsuka"),"私":("わたし","watashi"),"開いています":("あいています","aite imasu"),"開いている":("あいている","aite iru"),"富士山":("ふじさん","Fujisan"),"山小屋":("やまごや","yamagoya"),"飛行機":("ひこうき","hikouki")}
+PRE_RE = re.compile("(" + "|".join(sorted(map(re.escape, PRE), key=len, reverse=True)) + ")")
+def segs(s): return [x for x in PRE_RE.split(s) if x]
 def strip(s): return re.sub(r'\[\[|\]\]|\{\{|\}\}', '', s)
 def kana(s, spaces=True):
     out = []
-    words = list(tag(strip(s)))
+    words = []  # (surface, kana, pos1) oder fertige Kana-Strings
+    for sg in segs(strip(s)):
+        if sg in PRE: words.append(PRE[sg][0])
+        else: words.extend((w.surface, w.feature.kana, w.feature.pos1) for w in tag(sg))
     for i, w in enumerate(words):
-        sf = w.surface
-        if HAS_KANJI.search(sf):
-            rd = w.feature.kana or sf
-            r = h(rd); r = FIX.get(r, r) if sf == "私" else r
-        elif KATA.match(sf): r = sf
+        if isinstance(w, str):
+            out.append(w)
+            if spaces: out.append(' ')
+            continue
+        sf, kn, p = w
+        if HAS_KANJI.search(sf): r = h(kn or sf)
         else: r = sf
         out.append(r)
-        p = w.feature.pos1
-        nxt = words[i + 1].feature.pos1 if i + 1 < len(words) else ''
+        nxt = words[i + 1][2] if i + 1 < len(words) and not isinstance(words[i + 1], str) else ''
         if spaces and p == '助詞' and nxt not in ('助詞', '補助記号', '助動詞'): out.append(' ')
         if spaces and p == '補助記号' and sf in '、。': out.append(' ')
     return kfix(re.sub(r'\s+', ' ', ''.join(out)).strip())
@@ -29,7 +35,13 @@ def kfix(s):
     for a,b in KFIX: s = s.replace(a,b)
     return s
 def roma(s):
-    r = cut.romaji(strip(s))
+    parts = []
+    for j, sg in enumerate(segs(strip(s))):
+        x = PRE[sg][1] if sg in PRE else cut.romaji(sg)
+        if j and x and sg not in PRE: x = x[:1].lower() + x[1:]
+        parts.append(x)
+    r = ' '.join(parts)
+    r = re.sub(r' +([,.!?])', r'\\1', r)
     for a,b in RFIX: r = r.replace(a,b)
     r = re.sub(r"(\w) tari\b", r"\1tari", r)
     r = re.sub(r"(mashita|deshita|desu|masu|masen|nai|da|ta)(ga|kedo|kara|node)\b", r"\1 \2", r)

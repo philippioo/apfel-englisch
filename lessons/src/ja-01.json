@@ -131,13 +131,13 @@
 "にほんはながくへいわでした。"
 ],
 "ar": [
-"Nihon wa nagai aida heiwa deshita.",
-"Nihon wa nagai aida, heiwa deshita.",
+"Nihon ha nagai aida heiwa deshita.",
+"Nihon ha nagai aida, heiwa deshita.",
 "Nihon wa nagaku heiwa deshita."
 ]
 }
 ],
-"tk": "えどじだいは せんろっぴゃくさんねんから せんはっぴゃくろくじゅうはちねんまで、 やくにひゃくろくじゅうねんつづきました。 このじだい、 にほんは がいこくと あまりこうりゅうしませんでしたが、 くにの なかは ながいあいだへいわでした。 さむらいの しごとは とのさまを まもることでした。 いつも にほんの かたなを もって いましたが、 じっさいに たたかうことは すくなかったです。 おおくの さむらいは やくしょで はたらいたり、 べんきょうしたり して いました。 めいじじだいが はじまると、 さむらいの みぶんは きえました。",
+"tk": "えどじだいは せんろっぴゃくさんねんから せんはっぴゃくろくじゅうはちねんまで、 やくにひゃくろくじゅうねんつづきました。 このじだい、 にほん は がいこくと あまりこうりゅうしませんでしたが、 くにの なかは ながいあいだへいわでした。 さむらいの しごとは とのさまを まもることでした。 いつも にほん の かたなを もって いましたが、 じっさいに たたかうことは すくなかったです。 おおくの さむらいは やくしょで はたらいたり、 べんきょうしたり して いました。 めいじじだいが はじまると、 さむらいの みぶんは きえました。",
 "tr": "Edo jidai wa sen roppyaku san nen kara sen happyaku rokujuu hachi nen made, yakunihyaku rokujuu nen tsuzukimashita. Kono jidai, Nihon wa gaikoku to amari kouryuu shimasen deshita ga, kuni no naka wa nagai aida heiwa deshita. Samurai no shigoto wa tonosama o mamoru koto deshita. Itsu mo nihon no katana o motte imashita ga, jissai ni tatakau koto wa sukunakatta desu. Ooku no samurai wa yakusho de hataraitari, benkyou shitari shite imashita. Meiji jidai ga hajimaruto, samurai no mibun wa kiemashita."
 },
 {
@@ -163,8 +163,8 @@
 "d": "Dieser Laden hat 24 Stunden geöffnet.",
 "k": "あいている",
 "r": "aite iru",
-"ek": "このみせは にじゅうよんじかんあいて います。",
-"er": "Kono mise wa nijuu yon jikan aite imasu."
+"ek": "このみせは にじゅうよじ まあいています 。",
+"er": "Kono mise wa nijuu yoji ma aite imasu\\1"
 },
 {
 "t": "払う",
@@ -246,11 +246,11 @@
 "よく|yoku"
 ],
 "n": "私はよくパンと牛乳とコーヒーを買います。",
-"x": "Romaji: Watashi wa yoku pan to gyuunyuu to koohii o kaimasu. · よく = oft. Aufzählung mit と (und) bei vollständigen Listen."
+"x": "Romaji: watashi wa yoku pan to gyuunyuu to koohii o kaimasu. · よく = oft. Aufzählung mit と (und) bei vollständigen Listen."
 }
 ],
-"tk": "にほんには ごまんいじょうの コンビニが あります。 ほとんどの みせは にじゅうよんじかんあいて います。 コンビニでは たべものや のみものだけでなく、 でんきだいを はらったり、 にもつを おくったり、 コンサートの チケットを かったり することも できます。 ひるに なると、 かいしゃいんが おべんとうを かいに きます。 とてもべんりですが、 もんだいも あります。 よるに はたらくてんいんが たりないので、 さいきんは がいこくにんの てんいんや セルフレジが ふえて います。",
-"tr": "Nihon ni wa go man ijou no konbini ga arimasu. Hotondo no mise wa nijuu yon jikan aite imasu. Konbini de wa tabemono ya nomimono dake de naku, denkidai o harattari, nimotsu o okuttari, konsaato no chiketto o kattari suru koto mo dekimasu. Hiru ni naruto, kaishain ga obento o kai ni kimasu. Totemo benri desu ga, mondai mo arimasu. Yoru ni hataraku ten'in ga tarinai node, saikin wa gaikokunin no ten'in ya serufu reji ga fuete imasu."
+"tk": "にほん には ごまんいじょうの コンビニが あります。 ほとんどの みせは にじゅうよじ まあいています 。 コンビニでは たべものや のみものだけでなく、 でんきだいを はらったり、 にもつを おくったり、 コンサートの チケットを かったり することも できます。 ひるに なると、 かいしゃいんが おべんとうを かいに きます。 とてもべんりですが、 もんだいも あります。 よるに はたらくてんいんが たりないので、 さいきんは がいこくにんの てんいんや セルフレジが ふえて います。",
+"tr": "Nihon ni wa go man ijou no konbini ga arimasu. Hotondo no mise wa nijuu yoji ma aite imasu\\1 konbini de wa tabemono ya nomimono dake de naku, denkidai o harattari, nimotsu o okuttari, konsaato no chiketto o kattari suru koto mo dekimasu. Hiru ni naruto, kaishain ga obento o kai ni kimasu. Totemo benri desu ga, mondai mo arimasu. Yoru ni hataraku ten'in ga tarinai node, saikin wa gaikokunin no ten'in ya serufu reji ga fuete imasu."
 },
 {
 "topic": "Reisen",
@@ -387,7 +387,7 @@
 ]
 }
 ],
-"tk": "きょねんの あき、 きょうとへ いきました。 きょうとには せんいじょうの おてらや じんじゃが あります。 ゆうめいなしみずてらは ひるに なると とてもこむので、 わたしは はやおきして あさろくじに いきました。 ひとが すくなくて、 しずかでした。 そのあと、 きものを きて まちを さんぽし、 まっちゃを のんで みました。 すこしにがかったですが、 おいしかったです。 よるは ふしみいなりの あかいとりいを みて、 とてもかんどうしました。",
+"tk": "きょねんの あき、 きょうとへ いきました。 きょうとには せんいじょうの おてらや じんじゃが あります。 ゆうめいなしみずてらは ひるに なると とてもこむので、 わたし は はやおきして あさろくじに いきました。 ひとが すくなくて、 しずかでした。 そのあと、 きものを きて まちを さんぽし、 まっちゃを のんで みました。 すこしにがかったですが、 おいしかったです。 よるは ふしみいなりの あかいとりいを みて、 とてもかんどうしました。",
 "tr": "Kyonen no aki, Kyoto e ikimashita. Kyoto ni wa Sen ijou no otera ya jinja ga arimasu. Yuumei na Shimizu tera wa hiru ni naruto totemo komu node, watashi wa hayaoki shite asa roku ji ni ikimashita. Hito ga sukunakute, shizuka deshita. Sono ato, kimono o kite machi o sanpo shi, matcha o nonde mimashita. Sukoshi nigakatta desu ga, oishikatta desu. Yoru wa Fushimi inari no akai torii o mite, totemo kandou shimashita."
 },
 {
@@ -435,7 +435,7 @@
 "d": "Er spricht sowohl Japanisch als auch Englisch.",
 "k": "りょうほう",
 "r": "ryouhou",
-"ek": "にほんごと えいごの りょうほうを はなします。",
+"ek": "にほん ごと えいごの りょうほうを はなします。",
 "er": "Nihon go to eigo no ryouhou o hanashimasu."
 },
 {
@@ -498,7 +498,7 @@
 "たい|tai"
 ],
 "n": "私の目標は、借金を返して、十キロやせることです。",
-"x": "Romaji: Watashi no mokuhyou wa, shakkin o kaeshite, juu kiro yaseru koto desu. · 目標は〜ことです = Mein Ziel ist es, … 借金を返す = Schulden zurückzahlen. やせる = abnehmen."
+"x": "Romaji: watashi no mokuhyou wa, shakkin o kaeshite, juu kiro yaseru koto desu. · 目標は〜ことです = Mein Ziel ist es, … 借金を返す = Schulden zurückzahlen. やせる = abnehmen."
 }
 ],
 "tk": "おおやしょうへいは いま、 せかいで いちばんゆうめいなやきゅうせんしゅの ひとりです。 ほとんどの せんしゅは ピッチャーか バッターの どちらかですが、 おおやは ボールを なげることも うつことも、 りょうほうできます。 こうこうせいの とき、 かれは かみに ゆめと もくひょうを かきました。 そしてまいにち、 そのもくひょうの ために どりょくしました。 に〇によんねんには ドジャースと おおきなけいやくを して、 ワールドシリーズで ゆうしょうしました。 れいぎただしいせいかくも にんきの りゆうです。",
@@ -763,7 +763,7 @@
 "d": "Tokio ist die Hauptstadt Japans.",
 "k": "しゅと",
 "r": "shuto",
-"ek": "とうきょうは にほんの しゅとです。",
+"ek": "とうきょうは にほん の しゅとです。",
 "er": "Tokyo wa Nihon no shuto desu."
 },
 {
@@ -796,7 +796,7 @@
 "d": "Japan ist ein Land mit vielen Erdbeben.",
 "k": "じしん",
 "r": "jishin",
-"ek": "にほんは じしんが おおいくにです。",
+"ek": "にほん は じしんが おおいくにです。",
 "er": "Nihon wa jishin ga ooi kuni desu."
 },
 {
@@ -886,7 +886,7 @@
 ]
 }
 ],
-"tk": "むかし、 とうきょうは えどと いうなまえでした。 せんはっぴゃくろくじゅうはちねんに てんのうが きょうとから えどに うつり、 まちは「ひがしの きょう」と いういみの とうきょうに なまえを かえました。 それから とうきょうは にほんの しゅとに なりました。 えどは むかしから かじが おおいまちで、 とうきょうに なってからも おおきなじしんや せんそうで なんども こわれました。 でも、 ひとびとは そのたびに まちを たてなおしました。 いま、 とうきょうの じんこうは やくせんよんひゃくまんにんで、 せかいで もっともおおきいとしの ひとつです。",
+"tk": "むかし、 とうきょうは えどと いうなまえでした。 せんはっぴゃくろくじゅうはちねんに てんのうが きょうとから えどに うつり、 まちは「ひがしの きょう」と いういみの とうきょうに なまえを かえました。 それから とうきょうは にほん の しゅとに なりました。 えどは むかしから かじが おおいまちで、 とうきょうに なってからも おおきなじしんや せんそうで なんども こわれました。 でも、 ひとびとは そのたびに まちを たてなおしました。 いま、 とうきょうの じんこうは やくせんよんひゃくまんにんで、 せかいで もっともおおきいとしの ひとつです。",
 "tr": "Mukashi, Tokyo wa Edo to iu namae deshita. Sen happyaku rokujuu hachi nen ni tennou ga Kyoto kara Edo ni utsuri, machi wa \"higashi no kyou\" to iu imi no Tokyo ni namae o kaemashita. Sore kara Tokyo wa Nihon no shuto ni narimashita. Edo wa mukashi kara kaji ga ooi machi de, Tokyo ni natte kara mo ookina jishin ya sensou de nan do mo kowaremashita. De mo, hitobito wa sono tabi ni machi o tatenaoshimashita. Ima, Tokyo no jinkou wa yakusen yonhyaku mannin de, sekai de mottomo ookii toshi no hitotsu desu."
 },
 {
@@ -1027,7 +1027,7 @@
 ]
 }
 ],
-"tk": "にほんの ひゃくえんショップでは、 ほとんどの しょうひんが ひゃくえん（ぜいこみひゃくじゅうえん）で かえます。 ダイソーは いちばんゆうめいなチェーンで、 せかいちゅうに みせが あります。 ねだんは とてもやすいですが、 ひんしつも いがいにいいです。 だいどころようひん、 ぶんぼうぐ、 けしょうひんなど、 なんでも あります。 おかねを せつやくしたいがくせいや かぞくに にんきです。 でも、 きを つけて ください。 やすいので、 ついひつようじゃないものまで かいすぎて しまうひとも おおいです。",
+"tk": "にほん の ひゃくえんショップでは、 ほとんどの しょうひんが ひゃくえん（ぜいこみひゃくじゅうえん）で かえます。 ダイソーは いちばんゆうめいなチェーンで、 せかいちゅうに みせが あります。 ねだんは とてもやすいですが、 ひんしつも いがいにいいです。 だいどころようひん、 ぶんぼうぐ、 けしょうひんなど、 なんでも あります。 おかねを せつやくしたいがくせいや かぞくに にんきです。 でも、 きを つけて ください。 やすいので、 ついひつようじゃないものまで かいすぎて しまうひとも おおいです。",
 "tr": "Nihon no hyaku en shoppu de wa, hotondo no shouhin ga hyaku en (zeikomi hyaku juu en) de kaemasu. Daisoo wa ichiban yuumei na cheen de, sekaichuu ni mise ga arimasu. Nedan wa totemo yasui desu ga, hinshitsu mo igai ni ii desu. Daidokoroyouhin, bunbou gu, keshouhin nado, nan de mo arimasu. Okane o setsuyaku shitai gakusei ya kazoku ni ninki desu. De mo, ki o tsukete kudasai. Yasui node, tsui hitsuyou ja nai mono made kai sugite shimau hito mo ooi desu."
 },
 {
@@ -1168,7 +1168,7 @@
 ]
 }
 ],
-"tk": "にほんには さんぜんいじょうの おんせんが あります。 はじめていくがいこくにんは、 ルールを しって おくと あんしんです。 まず、 ふくを ぜんぶぬいで、 おゆに はいるまえに かならずからだを あらいます。 タオルを おゆに いれては いけません。 また、 いれずみが あるひとは いれないおんせんも ありますが、 さいきんは シールで かくせば だいじょうぶなところも ふえて います。 さいしょは はだかに なるのが すこしはずかしいかも しれません。 でも、 ゆきを みながら はいるろてんふろは ほんとうに きもちいいです。",
+"tk": "にほん には さんぜんいじょうの おんせんが あります。 はじめていくがいこくにんは、 ルールを しって おくと あんしんです。 まず、 ふくを ぜんぶぬいで、 おゆに はいるまえに かならずからだを あらいます。 タオルを おゆに いれては いけません。 また、 いれずみが あるひとは いれないおんせんも ありますが、 さいきんは シールで かくせば だいじょうぶなところも ふえて います。 さいしょは はだかに なるのが すこしはずかしいかも しれません。 でも、 ゆきを みながら はいるろてんふろは ほんとうに きもちいいです。",
 "tr": "Nihon ni wa sanzen ijou no onsen ga arimasu. Hajimete iku gaikokunin wa, ruuru o shitte okuto anshin desu. Mazu, fuku o zenbu nuide, oyu ni hairu mae ni kanarazu karada o araimasu. Taoru o oyu ni irete wa ikemasen. Mata, irezumi ga aru hito wa irenai onsen mo arimasu ga, saikin wa shiiru de kakuseba daijoubu na tokoro mo fuete imasu. Saisho wa hadaka ni naru no ga sukoshi hazukashii ka mo shiremasen. De mo, yuki o minagara hairu roten furo wa hontou ni kimochi ii desu."
 },
 {
@@ -1280,7 +1280,7 @@
 "x": "Romaji: Sakkaa ga suki desu. Borushia MG no fan de, sutajiamu no fun'iki ga saikou da kara desu. · 〜が好きです = ich mag … 雰囲気 = Atmosphäre. 最高 = das Beste, großartig."
 }
 ],
-"tk": "すもうは にほんの こくぎで、 せんねんいじょうの れきしが あります。 ふたりの りきしが まるいどひょうの なかで たたかいます。 あしの うらいがいが じめんに つくか、 どひょうの そとに でたらまけです。 しあいは たいていすうびょうで おわります。 りきしの たいじゅうは ひゃくごじゅうキロいじょうの ことも おおいです。 かれらは「へや」と よばれるところに すみ、 あさはやくから きびしいれんしゅうを します。 さいきんは モンゴルしゅっしんの りきしが たくさんかって いて、 いちばんうえの よこづなに なったひとも います。",
+"tk": "すもうは にほん の こくぎで、 せんねんいじょうの れきしが あります。 ふたりの りきしが まるいどひょうの なかで たたかいます。 あしの うらいがいが じめんに つくか、 どひょうの そとに でたらまけです。 しあいは たいていすうびょうで おわります。 りきしの たいじゅうは ひゃくごじゅうキロいじょうの ことも おおいです。 かれらは「へや」と よばれるところに すみ、 あさはやくから きびしいれんしゅうを します。 さいきんは モンゴルしゅっしんの りきしが たくさんかって いて、 いちばんうえの よこづなに なったひとも います。",
 "tr": "Sumou wa Nihon no kokugi de, sen nen ijou no rekishi ga arimasu. Futari no rikishi ga marui dohyou no naka de tatakaimasu. Ashi no ura igai ga jimen ni tsuku ka, dohyou no soto ni detara make desu. Shiai wa taitei suu byou de owarimasu. Rikishi no taijuu wa hyaku gojuu kiro ijou no koto mo ooi desu. Karera wa \"heya\" to yobareru tokoro ni sumi, asa hayaku kara kibishii renshuu o shimasu. Saikin wa Mongoru shusshin no rikishi ga takusan katte ite, ichiban ue no yokozuna ni natta hito mo imasu."
 }
 ]
