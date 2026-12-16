@@ -1,0 +1,1258 @@
+[
+{
+"topic": "Reisen",
+"title": "Übernachten im Tempel auf dem Koyasan",
+"v": [
+{
+"t": "宿坊",
+"m": "Tempelherberge",
+"y": "Fachbegriff",
+"e": "高野山の宿坊に泊まりました。",
+"d": "Ich übernachtete in einer Tempelherberge auf dem Koyasan.",
+"k": "しゅくぼう",
+"r": "shukubou",
+"ek": "こうやさん の しゅくぼうに とまりました。",
+"er": "Kouyasan no shukubou ni tomarimashita."
+},
+{
+"t": "修行",
+"m": "asketische Übung, Training",
+"y": "gehoben",
+"e": "僧侶は厳しい修行をします。",
+"d": "Mönche üben sich in strenger Askese.",
+"k": "しゅぎょう",
+"r": "shugyou",
+"ek": "そうりょは きびしいしゅぎょうを します。",
+"er": "Souryo wa kibishii shugyou o shimasu."
+},
+{
+"t": "精進料理",
+"m": "buddhistische vegetarische Küche",
+"y": "Fachbegriff",
+"e": "夕食は精進料理でした。",
+"d": "Das Abendessen war vegetarische Tempelküche.",
+"k": "しょうじんりょうり",
+"r": "shoujin ryouri",
+"ek": "ゆうしょくは しょうじんりょうりでした。",
+"er": "Yuushoku wa shoujin ryouri deshita."
+},
+{
+"t": "静寂",
+"m": "Stille",
+"y": "gehoben",
+"e": "朝の静寂の中で座りました。",
+"d": "Ich saß in der Stille des Morgens.",
+"k": "せいじゃく",
+"r": "seijaku",
+"ek": "あさの せいじゃくの なかで すわりました。",
+"er": "Asa no seijaku no naka de suwarimashita."
+},
+{
+"t": "心が洗われる",
+"m": "sich innerlich gereinigt fühlen",
+"y": "Redewendung",
+"e": "心が洗われるような体験でした。",
+"d": "Es war ein Erlebnis, bei dem man sich innerlich gereinigt fühlt.",
+"k": "こころがあらわれる",
+"r": "kokoro ga arawareru",
+"ek": "こころが あらわれるようなたいけんでした。",
+"er": "Kokoro ga arawareru you na taiken deshita."
+},
+{
+"t": "参拝する",
+"m": "(Schrein/Tempel) besuchen und beten",
+"y": "neutral",
+"e": "奥之院に参拝しました。",
+"d": "Ich besuchte den Okunoin und betete.",
+"k": "さんぱいする",
+"r": "sanpai suru",
+"ek": "おくのいん に さんぱいしました。",
+"er": "Okunoin ni sanpai shimashita."
+}
+],
+"text": "和歌山県の高野山は、千二百年前に空海が開いた真言密教の聖地で、山の上に百以上の寺が集まっています。ここでは、一般の人もお寺に泊まることができ、こうした宿は[[宿坊]]と呼ばれます。夕食には、肉や魚を使わない[[精進料理]]が出されます。ごまどうふや野菜の天ぷらなど、素材の味を生かした料理で、思ったよりずっと満足できます。翌朝は六時ごろから朝のお勤めに参加します。僧侶たちのお経が響く本堂で、[[静寂]]の中に座っていると、本当に[[心が洗われる]]ような気持ちになります。その後、二十万基以上のお墓が並ぶ奥之院の参道を歩いて[[参拝する]]のがおすすめです。僧侶の[[修行]]の一端に触れる、忘れられない体験になるでしょう。{{気兼ねなく}}一人でも泊まれるので、{{おひとりさま}}の旅にも人気です。",
+"de": "Der Koyasan in der Präfektur Wakayama ist eine heilige Stätte des Shingon-Buddhismus, die Kukai vor 1.200 Jahren gründete; oben auf dem Berg gibt es über hundert Tempel. Hier können auch normale Menschen in Tempeln übernachten; solche Unterkünfte nennt man Shukubo. Zum Abendessen gibt es vegetarische Tempelküche ohne Fleisch und Fisch. Gerichte wie Sesam-Tofu oder Gemüse-Tempura bringen den Eigengeschmack der Zutaten zur Geltung und machen viel satter als gedacht. Am nächsten Morgen nimmt man ab etwa sechs Uhr an der Morgenandacht teil. Wenn man in der Haupthalle, in der die Sutren der Mönche widerhallen, in der Stille sitzt, fühlt man sich wirklich innerlich gereinigt. Danach empfiehlt es sich, den Weg zum Okunoin entlangzugehen, an dem über 200.000 Gräber stehen, und dort zu beten. Es wird ein unvergessliches Erlebnis, bei dem man einen Teil der Askese der Mönche kennenlernt. Da man auch allein ungezwungen übernachten kann, ist es auch bei Alleinreisenden beliebt.",
+"tasks": [
+{
+"p": "Es schmeckt viel besser als gedacht.",
+"h": "思ったより = als gedacht; ずっと = viel",
+"a": [
+"思ったよりずっとおいしいです。",
+"思っていたよりずっとおいしいです。",
+"思ったよりずっと美味しい。"
+],
+"n": "思ったよりずっとおいしいです。",
+"x": "思ったより + Adjektiv = mehr als erwartet. ずっと verstärkt Vergleiche.",
+"ak": [
+"おもったよりずっとおいしいです。",
+"おもっていたよりずっとおいしいです。",
+"おもったよりずっとおいしい。"
+],
+"ar": [
+"Omotta yori zutto oishii desu.",
+"Omotte ita yori zutto oishii desu.",
+"Omotta yori zutto oishii."
+]
+},
+{
+"p": "Wenn man in der Stille sitzt, fühlt man sich gereinigt.",
+"h": "〜ていると; 心が洗われる",
+"a": [
+"静寂の中に座っていると、心が洗われるような気持ちになります。",
+"静寂の中で座っていると、心が洗われる気持ちになります。"
+],
+"n": "静寂の中に座っていると、心が洗われるような気持ちになります。",
+"x": "〜ていると = während man …, dann … (Wahrnehmung). 〜ような気持ち = ein Gefühl wie …",
+"ak": [
+"せいじゃくのなかにすわっていると、こころがあらわれるようなきもちになります。",
+"せいじゃくのなかですわっていると、こころがあらわれるきもちになります。"
+],
+"ar": [
+"Seijaku no naka ni suwatte iru to, kokoro ga arawareru you na kimochi ni narimasu.",
+"Seijaku no naka de suwatte iru to, kokoro ga arawareru kimochi ni narimasu."
+]
+},
+{
+"p": "Auch normale Menschen können im Tempel übernachten.",
+"h": "一般の人; 泊まることができる",
+"a": [
+"一般の人もお寺に泊まることができます。",
+"一般の人でもお寺に泊まれます。",
+"一般の人もお寺に泊まれる。"
+],
+"n": "一般の人もお寺に泊まることができます。",
+"x": "泊まる = übernachten (Ort mit に).",
+"ak": [
+"いっぱんのひともおてらにとまることができます。",
+"いっぱんのひとでもおてらにとまれます。",
+"いっぱんのひともおてらにとまれる。"
+],
+"ar": [
+"Ippan no hito mo otera ni tomaru koto ga dekimasu.",
+"Ippan no hito de mo otera ni tomaremasu.",
+"Ippan no hito mo otera ni tomareru."
+]
+}
+],
+"tk": "わかやまけんの こうやさん は、 せんにひゃくねんまえに くうかい が ひらいたしんごんみっきょうの せいちで、 やまの うえに ひゃくいじょうの てらが あつまって います。 ここでは、 いっぱんの ひとも おてらに とまることが でき、 こうしたやどは しゅくぼうと よばれます。 ゆうしょくには、 にくや さかなを つかわないしょうじんりょうりが だされます。 ごまどうふや やさいの てんぷらなど、 そざいの あじを いかしたりょうりで、 おもったより ずっとまんぞくできます。 よくあさは ろくじごろから あさの おつとめに さんかします。 そうりょたちの おきょうが ひびくほんどうで、 せいじゃくの なかに すわって いると、 ほんとうに こころが あらわれるようなきもちに なります。 そのご、 にじゅうまんきいじょうの おはかが ならぶおくのいん の さんどうを あるいて さんぱいするのが おすすめです。 そうりょの しゅぎょうの いったんに ふれる、 わすれられないたいけんに なるでしょう。 きがねなくひとりでも とまれるので、 おひとりさまの たびにも にんきです。",
+"tr": "Wakayama ken no Kouyasan wa, sen nihyaku nen mae ni Kuukai ga hiraita shingon mikkyou no seichi de, yama no ue ni hyaku ijou no tera ga atsumatte imasu. Koko de wa, ippan no hito mo otera ni tomaru koto ga deki, kou shita yado wa shukubou to yobaremasu. Yuushoku ni wa, niku ya sakana o tsukawanai shoujin ryouri ga dasaremasu. Goma doufu ya yasai no tenpura nado, sozai no aji o ikashita ryouri de, omotta yori zutto manzoku dekimasu. Yokuasa wa roku ji goro kara asa no otsutome ni sanka shimasu. Souryotachi no okyou ga hibiku hondou de, seijaku no naka ni suwatte iru to, hontou ni kokoro ga arawareru you na kimochi ni narimasu. Sono go, nijuu man ki ijou no ohaka ga narabu Okunoin no sandou o aruite sanpai suru no ga osusume desu. Souryo no shugyou no ittan ni fureru, wasurerarenai taiken ni narudeshou. Kigane naku hitori de mo tomareru node, ohitorisama no tabi ni mo ninki desu."
+},
+{
+"topic": "Sport",
+"title": "Naoya Inoue – „das Monster“",
+"v": [
+{
+"t": "階級",
+"m": "Gewichtsklasse; Klasse",
+"y": "Fachbegriff",
+"e": "四つの階級で王者になりました。",
+"d": "Er wurde in vier Gewichtsklassen Champion.",
+"k": "かいきゅう",
+"r": "kaikyuu",
+"ek": "よっつ の かいきゅうで おうじゃに なりました。",
+"er": "yottsu no kaikyuu de ouja ni narimashita."
+},
+{
+"t": "無敗",
+"m": "ungeschlagen",
+"y": "neutral",
+"e": "プロで無敗を続けています。",
+"d": "Er ist als Profi weiterhin ungeschlagen.",
+"k": "むはい",
+"r": "muhai",
+"ek": "プロで むはいを つづけて います。",
+"er": "Puro de muhai o tsuzukete imasu."
+},
+{
+"t": "圧倒的",
+"m": "überwältigend",
+"y": "neutral",
+"e": "圧倒的な強さで勝ちました。",
+"d": "Er gewann mit überwältigender Stärke.",
+"k": "あっとうてき",
+"r": "attouteki",
+"ek": "あっとうてきなつよさで かちました。",
+"er": "Attouteki na tsuyosa de kachimashita."
+},
+{
+"t": "防衛する",
+"m": "(Titel) verteidigen",
+"y": "Fachbegriff",
+"e": "タイトルを防衛しました。",
+"d": "Er verteidigte seinen Titel.",
+"k": "ぼうえいする",
+"r": "bouei suru",
+"ek": "タイトルを ぼうえいしました。",
+"er": "Taitoru o bouei shimashita."
+},
+{
+"t": "統一王者",
+"m": "unumstrittener Weltmeister",
+"y": "Fachbegriff",
+"e": "四団体の統一王者です。",
+"d": "Er ist Weltmeister aller vier Verbände.",
+"k": "とういつおうじゃ",
+"r": "touitsu ouja",
+"ek": "よんだんたいの とういつおうじゃです。",
+"er": "Yon dantai no touitsu ouja desu."
+},
+{
+"t": "油断する",
+"m": "unachtsam werden",
+"y": "neutral",
+"e": "一瞬でも油断すると負けます。",
+"d": "Wer auch nur einen Moment unachtsam ist, verliert.",
+"k": "ゆだんする",
+"r": "yudan suru",
+"ek": "いっしゅんでも ゆだんすると まけます。",
+"er": "Isshun de mo yudan suru to makemasu."
+}
+],
+"text": "井上尚弥は「モンスター」と呼ばれる日本のプロボクサーです。プロになってから一度も負けたことがない[[無敗]]のまま、四つの[[階級]]で世界チャンピオンになりました。特にバンタム級とスーパーバンタム級では、四つの主要団体のベルトをすべて手に入れ、二つの階級で[[統一王者]]になりました。これは歴史上でもごくわずかな選手しか達成していない偉業です。彼の強みは、スピードとパワーに加え、相手の動きを正確に読む力です。多くの試合をノックアウトで終わらせる[[圧倒的]]な強さから、海外の専門家にも「世界最高の選手の一人」と評価されています。それでも井上は「一瞬でも[[油断する]]と負ける」と言い、毎試合、謙虚に準備を続けています。タイトルを[[防衛する]]たびに、日本中が熱狂します。{{本番}}に強いだけでなく、{{地道}}な努力の人なのです。",
+"de": "Naoya Inoue ist ein japanischer Profiboxer, der „Monster“ genannt wird. Seit er Profi wurde, hat er nicht ein einziges Mal verloren und ist ungeschlagen in vier Gewichtsklassen Weltmeister geworden. Besonders im Bantam- und Superbantamgewicht holte er die Gürtel aller vier großen Verbände und wurde so in zwei Gewichtsklassen unumstrittener Weltmeister. Diese Großtat haben in der Geschichte nur sehr wenige erreicht. Seine Stärke ist neben Schnelligkeit und Kraft die Fähigkeit, die Bewegungen des Gegners genau zu lesen. Wegen seiner überwältigenden Stärke, mit der er viele Kämpfe per K.o. beendet, wird er auch von ausländischen Experten als „einer der besten Boxer der Welt“ eingeschätzt. Trotzdem sagt Inoue: „Wer auch nur einen Moment unachtsam ist, verliert“, und bereitet sich vor jedem Kampf bescheiden vor. Jedes Mal, wenn er seinen Titel verteidigt, ist ganz Japan im Freudentaumel. Er ist nicht nur im Ernstfall stark, sondern auch ein Mann beständiger Anstrengung.",
+"tasks": [
+{
+"q": 1,
+"p": "井上選手が「統一王者」と呼ばれるのはなぜですか？",
+"h": "Warum „unumstrittener Weltmeister“? (四つの団体, ベルト)",
+"kw": [
+"団体/だんたい|dantai",
+"ベルト/べると|beruto",
+"すべて|subete"
+],
+"n": "四つの主要団体のベルトをすべて手に入れたからです。",
+"x": "Romaji: yottsu no shuyou dantai no beruto o subete te ni ireta kara desu. · 手に入れる = erlangen, bekommen."
+},
+{
+"q": 1,
+"p": "井上選手の強みは何ですか？",
+"h": "Was sind seine Stärken? (スピード, パワー, 読む力)",
+"kw": [
+"スピード/すぴーど|supiido/supido",
+"パワー/ぱわー|pawaa/pawa",
+"読む/よむ|yomu"
+],
+"n": "スピードとパワーに加えて、相手の動きを正確に読む力です。",
+"x": "Romaji: Supiido to pawaa ni kuwaete, aite no ugoki o seikaku ni yomu chikara desu. · 〜に加えて = zusätzlich zu (N2)."
+},
+{
+"q": 1,
+"p": "仕事や生活で「油断した」せいで失敗したことはありますか？",
+"h": "Hast du durch Unachtsamkeit mal etwas verpatzt? (〜せいで)",
+"kw": [
+"油断/ゆだん|yudan",
+"失敗/しっぱい|shippai"
+],
+"n": "はい、簡単だと思って油断したせいで、大事な数字を確認せずにメールを送ってしまいました。",
+"x": "Romaji: Hai, kantan da to omotte yudan shita sei de, daiji na suuji o kakunin sezu ni meeru o okutte shimaimashita. · 〜せいで = wegen (negativ). 〜ずに = ohne zu."
+}
+],
+"tk": "いのうえなおや は「モンスター」と よばれるにほん の プロボクサーです。 プロに なってから いちど も まけたことが ないむはいの まま、 よっつ の かいきゅうで せかいチャンピオンに なりました。 とくにバンタムきゅうと スーパーバンタムきゅうでは、 よっつ の しゅようだんたいの ベルトを すべててに いれ、 ふたつの かいきゅうで とういつおうじゃに なりました。 これは れきしじょうでも ごくわずかなせんしゅしか たっせいして いないいぎょうです。 かれの つよみは、 スピードと パワーに くわえ、 あいての うごきを せいかくによむちからです。 おおくの しあいを ノックアウトで おわらせるあっとうてきなつよさから、 かいがいの せんもんかにも「せかいさいこうの せんしゅの ひとり」と ひょうかされて います。 それでも いのうえは「いっしゅんでも ゆだんすると まける」と いい、 まいしあい、 けんきょにじゅんびを つづけて います。 タイトルを ぼうえいするたびに、 にほん なかが ねっきょうします。 ほんばんに つよいだけでなく、 じみちなどりょくの ひとなのです。",
+"tr": "Inoue Naoya wa \"monsutaa\" to yobareru Nihon no puro bokusaa desu. Puro ni natte kara ichido mo maketa koto ga nai muhai no mama, yottsu no kaikyuu de sekai chanpion ni narimashita. Tokuni bantamukyuu to suupaa bantamukyuu de wa, yottsu no shuyou dantai no beruto o subete te ni ire, futatsu no kaikyuu de touitsu ouja ni narimashita. Kore wa rekishijou de mo goku wazuka na senshu shika tassei shite inai igyou desu. Kare no tsuyomi wa, supiido to pawaa ni kuwae, aite no ugoki o seikaku ni yomu chikara desu. Ooku no shiai o nokkuauto de owaraseru attouteki na tsuyosa kara, kaigai no senmonka ni mo \"sekai saikou no senshu no hitori\" to hyouka sarete imasu. Sore de mo Inoue wa \"isshun de mo yudan suruto makeru\" to ii, maishiai, kenkyo ni junbi o tsuzukete imasu. Taitoru o bouei suru tabi ni, Nihon naka ga nekkyou shimasu. Honban ni tsuyoi dake de naku, jimichi na doryoku no hito na no desu."
+},
+{
+"topic": "Alltag",
+"title": "Die Eltern pflegen",
+"v": [
+{
+"t": "介護",
+"m": "Pflege (alter/kranker Menschen)",
+"y": "neutral",
+"e": "母の介護をしています。",
+"d": "Ich pflege meine Mutter.",
+"k": "かいご",
+"r": "kaigo",
+"ek": "ははの かいごを して います。",
+"er": "Haha no kaigo o shite imasu."
+},
+{
+"t": "老後",
+"m": "Lebensabend",
+"y": "neutral",
+"e": "老後の生活が心配です。",
+"d": "Ich mache mir Sorgen um den Lebensabend.",
+"k": "ろうご",
+"r": "rougo",
+"ek": "ろうごの せいかつが しんぱいです。",
+"er": "Rougo no seikatsu ga shinpai desu."
+},
+{
+"t": "施設",
+"m": "Einrichtung, Heim",
+"y": "neutral",
+"e": "祖父は施設に入りました。",
+"d": "Mein Großvater ist ins Heim gezogen.",
+"k": "しせつ",
+"r": "shisetsu",
+"ek": "そふは しせつに はいりました。",
+"er": "Sofu wa shisetsu ni hairimashita."
+},
+{
+"t": "両立する",
+"m": "vereinbaren (zwei Dinge)",
+"y": "neutral",
+"e": "仕事と介護を両立しています。",
+"d": "Ich vereinbare Arbeit und Pflege.",
+"k": "りょうりつする",
+"r": "ryouritsu suru",
+"ek": "しごとと かいごを りょうりつして います。",
+"er": "Shigoto to kaigo o ryouritsu shite imasu."
+},
+{
+"t": "介護離職",
+"m": "Kündigung wegen Pflege",
+"y": "Fachbegriff",
+"e": "介護離職が社会問題になっています。",
+"d": "Kündigungen wegen Pflege sind ein gesellschaftliches Problem.",
+"k": "かいごりしょく",
+"r": "kaigo rishoku",
+"ek": "かいごりしょくが しゃかいもんだいに なって います。",
+"er": "Kaigo rishoku ga shakai mondai ni natte imasu."
+},
+{
+"t": "抱え込む",
+"m": "alles allein schultern",
+"y": "neutral",
+"e": "一人で抱え込まないでください。",
+"d": "Schultere nicht alles allein.",
+"k": "かかえこむ",
+"r": "kakaekomu",
+"ek": "ひとりで かかえこまないで ください。",
+"er": "Hitori de kakaekomanaide kudasai."
+}
+],
+"text": "高齢化が進む日本では、親の[[介護]]は多くの人にとって身近な問題です。昔は、長男の家族が親と同居して面倒を見るのが当たり前でしたが、核家族化や共働きの増加で、それは難しくなりました。二〇〇〇年には介護保険制度が始まり、デイサービスやヘルパーなどの支援を受けられるようになりました。それでも、仕事と介護を[[両立する]]のは簡単ではなく、毎年約十万人が仕事を辞める「[[介護離職]]」が問題になっています。専門家は、一人で[[抱え込まず]]、早めに地域の窓口に相談すること、そして家族で負担を分け合うことを勧めています。必要な場合は[[施設]]を利用するのも、決して親を見捨てることではありません。自分の[[老後]]をどう過ごしたいか、元気なうちに家族と話し合っておくことも大切です。{{共生}}社会の課題であり、{{欠かせない}}外国人介護士も増えています。",
+"de": "Im überalternden Japan ist die Pflege der Eltern für viele ein naheliegendes Problem. Früher war es selbstverständlich, dass die Familie des ältesten Sohnes mit den Eltern zusammenlebte und sich um sie kümmerte, doch durch die Kleinfamilie und mehr Doppelverdiener ist das schwierig geworden. 2000 wurde die Pflegeversicherung eingeführt, sodass man Unterstützung wie Tagespflege oder Pflegehelfer bekommen kann. Trotzdem ist es nicht leicht, Arbeit und Pflege zu vereinbaren, und die „Kündigung wegen Pflege“, bei der jedes Jahr etwa 100.000 Menschen ihren Job aufgeben, ist zum Problem geworden. Experten raten, nicht alles allein zu schultern, sich früh bei der regionalen Beratungsstelle zu melden und die Last in der Familie zu teilen. Eine Einrichtung zu nutzen, wenn nötig, heißt keineswegs, die Eltern im Stich zu lassen. Wichtig ist auch, mit der Familie zu besprechen, wie man den eigenen Lebensabend verbringen möchte, solange man noch gesund ist. Es ist eine Aufgabe der Gesellschaft des Zusammenlebens, und auch unverzichtbare ausländische Pflegekräfte werden mehr.",
+"tasks": [
+{
+"p": "Es ist nicht leicht, Arbeit und Pflege zu vereinbaren.",
+"h": "〜と〜を両立する; 〜のは簡単ではない",
+"a": [
+"仕事と介護を両立するのは簡単ではありません。",
+"仕事と介護を両立することは簡単ではありません。",
+"仕事と介護を両立するのは簡単じゃない。"
+],
+"n": "仕事と介護を両立するのは簡単ではありません。",
+"x": "両立する = zwei Dinge unter einen Hut bringen.",
+"ak": [
+"しごととかいごをりょうりつするのはかんたんではありません。",
+"しごととかいごをりょうりつすることはかんたんではありません。",
+"しごととかいごをりょうりつするのはかんたんじゃない。"
+],
+"ar": [
+"Shigoto to kaigo o ryouritsu suru no wa kantan de wa arimasen.",
+"Shigoto to kaigo o ryouritsu suru koto wa kantan de wa arimasen.",
+"Shigoto to kaigo o ryouritsu suru no wa kantan ja nai."
+]
+},
+{
+"p": "Schultere bitte nicht alles allein.",
+"h": "抱え込まないでください",
+"a": [
+"一人で抱え込まないでください。",
+"一人で抱え込まないで。",
+"全部一人で抱え込まないでください。"
+],
+"n": "一人で抱え込まないでください。",
+"x": "Verneinte Form + でください = bitte nicht.",
+"ak": [
+"ひとりでかかえこまないでください。",
+"ひとりでかかえこまないで。",
+"ぜんぶひとりでかかえこまないでください。"
+],
+"ar": [
+"Hitori de kakaekomanaide kudasai.",
+"Hitori de kakaekomanaide.",
+"Zenbu hitori de kakaekomanaide kudasai."
+]
+},
+{
+"p": "Solange man gesund ist, sollte man mit der Familie darüber sprechen.",
+"h": "〜うちに = solange noch; 話し合っておく",
+"a": [
+"元気なうちに家族と話し合っておくべきです。",
+"元気なうちに、家族と話し合っておいたほうがいいです。",
+"元気なうちに家族と話し合っておくことが大切です。"
+],
+"n": "元気なうちに、家族と話し合っておいたほうがいいです。",
+"x": "〜うちに = solange noch (bevor sich etwas ändert). 〜ておく = vorsorglich tun.",
+"ak": [
+"げんきなうちにかぞくとはなしあっておくべきです。",
+"げんきなうちに、かぞくとはなしあっておいたほうがいいです。",
+"げんきなうちにかぞくとはなしあっておくことがたいせつです。"
+],
+"ar": [
+"Genki na uchi ni kazoku to hanashiatte okubeki desu.",
+"Genki na uchi ni, kazoku to hanashiatte oita hou ga ii desu.",
+"Genki na uchi ni kazoku to hanashiatte oku koto ga taisetsu desu."
+]
+}
+],
+"tk": "こうれいかが すすむにほん では、 おやの かいごは おおくの ひとに とって みぢかなもんだいです。 むかしは、 ちょうなんの かぞくが おやと どうきょして めんどうを みるのが あたりまえでしたが、 かくかぞくかや ともばたらきの ぞうかで、 それは むずかしくなりました。 にせんねんには かいごほけんせいどが はじまり、 デイサービスや ヘルパーなどの しえんを うけられるようになりました。 それでも、 しごとと かいごを りょうりつするのは かんたんでは なく、 まいとしやくじゅうまんにんが しごとを やめる「かいごりしょく」が もんだいに なって います。 せんもんかは、 ひとりで かかえこまず、 はやめにちいきの まどぐちに そうだんすること、 そしてかぞくで ふたんを わけあうことを すすめて います。 ひつようなばあいは しせつを りようするのも、 けっしておやを みすてることでは ありません。 じぶんの ろうごを どうすごしたいか、 げんきなうちに かぞくと はなしあって おくことも たいせつです。 きょうせいしゃかいの かだいであり、 かかせないがいこくにんかいごしも ふえて います。",
+"tr": "Koureika ga susumu Nihon de wa, oya no kaigo wa ooku no hito ni totte mijika na mondai desu. Mukashi wa, chounan no kazoku ga oya to doukyo shite mendou o miru no ga atarimae deshita ga, kaku kazokuka ya tomobataraki no zouka de, sore wa muzukashiku narimashita. Nisen nen ni wa kaigo hoken seido ga hajimari, dei saabisu ya herupaa nado no shien o ukerareru you ni narimashita. Sore de mo, shigoto to kaigo o ryouritsu suru no wa kantan de wa naku, maitoshi yakujuu mannin ga shigoto o yameru \"kaigo rishoku\" ga mondai ni natte imasu. Senmonka wa, hitori de kakaekomazu, hayame ni chiiki no madoguchi ni soudan suru koto, soshite kazoku de futan o wakeau koto o susumete imasu. Hitsuyou na baai wa shisetsu o riyou suru no mo, kesshite oya o misuteru koto de wa arimasen. Jibun no rougo o dou sugoshitai ka, genki na uchi ni kazoku to hanashiatte oku koto mo taisetsu desu. Kyousei shakai no kadai de ari, kakasenai gaikokunin kaigoshi mo fuete imasu."
+},
+{
+"topic": "Gaming",
+"title": "Ist Esport Sport?",
+"v": [
+{
+"t": "境界",
+"m": "Grenze",
+"y": "gehoben",
+"e": "遊びと仕事の境界があいまいです。",
+"d": "Die Grenze zwischen Spiel und Arbeit ist unscharf.",
+"k": "きょうかい",
+"r": "kyoukai",
+"ek": "あそびと しごとの きょうかいが あいまいです。",
+"er": "Asobi to shigoto no kyoukai ga aimai desu."
+},
+{
+"t": "競技",
+"m": "Wettkampf, Disziplin",
+"y": "Fachbegriff",
+"e": "eスポーツは新しい競技です。",
+"d": "Esport ist eine neue Disziplin.",
+"k": "きょうぎ",
+"r": "kyougi",
+"ek": "eスポーツは あたらしいきょうぎです。",
+"er": "E supootsu wa atarashii kyougi desu."
+},
+{
+"t": "認知度",
+"m": "Bekanntheitsgrad",
+"y": "Fachbegriff",
+"e": "認知度が上がりました。",
+"d": "Der Bekanntheitsgrad ist gestiegen.",
+"k": "にんちど",
+"r": "ninchi do",
+"ek": "にんちどが あがりました。",
+"er": "Ninchi do ga agarimashita."
+},
+{
+"t": "賛否両論",
+"m": "Pro und Contra, umstritten",
+"y": "Redewendung",
+"e": "その決定は賛否両論です。",
+"d": "Die Entscheidung ist umstritten.",
+"k": "さんぴりょうろん",
+"r": "sanpi ryouron",
+"ek": "そのけっていは さんぴりょうろんです。",
+"er": "Sono kettei wa sanpi ryouron desu."
+},
+{
+"t": "公式",
+"m": "offiziell",
+"y": "neutral",
+"e": "公式の大会が開かれました。",
+"d": "Ein offizielles Turnier wurde veranstaltet.",
+"k": "こうしき",
+"r": "koushiki",
+"ek": "こうしきの たいかいが ひらかれました。",
+"er": "Koushiki no taikai ga hirakaremashita."
+},
+{
+"t": "覆す",
+"m": "umstoßen, widerlegen",
+"y": "gehoben",
+"e": "古いイメージを覆しました。",
+"d": "Man stieß das alte Bild um.",
+"k": "くつがえす",
+"r": "kutsugaesu",
+"ek": "ふるいイメージを くつがえしました。",
+"er": "Furui imeeji o kutsugaeshimashita."
+}
+],
+"text": "eスポーツは本当にスポーツなのでしょうか。この問いには今も[[賛否両論]]があります。体をあまり動かさないので、スポーツとは呼べないという意見がある一方で、高い集中力や瞬時の判断、チームワークが必要な点は、ほかの[[競技]]と変わらないという意見もあります。実際、プロ選手は一日に十時間以上練習し、体力づくりやメンタルトレーニングも行っています。二〇二三年のアジア競技大会ではeスポーツが正式なメダル種目になり、国際オリンピック委員会も「オリンピックeスポーツゲームズ」の開催を発表しました。日本では以前、ゲームは「子どもの遊び」というイメージが強く、[[認知度]]は低かったのですが、プロの活躍によってそのイメージは[[覆され]]つつあります。遊びとスポーツの[[境界]]は、これからも変わっていくでしょう。[[公式]]の場が増えるほど、{{偏見}}は減っていくはずです。",
+"de": "Ist Esport wirklich Sport? Bei dieser Frage gibt es bis heute Pro und Contra. Einerseits heißt es, man könne es nicht Sport nennen, weil man den Körper kaum bewegt; andererseits heißt es, dass hohe Konzentration, blitzschnelle Entscheidungen und Teamwork genauso nötig seien wie bei anderen Disziplinen. Tatsächlich trainieren Profis über zehn Stunden am Tag und machen auch Konditions- und Mentaltraining. Bei den Asienspielen 2023 wurde Esport offizielle Medaillendisziplin, und das Internationale Olympische Komitee kündigte die Austragung der „Olympic Esports Games“ an. In Japan hatten Spiele früher stark das Image von „Kinderkram“, und der Bekanntheitsgrad war niedrig, aber durch die Erfolge von Profis wird dieses Bild allmählich umgestoßen. Die Grenze zwischen Spiel und Sport wird sich wohl weiter verschieben. Je mehr offizielle Bühnen es gibt, desto mehr sollten Vorurteile verschwinden.",
+"tasks": [
+{
+"q": 1,
+"p": "eスポーツはスポーツではないという意見の理由は何ですか？",
+"h": "Gegenargument? (体を動かさない)",
+"kw": [
+"体/からだ|karada",
+"動か/うごか|ugoka"
+],
+"n": "体をあまり動かさないので、スポーツとは呼べないという理由です。",
+"x": "Romaji: Karada o amari ugokasanai node, supootsu to wa yobenai to iu riyuu desu. · 〜とは呼べない = kann man nicht … nennen."
+},
+{
+"q": 1,
+"p": "eスポーツをスポーツだと考える人は、どんな点を挙げていますか？",
+"h": "Pro-Argumente? (集中力, 判断, チームワーク)",
+"kw": [
+"集中力/しゅうちゅうりょく|shuuchuuryoku/shuchuryoku",
+"判断/はんだん|handan",
+"チームワーク/ちーむわーく|chiimuwaaku/chimuwaku"
+],
+"n": "高い集中力や瞬時の判断、チームワークが必要な点は、ほかの競技と変わらないと考えています。",
+"x": "Romaji: Takai shuuchuuryoku ya shunji no handan, chiimuwaaku ga hitsuyou na ten wa, hoka no kyougi to kawaranai to kangaete imasu. · 〜点 = Punkt, Aspekt. 挙げる = anführen."
+},
+{
+"q": 1,
+"p": "あなたはeスポーツをスポーツだと思いますか？理由も教えてください。",
+"h": "Deine Meinung mit Begründung (〜と思います、なぜなら〜からです)",
+"kw": [
+"思/おも|omo",
+"から|kara"
+],
+"n": "競技としてはスポーツだと思います。なぜなら、トップレベルでは練習量も精神力もほかのスポーツと変わらないからです。ただ、健康のためには体を動かすスポーツも必要だと思います。",
+"x": "Romaji: Kyougi to shite wa supootsu da to omoimasu. Naze nara, toppu reberu de wa renshuu ryou mo seishinryoku mo hoka no supootsu to kawaranai kara desu. Tada, kenkou no tame ni wa karada o ugokasu supootsu mo hitsuyou da to omoimasu. · なぜなら〜からです = denn … (formelle Begründung)."
+}
+],
+"tk": "eスポーツは ほんとうに スポーツなのでしょうか。 このといには いまも さんぴりょうろんが あります。 からだを あまりうごかさないので、 スポーツとは よべないと いういけんが あるいっぽうで、 たかいしゅうちゅうりょくや しゅんじの はんだん、 チームワークが ひつようなてんは、 ほかの きょうぎと かわらないと いういけんも あります。 じっさい、 プロせんしゅは いちにちに じゅうじかんいじょうれんしゅうし、 たいりょくづくりや メンタルトレーニングも いって います。 にせんにじゅうさんねんの アジアきょうぎたいかいでは eスポーツが せいしきなメダルしゅもくに なり、 こくさいオリンピックいいんかいも「オリンピックeスポーツゲームズ」の かいさいを はっぴょうしました。 にほん では いぜん、 ゲームは「こどもの あそび」と いうイメージが つよく、 にんちどは ひくかったのですが、 プロの かつやくに よって そのイメージは くつがえされつつ あります。 あそびと スポーツの きょうかいは、 これからも かわって いくでしょう。 こうしきの ばが ふえるほど、 へんけんは へって いくはずです。",
+"tr": "E supootsu wa hontou ni supootsu na no deshou ka. Kono toi ni wa ima mo sanpi ryouron ga arimasu. Karada o amari ugokasanai node, supootsu to wa yobenai to iu iken ga aru ippou de, takai shuuchuuryoku ya shunji no handan, chiimuwaaku ga hitsuyou na ten wa, hoka no kyougi to kawaranai to iu iken mo arimasu. Jissai, puro senshu wa ichinichi ni juu jikan ijou renshuu shi, tairyoku zukuri ya mentaru toreeningu mo itte imasu. Nisen nijuu san nen no Ajia kyougi taikai de wa e supootsu ga seishiki na medaru shumoku ni nari, kokusai orinpikku iin kai mo \"orinpikku e supootsu geemuzu\" no kaisai o happyou shimashita. Nihon de wa izen, geemu wa \"kodomo no asobi\" to iu imeeji ga tsuyoku, ninchi do wa hikukatta no desu ga, puro no katsuyaku ni yotte sono imeeji wa kutsugaesaretsutsu arimasu. Asobi to supootsu no kyoukai wa, kore kara mo kawatte ikudeshou. Koushiki no ba ga fueru hodo, henken wa hette iku hazu desu."
+},
+{
+"topic": "Geschichte",
+"title": "Umeko Tsuda – Pionierin der Frauenbildung",
+"v": [
+{
+"t": "先駆者",
+"m": "Pionier(in), Vorreiter",
+"y": "gehoben",
+"e": "彼女は女子教育の先駆者です。",
+"d": "Sie ist eine Pionierin der Frauenbildung.",
+"k": "せんくしゃ",
+"r": "senkusha",
+"ek": "かのじょは じょしきょういくの せんくしゃです。",
+"er": "Kanojo wa joshi kyouiku no senkusha desu."
+},
+{
+"t": "創設する",
+"m": "gründen (Institution)",
+"y": "gehoben",
+"e": "千九百年に学校を創設しました。",
+"d": "Sie gründete 1900 eine Schule.",
+"k": "そうせつする",
+"r": "sousetsu suru",
+"ek": "せんきゅうひゃくねんに がっこうを そうせつしました。",
+"er": "Sen kyuuhyaku nen ni gakkou o sousetsu shimashita."
+},
+{
+"t": "貫く",
+"m": "durchziehen, treu bleiben",
+"y": "gehoben",
+"e": "最後まで信念を貫きました。",
+"d": "Sie blieb ihrer Überzeugung bis zum Ende treu.",
+"k": "つらぬく",
+"r": "tsuranuku",
+"ek": "さいごまで しんねんを つらぬきました。",
+"er": "Saigo made shinnen o tsuranukimashita."
+},
+{
+"t": "先取りする",
+"m": "vorwegnehmen",
+"y": "gehoben",
+"e": "時代を先取りした考えです。",
+"d": "Es ist ein seiner Zeit vorauseilender Gedanke.",
+"k": "さきどりする",
+"r": "sakidori suru",
+"ek": "じだいを さきどりしたかんがえです。",
+"er": "Jidai o sakidori shita kangae desu."
+},
+{
+"t": "自立",
+"m": "Selbstständigkeit, Unabhängigkeit",
+"y": "neutral",
+"e": "女性の自立を目指しました。",
+"d": "Sie strebte die Unabhängigkeit der Frauen an.",
+"k": "じりつ",
+"r": "jiritsu",
+"ek": "じょせいの じりつを めざしました。",
+"er": "Josei no jiritsu o mezashimashita."
+},
+{
+"t": "肖像",
+"m": "Porträt",
+"y": "gehoben",
+"e": "新しいお札に肖像が使われました。",
+"d": "Ihr Porträt wurde auf dem neuen Geldschein verwendet.",
+"k": "しょうぞう",
+"r": "shouzou",
+"ek": "あたらしいおさつ に しょうぞうが つかわれました。",
+"er": "Atarashii osatsu ni shouzou ga tsukawaremashita."
+}
+],
+"text": "二〇二四年に発行された新しい五千円札には、津田梅子の[[肖像]]が描かれています。津田梅子は千八百七十一年、わずか六歳で、政府が派遣した使節団と共にアメリカへ渡り、日本初の女子留学生の一人となりました。十一年間アメリカで学んで帰国した彼女は、日本の女性が教育を受ける機会がほとんどなく、社会で[[自立]]できない現実に驚きます。結婚して家庭に入るのが当然とされた時代に、彼女は独身を通し、女性のための高等教育を目指しました。そして千九百年、女子英学塾を[[創設しました]]。これが現在の津田塾大学です。困難が多い中でも自分の信念を[[貫いた]]彼女は、日本の女子教育の[[先駆者]]として尊敬されています。その考えは、まさに時代を[[先取りした]]ものでした。{{志}}の高さは坂本龍馬にも負けません。{{偏見}}と戦った人生でした。",
+"de": "Auf dem 2024 ausgegebenen neuen 5.000-Yen-Schein ist das Porträt von Umeko Tsuda abgebildet. Tsuda Umeko reiste 1871 mit nur sechs Jahren zusammen mit einer von der Regierung entsandten Gesandtschaft in die USA und wurde eine der ersten japanischen Austauschstudentinnen. Nach elf Jahren Studium in Amerika kehrte sie zurück und war erschüttert über die Realität, dass japanische Frauen kaum Bildungschancen hatten und in der Gesellschaft nicht unabhängig sein konnten. In einer Zeit, in der Heirat und Hausfrauendasein als selbstverständlich galten, blieb sie ledig und strebte höhere Bildung für Frauen an. 1900 gründete sie die Joshi Eigaku Juku – die heutige Tsuda-Universität. Weil sie trotz vieler Schwierigkeiten ihrer Überzeugung treu blieb, wird sie als Pionierin der japanischen Frauenbildung verehrt. Ihre Gedanken waren ihrer Zeit wahrlich voraus. Ihre hohen Ziele stehen denen von Sakamoto Ryoma in nichts nach. Es war ein Leben im Kampf gegen Vorurteile.",
+"tasks": [
+{
+"p": "Sie reiste mit nur sechs Jahren in die USA.",
+"h": "わずか; 〜歳で; 渡る",
+"a": [
+"わずか六歳でアメリカへ渡りました。",
+"彼女はわずか六歳でアメリカに渡りました。",
+"たった六歳でアメリカへ渡りました。"
+],
+"n": "わずか六歳でアメリカへ渡りました。",
+"x": "渡る = (übers Meer) gehen, überqueren. Alter mit で: 六歳で.",
+"ak": [
+"わずかろくさいでアメリカへわたりました。",
+"かのじょはわずかろくさいでアメリカにわたりました。",
+"たったろくさいでアメリカへわたりました。"
+],
+"ar": [
+"Wazuka rokusai de Amerika e watarimashita.",
+"Kanojo wa wazuka rokusai de Amerika ni watarimashita.",
+"Tatta rokusai de Amerika e watarimashita."
+]
+},
+{
+"p": "Sie blieb ihrer Überzeugung bis zum Ende treu.",
+"h": "信念を貫く",
+"a": [
+"最後まで信念を貫きました。",
+"彼女は最後まで自分の信念を貫きました。",
+"最後まで信念を貫いた。"
+],
+"n": "最後まで信念を貫きました。",
+"x": "貫く = durchdringen; 信念を貫く = seiner Überzeugung treu bleiben.",
+"ak": [
+"さいごまでしんねんをつらぬきました。",
+"かのじょはさいごまでじぶんのしんねんをつらぬきました。",
+"さいごまでしんねんをつらぬいた。"
+],
+"ar": [
+"Saigo made shinnen o tsuranukimashita.",
+"Kanojo wa saigo made jibun no shinnen o tsuranukimashita.",
+"Saigo made shinnen o tsuranuita."
+]
+},
+{
+"p": "Ihre Gedanken waren ihrer Zeit voraus.",
+"h": "時代を先取りする",
+"a": [
+"彼女の考えは時代を先取りしていました。",
+"その考えは時代を先取りしたものでした。",
+"彼女の考えは時代を先取りしていた。"
+],
+"n": "彼女の考えは時代を先取りしていました。",
+"x": "先取りする = vorwegnehmen. 〜ものでした = es war (erklärend).",
+"ak": [
+"かのじょのかんがえはじだいをさきどりしていました。",
+"そのかんがえはじだいをさきどりしたものでした。",
+"かのじょのかんがえはじだいをさきどりしていた。"
+],
+"ar": [
+"Kanojo no kangae wa jidai o sakidori shite imashita.",
+"Sono kangae wa jidai o sakidori shita mono deshita.",
+"Kanojo no kangae wa jidai o sakidori shite ita."
+]
+}
+],
+"tk": "にせんにじゅうよんねんに はっこうされたあたらしいごせんえんさつには、 つだうめこ の しょうぞうが えがかれて います。 つだうめこ は せんはっぴゃくななじゅういちねん、 わずかろくさいで、 せいふが はけんしたしせつだんと ともに アメリカへ わたり、 にほん はつの じょしりゅうがくせいの ひとりと なりました。 じゅういちねんかんアメリカで まなんで きこくしたかのじょは、 にほん の じょせいが きょういくを うけるきかいが ほとんどなく、 しゃかいで じりつできないげんじつに おどろきます。 けっこんして かていに はいるのが とうぜんと されたじだいに、 かのじょは どくしんを とおし、 じょせいの ための こうとうきょういくを めざしました。 そしてせんきゅうひゃくねん、 じょしえいがくじゅく を そうせつしました。 これが げんざいの つだじゅく だいがくです。 こんなんが おおいなかでも じぶんの しんねんを つらぬいたかのじょは、 にほん の じょしきょういくの せんくしゃと して そんけいされて います。 そのかんがえは、 まさにじだいを さきどりしたものでした。 こころざしの たかさは さかもとりょうまにも まけません。 へんけんと たたかったじんせいでした。",
+"tr": "Nisen nijuu yon nen ni hakkou sareta atarashii gosen en satsu ni wa, Tsuda Umeko no shouzou ga egakarete imasu. Tsuda Umeko wa sen happyaku nanajuu ichi nen, wazuka rokusai de, seifu ga haken shita shisetsudan to tomo ni Amerika e watari, Nihon hatsu no joshi ryuugakusei no hitori to narimashita. Juu ichi nenkan Amerika de manande kikoku shita kanojo wa, Nihon no josei ga kyouiku o ukeru kikai ga hotondo naku, shakai de jiritsu dekinai genjitsu ni odorokimasu. Kekkon shite katei ni hairu no ga touzen to sareta jidai ni, kanojo wa dokushin o tooshi, josei no tame no koutou kyouiku o mezashimashita. Soshite sen kyuuhyaku nen, Joshi Eigakujuku o sousetsu shimashita. Kore ga genzai no Tsudajuku daigaku desu. Konnan ga ooi naka de mo jibun no shinnen o tsuranuita kanojo wa, Nihon no joshi kyouiku no senkusha to shite sonkei sarete imasu. Sono kangae wa, masani jidai o sakidori shita mono deshita. Kokorozashi no takasa wa Sakamoto Ryouma ni mo makemasen. Henken to tatakatta jinsei deshita."
+},
+{
+"topic": "Wirtschaft",
+"title": "KI und die Arbeit in Japan",
+"v": [
+{
+"t": "自動化",
+"m": "Automatisierung",
+"y": "Fachbegriff",
+"e": "作業の自動化が進んでいます。",
+"d": "Die Automatisierung der Arbeit schreitet voran.",
+"k": "じどうか",
+"r": "jidouka",
+"ek": "さぎょうの じどうかが すすんで います。",
+"er": "Sagyou no jidouka ga susunde imasu."
+},
+{
+"t": "置き換える",
+"m": "ersetzen",
+"y": "neutral",
+"e": "人の仕事をAIに置き換えます。",
+"d": "Man ersetzt menschliche Arbeit durch KI.",
+"k": "おきかえる",
+"r": "okikaeru",
+"ek": "ひとの しごとを AIに おきかえます。",
+"er": "Hito no shigoto o AI ni okikaemasu."
+},
+{
+"t": "生産性",
+"m": "Produktivität",
+"y": "Fachbegriff",
+"e": "日本の生産性は低いと言われます。",
+"d": "Japans Produktivität gilt als niedrig.",
+"k": "せいさんせい",
+"r": "seisansei",
+"ek": "にほん の せいさんせいは ひくいと いわれます。",
+"er": "Nihon no seisansei wa hikui to iwaremasu."
+},
+{
+"t": "人材",
+"m": "Fachkräfte, Talente",
+"y": "Fachbegriff",
+"e": "IT人材が不足しています。",
+"d": "Es fehlen IT-Fachkräfte.",
+"k": "じんざい",
+"r": "jinzai",
+"ek": "ITじんざいが ふそくして います。",
+"er": "IT jinzai ga fusoku shite imasu."
+},
+{
+"t": "スキルを磨く",
+"m": "Fähigkeiten verfeinern",
+"y": "neutral",
+"e": "新しいスキルを磨いています。",
+"d": "Ich verfeinere neue Fähigkeiten.",
+"k": "スキルをみがく",
+"r": "sukiru o migaku",
+"ek": "あたらしいスキルを みがいて います。",
+"er": "Atarashii sukiru o migaite imasu."
+},
+{
+"t": "脅威",
+"m": "Bedrohung",
+"y": "gehoben",
+"e": "AIを脅威と感じる人もいます。",
+"d": "Manche empfinden KI als Bedrohung.",
+"k": "きょうい",
+"r": "kyoui",
+"ek": "AIを きょういと かんじるひとも います。",
+"er": "AI o kyoui to kanjiru hito mo imasu."
+}
+],
+"text": "人工知能の進歩は、日本の働き方にも大きな変化をもたらしています。少子高齢化で人手不足が深刻な日本では、AIによる[[自動化]]を[[脅威]]ではなく、チャンスと考える人も少なくありません。日本の労働[[生産性]]は先進国の中で低いと言われてきましたが、書類作成やデータ入力などの単純な作業をAIに[[置き換える]]ことで、人はより創造的な仕事に集中できるようになると期待されています。一方で、AIを使いこなせる[[人材]]は大幅に不足しています。政府や企業は、社会人の学び直し「リスキリング」を支援し始めました。専門家は「AIに仕事を奪われるのではなく、AIを使う人に仕事を奪われる」と指摘します。年齢に関係なく、常に新しい[[スキルを磨く]]ことが、これからの時代を生き抜く鍵になるでしょう。{{先見の明}}を持って準備する人が{{巻き返す}}のです。",
+"de": "Der Fortschritt der künstlichen Intelligenz bringt auch große Veränderungen in Japans Arbeitswelt. In Japan, wo der Arbeitskräftemangel durch Geburtenrückgang und Überalterung ernst ist, sehen nicht wenige die Automatisierung durch KI nicht als Bedrohung, sondern als Chance. Japans Arbeitsproduktivität galt unter den Industrieländern als niedrig, aber man erwartet, dass Menschen sich auf kreativere Arbeit konzentrieren können, wenn einfache Tätigkeiten wie Dokumentenerstellung oder Dateneingabe durch KI ersetzt werden. Andererseits fehlen Fachkräfte, die KI souverän einsetzen können, in großem Umfang. Regierung und Unternehmen haben begonnen, das Umlernen Berufstätiger, das „Reskilling“, zu unterstützen. Experten weisen darauf hin: „Nicht die KI nimmt dir den Job weg, sondern Menschen, die KI nutzen.“ Unabhängig vom Alter ständig neue Fähigkeiten zu verfeinern, wird wohl der Schlüssel sein, um die kommende Zeit zu meistern. Wer mit Weitsicht vorsorgt, holt auf.",
+"tasks": [
+{
+"q": 1,
+"p": "日本でAIによる自動化がチャンスと考えられているのはなぜですか？",
+"h": "Warum eine Chance? (人手不足, 生産性)",
+"kw": [
+"人手不足/ひとでぶそく|hitode busoku",
+"生産性/せいさんせい|seisansei"
+],
+"n": "人手不足が深刻なので、単純な作業をAIに置き換えれば、人が創造的な仕事に集中でき、生産性も上がるからです。",
+"x": "Romaji: Hitode fusoku ga shinkoku na node, tanjun na sagyou o AI ni okikaereba, hito ga souzouteki na shigoto ni shuuchuu deki, seisansei mo agarukara desu. · 〜ば = wenn. 集中できる = sich konzentrieren können."
+},
+{
+"q": 1,
+"p": "「AIを使う人に仕事を奪われる」とはどういう意味ですか？",
+"h": "Was ist gemeint? (使いこなす, スキル)",
+"kw": [
+"使/つか|tsuka",
+"スキル/すきる|sukiru"
+],
+"n": "AIそのものより、AIを使いこなせる人が、使えない人の仕事を取ってしまうという意味です。",
+"x": "Romaji: AI sono mono yori, AI o tsukai konaseru hito ga, tsukaenai hito no shigoto o totte shimau to iu imi desu. · 〜そのもの = … selbst. 使いこなす = souverän beherrschen."
+},
+{
+"q": 1,
+"p": "あなたは仕事でAIをどのように使っていますか？",
+"h": "Wie nutzt du KI bei der Arbeit? (〜に使っています)",
+"kw": [
+"AI|ai|えーあい",
+"使/つか|tsuka"
+],
+"n": "報告書の下書きやデータの分析、メールの翻訳に使っています。おかげで残業がかなり減りました。",
+"x": "Romaji: Houkokusho no shitagaki ya deeta no bunseki, meeru no hon'yaku ni tsukatte imasu. Okage de zangyou ga kanari herimashita. · 〜に使う = für … verwenden. 下書き = Entwurf."
+}
+],
+"tk": "じんこうちのうの しんぽは、 にほん の はたらきかたにも おおきなへんかを もたらして います。 しょうしこうれいかで ひとでふそくが しんこくなにほん では、 AIに よるじどうかを きょういでは なく、 チャンスと かんがえるひとも すくなくありません。 にほん の ろうどうせいさんせいは せんしんこくの なかで ひくいと いわれて きましたが、 しょるいさくせいや データにゅうりょくなどの たんじゅんなさぎょうを AIに おきかえることで、 ひとは よりそうぞうてきなしごとに しゅうちゅうできるようになると きたいされて います。 いっぽうで、 AIを つかいこなせるじんざいは おおはばにふそくして います。 せいふや きぎょうは、 しゃかいにんの まなびなおし「リスキリング」を しえんしはじめました。 せんもんかは「AIに しごとを うばわれるのでは なく、 AIを つかうひとに しごとを うばわれる」と してきします。 ねんれいに かんけいなく、 つねに あたらしいスキルを みがくことが、 これからの じだいを いきぬくかぎに なるでしょう。 せんけんのめい を もって じゅんびするひとが まきかえすのです。",
+"tr": "Jinkou chinou no shinpo wa, Nihon no hatarakikata ni mo ookina henka o motarashite imasu. Shoushi koureika de hitode fusoku ga shinkoku na Nihon de wa, AI ni yoru jidouka o kyoui de wa naku, chansu to kangaeru hito mo sukunaku arimasen. Nihon no roudou seisansei wa senshinkoku no naka de hikui to iwarete kimashita ga, shorui sakusei ya deeta nyuuryoku nado no tanjun na sagyou o AI ni okikaeru koto de, hito wa yori souzouteki na shigoto ni shuuchuu dekiru you ni naruto kitai sarete imasu. Ippou de, AI o tsukai konaseru jinzai wa oohaba ni fusoku shite imasu. Seifu ya kigyou wa, shakainin no manabinaoshi \"risu kiringu\" o shien shi hajimemashita. Senmonka wa \"AI ni shigoto o ubawareru node wa naku, AI o tsukau hito ni shigoto o ubawareru\" to shiteki shimasu. Nenrei ni kankei naku, tsune ni atarashii sukiru o migaku koto ga, kore kara no jidai o iki nuku kagi ni narudeshou. Senken no mei o motte junbi suru hito ga makikaesu no desu."
+},
+{
+"topic": "Reisen",
+"title": "Shitamachi – das alte Tokio",
+"v": [
+{
+"t": "下町",
+"m": "Altstadtviertel (traditionell, bürgerlich)",
+"y": "neutral",
+"e": "浅草は下町の代表です。",
+"d": "Asakusa ist das typische Altstadtviertel.",
+"k": "したまち",
+"r": "shitamachi",
+"ek": "あさくさ は したまちの だいひょうです。",
+"er": "Asakusa wa shitamachi no daihyou desu."
+},
+{
+"t": "人情",
+"m": "Menschlichkeit, Herzlichkeit",
+"y": "neutral",
+"e": "下町には人情があります。",
+"d": "In der Altstadt gibt es Herzlichkeit.",
+"k": "にんじょう",
+"r": "ninjou",
+"ek": "したまちには にんじょうが あります。",
+"er": "Shitamachi ni wa ninjou ga arimasu."
+},
+{
+"t": "路地",
+"m": "Gasse",
+"y": "neutral",
+"e": "細い路地を歩きました。",
+"d": "Ich bin durch schmale Gassen gegangen.",
+"k": "ろじ",
+"r": "roji",
+"ek": "ほそいろじを あるきました。",
+"er": "Hosoi roji o arukimashita."
+},
+{
+"t": "昔ながら",
+"m": "wie früher, althergebracht",
+"y": "neutral",
+"e": "昔ながらの商店街があります。",
+"d": "Es gibt eine althergebrachte Einkaufsstraße.",
+"k": "むかしながら",
+"r": "mukashinagara",
+"ek": "むかしながらの しょうてんがいが あります。",
+"er": "Mukashinagara no shoutengai ga arimasu."
+},
+{
+"t": "風情",
+"m": "Charme, Atmosphäre (stimmungsvoll)",
+"y": "gehoben",
+"e": "風情のある町並みです。",
+"d": "Es ist ein stimmungsvolles Stadtbild.",
+"k": "ふぜい",
+"r": "fuzei",
+"ek": "ふぜいの あるまちなみです。",
+"er": "Fuzei no aru machinami desu."
+},
+{
+"t": "再開発",
+"m": "Sanierung, Neubebauung",
+"y": "Fachbegriff",
+"e": "再開発で古い家がなくなりました。",
+"d": "Durch die Neubebauung verschwanden alte Häuser.",
+"k": "さいかいはつ",
+"r": "saikaihatsu",
+"ek": "さいかいはつで ふるいいえが なくなりました。",
+"er": "Saikaihatsu de furui ie ga nakunarimashita."
+}
+],
+"text": "東京というと高層ビルやネオンを想像する人が多いですが、少し歩けば、まったく違う顔に出会えます。それが「[[下町]]」です。浅草や谷中、柴又などの地域には、[[昔ながら]]の木造の家や商店街が残っています。細い[[路地]]には植木鉢が並び、猫が昼寝をしています。お店の人が常連客と世間話をする姿や、近所の人同士が助け合う[[人情]]も下町の魅力です。特に谷中は、戦争の空襲を比較的受けなかったため、古い寺や家が多く、[[風情]]のある町並みが楽しめます。しかし、近年は[[再開発]]や高齢化によって、こうした景色は少しずつ失われつつあります。便利さと伝統をどう両立させるかが課題です。{{島巡り}}とはまた違う東京の一面で、下町が{{活気を取り戻す}}ための取り組みも始まっています。",
+"de": "Viele denken bei Tokio an Hochhäuser und Neonlichter, aber wenn man ein wenig läuft, begegnet man einem ganz anderen Gesicht: dem „Shitamachi“. In Vierteln wie Asakusa, Yanaka oder Shibamata sind althergebrachte Holzhäuser und Einkaufsstraßen erhalten. In schmalen Gassen reihen sich Blumentöpfe aneinander, und Katzen halten Mittagsschlaf. Dass Ladenbesitzer mit Stammkunden plaudern und Nachbarn einander helfen – diese Herzlichkeit gehört ebenfalls zum Reiz der Altstadt. Besonders Yanaka blieb im Krieg von Luftangriffen vergleichsweise verschont, deshalb gibt es viele alte Tempel und Häuser, und man kann ein stimmungsvolles Stadtbild genießen. In den letzten Jahren geht diese Landschaft jedoch durch Neubebauung und Überalterung allmählich verloren. Die Aufgabe ist, Bequemlichkeit und Tradition miteinander zu vereinbaren. Es ist eine ganz andere Seite Tokios als Inselhopping, und es gibt bereits Initiativen, damit die Altstadt wieder aufblüht.",
+"tasks": [
+{
+"p": "Wenn man ein wenig läuft, begegnet man einem ganz anderen Gesicht.",
+"h": "〜ば; 出会える",
+"a": [
+"少し歩けば、まったく違う顔に出会えます。",
+"少し歩けばまったく違う顔に出会えます。",
+"ちょっと歩けば、全然違う顔に出会えます。"
+],
+"n": "少し歩けば、まったく違う顔に出会えます。",
+"x": "出会う = begegnen (Ziel mit に). Potential: 出会える.",
+"ak": [
+"すこしあるけば、まったくちがうかおにであえます。",
+"すこしあるけばまったくちがうかおにであえます。",
+"ちょっとあるけば、ぜんぜんちがうかおにであえます。"
+],
+"ar": [
+"Sukoshi arukeba, mattaku chigau kao ni deaemasu.",
+"Sukoshi arukeba mattaku chigau kao ni deaemasu.",
+"Chotto arukeba, zenzen chigau kao ni deaemasu."
+]
+},
+{
+"p": "Diese Landschaft geht allmählich verloren.",
+"h": "〜つつある = dabei sein, zu (N2)",
+"a": [
+"こうした景色は少しずつ失われつつあります。",
+"この景色は少しずつ失われつつあります。",
+"こうした景色は失われつつある。"
+],
+"n": "こうした景色は少しずつ失われつつあります。",
+"x": "Verbstamm + つつある = ist gerade dabei, sich zu … (laufende Veränderung).",
+"ak": [
+"こうしたけしきはすこしずつうしなわれつつあります。",
+"このけしきはすこしずつうしなわれつつあります。",
+"こうしたけしきはうしなわれつつある。"
+],
+"ar": [
+"Kou shita keshiki wa sukoshi zutsu ushinawaretsutsu arimasu.",
+"Kono keshiki wa sukoshi zutsu ushinawaretsutsu arimasu.",
+"Kou shita keshiki wa ushinawaretsutsu aru."
+]
+},
+{
+"p": "Wie man Bequemlichkeit und Tradition vereinbart, ist die Aufgabe.",
+"h": "〜をどう両立させるかが課題です",
+"a": [
+"便利さと伝統をどう両立させるかが課題です。",
+"便利さと伝統をどう両立するかが課題です。"
+],
+"n": "便利さと伝統をどう両立させるかが課題です。",
+"x": "Indirekte Frage + か + が = die Frage, wie …, ist …",
+"ak": [
+"べんりさとでんとうをどうりょうりつさせるかがかだいです。",
+"べんりさとでんとうをどうりょうりつするかがかだいです。"
+],
+"ar": [
+"Benrisa to dentou o dou ryouritsu saseru ka ga kadai desu.",
+"Benrisa to dentou o dou ryouritsu suru ka ga kadai desu."
+]
+}
+],
+"tk": "とうきょうと いうと こうそうビルや ネオンを そうぞうするひとが おおいですが、 すこしあるけば、 まったくちがうかおに であえます。 それが「したまち」です。 あさくさ ややなか 、 しばまた などの ちいきには、 むかしながらの もくぞうの いえや しょうてんがいが のこって います。 ほそいろじには うえきばちが ならび、 ねこが ひるねを して います。 おみせの ひとが じょうれんきゃくと せけんはなしを するすがたや、 きんじょの ひとどうしが たすけあうにんじょうも したまちの みりょくです。 とくにやなか は、 せんそうの くうしゅうを ひかくてきうけなかったため、 ふるいてらや いえが おおく、 ふぜいの あるまちなみが たのしめます。 しかし、 きんねんは さいかいはつや こうれいかに よって、 こうしたけしきは すこしずつ うしなわれつつ あります。 べんりさと でんとうを どうりょうりつさせるかが かだいです。 しまめぐりとは またちがうとうきょうの いちめんで、 したまちが かっきを とりもどすための とりくみも はじまって います。",
+"tr": "Tokyo to iuto kousou biru ya neon o souzou suru hito ga ooi desu ga, sukoshi arukeba, mattaku chigau kao ni deaemasu. Sore ga \"shitamachi\" desu. Asakusa ya Yanaka\\1 Shibamata nado no chiiki ni wa, mukashinagara no mokuzou no ie ya shoutengai ga nokotte imasu. Hosoi roji ni wa ueki bachi ga narabi, neko ga hirune o shite imasu. Omise no hito ga jouren kyaku to seken hanashi o suru sugata ya, kinjo no hitodoushi ga tasukeau ninjou mo shitamachi no miryoku desu. Tokuni Yanaka wa, sensou no kuushuu o hikakuteki ukenakatta tame, furui tera ya ie ga ooku, fuzei no aru machinami ga tanoshimemasu. Shikashi, kinnen wa saikaihatsu ya koureika ni yotte, kou shita keshiki wa sukoshi zutsu ushinawaretsutsu arimasu. Benrisa to dentou o dou ryouritsu saseru ka ga kadai desu. Shimameguri to wa mata chigau Tokyo no ichimen de, shitamachi ga kakki o torimodosu tame no torikumi mo hajimatte imasu."
+},
+{
+"topic": "Sport",
+"title": "Paralympics – Grenzen verschieben",
+"v": [
+{
+"t": "義足",
+"m": "Beinprothese",
+"y": "Fachbegriff",
+"e": "義足で走る選手もいます。",
+"d": "Es gibt Athleten, die mit Beinprothese laufen.",
+"k": "ぎそく",
+"r": "gisoku",
+"ek": "ぎそくで はしるせんしゅも います。",
+"er": "Gisoku de hashiru senshu mo imasu."
+},
+{
+"t": "車いす",
+"m": "Rollstuhl",
+"y": "neutral",
+"e": "車いすバスケは迫力があります。",
+"d": "Rollstuhlbasketball ist eindrucksvoll.",
+"k": "くるまいす",
+"r": "kuruma isu",
+"ek": "くるまいすバスケは はくりょくが あります。",
+"er": "Kuruma isu basuke wa hakuryoku ga arimasu."
+},
+{
+"t": "限界に挑む",
+"m": "seine Grenzen herausfordern",
+"y": "gehoben",
+"e": "彼らは自分の限界に挑んでいます。",
+"d": "Sie fordern ihre eigenen Grenzen heraus.",
+"k": "げんかいにいどむ",
+"r": "genkai ni idomu",
+"ek": "かれらは じぶんの げんかいに いどんで います。",
+"er": "Karera wa jibun no genkai ni idonde imasu."
+},
+{
+"t": "固定観念",
+"m": "Klischee, festgefahrene Vorstellung",
+"y": "gehoben",
+"e": "固定観念を壊しました。",
+"d": "Sie zerstörten festgefahrene Vorstellungen.",
+"k": "こていかんねん",
+"r": "kotei kannen",
+"ek": "こていかんねんを こわしました。",
+"er": "Kotei kannen o kowashimashita."
+},
+{
+"t": "可能性",
+"m": "Möglichkeit, Potenzial",
+"y": "neutral",
+"e": "人間の可能性は無限です。",
+"d": "Das Potenzial des Menschen ist grenzenlos.",
+"k": "かのうせい",
+"r": "kanousei",
+"ek": "にんげんの かのうせいは むげんです。",
+"er": "Ningen no kanousei wa mugen desu."
+},
+{
+"t": "障がい",
+"m": "Behinderung",
+"y": "neutral",
+"e": "障がいのある人もない人も楽しめます。",
+"d": "Menschen mit und ohne Behinderung können es genießen.",
+"k": "しょうがい",
+"r": "shougai",
+"ek": "しょうがいの あるひとも ないひとも たのしめます。",
+"er": "Shougai no aru hito mo nai hito mo tanoshimemasu."
+}
+],
+"text": "二〇二一年の東京パラリンピックは、日本の社会に大きな影響を与えました。[[車いす]]バスケットボールやボッチャ、[[義足]]の陸上選手の走りなどがテレビで多く放送され、多くの人が初めてパラスポーツの面白さを知りました。車いす同士が激しくぶつかる迫力や、技術の高さに驚いた人も多かったでしょう。選手たちは「かわいそうな人」ではなく、自分の[[限界に挑む]]一流のアスリートです。その姿は、[[障がい]]者に対する[[固定観念]]を変え、人間の[[可能性]]について考えるきっかけになりました。一方で、大会後も駅や建物のバリアフリー化を進め、障がいのある人が暮らしやすい社会を作ることが課題として残っています。{{世界ランキング}}上位の日本人選手も多く、{{復活}}を遂げた選手の物語も人々を感動させました。",
+"de": "Die Paralympics 2021 in Tokio hatten großen Einfluss auf die japanische Gesellschaft. Rollstuhlbasketball, Boccia und die Läufe von Leichtathleten mit Beinprothesen wurden häufig im Fernsehen übertragen, und viele entdeckten zum ersten Mal, wie spannend Parasport ist. Viele waren wohl erstaunt über die Wucht, mit der Rollstühle aufeinanderprallen, und über das hohe technische Niveau. Die Athleten sind keine „bemitleidenswerten Menschen“, sondern erstklassige Sportler, die ihre eigenen Grenzen herausfordern. Ihr Auftreten veränderte festgefahrene Vorstellungen über Menschen mit Behinderung und gab Anlass, über das Potenzial des Menschen nachzudenken. Andererseits bleibt die Aufgabe, auch nach den Spielen Bahnhöfe und Gebäude barrierefrei zu machen und eine Gesellschaft zu schaffen, in der Menschen mit Behinderung gut leben können. Viele japanische Athleten stehen weit oben in der Weltrangliste, und auch die Geschichten von Athleten, die ein Comeback schafften, haben die Menschen bewegt.",
+"tasks": [
+{
+"q": 1,
+"p": "東京パラリンピックは社会にどんな影響を与えましたか？",
+"h": "Welchen Einfluss hatte sie? (固定観念, 面白さ)",
+"kw": [
+"固定観念/こていかんねん|kotei kannen",
+"面白さ/おもしろさ|omoshirosa",
+"変え/かえ|kae"
+],
+"n": "多くの人がパラスポーツの面白さを知り、障がい者に対する固定観念が変わりました。",
+"x": "Romaji: Ooku no hito ga para supootsu no omoshirosa o shiri, shougaisha ni taisuru kotei kannen ga kawarimashita. · 〜に対する = gegenüber, in Bezug auf."
+},
+{
+"q": 1,
+"p": "大会の後に残っている課題は何ですか？",
+"h": "Welche Aufgabe bleibt? (バリアフリー)",
+"kw": [
+"バリアフリー/ばりあふりー|bariafurii/bariafuri",
+"暮らしやすい/くらしやすい|kurashiyasui"
+],
+"n": "駅や建物のバリアフリー化を進め、障がいのある人が暮らしやすい社会を作ることです。",
+"x": "Romaji: Eki ya tatemono no baria furiika o susume, shougai no aru hito ga kurashiyasui shakai o tsukuru koto desu. · 〜化 = …-isierung (バリアフリー化 = barrierefrei machen)."
+},
+{
+"q": 1,
+"p": "あなたが自分の限界に挑んだ経験を教えてください。",
+"h": "Wann hast du deine Grenzen herausgefordert? (限界に挑む)",
+"kw": [
+"限界/げんかい|genkai",
+"挑/いど|ido"
+],
+"n": "去年、初めてハーフマラソンに挑戦しました。途中で何度もやめたくなりましたが、自分の限界に挑んで最後まで走りました。",
+"x": "Romaji: Kyonen, hajimete haafu marason ni chousen shimashita. Tochuu de nan do mo yametaku narimashita ga, jibun no genkai ni idonde saigo made hashirimashita. · 〜たくなる = Lust bekommen, … zu tun."
+}
+],
+"tk": "にせんにじゅういちねんの とうきょうパラリンピックは、 にほん の しゃかいに おおきなえいきょうを あたえました。 くるまいすバスケットボールや ボッチャ、 ぎそくの りくじょうせんしゅの はしりなどが テレビで おおくほうそうされ、 おおくの ひとが はじめてパラスポーツの おもしろさを しりました。 くるまいすどうしが はげしくぶつかるはくりょくや、 ぎじゅつの たかさに おどろいたひとも おおかったでしょう。 せんしゅたちは「かわいそうなひと」では なく、 じぶんの げんかいに いどむいちりゅうの アスリートです。 そのすがたは、 しょうがいしゃに たいするこていかんねんを かえ、 にんげんの かのうせいに ついて かんがえるきっかけに なりました。 いっぽうで、 たいかいごも えきや たてものの バリアフリーかを すすめ、 しょうがいの あるひとが くらしやすいしゃかいを つくることが かだいと して のこって います。 せかいランキングじょういの にほん ひとせんしゅも おおく、 ふっかつを とげたせんしゅの ものがたりも ひとびとを かんどうさせました。",
+"tr": "Nisen nijuu ichi nen no Tokyo pararinpikku wa, Nihon no shakai ni ookina eikyou o ataemashita. Kuruma isu basukettobooru ya botcha, gisoku no rikujou senshu no hashiri nado ga terebi de ooku housou sare, ooku no hito ga hajimete para supootsu no omoshirosa o shirimashita. Kuruma isudoushi ga hageshiku butsukaru hakuryoku ya, gijutsu no takasa ni odoroita hito mo ookattadeshou. Senshutachi wa \"kawaisou na hito\" de wa naku, jibun no genkai ni idomu ichiryuu no asuriito desu. Sono sugata wa, shougaisha ni taisuru kotei kannen o kae, ningen no kanousei ni tsuite kangaeru kikkake ni narimashita. Ippou de, taikaigo mo eki ya tatemono no baria furiika o susume, shougai no aru hito ga kurashiyasui shakai o tsukuru koto ga kadai to shite nokotte imasu. Sekai rankingu joui no Nihon hito senshu mo ooku, fukkatsu o togeta senshu no monogatari mo hitobito o kandou sasemashita."
+},
+{
+"topic": "Alltag",
+"title": "Die Kultur der Entschuldigung",
+"v": [
+{
+"t": "謝罪",
+"m": "Entschuldigung (formell)",
+"y": "gehoben",
+"e": "社長が記者会見で謝罪しました。",
+"d": "Der Firmenchef entschuldigte sich auf der Pressekonferenz.",
+"k": "しゃざい",
+"r": "shazai",
+"ek": "しゃちょうが きしゃかいけんで しゃざいしました。",
+"er": "Shachou ga kisha kaiken de shazai shimashita."
+},
+{
+"t": "申し訳ない",
+"m": "es tut mir (sehr) leid",
+"y": "gehoben",
+"e": "大変申し訳ございません。",
+"d": "Es tut mir außerordentlich leid.",
+"k": "もうしわけない",
+"r": "moushiwake nai",
+"ek": "たいへんもうしわけございません。",
+"er": "Taihen moushiwake gozaimasen."
+},
+{
+"t": "責任を取る",
+"m": "Verantwortung übernehmen",
+"y": "neutral",
+"e": "社長が責任を取って辞任しました。",
+"d": "Der Chef übernahm die Verantwortung und trat zurück.",
+"k": "せきにんをとる",
+"r": "sekinin o toru",
+"ek": "しゃちょうが せきにんを とって じにんしました。",
+"er": "Shachou ga sekinin o totte jinin shimashita."
+},
+{
+"t": "誠意",
+"m": "Aufrichtigkeit",
+"y": "gehoben",
+"e": "誠意のある対応が大切です。",
+"d": "Eine aufrichtige Reaktion ist wichtig.",
+"k": "せいい",
+"r": "seii",
+"ek": "せいいの あるたいおうが たいせつです。",
+"er": "Seii no aru taiou ga taisetsu desu."
+},
+{
+"t": "潤滑油",
+"m": "Schmiermittel (übertragen)",
+"y": "gehoben",
+"e": "「すみません」は人間関係の潤滑油です。",
+"d": "„Sumimasen“ ist das Schmiermittel der Beziehungen.",
+"k": "じゅんかつゆ",
+"r": "junkatsuyu",
+"ek": "「すみません」は にんげんかんけいの じゅんかつゆです。",
+"er": "\"sumimasen\" wa ningen kankei no junkatsuyu desu."
+},
+{
+"t": "非を認める",
+"m": "einen Fehler eingestehen",
+"y": "gehoben",
+"e": "すぐに非を認めました。",
+"d": "Er gestand den Fehler sofort ein.",
+"k": "ひをみとめる",
+"r": "hi o mitomeru",
+"ek": "すぐに ひを みとめました。",
+"er": "Sugu ni hi o mitomemashita."
+}
+],
+"text": "日本人は一日に何回「すみません」と言うでしょうか。この言葉は、謝る時だけでなく、人を呼ぶ時や、お礼を言う時にも使われます。例えば、ドアを開けてもらった時に「すみません」と言うのは、相手に手間をかけさせたことへの気遣いです。こうした小さな謝罪は、人間関係の[[潤滑油]]の役割を果たしています。一方、企業の不祥事があると、経営者が記者会見で深く頭を下げ、「誠に[[申し訳ございません]]」と[[謝罪]]する姿がよく見られます。日本では、まず[[非を認めて]]謝ることが[[誠意]]の表れと考えられ、トップが辞任して[[責任を取る]]ことも少なくありません。ドイツでは、謝ると法的に不利になると考える人もいるため、日本の謝罪文化に驚く外国人も多いです。ただ、形だけの謝罪では信頼は戻りません。{{本音}}と{{建前}}を見分ける目も必要です。",
+"de": "Wie oft am Tag sagen Japaner wohl „Sumimasen“? Dieses Wort wird nicht nur zum Entschuldigen verwendet, sondern auch, um jemanden anzusprechen oder sich zu bedanken. Wenn man zum Beispiel „Sumimasen“ sagt, nachdem einem jemand die Tür aufgehalten hat, ist das Rücksicht darauf, dass man dem anderen Mühe gemacht hat. Solche kleinen Entschuldigungen dienen als Schmiermittel der zwischenmenschlichen Beziehungen. Andererseits sieht man bei Firmenskandalen oft, wie sich Manager auf Pressekonferenzen tief verbeugen und mit „Es tut uns zutiefst leid“ entschuldigen. In Japan gilt es als Ausdruck von Aufrichtigkeit, zuerst den Fehler einzugestehen und sich zu entschuldigen, und nicht selten übernimmt die Spitze durch Rücktritt die Verantwortung. In Deutschland denken manche, eine Entschuldigung sei rechtlich nachteilig, daher staunen viele Ausländer über die japanische Entschuldigungskultur. Doch eine Entschuldigung nur der Form halber stellt kein Vertrauen wieder her. Man braucht auch ein Auge dafür, wahre Meinung und Fassade zu unterscheiden.",
+"tasks": [
+{
+"p": "Es ist Rücksicht darauf, dass man dem anderen Mühe gemacht hat.",
+"h": "手間をかけさせる (Kausativ); 〜ことへの気遣い",
+"a": [
+"相手に手間をかけさせたことへの気遣いです。",
+"相手に手間をかけたことへの気遣いです。"
+],
+"n": "相手に手間をかけさせたことへの気遣いです。",
+"x": "Kausativ かけさせる = jemanden (Mühe) machen lassen. 〜への = gegenüber.",
+"ak": [
+"あいてにてまをかけさせたことへのきづかいです。",
+"あいてにてまをかけたことへのきづかいです。"
+],
+"ar": [
+"Aite ni tema o kakesaseta koto e no kizukai desu.",
+"Aite ni tema o kaketa koto e no kizukai desu."
+]
+},
+{
+"p": "Der Chef übernahm die Verantwortung und trat zurück.",
+"h": "責任を取る; 辞任する",
+"a": [
+"社長は責任を取って辞任しました。",
+"社長が責任を取って辞任しました。",
+"社長は責任を取って辞めました。"
+],
+"n": "社長は責任を取って辞任しました。",
+"x": "て-Form verbindet Grund und Folge: übernahm Verantwortung → trat zurück.",
+"ak": [
+"しゃちょうはせきにんをとってじにんしました。",
+"しゃちょうがせきにんをとってじにんしました。",
+"しゃちょうはせきにんをとってやめました。"
+],
+"ar": [
+"Shachou wa sekinin o totte jinin shimashita.",
+"Shachou ga sekinin o totte jinin shimashita.",
+"Shachou wa sekinin o totte yamemashita."
+]
+},
+{
+"p": "Eine Entschuldigung nur der Form halber stellt kein Vertrauen wieder her.",
+"h": "形だけの; 信頼は戻らない",
+"a": [
+"形だけの謝罪では信頼は戻りません。",
+"形だけの謝罪では、信頼は戻らない。",
+"形だけの謝罪で信頼は戻りません。"
+],
+"n": "形だけの謝罪では信頼は戻りません。",
+"x": "〜では + Verneinung = mit … allein nicht.",
+"ak": [
+"かたちだけのしゃざいではしんらいはもどりません。",
+"かたちだけのしゃざいでは、しんらいはもどらない。",
+"かたちだけのしゃざいでしんらいはもどりません。"
+],
+"ar": [
+"Katachi dake no shazai de wa shinrai wa modorimasen.",
+"Katachi dake no shazai de wa, shinrai wa modoranai.",
+"Katachi dake no shazai de shinrai wa modorimasen."
+]
+}
+],
+"tk": "にほん ひとは いちにちに なんかい「すみません」と ゆうでしょうか。 このことばは、 あやまるときだけでなく、 ひとを よぶときや、 おれいを いうときにも つかわれます。 たとえば、 ドアを あけて もらったときに「すみません」と いうのは、 あいてに てまを かけさせたことへの きづかいです。 こうしたちいさなしゃざいは、 にんげんかんけいの じゅんかつゆの やくわりを はたして います。 いっぽう、 きぎょうの ふしょうじが あると、 けいえいしゃが きしゃかいけんで ふかくあたまを さげ、 「まことに もうしわけございません」と しゃざいするすがたが よくみられます。 にほん では、 まずひを みとめて あやまることが せいいの あらわれと かんがえられ、 トップが じにんして せきにんを とることも すくなくありません。 ドイツでは、 あやまると ほうてきにふりになると かんがえるひとも いるため、 にほん の しゃざいぶんかに おどろくがいこくにんも おおいです。 ただ、 かたちだけの しゃざいでは しんらいは もどりません。 ほんねと たてまえを みわけるめも ひつようです。",
+"tr": "Nihon hito wa ichinichi ni nan kai \"sumimasen\" to yuudeshou ka. Kono kotoba wa, ayamaru toki dake de naku, hito o yobu toki ya, orei o iu toki ni mo tsukawaremasu. Tatoeba, doa o akete moratta toki ni \"sumimasen\" to iu no wa, aite ni tema o kakesaseta koto e no kizukai desu. Kou shita chiisana shazai wa, ningen kankei no junkatsuyu no yakuwari o hatashite imasu. Ippou, kigyou no fushouji ga aruto, keieisha ga kisha kaiken de fukaku atama o sage, \"makoto ni moushiwake gozaimasen\" to shazai suru sugata ga yoku miraremasu. Nihon de wa, mazu hi o mitomete ayamaru koto ga seii no araware to kangaerare, toppu ga jinin shite sekinin o toru koto mo sukunaku arimasen. Doitsu de wa, ayamaruto houteki ni furi ni naru to kangaeru hito mo iru tame, Nihon no shazai bunka ni odoroku gaikokunin mo ooi desu. Tada, katachi dake no shazai de wa shinrai wa modorimasen. Honne to tatemae o miwakeru me mo hitsuyou desu."
+},
+{
+"topic": "Gaming",
+"title": "Japanisch lernen mit Spielen",
+"v": [
+{
+"t": "字幕",
+"m": "Untertitel",
+"y": "neutral",
+"e": "日本語の字幕で遊びます。",
+"d": "Ich spiele mit japanischen Untertiteln.",
+"k": "じまく",
+"r": "jimaku",
+"ek": "にほん ごの じまくで あそびます。",
+"er": "Nihon go no jimaku de asobimasu."
+},
+{
+"t": "吹き替え",
+"m": "Synchronisation",
+"y": "neutral",
+"e": "英語の吹き替えより日本語の声が好きです。",
+"d": "Ich mag die japanischen Stimmen lieber als die englische Synchro.",
+"k": "ふきかえ",
+"r": "fukikae",
+"ek": "えいごの ふきかえより にほん ごの こえが すきです。",
+"er": "Eigo no fukikae yori Nihon go no koe ga suki desu."
+},
+{
+"t": "語彙",
+"m": "Wortschatz",
+"y": "gehoben",
+"e": "ゲームで語彙が増えました。",
+"d": "Durch Spiele ist mein Wortschatz gewachsen.",
+"k": "ごい",
+"r": "goi",
+"ek": "ゲームで ごいが ふえました。",
+"er": "Geemu de goi ga fuemashita."
+},
+{
+"t": "上達する",
+"m": "Fortschritte machen",
+"y": "neutral",
+"e": "日本語が上達しました。",
+"d": "Mein Japanisch hat Fortschritte gemacht.",
+"k": "じょうたつする",
+"r": "joutatsu suru",
+"ek": "にほん ごが じょうたつしました。",
+"er": "Nihon go ga joutatsu shimashita."
+},
+{
+"t": "没頭する",
+"m": "sich vertiefen, aufgehen in",
+"y": "gehoben",
+"e": "物語に没頭しました。",
+"d": "Ich ging völlig in der Geschichte auf.",
+"k": "ぼっとうする",
+"r": "bottou suru",
+"ek": "ものがたりに ぼっとうしました。",
+"er": "Monogatari ni bottou shimashita."
+},
+{
+"t": "辞書を引く",
+"m": "im Wörterbuch nachschlagen",
+"y": "neutral",
+"e": "わからない言葉は辞書を引きます。",
+"d": "Unbekannte Wörter schlage ich nach.",
+"k": "じしょをひく",
+"r": "jisho o hiku",
+"ek": "わからないことばは じしょを ひきます。",
+"er": "Wakaranai kotoba wa jisho o hikimasu."
+}
+],
+"text": "日本語を勉強している外国人の中には、ゲームがきっかけで日本語を始めた人が少なくありません。実際、言語の設定を日本語に変えて、日本語の[[字幕]]と音声で遊ぶことは、効果的な学習方法の一つです。英語の[[吹き替え]]では伝わらない、キャラクターの話し方の違いや敬語の使い分けにも気づくことができます。RPGのように会話が多いゲームでは、自然に[[語彙]]が増えていきます。最初は[[辞書を引き]]ながらで時間がかかりますが、物語に[[没頭する]]うちに、気づけば[[上達して]]いた、という人も多いです。大切なのは、完璧に理解しようとしないことです。わからない部分があっても、楽しみながら続けることが一番の近道です。このアプリと同じように、{{継続}}こそ力なのです。{{夢中になる}}ことが、最高の先生かもしれません。",
+"de": "Unter Ausländern, die Japanisch lernen, sind nicht wenige, die durch Spiele zum Japanischen gekommen sind. Tatsächlich ist es eine wirkungsvolle Lernmethode, die Spracheinstellung auf Japanisch zu ändern und mit japanischen Untertiteln und Stimmen zu spielen. Man bemerkt Unterschiede in der Sprechweise der Figuren und den Einsatz von Keigo, die in der englischen Synchronisation nicht rüberkommen. In Spielen mit vielen Dialogen wie RPGs wächst der Wortschatz ganz natürlich. Anfangs dauert es lange, weil man im Wörterbuch nachschlagen muss, aber viele erleben, dass sie, während sie in der Geschichte aufgehen, plötzlich Fortschritte gemacht haben. Wichtig ist, nicht alles perfekt verstehen zu wollen. Auch wenn man Teile nicht versteht, ist es der kürzeste Weg, mit Spaß weiterzumachen. Wie bei dieser App gilt: Beständigkeit ist Stärke. Sich begeistern zu können, ist vielleicht der beste Lehrer.",
+"tasks": [
+{
+"q": 1,
+"p": "日本語でゲームをすると、どんなことに気づけますか？",
+"h": "Was bemerkt man? (話し方, 敬語)",
+"kw": [
+"話し方/はなしかた|hanashikata",
+"敬語/けいご|keigo"
+],
+"n": "英語の吹き替えでは伝わらない、キャラクターの話し方の違いや敬語の使い分けに気づけます。",
+"x": "Romaji: Eigo no fukikae de wa tsutawaranai, kyarakutaa no hanashikata no chigai ya keigo no tsukaiwake ni kizukemasu. · 〜に気づく = etwas bemerken."
+},
+{
+"q": 1,
+"p": "ゲームで日本語を学ぶ時、一番大切なことは何ですか？",
+"h": "Was ist am wichtigsten? (完璧, 楽しみながら)",
+"kw": [
+"完璧/かんぺき|kanpeki",
+"楽しみ/たのしみ|tanoshimi",
+"続け/つづけ|tsuzuke"
+],
+"n": "完璧に理解しようとしないで、楽しみながら続けることです。",
+"x": "Romaji: Kanpeki ni rikai shiyou to shinaide, tanoshiminagara tsuzukeru koto desu. · 〜ようとしない = nicht versuchen zu."
+},
+{
+"q": 1,
+"p": "九十回のレッスンを終えて、日本語はどれくらい上達したと思いますか？",
+"h": "Wie viel Fortschritt nach 90 Lektionen? (上達, 語彙)",
+"kw": [
+"上達/じょうたつ|joutatsu/jotatsu",
+"語彙/ごい|goi|言葉/ことば|kotoba"
+],
+"n": "語彙がかなり増えて、簡単な記事なら辞書を引きながら読めるようになりました。次は会話を上達させたいです。",
+"x": "Romaji: Goi ga kanari fuete, kantan na kiji nara jisho o hikinagara yomeru you ni narimashita. Tsugi wa kaiwa o joutatsu sasetai desu. · 〜ようになる = (allmählich) können. 〜させたい = verbessern wollen (Kausativ)."
+}
+],
+"tk": "にほん ごを べんきょうして いるがいこくにんの なかには、 ゲームが きっかけでにほん ごを はじめたひとが すくなくありません。 じっさい、 げんごの せっていを にほん ごに かえて、 にほん ごの じまくと おんせいで あそぶことは、 こうかてきながくしゅうほうほうの ひとつです。 えいごの ふきかえでは つたわらない、 キャラクターの はなしかたの ちがいや けいごの つかいわけにも きづくことが できます。 RPGの ようにかいわが おおいゲームでは、 しぜんにごいが ふえて いきます。 さいしょは じしょを ひきながら でじかんが かかりますが、 ものがたりに ぼっとうするうちに、 きづけば じょうたつして いた、 と いうひとも おおいです。 たいせつなのは、 かんぺきにりかいしようと しないことです。 わからないぶぶんが あっても、 たのしみながら つづけることが いちばんの ちかみちです。 このアプリと おなじように、 けいぞくこそ ちからなのです。 むちゅうになることが、 さいこうの せんせいかも しれません。",
+"tr": "Nihon go o benkyou shite iru gaikokunin no naka ni wa, geemu ga kikkake de Nihon go o hajimeta hito ga sukunaku arimasen. Jissai, gengo no settei o Nihon go ni kaete, Nihon go no jimaku to onsei de asobu koto wa, koukateki na gakushuu houhou no hitotsu desu. Eigo no fukikae de wa tsutawaranai, kyarakutaa no hanashikata no chigai ya keigo no tsukaiwake ni mo kizuku koto ga dekimasu. RPG no you ni kaiwa ga ooi geemu de wa, shizen ni goi ga fuete ikimasu. Saisho wa jisho o hikinagara de jikan ga kakarimasu ga, monogatari ni bottou suru uchi ni, kizukeba joutatsu shite ita, to iu hito mo ooi desu. Taisetsu na no wa, kanpeki ni rikai shiyou to shinai koto desu. Wakaranai bubun ga atte mo, tanoshiminagara tsuzukeru koto ga ichiban no chikamichi desu. Kono apuri to onaji you ni, keizoku koso chikara na no desu. Muchuu ni naru koto ga, saikou no sensei ka mo shiremasen."
+}
+]
