@@ -1,0 +1,1286 @@
+[
+{
+"topic": "Geschichte",
+"title": "Samurai in der Edo-Zeit",
+"v": [
+{
+"t": "時代",
+"m": "Zeitalter, Epoche",
+"y": "neutral",
+"e": "江戸時代は長く続きました。",
+"d": "Die Edo-Zeit dauerte lange.",
+"k": "じだい",
+"r": "jidai",
+"ek": "えどじだいは ながくつづきました。",
+"er": "Edo jidai wa nagaku tsuzukimashita."
+},
+{
+"t": "続く",
+"m": "andauern, weitergehen",
+"y": "neutral",
+"e": "雨が三日続きました。",
+"d": "Der Regen hielt drei Tage an.",
+"k": "つづく",
+"r": "tsuzuku",
+"ek": "あめが みっかつづきました。",
+"er": "Ame ga mikka tsuzukimashita."
+},
+{
+"t": "平和",
+"m": "Frieden; friedlich",
+"y": "neutral",
+"e": "この町はとても平和です。",
+"d": "Diese Stadt ist sehr friedlich.",
+"k": "へいわ",
+"r": "heiwa",
+"ek": "このまちは とてもへいわです。",
+"er": "Kono machi wa totemo heiwa desu."
+},
+{
+"t": "守る",
+"m": "beschützen; einhalten",
+"y": "neutral",
+"e": "侍は殿様を守りました。",
+"d": "Die Samurai beschützten ihren Fürsten.",
+"k": "まもる",
+"r": "mamoru",
+"ek": "さむらいは とのさまを まもりました。",
+"er": "Samurai wa tonosama o mamorimashita."
+},
+{
+"t": "刀",
+"m": "Schwert",
+"y": "neutral",
+"e": "侍はいつも刀を持っていました。",
+"d": "Die Samurai trugen immer ein Schwert.",
+"k": "かたな",
+"r": "katana",
+"ek": "さむらいは いつも かたなを もって いました。",
+"er": "Samurai wa itsu mo katana o motte imashita."
+},
+{
+"t": "消える",
+"m": "verschwinden, erlöschen",
+"y": "neutral",
+"e": "電気が急に消えました。",
+"d": "Das Licht ging plötzlich aus.",
+"k": "きえる",
+"r": "kieru",
+"ek": "でんきが きゅうにきえました。",
+"er": "Denki ga kyuu ni kiemashita."
+}
+],
+"text": "江戸時代は千六百三年から千八百六十八年まで、約二百六十年[[続きました]]。この[[時代]]、日本は外国とあまり交流しませんでしたが、国の中は長い間[[平和]]でした。侍の仕事は殿様を[[守る]]ことでした。いつも二本の[[刀]]を持っていましたが、実際に戦うことは少なかったです。多くの侍は役所で働いたり、勉強したりしていました。明治時代が始まると、侍の身分は[[消えました]]。",
+"de": "Die Edo-Zeit dauerte von 1603 bis 1868, etwa 260 Jahre. In dieser Zeit hatte Japan wenig Austausch mit dem Ausland, aber im Inneren des Landes herrschte lange Frieden. Die Aufgabe der Samurai war es, ihren Fürsten zu beschützen. Sie trugen immer zwei Schwerter, kämpften aber tatsächlich selten. Viele Samurai arbeiteten in Behörden oder lernten. Als die Meiji-Zeit begann, verschwand der Stand der Samurai.",
+"tasks": [
+{
+"p": "Die Edo-Zeit dauerte sehr lange.",
+"h": "続く – höfliche Vergangenheit (〜ました)",
+"a": [
+"江戸時代はとても長く続きました。",
+"江戸時代はとても長く続いた。",
+"江戸時代はすごく長く続きました。"
+],
+"n": "江戸時代はとても長く続きました。",
+"x": "„続く“ = andauern. い-Adjektiv als Adverb: 長い → 長く. Höfliche Vergangenheit: 続きました.",
+"ak": [
+"えどじだいはとてもながくつづきました。",
+"えどじだいはとてもながくつづいた。",
+"えどじだいはすごくながくつづきました。"
+],
+"ar": [
+"Edo jidai wa totemo nagaku tsuzukimashita.",
+"Edo jidai wa totemo nagaku tsuzuita.",
+"Edo jidai wa sugoku nagaku tsuzukimashita."
+]
+},
+{
+"p": "Die Samurai beschützten ihren Fürsten.",
+"h": "守る – Objekt mit を",
+"a": [
+"侍は殿様を守りました。",
+"侍は殿様を守っていました。",
+"侍は殿様を守った。"
+],
+"n": "侍は殿様を守りました。",
+"x": "Das direkte Objekt bekommt を (gesprochen „o“). 〜ていました beschreibt eine dauerhafte Tätigkeit in der Vergangenheit.",
+"ak": [
+"さむらいはとのさまをまもりました。",
+"さむらいはとのさまをまもっていました。",
+"さむらいはとのさまをまもった。"
+],
+"ar": [
+"Samurai wa tonosama o mamorimashita.",
+"Samurai wa tonosama o mamotte imashita.",
+"Samurai wa tonosama o mamotta."
+]
+},
+{
+"p": "Japan war lange friedlich.",
+"h": "平和 ist ein な-Adjektiv; でした",
+"a": [
+"日本は長い間平和でした。",
+"日本は長い間、平和でした。",
+"日本は長く平和でした。"
+],
+"n": "日本は長い間平和でした。",
+"x": "な-Adjektive verhalten sich wie Nomen: 平和です → 平和でした. 長い間 = lange Zeit.",
+"ak": [
+"にほんはながいあいだへいわでした。",
+"にほんはながいあいだ、へいわでした。",
+"にほんはながくへいわでした。"
+],
+"ar": [
+"Nihon wa nagai aida heiwa deshita.",
+"Nihon wa nagai aida, heiwa deshita.",
+"Nihon wa nagaku heiwa deshita."
+]
+}
+],
+"tk": "えどじだいは せんろっぴゃくさんねんから せんはっぴゃくろくじゅうはちねんまで、 やくにひゃくろくじゅうねんつづきました。 このじだい、 にほんは がいこくと あまりこうりゅうしませんでしたが、 くにの なかは ながいあいだへいわでした。 さむらいの しごとは とのさまを まもることでした。 いつも にほんの かたなを もって いましたが、 じっさいに たたかうことは すくなかったです。 おおくの さむらいは やくしょで はたらいたり、 べんきょうしたり して いました。 めいじじだいが はじまると、 さむらいの みぶんは きえました。",
+"tr": "Edo jidai wa sen roppyaku san nen kara sen happyaku rokujuu hachi nen made, yakunihyaku rokujuu nen tsuzukimashita. Kono jidai, Nihon wa gaikoku to amari kouryuu shimasen deshita ga, kuni no naka wa nagai aida heiwa deshita. Samurai no shigoto wa tonosama o mamoru koto deshita. Itsu mo nihon no katana o motte imashita ga, jissai ni tatakau koto wa sukunakatta desu. Ooku no samurai wa yakusho de hataraitari, benkyou shitari shite imashita. Meiji jidai ga hajimaruto, samurai no mibun wa kiemashita."
+},
+{
+"topic": "Wirtschaft",
+"title": "Konbini – Japans Supermärkte rund um die Uhr",
+"v": [
+{
+"t": "便利",
+"m": "praktisch, bequem",
+"y": "neutral",
+"e": "コンビニはとても便利です。",
+"d": "Konbinis sind sehr praktisch.",
+"k": "べんり",
+"r": "benri",
+"ek": "コンビニは とてもべんりです。",
+"er": "Konbini wa totemo benri desu."
+},
+{
+"t": "開いている",
+"m": "geöffnet sein",
+"y": "neutral",
+"e": "この店は二十四時間開いています。",
+"d": "Dieser Laden hat 24 Stunden geöffnet.",
+"k": "あいている",
+"r": "aite iru",
+"ek": "このみせは にじゅうよんじかんあいて います。",
+"er": "Kono mise wa nijuu yon jikan aite imasu."
+},
+{
+"t": "払う",
+"m": "bezahlen",
+"y": "neutral",
+"e": "電気代をコンビニで払いました。",
+"d": "Ich habe die Stromrechnung im Konbini bezahlt.",
+"k": "はらう",
+"r": "harau",
+"ek": "でんきだいを コンビニで はらいました。",
+"er": "Denkidai o konbini de haraimashita."
+},
+{
+"t": "お弁当",
+"m": "Lunchbox, Bento",
+"y": "neutral",
+"e": "昼ご飯にお弁当を買います。",
+"d": "Zum Mittagessen kaufe ich ein Bento.",
+"k": "おべんとう",
+"r": "obento",
+"ek": "ひるごはんに おべんとうを かいます。",
+"er": "Hirugohan ni obento o kaimasu."
+},
+{
+"t": "店員",
+"m": "Verkäufer(in), Angestellte(r)",
+"y": "neutral",
+"e": "店員さんはとても親切でした。",
+"d": "Die Verkäuferin war sehr freundlich.",
+"k": "てんいん",
+"r": "ten'in",
+"ek": "てんいんさんは とてもしんせつでした。",
+"er": "Ten'insan wa totemo shinsetsu deshita."
+},
+{
+"t": "足りない",
+"m": "nicht ausreichen, fehlen",
+"y": "neutral",
+"e": "最近、働く人が足りません。",
+"d": "In letzter Zeit fehlen Arbeitskräfte.",
+"k": "たりない",
+"r": "tarinai",
+"ek": "さいきん、 はたらくひとが たりません。",
+"er": "Saikin, hataraku hito ga tarimasen."
+}
+],
+"text": "日本には五万以上のコンビニがあります。ほとんどの店は二十四時間[[開いています]]。コンビニでは食べ物や飲み物だけでなく、電気代を[[払ったり]]、荷物を送ったり、コンサートのチケットを買ったりすることもできます。昼になると、会社員が[[お弁当]]を買いに来ます。とても[[便利]]ですが、問題もあります。夜に働く[[店員]]が[[足りない]]ので、最近は外国人の店員やセルフレジが増えています。",
+"de": "In Japan gibt es über 50.000 Konbinis. Die meisten Läden haben 24 Stunden geöffnet. Im Konbini kann man nicht nur Essen und Getränke kaufen, sondern auch Stromrechnungen bezahlen, Pakete verschicken oder Konzertkarten kaufen. Mittags kommen Büroangestellte, um ein Bento zu kaufen. Das ist sehr praktisch, aber es gibt auch Probleme. Weil Personal für die Nacht fehlt, gibt es in letzter Zeit immer mehr ausländische Angestellte und Selbstbedienungskassen.",
+"tasks": [
+{
+"q": 1,
+"p": "コンビニで何ができますか？",
+"h": "Was kann man im Konbini machen? (〜たり〜たり)",
+"kw": [
+"払/はら|hara",
+"送/おく|oku",
+"買/か|ka"
+],
+"n": "食べ物を買ったり、電気代を払ったり、荷物を送ったりすることができます。",
+"x": "Romaji: Tabemono o kattari, denkidai o harattari, nimotsu o okuttari suru koto ga dekimasu. · 〜たり〜たりする = Beispiele aufzählen („unter anderem“). 〜ことができる = können."
+},
+{
+"q": 1,
+"p": "どうして外国人の店員が増えていますか？",
+"h": "Warum gibt es mehr ausländische Angestellte? (〜から/〜ので)",
+"kw": [
+"足りない/たりない|tarinai",
+"夜/よる|yoru"
+],
+"n": "夜に働く店員が足りないからです。",
+"x": "Romaji: Yoru ni hataraku ten'in ga tarinai kara desu. · どうして…？ → …からです (weil). 足りない = reicht nicht, fehlt."
+},
+{
+"q": 1,
+"p": "あなたはよくコンビニやスーパーで何を買いますか？",
+"h": "Was kaufst du oft im Supermarkt? Antworte mit 〜をよく買います.",
+"kw": [
+"買/か|ka",
+"よく|yoku"
+],
+"n": "私はよくパンと牛乳とコーヒーを買います。",
+"x": "Romaji: Watashi wa yoku pan to gyuunyuu to koohii o kaimasu. · よく = oft. Aufzählung mit と (und) bei vollständigen Listen."
+}
+],
+"tk": "にほんには ごまんいじょうの コンビニが あります。 ほとんどの みせは にじゅうよんじかんあいて います。 コンビニでは たべものや のみものだけでなく、 でんきだいを はらったり、 にもつを おくったり、 コンサートの チケットを かったり することも できます。 ひるに なると、 かいしゃいんが おべんとうを かいに きます。 とてもべんりですが、 もんだいも あります。 よるに はたらくてんいんが たりないので、 さいきんは がいこくにんの てんいんや セルフレジが ふえて います。",
+"tr": "Nihon ni wa go man ijou no konbini ga arimasu. Hotondo no mise wa nijuu yon jikan aite imasu. Konbini de wa tabemono ya nomimono dake de naku, denkidai o harattari, nimotsu o okuttari, konsaato no chiketto o kattari suru koto mo dekimasu. Hiru ni naruto, kaishain ga obento o kai ni kimasu. Totemo benri desu ga, mondai mo arimasu. Yoru ni hataraku ten'in ga tarinai node, saikin wa gaikokunin no ten'in ya serufu reji ga fuete imasu."
+},
+{
+"topic": "Reisen",
+"title": "Ein Tag in Kyoto",
+"v": [
+{
+"t": "お寺",
+"m": "buddhistischer Tempel",
+"y": "neutral",
+"e": "京都にはたくさんのお寺があります。",
+"d": "In Kyoto gibt es viele Tempel.",
+"k": "おてら",
+"r": "otera",
+"ek": "きょうとには たくさんの おてらが あります。",
+"er": "Kyoto ni wa takusan no otera ga arimasu."
+},
+{
+"t": "混む",
+"m": "voll sein, überfüllt sein",
+"y": "neutral",
+"e": "朝の電車はとても混んでいます。",
+"d": "Die Züge morgens sind sehr voll.",
+"k": "こむ",
+"r": "komu",
+"ek": "あさの でんしゃは とてもこんで います。",
+"er": "Asa no densha wa totemo konde imasu."
+},
+{
+"t": "早起き",
+"m": "Frühaufstehen",
+"y": "neutral",
+"e": "早起きは苦手です。",
+"d": "Früh aufstehen liegt mir nicht.",
+"k": "はやおき",
+"r": "hayaoki",
+"ek": "はやおきは にがてです。",
+"er": "Hayaoki wa nigate desu."
+},
+{
+"t": "着物",
+"m": "Kimono",
+"y": "neutral",
+"e": "着物を着て写真を撮りました。",
+"d": "Ich habe einen Kimono angezogen und Fotos gemacht.",
+"k": "きもの",
+"r": "kimono",
+"ek": "きものを きて しゃしんを とりました。",
+"er": "Kimono o kite shashin o torimashita."
+},
+{
+"t": "感動する",
+"m": "gerührt/beeindruckt sein",
+"y": "neutral",
+"e": "景色に感動しました。",
+"d": "Ich war von der Aussicht beeindruckt.",
+"k": "かんどうする",
+"r": "kandou suru",
+"ek": "けしきに かんどうしました。",
+"er": "Keshiki ni kandou shimashita."
+},
+{
+"t": "〜てみる",
+"m": "(etwas) ausprobieren",
+"y": "neutral",
+"e": "抹茶を飲んでみました。",
+"d": "Ich habe Matcha probiert.",
+"k": "〜てみる",
+"r": "te miru",
+"ek": "まっちゃを のんで みました。",
+"er": "Matcha o nonde mimashita."
+}
+],
+"text": "去年の秋、京都へ行きました。京都には千以上の[[お寺]]や神社があります。有名な清水寺は昼になるととても[[混む]]ので、私は[[早起き]]して朝六時に行きました。人が少なくて、静かでした。そのあと、[[着物]]を着て町を散歩し、抹茶を[[飲んでみました]]。少し苦かったですが、おいしかったです。夜は伏見稲荷の赤い鳥居を見て、とても[[感動しました]]。",
+"de": "Letzten Herbst bin ich nach Kyoto gefahren. In Kyoto gibt es über tausend Tempel und Schreine. Der berühmte Kiyomizu-Tempel wird mittags sehr voll, deshalb bin ich früh aufgestanden und um sechs Uhr morgens hingegangen. Es waren wenige Leute da, und es war ruhig. Danach habe ich einen Kimono angezogen, bin durch die Stadt spaziert und habe Matcha probiert. Er war etwas bitter, aber lecker. Abends habe ich die roten Torii von Fushimi Inari gesehen und war sehr beeindruckt.",
+"tasks": [
+{
+"p": "Ich bin früh aufgestanden und um sechs Uhr hingegangen.",
+"h": "早起きする – て-Form zum Verbinden",
+"a": [
+"早起きして六時に行きました。",
+"早起きして、六時に行きました。",
+"早起きして朝六時に行きました。"
+],
+"n": "早起きして朝六時に行きました。",
+"x": "Die て-Form verbindet Handlungen in zeitlicher Reihenfolge: して = „und dann“.",
+"ak": [
+"はやおきしてろくじにいきました。",
+"はやおきして、ろくじにいきました。",
+"はやおきしてあさろくじにいきました。"
+],
+"ar": [
+"Hayaoki shite roku ji ni ikimashita.",
+"Hayaoki shite, roku ji ni ikimashita.",
+"Hayaoki shite asa roku ji ni ikimashita."
+]
+},
+{
+"p": "Ich habe Matcha probiert.",
+"h": "〜てみる – ausprobieren",
+"a": [
+"抹茶を飲んでみました。",
+"抹茶を飲んでみた。"
+],
+"n": "抹茶を飲んでみました。",
+"x": "Verb in て-Form + みる = etwas ausprobieren. 飲む → 飲んで → 飲んでみました.",
+"ak": [
+"まっちゃをのんでみました。",
+"まっちゃをのんでみた。"
+],
+"ar": [
+"Matcha o nonde mimashita.",
+"Matcha o nonde mita."
+]
+},
+{
+"p": "Mittags wird es sehr voll.",
+"h": "〜になると = wenn es … wird; 混む",
+"a": [
+"昼になるととても混みます。",
+"昼になると、とても混みます。",
+"お昼になるととても混みます。"
+],
+"n": "昼になるととても混みます。",
+"x": "〜と drückt eine natürliche Folge aus: „Immer wenn …, dann …“.",
+"ak": [
+"ひるになるととてもこみます。",
+"ひるになると、とてもこみます。",
+"おひるになるととてもこみます。"
+],
+"ar": [
+"Hiru ni naruto totemo komimasu.",
+"Hiru ni naruto, totemo komimasu.",
+"Ohiru ni naruto totemo komimasu."
+]
+}
+],
+"tk": "きょねんの あき、 きょうとへ いきました。 きょうとには せんいじょうの おてらや じんじゃが あります。 ゆうめいなしみずてらは ひるに なると とてもこむので、 わたしは はやおきして あさろくじに いきました。 ひとが すくなくて、 しずかでした。 そのあと、 きものを きて まちを さんぽし、 まっちゃを のんで みました。 すこしにがかったですが、 おいしかったです。 よるは ふしみいなりの あかいとりいを みて、 とてもかんどうしました。",
+"tr": "Kyonen no aki, Kyoto e ikimashita. Kyoto ni wa Sen ijou no otera ya jinja ga arimasu. Yuumei na Shimizu tera wa hiru ni naruto totemo komu node, watashi wa hayaoki shite asa roku ji ni ikimashita. Hito ga sukunakute, shizuka deshita. Sono ato, kimono o kite machi o sanpo shi, matcha o nonde mimashita. Sukoshi nigakatta desu ga, oishikatta desu. Yoru wa Fushimi inari no akai torii o mite, totemo kandou shimashita."
+},
+{
+"topic": "Sport",
+"title": "Ohtani – der Superstar des Baseballs",
+"v": [
+{
+"t": "選手",
+"m": "Spieler(in), Athlet(in)",
+"y": "neutral",
+"e": "大谷選手はとても人気があります。",
+"d": "Ohtani ist sehr beliebt.",
+"k": "せんしゅ",
+"r": "senshu",
+"ek": "おおやせんしゅは とてもにんきが あります。",
+"er": "Ooya senshu wa totemo ninki ga arimasu."
+},
+{
+"t": "投げる",
+"m": "werfen",
+"y": "neutral",
+"e": "ボールを速く投げます。",
+"d": "Er wirft den Ball schnell.",
+"k": "なげる",
+"r": "nageru",
+"ek": "ボールを はやくなげます。",
+"er": "Booru o hayaku nagemasu."
+},
+{
+"t": "打つ",
+"m": "schlagen (Ball)",
+"y": "neutral",
+"e": "ホームランを打ちました。",
+"d": "Er hat einen Homerun geschlagen.",
+"k": "うつ",
+"r": "utsu",
+"ek": "ホームランを うちました。",
+"er": "Hoomu ran o uchimashita."
+},
+{
+"t": "両方",
+"m": "beide, beides",
+"y": "neutral",
+"e": "日本語と英語の両方を話します。",
+"d": "Er spricht sowohl Japanisch als auch Englisch.",
+"k": "りょうほう",
+"r": "ryouhou",
+"ek": "にほんごと えいごの りょうほうを はなします。",
+"er": "Nihon go to eigo no ryouhou o hanashimasu."
+},
+{
+"t": "夢",
+"m": "Traum",
+"y": "neutral",
+"e": "子どもの頃の夢は何でしたか。",
+"d": "Was war dein Kindheitstraum?",
+"k": "ゆめ",
+"r": "yume",
+"ek": "こどもの ころの ゆめは なんでしたか。",
+"er": "Kodomo no koro no yume wa nan deshita ka."
+},
+{
+"t": "努力",
+"m": "Anstrengung, Fleiß",
+"y": "neutral",
+"e": "毎日努力しています。",
+"d": "Ich strenge mich jeden Tag an.",
+"k": "どりょく",
+"r": "doryoku",
+"ek": "まいにちどりょくして います。",
+"er": "Mainichi doryoku shite imasu."
+}
+],
+"text": "大谷翔平は今、世界で一番有名な野球[[選手]]の一人です。ほとんどの選手はピッチャーかバッターのどちらかですが、大谷はボールを[[投げる]]ことも[[打つ]]ことも、[[両方]]できます。高校生の時、彼は紙に[[夢]]と目標を書きました。そして毎日、その目標のために[[努力]]しました。二〇二四年にはドジャースと大きな契約をして、ワールドシリーズで優勝しました。礼儀正しい性格も人気の理由です。",
+"de": "Shohei Ohtani ist heute einer der berühmtesten Baseballspieler der Welt. Die meisten Spieler sind entweder Pitcher oder Batter, aber Ohtani kann beides: den Ball werfen und schlagen. Als Schüler schrieb er seine Träume und Ziele auf ein Blatt Papier. Und jeden Tag strengte er sich für diese Ziele an. 2024 unterschrieb er einen großen Vertrag bei den Dodgers und gewann die World Series. Auch sein höflicher Charakter ist ein Grund für seine Beliebtheit.",
+"tasks": [
+{
+"q": 1,
+"p": "大谷選手はほかの選手とどう違いますか？",
+"h": "Wie unterscheidet er sich? (両方, 〜ことができる)",
+"kw": [
+"投げ/なげ|nage",
+"打/う|u",
+"両方/りょうほう|ryouhou/ryoho"
+],
+"n": "大谷選手はボールを投げることも打つことも、両方できます。",
+"x": "Romaji: Ooya senshu wa booru o nageru koto mo utsu koto mo, ryouhou dekimasu. · 〜ことも〜ことも = sowohl … als auch …"
+},
+{
+"q": 1,
+"p": "高校生の時、大谷選手は何をしましたか？",
+"h": "Was tat er als Schüler? (夢, 書く)",
+"kw": [
+"夢/ゆめ|yume",
+"目標/もくひょう|mokuhyou/mokuhyo",
+"書/か|ka"
+],
+"n": "紙に夢と目標を書いて、毎日努力しました。",
+"x": "Romaji: Kami ni yume to mokuhyou o kaite, mainichi doryoku shimashita. · 〜の時 = als/zur Zeit von. 書いて = て-Form von 書く."
+},
+{
+"q": 1,
+"p": "あなたの今の夢や目標は何ですか？",
+"h": "Was ist dein Traum/Ziel? (〜ことです / 〜たいです)",
+"kw": [
+"夢/ゆめ|yume",
+"目標/もくひょう|mokuhyou/mokuhyo",
+"たい|tai"
+],
+"n": "私の目標は、借金を返して、十キロやせることです。",
+"x": "Romaji: Watashi no mokuhyou wa, shakkin o kaeshite, juu kiro yaseru koto desu. · 目標は〜ことです = Mein Ziel ist es, … 借金を返す = Schulden zurückzahlen. やせる = abnehmen."
+}
+],
+"tk": "おおやしょうへいは いま、 せかいで いちばんゆうめいなやきゅうせんしゅの ひとりです。 ほとんどの せんしゅは ピッチャーか バッターの どちらかですが、 おおやは ボールを なげることも うつことも、 りょうほうできます。 こうこうせいの とき、 かれは かみに ゆめと もくひょうを かきました。 そしてまいにち、 そのもくひょうの ために どりょくしました。 に〇によんねんには ドジャースと おおきなけいやくを して、 ワールドシリーズで ゆうしょうしました。 れいぎただしいせいかくも にんきの りゆうです。",
+"tr": "Ooya Shouhei wa ima, sekai de ichiban yuumei na yakyuu senshu no hitori desu. Hotondo no senshu wa pitchaa ka battaa no dochira ka desu ga, Ooya wa booru o nageru koto mo utsu koto mo, ryouhou dekimasu. Koukousei no toki, kare wa kami ni yume to mokuhyou o kakimashita. Soshite mainichi, sono mokuhyou no tame ni doryoku shimashita. Ni rei ni yon nen ni wa dojaasu to ookina keiyaku o shite, waarudo shiriizu de yuushou shimashita. Reigi tadashii seikaku mo ninki no riyuu desu."
+},
+{
+"topic": "Alltag",
+"title": "Pendeln in Tokio",
+"v": [
+{
+"t": "通勤",
+"m": "Pendeln zur Arbeit",
+"y": "neutral",
+"e": "通勤に一時間かかります。",
+"d": "Ich brauche eine Stunde zur Arbeit.",
+"k": "つうきん",
+"r": "tsuukin",
+"ek": "つうきんに いちじかんかかります。",
+"er": "Tsuukin ni ichi jikan kakarimasu."
+},
+{
+"t": "満員電車",
+"m": "überfüllter Zug",
+"y": "neutral",
+"e": "満員電車は大変です。",
+"d": "Überfüllte Züge sind anstrengend.",
+"k": "まんいんでんしゃ",
+"r": "man'in densha",
+"ek": "まんいんでんしゃは たいへんです。",
+"er": "Man'in densha wa taihen desu."
+},
+{
+"t": "遅れる",
+"m": "sich verspäten",
+"y": "neutral",
+"e": "電車が五分遅れました。",
+"d": "Der Zug hatte fünf Minuten Verspätung.",
+"k": "おくれる",
+"r": "okureru",
+"ek": "でんしゃが ごふんおくれました。",
+"er": "Densha ga go fun okuremashita."
+},
+{
+"t": "乗り換える",
+"m": "umsteigen",
+"y": "neutral",
+"e": "新宿で乗り換えます。",
+"d": "Ich steige in Shinjuku um.",
+"k": "のりかえる",
+"r": "norikaeru",
+"ek": "しんじゅくで のりかえます。",
+"er": "Shinjuku de norikaemasu."
+},
+{
+"t": "静か",
+"m": "ruhig, leise",
+"y": "neutral",
+"e": "電車の中はとても静かです。",
+"d": "Im Zug ist es sehr ruhig.",
+"k": "しずか",
+"r": "shizuka",
+"ek": "でんしゃの なかは とてもしずかです。",
+"er": "Densha no naka wa totemo shizuka desu."
+},
+{
+"t": "我慢する",
+"m": "aushalten, sich zusammenreißen",
+"y": "neutral",
+"e": "暑くても我慢しました。",
+"d": "Auch wenn es heiß war, habe ich es ausgehalten.",
+"k": "がまんする",
+"r": "gaman suru",
+"ek": "あつくても がまんしました。",
+"er": "Atsukute mo gaman shimashita."
+}
+],
+"text": "東京で働く人の多くは、電車で[[通勤]]しています。片道一時間以上かかる人も少なくありません。朝のラッシュアワーの[[満員電車]]はとても大変で、駅員が乗客を押すこともあります。でも、電車はほとんど[[遅れません]]。一分[[遅れた]]だけで、謝るアナウンスが流れます。車内はとても[[静か]]で、電話で話す人はいません。多くの人は新宿や渋谷で[[乗り換えて]]、毎日[[我慢]]しながら会社へ行きます。",
+"de": "Viele Menschen, die in Tokio arbeiten, pendeln mit dem Zug. Nicht wenige brauchen für eine Strecke über eine Stunde. Die überfüllten Züge zur morgendlichen Rushhour sind sehr anstrengend, und manchmal schieben Bahnangestellte die Fahrgäste hinein. Aber die Züge haben fast nie Verspätung. Schon bei einer Minute Verspätung kommt eine Entschuldigungsdurchsage. Im Zug ist es sehr ruhig, und niemand telefoniert. Viele steigen in Shinjuku oder Shibuya um und fahren jeden Tag zähneknirschend zur Firma.",
+"tasks": [
+{
+"p": "Ich brauche eine Stunde zur Arbeit.",
+"h": "通勤に + Zeit + かかる",
+"a": [
+"通勤に一時間かかります。",
+"通勤に一時間かかる。",
+"会社まで一時間かかります。"
+],
+"n": "通勤に一時間かかります。",
+"x": "Zeitaufwand: 〜に + Dauer + かかる (es dauert/kostet).",
+"ak": [
+"つうきんにいちじかんかかります。",
+"つうきんにいちじかんかかる。",
+"かいしゃまでいちじかんかかります。"
+],
+"ar": [
+"Tsuukin ni ichi jikan kakarimasu.",
+"Tsuukin ni ichi jikan kakaru.",
+"Kaisha made ichi jikan kakarimasu."
+]
+},
+{
+"p": "Ich steige in Shinjuku um.",
+"h": "乗り換える; Ort der Handlung mit で",
+"a": [
+"新宿で乗り換えます。",
+"新宿で乗り換える。"
+],
+"n": "新宿で乗り換えます。",
+"x": "Ort, an dem etwas passiert → で.",
+"ak": [
+"しんじゅくでのりかえます。",
+"しんじゅくでのりかえる。"
+],
+"ar": [
+"Shinjuku de norikaemasu.",
+"Shinjuku de norikaeru."
+]
+},
+{
+"p": "Die Züge haben fast nie Verspätung.",
+"h": "ほとんど + Verneinung; 遅れる",
+"a": [
+"電車はほとんど遅れません。",
+"電車はほとんど遅れない。"
+],
+"n": "電車はほとんど遅れません。",
+"x": "ほとんど + Verneinung = fast nie / kaum.",
+"ak": [
+"でんしゃはほとんどおくれません。",
+"でんしゃはほとんどおくれない。"
+],
+"ar": [
+"Densha wa hotondo okuremasen.",
+"Densha wa hotondo okurenai."
+]
+}
+],
+"tk": "とうきょうで はたらくひとの おおくは、 でんしゃで つうきんして います。 かたみちいちじかんいじょうかかるひとも すくなくありません。 あさの ラッシュアワーの まんいんでんしゃは とてもたいへんで、 えきいんが じょうきゃくを おすことも あります。 でも、 でんしゃは ほとんどおくれません。 いちふんおくれただけで、 あやまるアナウンスが ながれます。 しゃないは とてもしずかで、 でんわで はなすひとは いません。 おおくの ひとは しんじゅくや しぶやで のりかえて、 まいにちがまんしながら かいしゃへ いきます。",
+"tr": "Tokyo de hataraku hito no ooku wa, densha de tsuukin shite imasu. Katamichi ichi jikan ijou kakaru hito mo sukunaku arimasen. Asa no rasshu awaa no man'in densha wa totemo taihen de, ekiin ga joukyaku o osu koto mo arimasu. De mo, densha wa hotondo okuremasen. Ichi fun okureta dake de, ayamaru anaunsu ga nagaremasu. Shanai wa totemo shizuka de, denwa de hanasu hito wa imasen. Ooku no hito wa Shinjuku ya Shibuya de norikaete, mainichi gaman shinagara kaisha e ikimasu."
+},
+{
+"topic": "Gaming",
+"title": "Nintendo – vom Kartenspiel zur Switch",
+"v": [
+{
+"t": "会社",
+"m": "Firma",
+"y": "neutral",
+"e": "任天堂は京都の会社です。",
+"d": "Nintendo ist eine Firma aus Kyoto.",
+"k": "かいしゃ",
+"r": "kaisha",
+"ek": "にんてんどうは きょうとの かいしゃです。",
+"er": "Nintendou wa Kyoto no kaisha desu."
+},
+{
+"t": "作る",
+"m": "herstellen, machen",
+"y": "neutral",
+"e": "最初はトランプを作っていました。",
+"d": "Anfangs stellten sie Spielkarten her.",
+"k": "つくる",
+"r": "tsukuru",
+"ek": "さいしょは トランプを つくって いました。",
+"er": "Saisho wa toranpu o tsukutte imashita."
+},
+{
+"t": "売れる",
+"m": "sich verkaufen",
+"y": "neutral",
+"e": "このゲームはよく売れました。",
+"d": "Dieses Spiel hat sich gut verkauft.",
+"k": "うれる",
+"r": "ureru",
+"ek": "このゲームは よくうれました。",
+"er": "Kono geemu wa yoku uremashita."
+},
+{
+"t": "世界中",
+"m": "auf der ganzen Welt",
+"y": "neutral",
+"e": "マリオは世界中で人気です。",
+"d": "Mario ist auf der ganzen Welt beliebt.",
+"k": "せかいちゅう",
+"r": "sekaichuu",
+"ek": "マリオは せかいちゅうで にんきです。",
+"er": "Mario wa sekaichuu de ninki desu."
+},
+{
+"t": "子どもの頃",
+"m": "als Kind, in der Kindheit",
+"y": "neutral",
+"e": "子どもの頃、よくゲームをしました。",
+"d": "Als Kind habe ich oft gespielt.",
+"k": "こどものころ",
+"r": "kodomo no koro",
+"ek": "こどもの ころ、 よくゲームを しました。",
+"er": "Kodomo no koro, yoku geemu o shimashita."
+},
+{
+"t": "懐かしい",
+"m": "nostalgisch, sehnsuchtsvoll erinnernd",
+"y": "neutral",
+"e": "この音楽は懐かしいです。",
+"d": "Diese Musik weckt Erinnerungen.",
+"k": "なつかしい",
+"r": "natsukashii",
+"ek": "このおんがくは なつかしいです。",
+"er": "Kono ongaku wa natsukashii desu."
+}
+],
+"text": "任天堂は百三十年以上前に京都で生まれた[[会社]]です。最初は花札というカードを[[作っていました]]。その後、おもちゃを作り、千九百八十年代にファミコンを発売しました。スーパーマリオは大ヒットして、[[世界中]]で[[売れました]]。ゲームボーイやWiiも有名です。今はスイッチが人気で、家でも外でも遊べます。多くの大人にとって、マリオの音楽は[[子どもの頃]]を思い出させる[[懐かしい]]音です。",
+"de": "Nintendo ist eine Firma, die vor über 130 Jahren in Kyoto gegründet wurde. Anfangs stellte sie Hanafuda-Spielkarten her. Danach produzierte sie Spielzeug und brachte in den 1980er-Jahren das Famicom heraus. Super Mario wurde ein Riesenerfolg und verkaufte sich auf der ganzen Welt. Auch der Game Boy und die Wii sind berühmt. Heute ist die Switch beliebt, mit der man zu Hause und unterwegs spielen kann. Für viele Erwachsene ist die Mario-Musik ein nostalgischer Klang, der an die Kindheit erinnert.",
+"tasks": [
+{
+"q": 1,
+"p": "任天堂は最初に何を作っていましたか？",
+"h": "Was stellte Nintendo zuerst her?",
+"kw": [
+"花札/はなふだ|hanafuda",
+"カード/かーど|kaado/kado"
+],
+"n": "最初は花札というカードを作っていました。",
+"x": "Romaji: Saisho wa hanafuda to iu kaado o tsukutte imashita. · 〜という + Nomen = ein … namens …"
+},
+{
+"q": 1,
+"p": "スイッチのいいところは何ですか？",
+"h": "Was ist gut an der Switch? (〜でも〜でも)",
+"kw": [
+"家/いえ|ie",
+"外/そと|soto",
+"遊べ/あそべ|asobe"
+],
+"n": "家でも外でも遊べるところです。",
+"x": "Romaji: Ie de mo soto de mo asoberu tokoro desu. · 〜ところ = Aspekt, Punkt. 遊べる = Potentialform von 遊ぶ (spielen können)."
+},
+{
+"q": 1,
+"p": "子どもの頃、どんなゲームをしましたか？",
+"h": "Welche Spiele hast du als Kind gespielt?",
+"kw": [
+"子どもの頃/こどものころ|kodomo no koro",
+"ゲーム/げーむ|geemu/gemu"
+],
+"n": "子どもの頃、ゲームボーイでポケモンをよくしました。とても懐かしいです。",
+"x": "Romaji: Kodomo no koro, geemu booi de pokemon o yoku shimashita. Totemo natsukashii desu. · よく = oft. ゲームをする = spielen (Videospiele)."
+}
+],
+"tk": "にんてんどうは ひゃくさんじゅうねんいじょうまえに きょうとで うまれたかいしゃです。 さいしょは はなふだと いうカードを つくって いました。 そのご、 おもちゃを つくり、 せんきゅうひゃくはちじゅうねんだいに ファミコンを はつばいしました。 スーパーマリオは だいヒットして、 せかいちゅうで うれました。 ゲームボーイや Wiiも ゆうめいです。 いまは スイッチが にんきで、 いえでも そとでも あそべます。 おおくの おとなに とって、 マリオの おんがくは こどもの ころを おもいださせるなつかしいおとです。",
+"tr": "Nintendou wa hyaku sanjuu nen ijou mae ni Kyoto de umareta kaisha desu. Saisho wa hanafuda to iu kaado o tsukutte imashita. Sono go, omocha o tsukuri, sen kyuuhyaku hachijuu nen dai ni famikon o hatsubai shimashita. Suupaa Mario wa daihitto shite, sekaichuu de uremashita. Geemu booi ya Wii mo yuumei desu. Ima wa suitchi ga ninki de, ie de mo soto de mo asobemasu. Ooku no otona ni totte, Mario no ongaku wa kodomo no koro o omoidasaseru natsukashii oto desu."
+},
+{
+"topic": "Geschichte",
+"title": "Von Edo nach Tokio",
+"v": [
+{
+"t": "首都",
+"m": "Hauptstadt",
+"y": "neutral",
+"e": "東京は日本の首都です。",
+"d": "Tokio ist die Hauptstadt Japans.",
+"k": "しゅと",
+"r": "shuto",
+"ek": "とうきょうは にほんの しゅとです。",
+"er": "Tokyo wa Nihon no shuto desu."
+},
+{
+"t": "名前を変える",
+"m": "den Namen ändern",
+"y": "neutral",
+"e": "町は名前を変えました。",
+"d": "Die Stadt änderte ihren Namen.",
+"k": "なまえをかえる",
+"r": "namae o kaeru",
+"ek": "まちは なまえを かえました。",
+"er": "Machi wa namae o kaemashita."
+},
+{
+"t": "火事",
+"m": "Brand, Feuer",
+"y": "neutral",
+"e": "昔の江戸は火事が多かったです。",
+"d": "Im alten Edo gab es viele Brände.",
+"k": "かじ",
+"r": "kaji",
+"ek": "むかしの えどは かじが おおかったです。",
+"er": "Mukashi no Edo wa kaji ga ookatta desu."
+},
+{
+"t": "地震",
+"m": "Erdbeben",
+"y": "neutral",
+"e": "日本は地震が多い国です。",
+"d": "Japan ist ein Land mit vielen Erdbeben.",
+"k": "じしん",
+"r": "jishin",
+"ek": "にほんは じしんが おおいくにです。",
+"er": "Nihon wa jishin ga ooi kuni desu."
+},
+{
+"t": "建て直す",
+"m": "wieder aufbauen",
+"y": "neutral",
+"e": "町を何度も建て直しました。",
+"d": "Man hat die Stadt mehrmals wieder aufgebaut.",
+"k": "たてなおす",
+"r": "tatenaosu",
+"ek": "まちを なんども たてなおしました。",
+"er": "Machi o nan do mo tatenaoshimashita."
+},
+{
+"t": "人口",
+"m": "Bevölkerung, Einwohnerzahl",
+"y": "neutral",
+"e": "東京の人口は約千四百万人です。",
+"d": "Tokio hat etwa 14 Millionen Einwohner.",
+"k": "じんこう",
+"r": "jinkou",
+"ek": "とうきょうの じんこうは やくせんよんひゃくまんにんです。",
+"er": "Tokyo no jinkou wa yakusen yonhyaku mannin desu."
+}
+],
+"text": "昔、東京は江戸という名前でした。千八百六十八年に天皇が京都から江戸に移り、町は「東の京」という意味の東京に[[名前を変えました]]。それから東京は日本の[[首都]]になりました。江戸は昔から[[火事]]が多い町で、東京になってからも大きな[[地震]]や戦争で何度も壊れました。でも、人々はそのたびに町を[[建て直しました]]。今、東京の[[人口]]は約千四百万人で、世界で最も大きい都市の一つです。",
+"de": "Früher hieß Tokio Edo. 1868 zog der Kaiser von Kyoto nach Edo, und die Stadt änderte ihren Namen in Tokio, was „östliche Hauptstadt“ bedeutet. Seitdem ist Tokio die Hauptstadt Japans. Edo war schon immer eine Stadt mit vielen Bränden, und auch als Tokio wurde sie durch große Erdbeben und Kriege mehrmals zerstört. Doch jedes Mal bauten die Menschen die Stadt wieder auf. Heute hat Tokio etwa 14 Millionen Einwohner und ist eine der größten Städte der Welt.",
+"tasks": [
+{
+"p": "Früher hieß Tokio Edo.",
+"h": "昔 = früher; 〜という名前でした",
+"a": [
+"昔、東京は江戸という名前でした。",
+"昔、東京は江戸と呼ばれていました。",
+"昔、東京は江戸でした。"
+],
+"n": "昔、東京は江戸という名前でした。",
+"x": "〜という名前 = mit dem Namen … 呼ばれる = genannt werden (Passiv).",
+"ak": [
+"むかし、とうきょうはえどというなまえでした。",
+"むかし、とうきょうはえどとよばれていました。",
+"むかし、とうきょうはえどでした。"
+],
+"ar": [
+"Mukashi, Tokyo wa Edo to iu namae deshita.",
+"Mukashi, Tokyo wa Edo to yobarete imashita.",
+"Mukashi, Tokyo wa Edo deshita."
+]
+},
+{
+"p": "Tokio ist die Hauptstadt Japans.",
+"h": "首都; の für Zugehörigkeit",
+"a": [
+"東京は日本の首都です。",
+"東京は日本の首都だ。"
+],
+"n": "東京は日本の首都です。",
+"x": "の verbindet Nomen: 日本の首都 = die Hauptstadt Japans.",
+"ak": [
+"とうきょうはにほんのしゅとです。",
+"とうきょうはにほんのしゅとだ。"
+],
+"ar": [
+"Tokyo wa Nihon no shuto desu.",
+"Tokyo wa Nihon no shuto da."
+]
+},
+{
+"p": "Jedes Mal bauten die Menschen die Stadt wieder auf.",
+"h": "そのたびに = jedes Mal; 建て直す",
+"a": [
+"人々はそのたびに町を建て直しました。",
+"そのたびに人々は町を建て直しました。",
+"そのたびに、町を建て直しました。"
+],
+"n": "人々はそのたびに町を建て直しました。",
+"x": "〜直す an den Verbstamm = etwas neu/noch einmal machen: 建て直す, 書き直す.",
+"ak": [
+"ひとびとはそのたびにまちをたてなおしました。",
+"そのたびにひとびとはまちをたてなおしました。",
+"そのたびに、まちをたてなおしました。"
+],
+"ar": [
+"Hitobito wa sono tabi ni machi o tatenaoshimashita.",
+"Sono tabi ni hitobito wa machi o tatenaoshimashita.",
+"Sono tabi ni, machi o tatenaoshimashita."
+]
+}
+],
+"tk": "むかし、 とうきょうは えどと いうなまえでした。 せんはっぴゃくろくじゅうはちねんに てんのうが きょうとから えどに うつり、 まちは「ひがしの きょう」と いういみの とうきょうに なまえを かえました。 それから とうきょうは にほんの しゅとに なりました。 えどは むかしから かじが おおいまちで、 とうきょうに なってからも おおきなじしんや せんそうで なんども こわれました。 でも、 ひとびとは そのたびに まちを たてなおしました。 いま、 とうきょうの じんこうは やくせんよんひゃくまんにんで、 せかいで もっともおおきいとしの ひとつです。",
+"tr": "Mukashi, Tokyo wa Edo to iu namae deshita. Sen happyaku rokujuu hachi nen ni tennou ga Kyoto kara Edo ni utsuri, machi wa \"higashi no kyou\" to iu imi no Tokyo ni namae o kaemashita. Sore kara Tokyo wa Nihon no shuto ni narimashita. Edo wa mukashi kara kaji ga ooi machi de, Tokyo ni natte kara mo ookina jishin ya sensou de nan do mo kowaremashita. De mo, hitobito wa sono tabi ni machi o tatenaoshimashita. Ima, Tokyo no jinkou wa yakusen yonhyaku mannin de, sekai de mottomo ookii toshi no hitotsu desu."
+},
+{
+"topic": "Wirtschaft",
+"title": "Der 100-Yen-Shop",
+"v": [
+{
+"t": "安い",
+"m": "billig",
+"y": "neutral",
+"e": "この店は本当に安いです。",
+"d": "Dieser Laden ist wirklich billig.",
+"k": "やすい",
+"r": "yasui",
+"ek": "このみせは ほんとうに やすいです。",
+"er": "Kono mise wa hontou ni yasui desu."
+},
+{
+"t": "値段",
+"m": "Preis",
+"y": "neutral",
+"e": "値段はすべて同じです。",
+"d": "Alle Preise sind gleich.",
+"k": "ねだん",
+"r": "nedan",
+"ek": "ねだんは すべておなじです。",
+"er": "Nedan wa subete onaji desu."
+},
+{
+"t": "品質",
+"m": "Qualität",
+"y": "neutral",
+"e": "品質もいいです。",
+"d": "Auch die Qualität ist gut.",
+"k": "ひんしつ",
+"r": "hinshitsu",
+"ek": "ひんしつも いいです。",
+"er": "Hinshitsu mo ii desu."
+},
+{
+"t": "節約する",
+"m": "sparen",
+"y": "neutral",
+"e": "毎月お金を節約しています。",
+"d": "Ich spare jeden Monat Geld.",
+"k": "せつやくする",
+"r": "setsuyaku suru",
+"ek": "まいつきおかねを せつやくして います。",
+"er": "Maitsuki okane o setsuyaku shite imasu."
+},
+{
+"t": "つい",
+"m": "unwillkürlich, aus Versehen",
+"y": "Umgangssprache",
+"e": "つい買いすぎてしまいます。",
+"d": "Ich kaufe unwillkürlich zu viel.",
+"k": "つい",
+"r": "tsui",
+"ek": "ついかいすぎて しまいます。",
+"er": "Tsui kai sugite shimaimasu."
+},
+{
+"t": "〜すぎる",
+"m": "zu sehr / zu viel …",
+"y": "neutral",
+"e": "食べすぎました。",
+"d": "Ich habe zu viel gegessen.",
+"k": "〜すぎる",
+"r": "sugiru",
+"ek": "たべすぎました。",
+"er": "Tabe sugimashita."
+}
+],
+"text": "日本の百円ショップでは、ほとんどの商品が百円（税込み百十円）で買えます。ダイソーは一番有名なチェーンで、世界中に店があります。[[値段]]はとても[[安い]]ですが、[[品質]]も意外にいいです。台所用品、文房具、化粧品など、何でもあります。お金を[[節約したい]]学生や家族に人気です。でも、気をつけてください。安いので、[[つい]]必要じゃない物まで買い[[すぎて]]しまう人も多いです。",
+"de": "In japanischen 100-Yen-Shops kann man fast alle Waren für 100 Yen (inklusive Steuer 110 Yen) kaufen. Daiso ist die bekannteste Kette und hat Läden auf der ganzen Welt. Die Preise sind sehr niedrig, aber auch die Qualität ist überraschend gut. Küchenartikel, Schreibwaren, Kosmetik – es gibt alles. Bei Studenten und Familien, die Geld sparen wollen, ist er beliebt. Aber Vorsicht: Weil alles billig ist, kaufen viele unwillkürlich zu viel, sogar Dinge, die sie nicht brauchen.",
+"tasks": [
+{
+"p": "Die Preise sind billig, aber die Qualität ist auch gut.",
+"h": "〜が = aber; も = auch",
+"a": [
+"値段は安いですが、品質もいいです。",
+"値段は安いけど、品質もいい。",
+"値段は安いですが、品質も良いです。"
+],
+"n": "値段は安いですが、品質もいいです。",
+"x": "が am Satzende verbindet Gegensätze (aber). も ersetzt は/が und bedeutet „auch“.",
+"ak": [
+"ねだんはやすいですが、ひんしつもいいです。",
+"ねだんはやすいけど、ひんしつもいい。",
+"ねだんはやすいですが、ひんしつもよいです。"
+],
+"ar": [
+"Nedan wa yasui desu ga, hinshitsu mo ii desu.",
+"Nedan wa yasuikedo, hinshitsu mo ii.",
+"Nedan wa yasui desu ga, hinshitsu mo yoi desu."
+]
+},
+{
+"p": "Ich möchte Geld sparen.",
+"h": "〜たい = möchte",
+"a": [
+"お金を節約したいです。",
+"お金を節約したい。",
+"お金を貯めたいです。"
+],
+"n": "お金を節約したいです。",
+"x": "Verbstamm + たい = möchte. 節約する → 節約したい. 貯める = ansparen.",
+"ak": [
+"おかねをせつやくしたいです。",
+"おかねをせつやくしたい。",
+"おかねをためたいです。"
+],
+"ar": [
+"Okane o setsuyaku shitai desu.",
+"Okane o setsuyaku shitai.",
+"Okane o tametai desu."
+]
+},
+{
+"p": "Ich kaufe unwillkürlich zu viel.",
+"h": "つい + 〜すぎてしまう",
+"a": [
+"つい買いすぎてしまいます。",
+"つい買いすぎてしまう。",
+"つい買いすぎちゃいます。"
+],
+"n": "つい買いすぎてしまいます。",
+"x": "〜てしまう = (leider) passiert. Umgangssprachlich: 〜ちゃう.",
+"ak": [
+"ついかいすぎてしまいます。",
+"ついかいすぎてしまう。",
+"ついかいすぎちゃいます。"
+],
+"ar": [
+"Tsui kai sugite shimaimasu.",
+"Tsui kai sugite shimau.",
+"Tsui kai sugichaimasu."
+]
+}
+],
+"tk": "にほんの ひゃくえんショップでは、 ほとんどの しょうひんが ひゃくえん（ぜいこみひゃくじゅうえん）で かえます。 ダイソーは いちばんゆうめいなチェーンで、 せかいちゅうに みせが あります。 ねだんは とてもやすいですが、 ひんしつも いがいにいいです。 だいどころようひん、 ぶんぼうぐ、 けしょうひんなど、 なんでも あります。 おかねを せつやくしたいがくせいや かぞくに にんきです。 でも、 きを つけて ください。 やすいので、 ついひつようじゃないものまで かいすぎて しまうひとも おおいです。",
+"tr": "Nihon no hyaku en shoppu de wa, hotondo no shouhin ga hyaku en (zeikomi hyaku juu en) de kaemasu. Daisoo wa ichiban yuumei na cheen de, sekaichuu ni mise ga arimasu. Nedan wa totemo yasui desu ga, hinshitsu mo igai ni ii desu. Daidokoroyouhin, bunbou gu, keshouhin nado, nan de mo arimasu. Okane o setsuyaku shitai gakusei ya kazoku ni ninki desu. De mo, ki o tsukete kudasai. Yasui node, tsui hitsuyou ja nai mono made kai sugite shimau hito mo ooi desu."
+},
+{
+"topic": "Reisen",
+"title": "Onsen – Regeln im heißen Bad",
+"v": [
+{
+"t": "温泉",
+"m": "heiße Quelle, Thermalbad",
+"y": "neutral",
+"e": "週末に温泉へ行きました。",
+"d": "Am Wochenende war ich in einer heißen Quelle.",
+"k": "おんせん",
+"r": "onsen",
+"ek": "しゅうまつに おんせんへ いきました。",
+"er": "Shuumatsu ni onsen e ikimashita."
+},
+{
+"t": "体を洗う",
+"m": "sich waschen (den Körper)",
+"y": "neutral",
+"e": "入る前に体を洗います。",
+"d": "Bevor man hineingeht, wäscht man sich.",
+"k": "からだをあらう",
+"r": "karada o arau",
+"ek": "はいるまえに からだを あらいます。",
+"er": "Hairu mae ni karada o araimasu."
+},
+{
+"t": "入れ墨",
+"m": "Tätowierung",
+"y": "neutral",
+"e": "入れ墨がある人は入れません。",
+"d": "Menschen mit Tattoos dürfen nicht hinein.",
+"k": "いれずみ",
+"r": "irezumi",
+"ek": "いれずみが あるひとは いれません。",
+"er": "Irezumi ga aru hito wa iremasen."
+},
+{
+"t": "〜てはいけない",
+"m": "man darf nicht …",
+"y": "neutral",
+"e": "写真を撮ってはいけません。",
+"d": "Man darf keine Fotos machen.",
+"k": "〜てはいけない",
+"r": "te wa ikenai",
+"ek": "しゃしんを とっては いけません。",
+"er": "Shashin o totte wa ikemasen."
+},
+{
+"t": "気持ちいい",
+"m": "angenehm, wohltuend",
+"y": "neutral",
+"e": "お湯がとても気持ちいいです。",
+"d": "Das Wasser ist sehr angenehm.",
+"k": "きもちいい",
+"r": "kimochi ii",
+"ek": "おゆが とてもきもちいいです。",
+"er": "Oyu ga totemo kimochi ii desu."
+},
+{
+"t": "恥ずかしい",
+"m": "peinlich; schüchtern",
+"y": "neutral",
+"e": "最初は少し恥ずかしかったです。",
+"d": "Anfangs war es mir etwas peinlich.",
+"k": "はずかしい",
+"r": "hazukashii",
+"ek": "さいしょは すこしはずかしかったです。",
+"er": "Saisho wa sukoshi hazukashikatta desu."
+}
+],
+"text": "日本には三千以上の[[温泉]]があります。初めて行く外国人は、ルールを知っておくと安心です。まず、服を全部脱いで、お湯に入る前に必ず[[体を洗います]]。タオルをお湯に入れて[[はいけません]]。また、[[入れ墨]]がある人は入れない温泉もありますが、最近はシールで隠せば大丈夫な所も増えています。最初は裸になるのが少し[[恥ずかしい]]かもしれません。でも、雪を見ながら入る露天風呂は本当に[[気持ちいい]]です。",
+"de": "In Japan gibt es über 3.000 heiße Quellen. Für Ausländer, die zum ersten Mal hingehen, ist es beruhigend, die Regeln zu kennen. Zuerst zieht man alle Kleider aus und wäscht sich unbedingt, bevor man ins Wasser steigt. Man darf das Handtuch nicht ins Wasser tun. Außerdem gibt es Bäder, in die Menschen mit Tattoos nicht hineindürfen, aber es gibt immer mehr Orte, an denen es in Ordnung ist, wenn man es mit einem Pflaster abdeckt. Anfangs ist es vielleicht etwas peinlich, nackt zu sein. Aber ein Freiluftbad, in dem man sitzt und den Schnee betrachtet, ist wirklich wohltuend.",
+"tasks": [
+{
+"p": "Bevor man ins Wasser geht, wäscht man sich.",
+"h": "〜前に = bevor (Wörterbuchform + 前に)",
+"a": [
+"お湯に入る前に体を洗います。",
+"お湯に入る前に、体を洗います。",
+"入る前に体を洗います。"
+],
+"n": "お湯に入る前に体を洗います。",
+"x": "Wörterbuchform + 前に = bevor. Auch wenn der Hauptsatz in der Vergangenheit steht, bleibt 入る unverändert.",
+"ak": [
+"おゆにはいるまえにからだをあらいます。",
+"おゆにはいるまえに、からだをあらいます。",
+"はいるまえにからだをあらいます。"
+],
+"ar": [
+"Oyu ni hairu mae ni karada o araimasu.",
+"Oyu ni hairu mae ni, karada o araimasu.",
+"Hairu mae ni karada o araimasu."
+]
+},
+{
+"p": "Man darf das Handtuch nicht ins Wasser tun.",
+"h": "〜てはいけない",
+"a": [
+"タオルをお湯に入れてはいけません。",
+"タオルをお湯に入れてはいけない。",
+"タオルをお湯に入れちゃだめです。"
+],
+"n": "タオルをお湯に入れてはいけません。",
+"x": "て-Form + はいけません = Verbot. Umgangssprachlich: 〜ちゃだめ.",
+"ak": [
+"タオルをおゆにいれてはいけません。",
+"タオルをおゆにいれてはいけない。",
+"タオルをおゆにいれちゃだめです。"
+],
+"ar": [
+"Taoru o oyu ni irete wa ikemasen.",
+"Taoru o oyu ni irete wa ikenai.",
+"Taoru o oyu ni irecha dame desu."
+]
+},
+{
+"p": "Das Freiluftbad war wirklich wohltuend.",
+"h": "気持ちいい – Vergangenheit: 気持ちよかった",
+"a": [
+"露天風呂は本当に気持ちよかったです。",
+"露天風呂は本当に気持ち良かったです。",
+"露天風呂は本当に気持ちよかった。"
+],
+"n": "露天風呂は本当に気持ちよかったです。",
+"x": "いい ist unregelmäßig: Vergangenheit = よかった (nicht いかった).",
+"ak": [
+"ろてんふろはほんとうにきもちよかったです。",
+"ろてんふろはほんとうにきもちよかったです。",
+"ろてんふろはほんとうにきもちよかった。"
+],
+"ar": [
+"Roten furo wa hontou ni kimochi yokatta desu.",
+"Roten furo wa hontou ni kimochi yokatta desu.",
+"Roten furo wa hontou ni kimochi yokatta."
+]
+}
+],
+"tk": "にほんには さんぜんいじょうの おんせんが あります。 はじめていくがいこくにんは、 ルールを しって おくと あんしんです。 まず、 ふくを ぜんぶぬいで、 おゆに はいるまえに かならずからだを あらいます。 タオルを おゆに いれては いけません。 また、 いれずみが あるひとは いれないおんせんも ありますが、 さいきんは シールで かくせば だいじょうぶなところも ふえて います。 さいしょは はだかに なるのが すこしはずかしいかも しれません。 でも、 ゆきを みながら はいるろてんふろは ほんとうに きもちいいです。",
+"tr": "Nihon ni wa sanzen ijou no onsen ga arimasu. Hajimete iku gaikokunin wa, ruuru o shitte okuto anshin desu. Mazu, fuku o zenbu nuide, oyu ni hairu mae ni kanarazu karada o araimasu. Taoru o oyu ni irete wa ikemasen. Mata, irezumi ga aru hito wa irenai onsen mo arimasu ga, saikin wa shiiru de kakuseba daijoubu na tokoro mo fuete imasu. Saisho wa hadaka ni naru no ga sukoshi hazukashii ka mo shiremasen. De mo, yuki o minagara hairu roten furo wa hontou ni kimochi ii desu."
+},
+{
+"topic": "Sport",
+"title": "Sumo – Tradition und Regeln",
+"v": [
+{
+"t": "力士",
+"m": "Sumoringer",
+"y": "neutral",
+"e": "力士はとても大きいです。",
+"d": "Sumoringer sind sehr groß.",
+"k": "りきし",
+"r": "rikishi",
+"ek": "りきしは とてもおおきいです。",
+"er": "Rikishi wa totemo ookii desu."
+},
+{
+"t": "土俵",
+"m": "Sumo-Ring",
+"y": "Fachbegriff",
+"e": "土俵から出たら負けです。",
+"d": "Wer aus dem Ring tritt, hat verloren.",
+"k": "どひょう",
+"r": "dohyou",
+"ek": "どひょうから でたらまけです。",
+"er": "Dohyou kara detara make desu."
+},
+{
+"t": "負ける",
+"m": "verlieren",
+"y": "neutral",
+"e": "昨日の試合で負けました。",
+"d": "Gestern habe ich das Spiel verloren.",
+"k": "まける",
+"r": "makeru",
+"ek": "きのうの しあいで まけました。",
+"er": "Kinou no shiai de makemashita."
+},
+{
+"t": "勝つ",
+"m": "gewinnen",
+"y": "neutral",
+"e": "横綱が勝ちました。",
+"d": "Der Yokozuna hat gewonnen.",
+"k": "かつ",
+"r": "katsu",
+"ek": "よこづなが かちました。",
+"er": "Yokozuna ga kachimashita."
+},
+{
+"t": "体重",
+"m": "Körpergewicht",
+"y": "neutral",
+"e": "体重が百五十キロあります。",
+"d": "Er wiegt 150 Kilo.",
+"k": "たいじゅう",
+"r": "taijuu",
+"ek": "たいじゅうが ひゃくごじゅうキロあります。",
+"er": "Taijuu ga hyaku gojuu kiro arimasu."
+},
+{
+"t": "厳しい",
+"m": "streng, hart",
+"y": "neutral",
+"e": "練習はとても厳しいです。",
+"d": "Das Training ist sehr hart.",
+"k": "きびしい",
+"r": "kibishii",
+"ek": "れんしゅうは とてもきびしいです。",
+"er": "Renshuu wa totemo kibishii desu."
+}
+],
+"text": "相撲は日本の国技で、千年以上の歴史があります。二人の[[力士]]が丸い[[土俵]]の中で戦います。足の裏以外が地面につくか、土俵の外に出たら[[負け]]です。試合はたいてい数秒で終わります。力士の[[体重]]は百五十キロ以上のことも多いです。彼らは「部屋」と呼ばれる所に住み、朝早くから[[厳しい]]練習をします。最近はモンゴル出身の力士がたくさん[[勝って]]いて、一番上の横綱になった人もいます。",
+"de": "Sumo ist Japans Nationalsport und hat eine über tausendjährige Geschichte. Zwei Ringer kämpfen in einem runden Ring. Wer mit etwas anderem als den Fußsohlen den Boden berührt oder aus dem Ring tritt, hat verloren. Ein Kampf dauert meist nur wenige Sekunden. Sumoringer wiegen oft über 150 Kilo. Sie wohnen in sogenannten „Ställen“ und trainieren ab frühmorgens hart. In letzter Zeit gewinnen viele Ringer aus der Mongolei, und manche sind sogar Yokozuna geworden, der höchste Rang.",
+"tasks": [
+{
+"q": 1,
+"p": "相撲ではどうしたら負けですか？",
+"h": "Wann verliert man beim Sumo? (〜たら)",
+"kw": [
+"外/そと|soto",
+"出/で|de",
+"地面/じめん|jimen"
+],
+"n": "土俵の外に出たり、足の裏以外が地面についたりしたら負けです。",
+"x": "Romaji: Dohyou no soto ni detari, ashi no ura igai ga jimen ni tsuitari shitara make desu. · 〜たら = wenn/falls. 以外 = außer."
+},
+{
+"q": 1,
+"p": "力士はどんな生活をしていますか？",
+"h": "Wie leben Sumoringer? (部屋, 練習)",
+"kw": [
+"部屋/へや|heya",
+"練習/れんしゅう|renshuu/renshu"
+],
+"n": "「部屋」に住んで、朝早くから厳しい練習をしています。",
+"x": "Romaji: \"heya\" ni sunde, asa hayaku kara kibishii renshuu o shite imasu. · 〜と呼ばれる = genannt werden. 朝早く = frühmorgens."
+},
+{
+"q": 1,
+"p": "あなたが好きなスポーツは何ですか？どうしてですか？",
+"h": "Welchen Sport magst du und warum? (〜が好きです、〜からです)",
+"kw": [
+"好き/すき|suki",
+"から|kara"
+],
+"n": "サッカーが好きです。ボルシアMGのファンで、スタジアムの雰囲気が最高だからです。",
+"x": "Romaji: Sakkaa ga suki desu. Borushia MG no fan de, sutajiamu no fun'iki ga saikou da kara desu. · 〜が好きです = ich mag … 雰囲気 = Atmosphäre. 最高 = das Beste, großartig."
+}
+],
+"tk": "すもうは にほんの こくぎで、 せんねんいじょうの れきしが あります。 ふたりの りきしが まるいどひょうの なかで たたかいます。 あしの うらいがいが じめんに つくか、 どひょうの そとに でたらまけです。 しあいは たいていすうびょうで おわります。 りきしの たいじゅうは ひゃくごじゅうキロいじょうの ことも おおいです。 かれらは「へや」と よばれるところに すみ、 あさはやくから きびしいれんしゅうを します。 さいきんは モンゴルしゅっしんの りきしが たくさんかって いて、 いちばんうえの よこづなに なったひとも います。",
+"tr": "Sumou wa Nihon no kokugi de, sen nen ijou no rekishi ga arimasu. Futari no rikishi ga marui dohyou no naka de tatakaimasu. Ashi no ura igai ga jimen ni tsuku ka, dohyou no soto ni detara make desu. Shiai wa taitei suu byou de owarimasu. Rikishi no taijuu wa hyaku gojuu kiro ijou no koto mo ooi desu. Karera wa \"heya\" to yobareru tokoro ni sumi, asa hayaku kara kibishii renshuu o shimasu. Saikin wa Mongoru shusshin no rikishi ga takusan katte ite, ichiban ue no yokozuna ni natta hito mo imasu."
+}
+]

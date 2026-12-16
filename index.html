@@ -570,7 +570,7 @@ const romN=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/o
 function checkTask(task,input){const s=String(input||"").trim();if(!s)return{v:0,sc:0};
  if(task.q){const kws=task.kw||[];if(!kws.length)return{v:1,sc:.5};
   const ni=S.lang==="ja"?(/[a-z]/i.test(s)?romN(s):jnorm(s)):norm(s);
-  const hit=kws.filter(k=>{const kk=S.lang==="ja"?(/[a-z]/i.test(s)?romN(k.split("|")[1]||k):jnorm(k.split("|")[0])):norm(k);return kk&&ni.includes(kk)}).length;
+  const hit=kws.filter(k=>{const alts=S.lang==="ja"?(/[a-z]/i.test(s)?(k.split("|")[1]||k).split("/").map(romN):k.split("|")[0].split("/").map(jnorm)):[norm(k)];return alts.some(kk=>kk&&ni.includes(kk))}).length;
   const r=hit/kws.length;return{v:r>=.67?2:r>=.34?1:0,sc:r}}
  let best=0;
  if(S.lang==="ja"){if(/[a-z]/i.test(s)){const x=romN(s);(task.ar||[]).forEach(a=>best=Math.max(best,sim(x,romN(a))))}
