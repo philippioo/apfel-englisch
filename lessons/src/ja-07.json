@@ -1,0 +1,1256 @@
+[
+{
+"topic": "Geschichte",
+"title": "Die Mongoleninvasionen und der „Götterwind“",
+"v": [
+{
+"t": "襲来",
+"m": "Angriff, Invasion",
+"y": "gehoben",
+"e": "モンゴル軍が二度襲来しました。",
+"d": "Das mongolische Heer griff zweimal an.",
+"k": "しゅうらい",
+"r": "shuurai",
+"ek": "モンゴルぐんが にどしゅうらいしました。",
+"er": "Mongoru gun ga ni do shuurai shimashita."
+},
+{
+"t": "撃退する",
+"m": "zurückschlagen",
+"y": "gehoben",
+"e": "敵を撃退しました。",
+"d": "Man schlug den Feind zurück.",
+"k": "げきたいする",
+"r": "gekitai suru",
+"ek": "てきを げきたいしました。",
+"er": "Teki o gekitai shimashita."
+},
+{
+"t": "嵐",
+"m": "Sturm",
+"y": "neutral",
+"e": "激しい嵐が来ました。",
+"d": "Ein heftiger Sturm kam.",
+"k": "あらし",
+"r": "arashi",
+"ek": "はげしいあらしが きました。",
+"er": "Hageshii arashi ga kimashita."
+},
+{
+"t": "神風",
+"m": "Götterwind (Kamikaze)",
+"y": "Fachbegriff",
+"e": "人々はその嵐を神風と呼びました。",
+"d": "Die Menschen nannten den Sturm Götterwind.",
+"k": "かみかぜ",
+"r": "kamikaze",
+"ek": "ひとびとは そのあらしを かみかぜと よびました。",
+"er": "Hitobito wa sono arashi o kamikaze to yobimashita."
+},
+{
+"t": "防ぐ",
+"m": "verhindern, abwehren",
+"y": "neutral",
+"e": "石の壁で上陸を防ぎました。",
+"d": "Mit Steinmauern verhinderte man die Landung.",
+"k": "ふせぐ",
+"r": "fusegu",
+"ek": "いしの かべで じょうりくを ふせぎました。",
+"er": "Ishi no kabe de jouriku o fusegimashita."
+},
+{
+"t": "恩賞",
+"m": "Belohnung (für Verdienste)",
+"y": "gehoben",
+"e": "武士は恩賞をもらえませんでした。",
+"d": "Die Krieger bekamen keine Belohnung.",
+"k": "おんしょう",
+"r": "onshou",
+"ek": "ぶしは おんしょうを もらえませんでした。",
+"er": "Bushi wa onshou o moraemasen deshita."
+}
+],
+"text": "十三世紀、ユーラシア大陸の大部分を支配していたモンゴル帝国は、日本にも服従を求めました。鎌倉幕府がこれを断ったため、千二百七十四年と千二百八十一年の二度、モンゴルと高麗の大軍が九州に[[襲来]]しました。日本の武士たちは、集団で戦うモンゴル軍の戦い方や火薬の武器に苦しみました。二度目の襲来に備えて、幕府は博多湾の海岸に石の壁を作り、敵の上陸を[[防ぎました]]。そして、どちらの時も激しい[[嵐]]が起こり、多くの船が沈んで、モンゴル軍は撤退しました。人々はこれを神が送った「[[神風]]」と呼びました。しかし、敵を[[撃退した]]ものの、新しい土地を得たわけではなかったので、武士たちは十分な[[恩賞]]をもらえませんでした。この不満が幕府の衰退につながったと言われています。",
+"de": "Im 13. Jahrhundert forderte das Mongolenreich, das einen Großteil Eurasiens beherrschte, auch von Japan Unterwerfung. Weil das Kamakura-Shogunat ablehnte, griffen 1274 und 1281 zweimal große Heere der Mongolen und Goryeos Kyushu an. Die japanischen Krieger hatten mit der Kampfweise der Mongolen, die in Gruppen kämpften, und mit ihren Schwarzpulverwaffen zu kämpfen. Zur Vorbereitung auf den zweiten Angriff baute das Shogunat an der Küste der Bucht von Hakata Steinmauern und verhinderte so die Landung des Feindes. Und beide Male kam ein heftiger Sturm auf, viele Schiffe sanken, und das mongolische Heer zog sich zurück. Die Menschen nannten dies den von den Göttern gesandten „Götterwind“. Obwohl man den Feind zurückgeschlagen hatte, hatte man jedoch kein neues Land gewonnen, sodass die Krieger keine ausreichende Belohnung erhielten. Diese Unzufriedenheit soll zum Niedergang des Shogunats geführt haben.",
+"tasks": [
+{
+"p": "Zur Vorbereitung auf den Angriff baute man Steinmauern.",
+"h": "〜に備えて = zur Vorbereitung auf",
+"a": [
+"襲来に備えて、石の壁を作りました。",
+"襲来に備えて石の壁を作りました。",
+"攻撃に備えて、石の壁を作りました。"
+],
+"n": "襲来に備えて、石の壁を作りました。",
+"x": "〜に備えて = in Vorbereitung auf, für den Fall von (N2).",
+"ak": [
+"しゅうらいにそなえて、いしのかべをつくりました。",
+"しゅうらいにそなえていしのかべをつくりました。",
+"こうげきにそなえて、いしのかべをつくりました。"
+],
+"ar": [
+"Shuurai ni sonaete, ishi no kabe o tsukurimashita.",
+"Shuurai ni sonaete ishi no kabe o tsukurimashita.",
+"Kougeki ni sonaete, ishi no kabe o tsukurimashita."
+]
+},
+{
+"p": "Obwohl man den Feind zurückschlug, gewann man kein Land.",
+"h": "〜ものの (L51)",
+"a": [
+"敵を撃退したものの、土地は得られませんでした。",
+"敵を撃退したものの、新しい土地を得られなかった。",
+"敵を撃退したものの、土地を得ることはできませんでした。"
+],
+"n": "敵を撃退したものの、土地は得られませんでした。",
+"x": "〜ものの = zwar …, aber. 得る → 得られる (können).",
+"ak": [
+"てきをげきたいしたものの、とちはえられませんでした。",
+"てきをげきたいしたものの、あたらしいとちをえられなかった。",
+"てきをげきたいしたものの、とちをえることはできませんでした。"
+],
+"ar": [
+"Teki o gekitai shita mono no, tochi wa eraremasen deshita.",
+"Teki o gekitai shita mono no, atarashii tochi o erarenakatta.",
+"Teki o gekitai shita mono no, tochi o eru koto wa dekimasen deshita."
+]
+},
+{
+"p": "Diese Unzufriedenheit soll zum Niedergang geführt haben.",
+"h": "〜につながる; 〜と言われている",
+"a": [
+"この不満が衰退につながったと言われています。",
+"この不満が幕府の衰退につながったと言われています。"
+],
+"n": "この不満が幕府の衰退につながったと言われています。",
+"x": "〜と言われている = man sagt, dass … (deutsches „soll“).",
+"ak": [
+"このふまんがすいたいにつながったといわれています。",
+"このふまんがばくふのすいたいにつながったといわれています。"
+],
+"ar": [
+"Kono fuman ga suitai ni tsunagatta to iwarete imasu.",
+"Kono fuman ga bakufu no suitai ni tsunagatta to iwarete imasu."
+]
+}
+],
+"tk": "じゅうさんせいき、 ユーラシアたいりくの だいぶぶんを しはいして いたモンゴルていこくは、 にほん にも ふくじゅうを もとめました。 かまくらばくふが これを ことわったため、 せんにひゃくななじゅうよんねんと せんにひゃくはちじゅういちねんの にど、 モンゴルと こうらいの たいぐんが きゅうしゅうに しゅうらいしました。 にほん の ぶしたちは、 しゅうだんで たたかうモンゴルぐんの たたかいかたや かやくの ぶきに くるしみました。 にどめの しゅうらいに そなえて、 ばくふは はかたわんの かいがんに いしの かべを つくり、 てきの じょうりくを ふせぎました。 そして、 どちらの ときも はげしいあらしが おこり、 おおくの ふねが しずんで、 モンゴルぐんは てったいしました。 ひとびとは これを かみが おくった「かみかぜ」と よびました。 しかし、 てきを げきたいしたものの、 あたらしいとちを えたわけでは なかったので、 ぶしたちは じゅうぶんなおんしょうを もらえませんでした。 このふまんが ばくふの すいたいに つながったと いわれて います。",
+"tr": "Juu san seiki, Yuurashia tairiku no daibubun o shihai shite ita Mongoru teikoku wa, Nihon ni mo fukujuu o motomemashita. Kamakura bakufu ga kore o kotowatta tame, sen nihyaku nanajuu yon nen to sen nihyaku hachijuu ichi nen no ni do, Mongoru to Kourai no taigun ga Kyuushuu ni shuurai shimashita. Nihon no bushitachi wa, shuudan de tatakau Mongoru gun no tatakaikata ya kayaku no buki ni kurushimimashita. Ni dome no shuurai ni sonaete, bakufu wa Hakata wan no kaigan ni ishi no kabe o tsukuri, teki no jouriku o fusegimashita. Soshite, dochira no toki mo hageshii arashi ga okori, ooku no fune ga shizunde, Mongoru gun wa tettai shimashita. Hitobito wa kore o kami ga okutta \"kamikaze\" to yobimashita. Shikashi, teki o gekitai shita mono no, atarashii tochi o eta wake de wa nakatta node, bushitachi wa juubun na onshou o moraemasen deshita. Kono fuman ga bakufu no suitai ni tsunagatta to iwarete imasu."
+},
+{
+"topic": "Wirtschaft",
+"title": "Uniqlo – Kleidung für alle",
+"v": [
+{
+"t": "手頃",
+"m": "erschwinglich, handlich",
+"y": "neutral",
+"e": "手頃な値段で買えます。",
+"d": "Man kann es zu einem erschwinglichen Preis kaufen.",
+"k": "てごろ",
+"r": "tegoro",
+"ek": "てごろなねだんで かえます。",
+"er": "Tegoro na nedan de kaemasu."
+},
+{
+"t": "機能性",
+"m": "Funktionalität",
+"y": "Fachbegriff",
+"e": "機能性の高い服です。",
+"d": "Es ist sehr funktionale Kleidung.",
+"k": "きのうせい",
+"r": "kinousei",
+"ek": "きのうせいの たかいふくです。",
+"er": "Kinousei no takai fuku desu."
+},
+{
+"t": "素材",
+"m": "Material",
+"y": "neutral",
+"e": "新しい素材を開発しました。",
+"d": "Man entwickelte ein neues Material.",
+"k": "そざい",
+"r": "sozai",
+"ek": "あたらしいそざいを かいはつしました。",
+"er": "Atarashii sozai o kaihatsu shimashita."
+},
+{
+"t": "展開する",
+"m": "expandieren, ausbauen",
+"y": "Fachbegriff",
+"e": "世界中に店を展開しています。",
+"d": "Man expandiert mit Läden auf der ganzen Welt.",
+"k": "てんかいする",
+"r": "tenkai suru",
+"ek": "せかいちゅうに みせを てんかいして います。",
+"er": "Sekaichuu ni mise o tenkai shite imasu."
+},
+{
+"t": "定番",
+"m": "Klassiker, Standardartikel",
+"y": "neutral",
+"e": "冬の定番商品です。",
+"d": "Es ist ein Klassiker für den Winter.",
+"k": "ていばん",
+"r": "teiban",
+"ek": "ふゆの ていばんしょうひんです。",
+"er": "Fuyu no teiban shouhin desu."
+},
+{
+"t": "流行に左右されない",
+"m": "unabhängig von Trends",
+"y": "gehoben",
+"e": "流行に左右されないデザインです。",
+"d": "Es ist ein trendunabhängiges Design.",
+"k": "りゅうこうにさゆうされない",
+"r": "ryuukou ni sayuu sarenai",
+"ek": "りゅうこうに さゆうされないデザインです。",
+"er": "Ryuukou ni sayuu sarenai dezain desu."
+}
+],
+"text": "ユニクロは、山口県の小さな紳士服店から始まり、今では世界に二千五百以上の店を[[展開する]]アパレル企業になりました。創業者の柳井正は、「誰でも着られる、良い服を[[手頃]]な値段で」という考えを大切にしてきました。ユニクロの特徴は、[[流行に左右されない]]シンプルなデザインと、高い[[機能性]]です。東レという会社と共同で開発した「ヒートテック」は、体から出る水分で熱を生み出す特別な[[素材]]を使っていて、冬の[[定番]]になりました。自社で企画から販売まで管理するため、品質を保ちながら値段を抑えることができます。一方で、海外の工場の労働環境について批判を受けたこともあり、企業としての{{責任}}も問われています。{{職人}}の技ではなく、技術とデータで勝負する会社です。",
+"de": "Uniqlo begann als kleiner Herrenbekleidungsladen in der Präfektur Yamaguchi und ist heute ein Modeunternehmen mit über 2.500 Läden weltweit. Gründer Tadashi Yanai legte stets Wert auf den Gedanken „Gute Kleidung, die jeder tragen kann, zu erschwinglichen Preisen“. Kennzeichen von Uniqlo sind trendunabhängige, schlichte Designs und hohe Funktionalität. „Heattech“, gemeinsam mit der Firma Toray entwickelt, verwendet ein spezielles Material, das aus der Körperfeuchtigkeit Wärme erzeugt, und wurde zum Winterklassiker. Da das Unternehmen alles von der Planung bis zum Verkauf selbst steuert, kann es die Preise niedrig halten und zugleich die Qualität sichern. Andererseits wurde es auch wegen der Arbeitsbedingungen in ausländischen Fabriken kritisiert, und seine Verantwortung als Unternehmen steht ebenfalls zur Debatte. Es ist eine Firma, die nicht mit Handwerkskunst, sondern mit Technik und Daten antritt.",
+"tasks": [
+{
+"q": 1,
+"p": "ユニクロの服の特徴は何ですか？",
+"h": "Was kennzeichnet Uniqlo-Kleidung? (シンプル, 機能性)",
+"kw": [
+"シンプル/しんぷる|shinpuru",
+"機能性/きのうせい|kinousei/kinosei",
+"手頃/てごろ|tegoro/安/やす|yasu"
+],
+"n": "流行に左右されないシンプルなデザインと、高い機能性、そして手頃な値段です。",
+"x": "Romaji: Ryuukou ni sayuu sarenai shinpuru na dezain to, takai kinousei, soshite tegoro na nedan desu. · 流行に左右される = von Trends abhängen (Passiv von 左右する)."
+},
+{
+"q": 1,
+"p": "どうしてユニクロは値段を抑えられるのですか？",
+"h": "Warum kann Uniqlo günstig sein? (企画から販売まで)",
+"kw": [
+"企画/きかく|kikaku",
+"販売/はんばい|hanbai",
+"管理/かんり|kanri"
+],
+"n": "自社で企画から販売まですべて管理しているからです。",
+"x": "Romaji: Jisha de kikaku kara hanbai made subete kanri shite irukara desu. · 〜から〜まで = von … bis …"
+},
+{
+"q": 1,
+"p": "あなたが服を選ぶ時、何を一番大切にしますか？",
+"h": "Was ist dir bei Kleidung am wichtigsten? (値段, 品質, デザイン)",
+"kw": [
+"値段/ねだん|nedan",
+"品質/ひんしつ|hinshitsu",
+"デザイン/でざいん|dezain"
+],
+"n": "値段と品質のバランスを一番大切にします。長く着られる定番の服が好きです。",
+"x": "Romaji: Nedan to hinshitsu no baransu o ichiban taisetsu ni shimasu. Nagaku kirareru teiban no fuku ga suki desu. · 長く着られる = lange tragbar. バランス = Gleichgewicht."
+}
+],
+"tk": "ユニクロは、 やまぐちけんの ちいさなしんしふくてんから はじまり、 いまでは せかいに にせんごひゃくいじょうの みせを てんかいするアパレルきぎょうに なりました。 そうぎょうしゃの やないただしは、 「だれでも きられる、 よいふくを てごろなねだんで」と いうかんがえを たいせつにして きました。 ユニクロの とくちょうは、 りゅうこうに さゆうされないシンプルなデザインと、 たかいきのうせいです。 トーレ と いうかいしゃと きょうどうで かいはつした「ヒートテック」は、 からだから でるすいぶんで ねつを うみだすとくべつなそざいを つかって いて、 ふゆの ていばんに なりました。 じしゃで きかくから はんばいまで かんりするため、 ひんしつを たもちながら ねだんを おさえることが できます。 いっぽうで、 かいがいの こうじょうの ろうどうかんきょうに ついて ひはんを うけたことも あり、 きぎょうと しての せきにんも とわれて います。 しょくにんの わざでは なく、 ぎじゅつと データで しょうぶするかいしゃです。",
+"tr": "Yunikuro wa, Yamaguchi ken no chiisana shinshi fukuten kara hajimari, ima de wa sekai ni nisen gohyaku ijou no mise o tenkai suru apareru kigyou ni narimashita. Sougyousha no Yanai Tadashi wa, \"dare de mo kirareru, yoi fuku o tegoro na nedan de\" to iu kangae o taisetsu ni shite kimashita. Yunikuro no tokuchou wa, ryuukou ni sayuu sarenai shinpuru na dezain to, takai kinousei desu. Tooree to iu kaisha to kyoudou de kaihatsu shita \"hiito tekku\" wa, karada kara deru suibun de netsu o umidasu tokubetsu na sozai o tsukatte ite, fuyu no teiban ni narimashita. Jisha de kikaku kara hanbai made kanri suru tame, hinshitsu o tamochinagara nedan o osaeru koto ga dekimasu. Ippou de, kaigai no koujou no roudou kankyou ni tsuite hihan o uketa koto mo ari, kigyou to shite no sekinin mo towarete imasu. Shokunin no waza de wa naku, gijutsu to deeta de shoubu suru kaisha desu."
+},
+{
+"topic": "Reisen",
+"title": "Shirakawa-go im Schnee",
+"v": [
+{
+"t": "合掌造り",
+"m": "Gassho-Bauweise (steiles Strohdach)",
+"y": "Fachbegriff",
+"e": "合掌造りの家を見学しました。",
+"d": "Wir besichtigten ein Haus im Gassho-Stil.",
+"k": "がっしょうつくり",
+"r": "gasshou tsukuri",
+"ek": "がっしょうつくりの いえを けんがくしました。",
+"er": "Gasshou tsukuri no ie o kengaku shimashita."
+},
+{
+"t": "豪雪",
+"m": "heftiger Schneefall",
+"y": "gehoben",
+"e": "この地域は豪雪地帯です。",
+"d": "Diese Region ist ein Starkschneegebiet.",
+"k": "ごうせつ",
+"r": "gousetsu",
+"ek": "このちいきは ごうせつちたいです。",
+"er": "Kono chiiki wa gousetsu chitai desu."
+},
+{
+"t": "茅葺き",
+"m": "Strohdach, Reetdach",
+"y": "Fachbegriff",
+"e": "茅葺きの屋根は数十年ごとに替えます。",
+"d": "Das Strohdach wird alle paar Jahrzehnte erneuert.",
+"k": "かやぶき",
+"r": "kayabuki",
+"ek": "かやぶきの やねは すうじゅうねんごとに かえます。",
+"er": "Kayabuki no yane wa suujuu nengoto ni kaemasu."
+},
+{
+"t": "集落",
+"m": "Siedlung, Weiler",
+"y": "neutral",
+"e": "山の中に小さな集落があります。",
+"d": "In den Bergen gibt es eine kleine Siedlung.",
+"k": "しゅうらく",
+"r": "shuuraku",
+"ek": "やまの なかに ちいさなしゅうらくが あります。",
+"er": "Yama no naka ni chiisana shuuraku ga arimasu."
+},
+{
+"t": "保存する",
+"m": "erhalten, bewahren",
+"y": "neutral",
+"e": "古い町並みを保存しています。",
+"d": "Man bewahrt das alte Stadtbild.",
+"k": "ほぞんする",
+"r": "hozon suru",
+"ek": "ふるいまちなみを ほぞんして います。",
+"er": "Furui machinami o hozon shite imasu."
+},
+{
+"t": "助け合う",
+"m": "einander helfen",
+"y": "neutral",
+"e": "村の人たちは助け合って生活しています。",
+"d": "Die Dorfbewohner helfen einander.",
+"k": "たすけあう",
+"r": "tasukeau",
+"ek": "むらの ひとたちは たすけあって せいかつして います。",
+"er": "Mura no hitotachi wa tasukeatte seikatsu shite imasu."
+}
+],
+"text": "岐阜県の白川郷は、山に囲まれた小さな[[集落]]で、千九百九十五年に世界遺産に登録されました。ここには「[[合掌造り]]」と呼ばれる古い家が百以上残っています。両手を合わせたような急な角度の[[茅葺き]]屋根は、冬に何メートルも積もる雪を落としやすくするための工夫です。この地方は日本でも有数の[[豪雪]]地帯だからです。屋根の葺き替えは大変な作業なので、昔から村人たちが「結」と呼ばれる仕組みで[[助け合って]]きました。今も、その伝統を守りながら家を[[保存しています]]。冬の夜、雪の中でライトアップされた集落は、まるで絵本の世界のようです。人気が高く、{{予約}}が必要な日もあります。{{神秘的}}な景色は一生の思い出になるでしょう。",
+"de": "Shirakawa-go in der Präfektur Gifu ist eine kleine, von Bergen umgebene Siedlung, die 1995 als Welterbe eingetragen wurde. Hier sind über hundert alte Häuser im sogenannten „Gassho-Stil“ erhalten. Die steilen Strohdächer, die aussehen wie zum Gebet gefaltete Hände, sind ein Kniff, damit der im Winter meterhoch liegende Schnee leicht herunterrutscht. Denn diese Gegend ist eines der schneereichsten Gebiete Japans. Das Neudecken der Dächer ist schwere Arbeit, deshalb haben sich die Dorfbewohner seit jeher in einem „Yui“ genannten System gegenseitig geholfen. Auch heute bewahrt man die Häuser und pflegt dabei diese Tradition. Die im Schnee beleuchtete Siedlung in einer Winternacht wirkt wie aus einem Bilderbuch. Sie ist sehr beliebt, und an manchen Tagen ist eine Reservierung nötig. Die mystische Landschaft wird wohl eine Erinnerung fürs Leben.",
+"tasks": [
+{
+"p": "Die steilen Dächer sind ein Kniff, damit der Schnee leicht herunterrutscht.",
+"h": "〜やすくするための工夫",
+"a": [
+"急な屋根は、雪を落としやすくするための工夫です。",
+"急な屋根は雪を落としやすくするための工夫です。"
+],
+"n": "急な屋根は、雪を落としやすくするための工夫です。",
+"x": "〜やすくする = leichter machen. 〜ための + Nomen = zum Zweck von.",
+"ak": [
+"きゅうなやねは、ゆきをおとしやすくするためのくふうです。",
+"きゅうなやねはゆきをおとしやすくするためのくふうです。"
+],
+"ar": [
+"Kyuu na yane wa, yuki o otoshiyasuku suru tame no kufuu desu.",
+"Kyuu na yane wa yuki o otoshiyasuku suru tame no kufuu desu."
+]
+},
+{
+"p": "Die Dorfbewohner haben einander seit jeher geholfen.",
+"h": "助け合う; 〜てきた",
+"a": [
+"村人たちは昔から助け合ってきました。",
+"村の人たちは昔から助け合ってきました。",
+"村人は昔から助け合ってきた。"
+],
+"n": "村人たちは昔から助け合ってきました。",
+"x": "〜てきた = von früher bis heute (L19).",
+"ak": [
+"むらびとたちはむかしからたすけあってきました。",
+"むらのひとたちはむかしからたすけあってきました。",
+"むらびとはむかしからたすけあってきた。"
+],
+"ar": [
+"Murabitotachi wa mukashi kara tasukeatte kimashita.",
+"Mura no hitotachi wa mukashi kara tasukeatte kimashita.",
+"Murabito wa mukashi kara tasukeatte kita."
+]
+},
+{
+"p": "Die Siedlung wirkt wie aus einem Bilderbuch.",
+"h": "まるで〜のようだ",
+"a": [
+"集落はまるで絵本の世界のようです。",
+"集落はまるで絵本のようです。",
+"まるで絵本の世界のようだ。"
+],
+"n": "集落はまるで絵本の世界のようです。",
+"x": "まるで〜のよう = genau wie, als ob.",
+"ak": [
+"しゅうらくはまるでえほんのせかいのようです。",
+"しゅうらくはまるでえほんのようです。",
+"まるでえほんのせかいのようだ。"
+],
+"ar": [
+"Shuuraku wa marude ehon no sekai no you desu.",
+"Shuuraku wa marude ehon no you desu.",
+"Marude ehon no sekai no you da."
+]
+}
+],
+"tk": "ぎふけんの しらかわごう は、 やまに かこまれたちいさなしゅうらくで、 せんきゅうひゃくきゅうじゅうごねんに せかいいさんに とうろくされました。 ここには「がっしょうつくり」と よばれるふるいいえが ひゃくいじょうのこって います。 りょうてを あわせたようなきゅうなかくどの かやぶきやねは、 ふゆに なんメートルも つもるゆきを おとしやすくするための くふうです。 このちほうは にほん でも ゆうすうの ごうせつちたいだからです。 やねの ふきかえは たいへんなさぎょうなので、 むかしから むらびとたちが「けつ」と よばれるしくみで たすけあって きました。 いまも、 そのでんとうを まもりながら いえを ほぞんして います。 ふゆの よる、 ゆきの なかで ライトアップされたしゅうらくは、 まるでえほんの せかいの ようです。 にんきが たかく、 よやくが ひつようなひも あります。 しんぴてきなけしきは いっしょうの おもいでに なるでしょう。",
+"tr": "Gifu ken no Shirakawagou wa, yama ni kakomareta chiisana shuuraku de, sen kyuuhyaku kyuujuu go nen ni sekai isan ni touroku saremashita. Koko ni wa \"gasshou tsukuri\" to yobareru furui ie ga hyaku ijou nokotte imasu. Ryoute o awaseta you na kyuu na kakudo no kayabuki yane wa, fuyu ni nan meetoru mo tsumoru yuki o otoshiyasuku suru tame no kufuu desu. Kono chihou wa Nihon de mo yuusuu no gousetsu chitai da kara desu. Yane no fukikae wa taihen na sagyou na node, mukashi kara murabitotachi ga \"ketsu\" to yobareru shikumi de tasukeatte kimashita. Ima mo, sono dentou o mamorinagara ie o hozon shite imasu. Fuyu no yoru, yuki no naka de raito appu sareta shuuraku wa, marude ehon no sekai no you desu. Ninki ga takaku, yoyaku ga hitsuyou na hi mo arimasu. Shinpiteki na keshiki wa isshou no omoide ni narudeshou."
+},
+{
+"topic": "Sport",
+"title": "Schulsport-Clubs und Hierarchie",
+"v": [
+{
+"t": "部活",
+"m": "Schul-AG, Schulclub",
+"y": "neutral",
+"e": "高校で野球の部活に入りました。",
+"d": "In der Oberschule trat ich dem Baseballclub bei.",
+"k": "ぶかつ",
+"r": "bukatsu",
+"ek": "こうこうで やきゅうの ぶかつに はいりました。",
+"er": "Koukou de yakyuu no bukatsu ni hairimashita."
+},
+{
+"t": "先輩",
+"m": "Älterer (in Schule/Firma)",
+"y": "neutral",
+"e": "先輩に敬語を使います。",
+"d": "Älteren gegenüber benutzt man Keigo.",
+"k": "せんぱい",
+"r": "senpai",
+"ek": "せんぱいに けいごを つかいます。",
+"er": "Senpai ni keigo o tsukaimasu."
+},
+{
+"t": "後輩",
+"m": "Jüngerer (in Schule/Firma)",
+"y": "neutral",
+"e": "後輩の面倒を見ます。",
+"d": "Man kümmert sich um die Jüngeren.",
+"k": "こうはい",
+"r": "kouhai",
+"ek": "こうはいの めんどうを みます。",
+"er": "Kouhai no mendou o mimasu."
+},
+{
+"t": "上下関係",
+"m": "Hierarchie",
+"y": "neutral",
+"e": "上下関係がとても厳しいです。",
+"d": "Die Hierarchie ist sehr streng.",
+"k": "じょうげかんけい",
+"r": "jouge kankei",
+"ek": "じょうげかんけいが とてもきびしいです。",
+"er": "Jouge kankei ga totemo kibishii desu."
+},
+{
+"t": "体罰",
+"m": "körperliche Bestrafung",
+"y": "neutral",
+"e": "体罰は禁止されています。",
+"d": "Körperliche Bestrafung ist verboten.",
+"k": "たいばつ",
+"r": "taibatsu",
+"ek": "たいばつは きんしされて います。",
+"er": "Taibatsu wa kinshi sarete imasu."
+},
+{
+"t": "根性",
+"m": "Durchhaltevermögen, Biss",
+"y": "Umgangssprache",
+"e": "根性があれば何でもできる。",
+"d": "Mit Biss schafft man alles.",
+"k": "こんじょう",
+"r": "konjou",
+"ek": "こんじょうが あれば なんでも できる。",
+"er": "Konjou ga areba nan de mo dekiru."
+}
+],
+"text": "日本の中学や高校では、多くの生徒が[[部活]]に参加します。特に運動部では、毎日放課後や週末にも練習があり、生活の中心になることも少なくありません。部活では[[先輩]]と[[後輩]]の[[上下関係]]がはっきりしています。後輩は先輩に敬語を使い、道具の準備や片付けをするのが一般的です。礼儀やチームワークを学べるという良い面がある一方で、問題もあります。かつては「[[根性]]」を大切にするあまり、長時間の練習や、指導者による[[体罰]]が行われることもありました。二〇一二年に体罰が原因で生徒が亡くなった事件をきっかけに、社会の意識が大きく変わりました。最近は練習時間を制限し、科学的なトレーニングを取り入れる学校が増えています。{{一生懸命}}と{{無理}}は違うのです。",
+"de": "An japanischen Mittel- und Oberschulen nehmen viele Schüler an Clubs teil. Besonders in Sportclubs gibt es jeden Tag nach der Schule und auch am Wochenende Training, und nicht selten wird der Club zum Lebensmittelpunkt. Im Club ist die Hierarchie zwischen Älteren und Jüngeren klar. Üblicherweise benutzen die Jüngeren gegenüber den Älteren Keigo und bereiten die Ausrüstung vor und räumen auf. Einerseits hat es die gute Seite, dass man Etikette und Teamwork lernt, andererseits gibt es auch Probleme. Früher legte man so großen Wert auf „Biss“, dass es zu langen Trainingszeiten und körperlicher Bestrafung durch Trainer kam. Ein Vorfall 2012, bei dem ein Schüler infolge körperlicher Bestrafung starb, veränderte das gesellschaftliche Bewusstsein stark. In letzter Zeit begrenzen immer mehr Schulen die Trainingszeit und führen wissenschaftliches Training ein. Sich anzustrengen und sich zu überfordern ist nicht dasselbe.",
+"tasks": [
+{
+"q": 1,
+"p": "部活の上下関係とはどんなものですか？",
+"h": "Wie sieht die Hierarchie aus? (先輩, 後輩, 敬語)",
+"kw": [
+"先輩/せんぱい|senpai",
+"後輩/こうはい|kouhai/kohai",
+"敬語/けいご|keigo"
+],
+"n": "後輩は先輩に敬語を使い、道具の準備や片付けをします。",
+"x": "Romaji: Kouhai wa senpai ni keigo o tsukai, dougu no junbi ya katazuke o shimasu. · 片付け = Aufräumen."
+},
+{
+"q": 1,
+"p": "部活の良い面と問題点は何ですか？",
+"h": "Gute Seiten und Probleme (礼儀, 体罰)",
+"kw": [
+"礼儀/れいぎ|reigi",
+"チームワーク/ちーむわーく|chiimuwaaku/chimuwaku",
+"体罰/たいばつ|taibatsu"
+],
+"n": "礼儀やチームワークを学べる一方で、長時間の練習や体罰などの問題もありました。",
+"x": "Romaji: Reigi ya chiimuwaaku o manaberu ippou de, choujikan no renshuu ya taibatsu nado no mondai mo arimashita. · 〜一方で = einerseits … andererseits (N2)."
+},
+{
+"q": 1,
+"p": "ドイツの職場や学校にも上下関係はありますか？",
+"h": "Gibt es in Deutschland Hierarchie? (〜と思います)",
+"kw": [
+"上下関係/じょうげかんけい|jouge kankei/joge kankei",
+"ドイツ/どいつ|doitsu"
+],
+"n": "ドイツにも上下関係はありますが、日本ほど厳しくないと思います。上司をファーストネームで呼ぶ会社も多いです。",
+"x": "Romaji: Doitsu ni mo jouge kankei wa arimasu ga, Nihon hodo kibishiku nai to omoimasu. Joushi o faasuto neemu de yobu kaisha mo ooi desu. · 〜ほど〜ない = nicht so … wie."
+}
+],
+"tk": "にほん の ちゅうがくや こうこうでは、 おおくの せいとが ぶかつに さんかします。 とくにうんどうぶでは、 まいにちほうかごや しゅうまつにも れんしゅうが あり、 せいかつの ちゅうしんに なることも すくなくありません。 ぶかつでは せんぱいと こうはいの じょうげかんけいが はっきりして います。 こうはいは せんぱいに けいごを つかい、 どうぐの じゅんびや かたづけを するのが いっぱんてきです。 れいぎや チームワークを まなべると いうよいめんが あるいっぽうで、 もんだいも あります。 かつては「こんじょう」を たいせつにするあまり、 ちょうじかんの れんしゅうや、 しどうしゃに よるたいばつが おこなわれることも ありました。 にせんじゅうにねんに たいばつが げんいんで せいとが なくなったじけんを きっかけに、 しゃかいの いしきが おおきくかわりました。 さいきんは れんしゅうじかんを せいげんし、 かがくてきなトレーニングを とりいれるがっこうが ふえて います。 いっしょうけんめいと むりは ちがうのです。",
+"tr": "Nihon no chuugaku ya koukou de wa, ooku no seito ga bukatsu ni sanka shimasu. Tokuni undou bu de wa, mainichi houkago ya shuumatsu ni mo renshuu ga ari, seikatsu no chuushin ni naru koto mo sukunaku arimasen. Bukatsu de wa senpai to kouhai no jouge kankei ga hakkiri shite imasu. Kouhai wa senpai ni keigo o tsukai, dougu no junbi ya katazuke o suru no ga ippanteki desu. Reigi ya chiimuwaaku o manaberu to iu yoi men ga aru ippou de, mondai mo arimasu. Katsute wa \"konjou\" o taisetsu ni suru amari, choujikan no renshuu ya, shidousha ni yoru taibatsu ga okonawareru koto mo arimashita. Nisen juu ni nen ni taibatsu ga gen'in de seito ga nakunatta jiken o kikkake ni, shakai no ishiki ga ookiku kawarimashita. Saikin wa renshuu jikan o seigen shi, kagakuteki na toreeningu o toriireru gakkou ga fuete imasu. Isshou kenmei to muri wa chigau no desu."
+},
+{
+"topic": "Alltag",
+"title": "Getränkeautomaten überall",
+"v": [
+{
+"t": "自動販売機",
+"m": "Verkaufsautomat",
+"y": "neutral",
+"e": "駅に自動販売機があります。",
+"d": "Am Bahnhof gibt es einen Automaten.",
+"k": "じどうはんばいき",
+"r": "jidou hanbai ki",
+"ek": "えきに じどうはんばいきが あります。",
+"er": "Eki ni jidou hanbai ki ga arimasu."
+},
+{
+"t": "至る所",
+"m": "überall",
+"y": "gehoben",
+"e": "至る所に自販機があります。",
+"d": "Überall gibt es Automaten.",
+"k": "いたるところ",
+"r": "itarutokoro",
+"ek": "いたるところに じはんきが あります。",
+"er": "Itarutokoro ni jihan ki ga arimasu."
+},
+{
+"t": "設置する",
+"m": "aufstellen, installieren",
+"y": "neutral",
+"e": "山の上にも設置されています。",
+"d": "Sogar auf Bergen sind sie aufgestellt.",
+"k": "せっちする",
+"r": "setchi suru",
+"ek": "やまの うえにも せっちされて います。",
+"er": "Yama no ue ni mo setchi sarete imasu."
+},
+{
+"t": "補充する",
+"m": "auffüllen",
+"y": "neutral",
+"e": "毎日飲み物を補充します。",
+"d": "Man füllt jeden Tag die Getränke auf.",
+"k": "ほじゅうする",
+"r": "hojuu suru",
+"ek": "まいにちのみものを ほじゅうします。",
+"er": "Mainichi nomimono o hojuu shimasu."
+},
+{
+"t": "壊される",
+"m": "zerstört/aufgebrochen werden",
+"y": "neutral",
+"e": "自販機が壊されることはめったにありません。",
+"d": "Automaten werden selten aufgebrochen.",
+"k": "こわされる",
+"r": "kowasareru",
+"ek": "じはんきが こわされることは めったにありません。",
+"er": "Jihan ki ga kowasareru koto wa metta ni arimasen."
+},
+{
+"t": "災害",
+"m": "Katastrophe",
+"y": "neutral",
+"e": "災害の時に無料になる機械もあります。",
+"d": "Es gibt Automaten, die bei Katastrophen kostenlos werden.",
+"k": "さいがい",
+"r": "saigai",
+"ek": "さいがいの ときに むりょうに なるきかいも あります。",
+"er": "Saigai no toki ni muryou ni naru kikai mo arimasu."
+}
+],
+"text": "日本に来た外国人がよく驚くものの一つが、[[至る所]]にある[[自動販売機]]です。日本全国に約四百万台あり、人口あたりの数は世界でもトップクラスです。都会の道だけでなく、田舎の畑の横や、富士山の山小屋にまで[[設置されて]]います。冬には温かい缶コーヒーやスープが買えるのも特徴です。外に置いてあっても[[壊される]]ことがめったにないのは、治安の良さを表しています。また、[[災害]]の時に中の飲み物を無料で提供できる機械もあります。ただ、最近はコンビニが増えたことや、電気代がかかることから、台数は少しずつ{{減って}}います。業者がトラックで回って商品を[[補充する]]仕事も、人手不足で大変になっています。{{現金}}だけでなく、交通系ICカードで買える機械も多いです。",
+"de": "Eines der Dinge, über die Ausländer in Japan oft staunen, sind die Verkaufsautomaten, die überall stehen. In ganz Japan gibt es etwa vier Millionen, und pro Kopf gehört Japan weltweit zur Spitzenklasse. Sie stehen nicht nur an Stadtstraßen, sondern auch neben Feldern auf dem Land und sogar an Berghütten am Fuji. Typisch ist auch, dass man im Winter warmen Dosenkaffee oder Suppe kaufen kann. Dass sie selten aufgebrochen werden, obwohl sie draußen stehen, zeigt die gute öffentliche Sicherheit. Außerdem gibt es Automaten, die bei Katastrophen die Getränke kostenlos ausgeben können. In letzter Zeit nimmt ihre Zahl jedoch langsam ab, weil es mehr Konbinis gibt und sie Strom kosten. Auch die Arbeit der Anbieter, die mit Lastwagen herumfahren und die Waren auffüllen, ist wegen Personalmangels schwer geworden. Viele Automaten akzeptieren nicht nur Bargeld, sondern auch Verkehrs-IC-Karten.",
+"tasks": [
+{
+"p": "Sogar an Berghütten sind Automaten aufgestellt.",
+"h": "〜にまで = sogar bis zu; 設置されている",
+"a": [
+"山小屋にまで自動販売機が設置されています。",
+"山小屋にも自動販売機が設置されています。",
+"山小屋にまで自販機が設置されている。"
+],
+"n": "山小屋にまで自動販売機が設置されています。",
+"x": "〜にまで betont das Überraschende: sogar dort.",
+"ak": [
+"やまごやにまでじどうはんばいきがせっちされています。",
+"やまごやにもじどうはんばいきがせっちされています。",
+"やまごやにまでじはんきがせっちされている。"
+],
+"ar": [
+"yamagoya ni made jidou hanbai ki ga setchi sarete imasu.",
+"yamagoya ni mo jidou hanbai ki ga setchi sarete imasu.",
+"yamagoya ni made jihan ki ga setchi sarete iru."
+]
+},
+{
+"p": "Dass sie selten aufgebrochen werden, zeigt die gute Sicherheit.",
+"h": "めったに〜ない; 〜のは〜を表しています",
+"a": [
+"めったに壊されないのは、治安の良さを表しています。",
+"壊されることがめったにないのは、治安の良さを表しています。"
+],
+"n": "壊されることがめったにないのは、治安の良さを表しています。",
+"x": "めったに + Verneinung = selten. 良さ = das Gutsein (Nomen aus Adjektiv).",
+"ak": [
+"めったにこわされないのは、ちあんのよさをあらわしています。",
+"こわされることがめったにないのは、ちあんのよさをあらわしています。"
+],
+"ar": [
+"Metta ni kowasarenai no wa, chian no yosa o arawashite imasu.",
+"Kowasareru koto ga metta ni nai no wa, chian no yosa o arawashite imasu."
+]
+},
+{
+"p": "Die Zahl nimmt langsam ab, weil es mehr Konbinis gibt.",
+"h": "〜ことから = weil, aus dem Grund dass",
+"a": [
+"コンビニが増えたことから、台数は少しずつ減っています。",
+"コンビニが増えたので、台数が少しずつ減っています。"
+],
+"n": "コンビニが増えたことから、台数は少しずつ減っています。",
+"x": "〜ことから = aufgrund der Tatsache, dass (schriftlich).",
+"ak": [
+"コンビニがふえたことから、だいすうはすこしずつへっています。",
+"コンビニがふえたので、だいすうがすこしずつへっています。"
+],
+"ar": [
+"Konbini ga fueta koto kara, daisuu wa sukoshi zutsu hette imasu.",
+"Konbini ga fueta node, daisuu ga sukoshi zutsu hette imasu."
+]
+}
+],
+"tk": "にほん に きたがいこくにんが よくおどろくものの ひとつが、 いたるところに あるじどうはんばいきです。 にほん ぜんこくに やくよんひゃくまんだいあり、 じんこうあたりの かずは せかいでも トップクラスです。 とかいの みちだけでなく、 いなかの はたけの よこや、 ふじさん の やまごや にまで せっちされて います。 ふゆには あたたかいかんコーヒーや スープが かえるのも とくちょうです。 そとに おいて あっても こわされることが めったにないのは、 ちあんの よさを あらわして います。 また、 さいがいの ときに なかの のみものを むりょうで ていきょうできるきかいも あります。 ただ、 さいきんは コンビニが ふえたことや、 でんきだいが かかることから、 だいすうは すこしずつ へって います。 ぎょうしゃが トラックで まわって しょうひんを ほじゅうするしごとも、 ひとでふそくで たいへんになって います。 げんきんだけでなく、 こうつうけいICカードで かえるきかいも おおいです。",
+"tr": "Nihon ni kita gaikokunin ga yoku odoroku mono no hitotsu ga, itarutokoro ni aru jidou hanbai ki desu. Nihon zenkoku ni yakuyonhyaku man dai ari, jinkou atari no kazu wa sekai de mo toppu kurasu desu. Tokai no michi dake de naku, inaka no hatake no yoko ya, Fujisan no yamagoya ni made setchi sarete imasu. Fuyu ni wa atatakai kan koohii ya suupu ga kaeru no mo tokuchou desu. Soto ni oite atte mo kowasareru koto ga metta ni nai no wa, chian no yosa o arawashite imasu. Mata, saigai no toki ni naka no nomimono o muryou de teikyou dekiru kikai mo arimasu. Tada, saikin wa konbini ga fueta koto ya, denkidai ga kakaru koto kara, daisuu wa sukoshi zutsu hette imasu. Gyousha ga torakku de mawatte shouhin o hojuu suru shigoto mo, hitode fusoku de taihen ni natte imasu. Genkin dake de naku, koutsuukei IC kaado de kaeru kikai mo ooi desu."
+},
+{
+"topic": "Gaming",
+"title": "Spielemusik, die bleibt",
+"v": [
+{
+"t": "作曲する",
+"m": "komponieren",
+"y": "neutral",
+"e": "彼はドラクエの曲を作曲しました。",
+"d": "Er komponierte die Musik zu Dragon Quest.",
+"k": "さっきょくする",
+"r": "sakkyoku suru",
+"ek": "かれは ドラクエの きょくを さっきょくしました。",
+"er": "Kare wa dorakue no kyoku o sakkyoku shimashita."
+},
+{
+"t": "旋律",
+"m": "Melodie",
+"y": "gehoben",
+"e": "美しい旋律が耳に残ります。",
+"d": "Die schöne Melodie bleibt im Ohr.",
+"k": "せんりつ",
+"r": "senritsu",
+"ek": "うつくしいせんりつが みみに のこります。",
+"er": "Utsukushii senritsu ga mimi ni nokorimasu."
+},
+{
+"t": "印象に残る",
+"m": "im Gedächtnis bleiben",
+"y": "neutral",
+"e": "印象に残る音楽でした。",
+"d": "Es war eindrucksvolle Musik.",
+"k": "いんしょうにのこる",
+"r": "inshou ni nokoru",
+"ek": "いんしょうに のこるおんがくでした。",
+"er": "Inshou ni nokoru ongaku deshita."
+},
+{
+"t": "演奏会",
+"m": "Konzert",
+"y": "neutral",
+"e": "ゲーム音楽の演奏会に行きました。",
+"d": "Ich ging zu einem Spielemusik-Konzert.",
+"k": "えんそうかい",
+"r": "ensou kai",
+"ek": "ゲームおんがくの えんそうかいに いきました。",
+"er": "Geemu ongaku no ensou kai ni ikimashita."
+},
+{
+"t": "制約",
+"m": "Einschränkung",
+"y": "gehoben",
+"e": "当時は技術的な制約が多かったです。",
+"d": "Damals gab es viele technische Einschränkungen.",
+"k": "せいやく",
+"r": "seiyaku",
+"ek": "とうじは ぎじゅつてきなせいやくが おおかったです。",
+"er": "Touji wa gijutsuteki na seiyaku ga ookatta desu."
+},
+{
+"t": "名曲",
+"m": "berühmtes Musikstück, Meisterwerk",
+"y": "neutral",
+"e": "これは名曲です。",
+"d": "Das ist ein Meisterwerk.",
+"k": "めいきょく",
+"r": "meikyoku",
+"ek": "これは めいきょくです。",
+"er": "Kore wa meikyoku desu."
+}
+],
+"text": "ゲームの思い出を話す時、多くの人が音楽を口ずさみます。日本のゲーム音楽は、世界で高く評価されています。初期のファミコンでは、同時に出せる音は三つか四つだけという大きな[[制約]]がありました。それでも、すぎやまこういちや植松伸夫、近藤浩治のような作曲家は、その中で[[印象に残る]][[旋律]]を生み出しました。スーパーマリオのテーマは、短く単純ですが、一度聞いたら忘れられません。ドラゴンクエストの序曲は、すぎやまが[[作曲した]]クラシック風の[[名曲]]で、東京オリンピックの開会式でも使われました。今では、ゲーム音楽をオーケストラで演奏する[[演奏会]]が世界中で開かれ、満員になることもあります。{{試行錯誤}}から生まれた音が、何十年も{{受け継がれて}}いるのです。",
+"de": "Wenn Menschen über Erinnerungen an Spiele sprechen, summen viele die Musik. Japanische Spielemusik wird weltweit hoch geschätzt. Beim frühen Famicom gab es die große Einschränkung, dass nur drei oder vier Töne gleichzeitig möglich waren. Trotzdem schufen Komponisten wie Koichi Sugiyama, Nobuo Uematsu und Koji Kondo innerhalb dieser Grenzen Melodien, die im Gedächtnis bleiben. Das Super-Mario-Thema ist kurz und einfach, aber wer es einmal gehört hat, vergisst es nicht. Die Ouvertüre von Dragon Quest ist ein klassisch anmutendes Meisterwerk, das Sugiyama komponierte, und wurde sogar bei der Eröffnungsfeier der Olympischen Spiele in Tokio verwendet. Heute finden weltweit Konzerte statt, bei denen Spielemusik von Orchestern gespielt wird, und manche sind ausverkauft. Klänge, die aus Versuch und Irrtum entstanden, werden seit Jahrzehnten weitergegeben.",
+"tasks": [
+{
+"q": 1,
+"p": "ファミコンの音楽にはどんな制約がありましたか？",
+"h": "Welche Einschränkung gab es? (同時に, 音)",
+"kw": [
+"同時/どうじ|douji/doji",
+"三つ/みっつ|mittsu/四つ/よっつ|yottsu",
+"音/おと|oto"
+],
+"n": "同時に出せる音が三つか四つだけという制約がありました。",
+"x": "Romaji: Douji ni daseru oto ga mittsu ka yontsu dake to iu seiyaku ga arimashita. · 〜という制約 = die Einschränkung, dass …"
+},
+{
+"q": 1,
+"p": "ドラゴンクエストの序曲はどこで使われましたか？",
+"h": "Wo wurde die Ouvertüre gespielt? (オリンピック)",
+"kw": [
+"オリンピック/おりんぴっく|orinpikku",
+"開会式/かいかいしき|kaikaishiki"
+],
+"n": "東京オリンピックの開会式で使われました。",
+"x": "Romaji: Tokyo orinpikku no kaikai shiki de tsukawaremashita. · Passiv: 使われる = verwendet werden."
+},
+{
+"q": 1,
+"p": "印象に残っているゲームや映画の音楽はありますか？",
+"h": "Welche Musik ist dir im Gedächtnis? (印象に残っている)",
+"kw": [
+"印象/いんしょう|inshou/insho",
+"音楽/おんがく|ongaku/曲/きょく|kyoku"
+],
+"n": "ゼルダの伝説のテーマが印象に残っています。聞くと子どもの頃の気持ちを思い出します。",
+"x": "Romaji: Zeruda no densetsu no teema ga inshou ni nokotte imasu. Kikuto kodomo no koro no kimochi o omoidashimasu. · 思い出す = sich erinnern."
+}
+],
+"tk": "ゲームの おもいでを はなすとき、 おおくの ひとが おんがくを くちずさみます。 にほん の ゲームおんがくは、 せかいで たかくひょうかされて います。 しょきの ファミコンでは、 どうじに だせるおとは みっつか よんつだけと いうおおきなせいやくが ありました。 それでも、 すぎやまこういちや うえまつのぶお、 こんどうこうじの ようなさっきょくかは、 そのなかで いんしょうに のこるせんりつを うみだしました。 スーパーマリオの テーマは、 みじかくたんじゅんですが、 いちどきいたらわすれられません。 ドラゴンクエストの じょきょくは、 すぎやまが さっきょくしたクラシックふうの めいきょくで、 とうきょうオリンピックの かいかいしきでも つかわれました。 いまでは、 ゲームおんがくを オーケストラで えんそうするえんそうかいが せかいちゅうで ひらかれ、 まんいんに なることも あります。 しこうさくごから うまれたおとが、 なんじゅうねんも うけつがれて いるのです。",
+"tr": "Geemu no omoide o hanasu toki, ooku no hito ga ongaku o kuchizusamimasu. Nihon no geemu ongaku wa, sekai de takaku hyouka sarete imasu. Shoki no famikon de wa, douji ni daseru oto wa mittsu ka yontsu dake to iu ookina seiyaku ga arimashita. Sore de mo, Sugiyama Kouichi ya Uematsu Nobuo, Kondou Kouji no you na sakkyokuka wa, sono naka de inshou ni nokoru senritsu o umidashimashita. Suupaa Mario no teema wa, mijikaku tanjun desu ga, ichi do kiitara wasureraremasen. Doragon kuesuto no jokyoku wa, Sugiyama ga sakkyoku shita kurashikkufuu no meikyoku de, Tokyo orinpikku no kaikai shiki de mo tsukawaremashita. Ima de wa, geemu ongaku o ookesutora de ensou suru ensou kai ga sekaichuu de hirakare, man'in ni naru koto mo arimasu. Shikou sakugo kara umareta oto ga, nanjuu nen mo uketsugarete iru no desu."
+},
+{
+"topic": "Geschichte",
+"title": "Ukiyo-e und die Kultur der Städter",
+"v": [
+{
+"t": "浮世絵",
+"m": "Ukiyo-e (Farbholzschnitt)",
+"y": "Fachbegriff",
+"e": "北斎の浮世絵は有名です。",
+"d": "Hokusais Ukiyo-e sind berühmt.",
+"k": "うきよえ",
+"r": "ukiyo e",
+"ek": "ほくさいの うきよえは ゆうめいです。",
+"er": "Hokusai no ukiyo e wa yuumei desu."
+},
+{
+"t": "町人",
+"m": "Städter, Bürger (Edo-Zeit)",
+"y": "Fachbegriff",
+"e": "町人の文化が発展しました。",
+"d": "Die Kultur der Städter blühte auf.",
+"k": "ちょうにん",
+"r": "chounin",
+"ek": "ちょうにんの ぶんかが はってんしました。",
+"er": "Chounin no bunka ga hatten shimashita."
+},
+{
+"t": "版画",
+"m": "Druckgrafik, Holzschnitt",
+"y": "neutral",
+"e": "版画なので何枚も刷れます。",
+"d": "Da es ein Holzschnitt ist, kann man viele Abzüge machen.",
+"k": "はんが",
+"r": "hanga",
+"ek": "はんがなのでなんまいも すれます。",
+"er": "Hanga na node nanmai mo suremasu."
+},
+{
+"t": "庶民",
+"m": "einfaches Volk",
+"y": "neutral",
+"e": "庶民も買える値段でした。",
+"d": "Der Preis war auch für das einfache Volk erschwinglich.",
+"k": "しょみん",
+"r": "shomin",
+"ek": "しょみんも かえるねだんでした。",
+"er": "Shomin mo kaeru nedan deshita."
+},
+{
+"t": "影響を与える",
+"m": "beeinflussen",
+"y": "neutral",
+"e": "ゴッホに影響を与えました。",
+"d": "Es beeinflusste van Gogh.",
+"k": "えいきょうをあたえる",
+"r": "eikyou o ataeru",
+"ek": "ゴッホに えいきょうを あたえました。",
+"er": "Gohho ni eikyou o ataemashita."
+},
+{
+"t": "包み紙",
+"m": "Einwickelpapier",
+"y": "neutral",
+"e": "浮世絵は包み紙として使われました。",
+"d": "Ukiyo-e wurden als Einwickelpapier benutzt.",
+"k": "つつみがみ",
+"r": "tsutsumigami",
+"ek": "うきよえは つつみがみと して つかわれました。",
+"er": "Ukiyo e wa tsutsumigami to shite tsukawaremashita."
+}
+],
+"text": "江戸時代、平和が続く中で、商人や職人などの[[町人]]が経済力を持つようになり、独自の文化が生まれました。その代表が[[浮世絵]]です。浮世絵は木の[[版画]]で、同じ絵を何百枚も刷ることができたため、そば一杯ほどの値段で[[庶民]]も買うことができました。歌舞伎の役者や美しい女性、名所の風景などが人気のテーマでした。葛飾北斎の『神奈川沖浪裏』や歌川広重の『東海道五十三次』は、今でも世界中で知られています。面白いことに、十九世紀にヨーロッパへ輸出された陶器の[[包み紙]]として浮世絵が使われ、それを見た画家たちが驚きました。モネやゴッホなどの印象派に大きな[[影響を与えた]]のです。{{鎖国}}の時代にもかかわらず、日本の美術は{{海外}}へ渡っていきました。",
+"de": "In der Edo-Zeit, während der Frieden anhielt, gewannen Städter wie Kaufleute und Handwerker wirtschaftliche Macht, und eine eigene Kultur entstand. Ihr bekanntestes Beispiel ist Ukiyo-e. Ukiyo-e sind Holzschnitte, und da man dasselbe Bild hunderte Male drucken konnte, konnte auch das einfache Volk sie zum Preis einer Schale Soba kaufen. Kabuki-Schauspieler, schöne Frauen und Landschaften berühmter Orte waren beliebte Motive. Katsushika Hokusais „Die große Welle vor Kanagawa“ und Utagawa Hiroshiges „53 Stationen des Tokaido“ sind bis heute weltweit bekannt. Interessanterweise wurden Ukiyo-e im 19. Jahrhundert als Einwickelpapier für nach Europa exportiertes Porzellan verwendet, und Maler, die sie sahen, staunten. Sie beeinflussten Impressionisten wie Monet und van Gogh stark. Trotz der Zeit der Abschottung gelangte japanische Kunst ins Ausland.",
+"tasks": [
+{
+"p": "Auch das einfache Volk konnte sie kaufen.",
+"h": "庶民; 〜ことができる",
+"a": [
+"庶民も買うことができました。",
+"庶民も買えました。",
+"庶民でも買うことができた。"
+],
+"n": "庶民も買うことができました。",
+"x": "Potential: 買える = 買うことができる.",
+"ak": [
+"しょみんもかうことができました。",
+"しょみんもかえました。",
+"しょみんでもかうことができた。"
+],
+"ar": [
+"Shomin mo kau koto ga dekimashita.",
+"Shomin mo kaemashita.",
+"Shomin de mo kau koto ga dekita."
+]
+},
+{
+"p": "Sie beeinflussten Monet und van Gogh stark.",
+"h": "影響を与える",
+"a": [
+"モネやゴッホに大きな影響を与えました。",
+"モネとゴッホに大きな影響を与えました。",
+"モネやゴッホに強い影響を与えた。"
+],
+"n": "モネやゴッホに大きな影響を与えました。",
+"x": "〜に影響を与える = jemanden beeinflussen (Ziel mit に).",
+"ak": [
+"モネやゴッホにおおきなえいきょうをあたえました。",
+"モネとゴッホにおおきなえいきょうをあたえました。",
+"モネやゴッホにつよいえいきょうをあたえた。"
+],
+"ar": [
+"Mone ya Gohho ni ookina eikyou o ataemashita.",
+"Mone to Gohho ni ookina eikyou o ataemashita.",
+"Mone ya Gohho ni tsuyoi eikyou o ataeta."
+]
+},
+{
+"p": "Interessanterweise wurden Ukiyo-e als Einwickelpapier benutzt.",
+"h": "面白いことに = interessanterweise; 〜として",
+"a": [
+"面白いことに、浮世絵は包み紙として使われました。",
+"面白いことに浮世絵は包み紙として使われた。"
+],
+"n": "面白いことに、浮世絵は包み紙として使われました。",
+"x": "Adjektiv + ことに = …erweise (面白いことに, 残念なことに).",
+"ak": [
+"おもしろいことに、うきよえはつつみがみとしてつかわれました。",
+"おもしろいことにうきよえはつつみがみとしてつかわれた。"
+],
+"ar": [
+"Omoshiroi koto ni, ukiyo e wa tsutsumigami to shite tsukawaremashita.",
+"Omoshiroi koto ni ukiyo e wa tsutsumigami to shite tsukawareta."
+]
+}
+],
+"tk": "えどじだい、 へいわが つづくなかで、 しょうにんや しょくにんなどの ちょうにんが けいざいりょくを もつようになり、 どくじの ぶんかが うまれました。 そのだいひょうが うきよえです。 うきよえは きの はんがで、 おなじえを なんびゃくまいも することが できたため、 そばいっぱい ほどの ねだんで しょみんも かうことが できました。 かぶきの やくしゃや うつくしいじょせい、 めいしょの ふうけいなどが にんきの テーマでした。 かつしかほくさいの『かながわおきなみうら』や うたがわひろしげの『とうかいどうごじゅうさんじ』は、 いまでも せかいちゅうで しられて います。 おもしろいことに、 じゅうきゅうせいきに ヨーロッパへ ゆしゅつされたとうきの つつみがみと して うきよえが つかわれ、 それを みたがかたちが おどろきました。 モネや ゴッホなどの いんしょうはに おおきなえいきょうを あたえたのです。 さこくの じだいにも かかわらず、 にほん の びじゅつは かいがいへ わたって いきました。",
+"tr": "Edo jidai, heiwa ga tsuzuku naka de, shounin ya shokunin nado no chounin ga keizairyoku o motsu you ni nari, dokuji no bunka ga umaremashita. Sono daihyou ga ukiyo e desu. Ukiyo e wa ki no hanga de, onaji e o nanbyakumai mo suru koto ga dekita tame, soba ippai hodo no nedan de shomin mo kau koto ga dekimashita. Kabuki no yakusha ya utsukushii josei, meisho no fuukei nado ga ninki no teema deshita. Katsushika Hokusai no \"Kanagawa oki namiura\" ya Utagawa Hiroshige no \"Toukaidou gojuu sanji\" wa, ima de mo sekaichuu de shirarete imasu. Omoshiroi koto ni, juu kyuu seiki ni Yooroppa e yushutsu sareta touki no tsutsumigami to shite ukiyo e ga tsukaware, sore o mita gakatachi ga odorokimashita. Mone ya Gohho nado no inshouha ni ookina eikyou o ataeta no desu. Sakoku no jidai ni mo kakawarazu, Nihon no bijutsu wa kaigai e watatte ikimashita."
+},
+{
+"topic": "Wirtschaft",
+"title": "Die „verlorenen Jahrzehnte“",
+"v": [
+{
+"t": "バブル崩壊",
+"m": "Platzen der Blase",
+"y": "Fachbegriff",
+"e": "バブル崩壊で景気が悪化しました。",
+"d": "Durch das Platzen der Blase verschlechterte sich die Konjunktur.",
+"k": "バブルほうかい",
+"r": "baburu houkai",
+"ek": "バブルほうかいで けいきが あっかしました。",
+"er": "Baburu houkai de keiki ga akka shimashita."
+},
+{
+"t": "不況",
+"m": "Rezession, Flaute",
+"y": "neutral",
+"e": "長い不況が続きました。",
+"d": "Eine lange Flaute hielt an.",
+"k": "ふきょう",
+"r": "fukyou",
+"ek": "ながいふきょうが つづきました。",
+"er": "Nagai fukyou ga tsuzukimashita."
+},
+{
+"t": "停滞",
+"m": "Stagnation",
+"y": "gehoben",
+"e": "経済が停滞しています。",
+"d": "Die Wirtschaft stagniert.",
+"k": "ていたい",
+"r": "teitai",
+"ek": "けいざいが ていたいして います。",
+"er": "Keizai ga teitai shite imasu."
+},
+{
+"t": "デフレ",
+"m": "Deflation",
+"y": "Fachbegriff",
+"e": "デフレで物価が下がりました。",
+"d": "Durch die Deflation sanken die Preise.",
+"k": "デフレ",
+"r": "defure",
+"ek": "デフレで ぶっかが さがりました。",
+"er": "Defure de bukka ga sagarimashita."
+},
+{
+"t": "賃上げ",
+"m": "Lohnerhöhung",
+"y": "Fachbegriff",
+"e": "今年は大きな賃上げがありました。",
+"d": "Dieses Jahr gab es eine große Lohnerhöhung.",
+"k": "ちんあげ",
+"r": "chin'age",
+"ek": "ことしは おおきなちんあげが ありました。",
+"er": "Kotoshi wa ookina chin'age ga arimashita."
+},
+{
+"t": "脱却する",
+"m": "überwinden, sich befreien von",
+"y": "gehoben",
+"e": "デフレから脱却したいです。",
+"d": "Man will die Deflation überwinden.",
+"k": "だっきゃくする",
+"r": "dakkyaku suru",
+"ek": "デフレから だっきゃくしたいです。",
+"er": "Defure kara dakkyaku shitai desu."
+}
+],
+"text": "千九百八十年代後半、日本はバブル経済の時代でした。土地や株の値段が異常に上がり、東京の土地だけでアメリカ全体が買えると言われたほどです。しかし、千九百九十年代初めに[[バブル崩壊]]が起こり、多くの会社や銀行が大きな損失を抱えました。その後、長い[[不況]]と経済の[[停滞]]が続き、この時期は「失われた三十年」と呼ばれています。物価が下がり続ける[[デフレ]]のため、会社は利益が出ず、給料も上がりませんでした。人々は将来に不安を感じてお金を使わず、それがさらに経済を弱くしました。最近になって、ようやく大企業を中心に大きな[[賃上げ]]が行われ、日本はデフレから[[脱却]]しつつあると言われています。ただし、{{円安}}による{{物価}}高もあり、生活が楽になったと感じる人はまだ多くありません。",
+"de": "In der zweiten Hälfte der 1980er-Jahre erlebte Japan die Zeit der Blasenwirtschaft. Grundstücks- und Aktienpreise stiegen so ungewöhnlich, dass man sagte, mit den Grundstücken Tokios allein könne man die gesamten USA kaufen. Doch Anfang der 1990er platzte die Blase, und viele Firmen und Banken erlitten große Verluste. Danach folgten eine lange Flaute und wirtschaftliche Stagnation; diese Zeit wird die „verlorenen dreißig Jahre“ genannt. Wegen der Deflation, bei der die Preise immer weiter fielen, machten die Firmen keinen Gewinn, und auch die Gehälter stiegen nicht. Die Menschen fühlten sich unsicher und gaben kein Geld aus, was die Wirtschaft weiter schwächte. Erst in letzter Zeit gab es endlich große Lohnerhöhungen, vor allem bei Großkonzernen, und man sagt, Japan sei dabei, die Deflation zu überwinden. Durch den schwachen Yen gibt es allerdings auch hohe Preise, und noch nicht viele Menschen haben das Gefühl, dass das Leben leichter geworden ist.",
+"tasks": [
+{
+"q": 1,
+"p": "「失われた三十年」とは何ですか？",
+"h": "Was sind die „verlorenen 30 Jahre“? (バブル崩壊, 不況, 停滞)",
+"kw": [
+"バブル/ばぶる|baburu",
+"不況/ふきょう|fukyou/fukyo",
+"停滞/ていたい|teitai"
+],
+"n": "バブル崩壊の後に、長い不況と経済の停滞が続いた時期のことです。",
+"x": "Romaji: Baburu houkai no ato ni, nagai fukyou to keizai no teitai ga tsuzuita jiki no koto desu. · 〜のことです = gemeint ist …"
+},
+{
+"q": 1,
+"p": "デフレはどうして経済に悪いのですか？",
+"h": "Warum ist Deflation schlecht? (利益, 給料, お金を使わない)",
+"kw": [
+"利益/りえき|rieki",
+"給料/きゅうりょう|kyuuryou/kyuryo",
+"使わ/つかわ|tsukawa"
+],
+"n": "物価が下がると会社の利益が出ず、給料も上がらないので、人々がお金を使わなくなり、さらに経済が弱くなるからです。",
+"x": "Romaji: Bukka ga sagaruto kaisha no rieki ga dezu, kyuuryou mo agaranai node, hitobito ga okane o tsukawanaku nari, sarani keizai ga yowaku narukara desu. · Kettenbegründung mit と/ので/から."
+},
+{
+"q": 1,
+"p": "あなたは将来に不安を感じた時、お金をどうしますか？",
+"h": "Was machst du bei Zukunftssorgen mit Geld? (貯める, 節約)",
+"kw": [
+"貯/た|ta",
+"節約/せつやく|setsuyaku",
+"使わ/つかわ|tsukawa"
+],
+"n": "なるべく無駄遣いをしないで、まず緊急用の貯金をします。それから借金を少しずつ返します。",
+"x": "Romaji: Narubeku mudazukai o shinaide, mazu kinkyuuyou no chokin o shimasu. Sore kara shakkin o sukoshi zutsu kaeshimasu. · 無駄遣い = Verschwendung. 緊急用 = für Notfälle."
+}
+],
+"tk": "せんきゅうひゃくはちじゅうねんだいこうはん、 にほん は バブルけいざいの じだいでした。 とちや かぶの ねだんが いじょうにあがり、 とうきょうの とちだけで アメリカぜんたいが かえると いわれたほどです。 しかし、 せんきゅうひゃくきゅうじゅうねんだいはじめに バブルほうかいが おこり、 おおくの かいしゃや ぎんこうが おおきなそんしつを かかえました。 そのご、 ながいふきょうと けいざいの ていたいが つづき、 このじきは「うしなわれたさんじゅうねん」と よばれて います。 ぶっかが さがりつづけるデフレの ため、 かいしゃは りえきが でず、 きゅうりょうも あがりませんでした。 ひとびとは しょうらいに ふあんを かんじて おかねを つかわず、 それが さらにけいざいを よわくしました。 さいきんに なって、 ようやくだいきぎょうを ちゅうしんに おおきなちんあげが おこなわれ、 にほん は デフレから だっきゃくしつつ あると いわれて います。 ただし、 えんやすに よるぶっかだか も あり、 せいかつが らくになったと かんじるひとは まだおおくありません。",
+"tr": "Sen kyuuhyaku hachijuu nen dai kouhan, Nihon wa baburu keizai no jidai deshita. Tochi ya kabu no nedan ga ijou ni agari, Tokyo no tochi dake de Amerika zentai ga kaeru to iwareta hodo desu. Shikashi, sen kyuuhyaku kyuujuu nen dai hajime ni baburu houkai ga okori, ooku no kaisha ya ginkou ga ookina sonshitsu o kakaemashita. Sono go, nagai fukyou to keizai no teitai ga tsuzuki, kono jiki wa \"ushinawareta sanjuu nen\" to yobarete imasu. Bukka ga sagari tsuzukeru defure no tame, kaisha wa rieki ga dezu, kyuuryou mo agarimasen deshita. Hitobito wa shourai ni fuan o kanjite okane o tsukawazu, sore ga sarani keizai o yowaku shimashita. Saikin ni natte, youyaku daikigyou o chuushin ni ookina chin'age ga okonaware, Nihon wa defure kara dakkyaku shitsutsu aru to iwarete imasu. Tadashi, en'yasu ni yoru bukkadaka mo ari, seikatsu ga raku ni natta to kanjiru hito wa mada ooku arimasen."
+},
+{
+"topic": "Reisen",
+"title": "Japanische Feste",
+"v": [
+{
+"t": "祭り",
+"m": "Fest, Festival",
+"y": "neutral",
+"e": "夏は全国で祭りがあります。",
+"d": "Im Sommer gibt es landesweit Feste.",
+"k": "まつり",
+"r": "matsuri",
+"ek": "なつは ぜんこくで まつりが あります。",
+"er": "Natsu wa zenkoku de matsuri ga arimasu."
+},
+{
+"t": "山車",
+"m": "Festwagen",
+"y": "Fachbegriff",
+"e": "大きな山車が町を回ります。",
+"d": "Große Festwagen ziehen durch die Stadt.",
+"k": "だし",
+"r": "dashi",
+"ek": "おおきなだしが まちを まわります。",
+"er": "Ookina dashi ga machi o mawarimasu."
+},
+{
+"t": "担ぐ",
+"m": "auf den Schultern tragen",
+"y": "neutral",
+"e": "みんなで神輿を担ぎました。",
+"d": "Wir trugen gemeinsam den tragbaren Schrein.",
+"k": "かつぐ",
+"r": "katsugu",
+"ek": "みんなで みこしを かつぎました。",
+"er": "Minna de mikoshi o katsugimashita."
+},
+{
+"t": "迫力",
+"m": "Wucht, Eindrucksstärke",
+"y": "neutral",
+"e": "すごい迫力でした。",
+"d": "Es war unglaublich eindrucksvoll.",
+"k": "はくりょく",
+"r": "hakuryoku",
+"ek": "すごいはくりょくでした。",
+"er": "Sugoi hakuryoku deshita."
+},
+{
+"t": "地域",
+"m": "Region, Gemeinde",
+"y": "neutral",
+"e": "祭りは地域の人をつなぎます。",
+"d": "Feste verbinden die Menschen in der Gemeinde.",
+"k": "ちいき",
+"r": "chiiki",
+"ek": "まつりは ちいきの ひとを つなぎます。",
+"er": "Matsuri wa chiiki no hito o tsunagimasu."
+},
+{
+"t": "見物する",
+"m": "zuschauen, besichtigen",
+"y": "neutral",
+"e": "沿道で祭りを見物しました。",
+"d": "Ich schaute dem Fest vom Straßenrand aus zu.",
+"k": "けんぶつする",
+"r": "kenbutsu suru",
+"ek": "えんどうで まつりを けんぶつしました。",
+"er": "Endou de matsuri o kenbutsu shimashita."
+}
+],
+"text": "日本には一年中、各地にさまざまな[[祭り]]があります。中でも夏の祭りは特に盛り上がります。京都の祇園祭は千年以上の歴史があり、七月の山鉾巡行では、高さ二十五メートルにもなる豪華な[[山車]]が町の中をゆっくり進みます。青森のねぶた祭では、武者などを描いた巨大な灯籠が夜の町を照らし、「ラッセラー」というかけ声と共に踊る人々の熱気はすごい[[迫力]]です。また、多くの祭りでは、神様を乗せた神輿を若者が[[担いで]]町を回ります。祭りは観光客にとっては[[見物する]]楽しみですが、[[地域]]の人々にとっては、一年かけて準備をする大切な行事で、人と人をつなぐ役割もあります。{{浴衣}}を着て屋台を回るのも祭りの楽しみ方です。{{満喫}}するなら、宿の予約は早めに。",
+"de": "In Japan gibt es das ganze Jahr über in allen Regionen verschiedene Feste. Besonders die Sommerfeste sind ausgelassen. Das Gion-Fest in Kyoto hat eine über tausendjährige Geschichte, und bei der Yamahoko-Prozession im Juli ziehen prachtvolle Festwagen, bis zu 25 Meter hoch, langsam durch die Stadt. Beim Nebuta-Fest in Aomori erleuchten riesige Laternen mit Darstellungen von Kriegern usw. die nächtliche Stadt, und die Energie der Menschen, die mit dem Ruf „Rassera!“ tanzen, ist unglaublich eindrucksvoll. Außerdem tragen bei vielen Festen junge Leute den tragbaren Schrein mit der Gottheit auf den Schultern durch die Stadt. Für Touristen sind Feste ein Vergnügen zum Zuschauen, aber für die Menschen in der Gemeinde sind sie ein wichtiges Ereignis, das ein ganzes Jahr vorbereitet wird, und sie verbinden die Menschen miteinander. Im Yukata an den Ständen entlangzuschlendern gehört auch zum Festvergnügen. Wer es in vollen Zügen genießen will, sollte die Unterkunft früh reservieren.",
+"tasks": [
+{
+"p": "Die Festwagen ziehen langsam durch die Stadt.",
+"h": "山車; ゆっくり進む",
+"a": [
+"山車が町の中をゆっくり進みます。",
+"山車は町の中をゆっくり進みます。",
+"山車が町をゆっくり進む。"
+],
+"n": "山車が町の中をゆっくり進みます。",
+"x": "Bewegung durch einen Raum: Ort + を + Bewegungsverb (進む, 歩く, 通る).",
+"ak": [
+"だしがまちのなかをゆっくりすすみます。",
+"だしはまちのなかをゆっくりすすみます。",
+"だしがまちをゆっくりすすむ。"
+],
+"ar": [
+"Dashi ga machi no naka o yukkuri susumimasu.",
+"Dashi wa machi no naka o yukkuri susumimasu.",
+"Dashi ga machi o yukkuri susumu."
+]
+},
+{
+"p": "Junge Leute tragen den Schrein auf den Schultern durch die Stadt.",
+"h": "担ぐ; 〜て回る",
+"a": [
+"若者が神輿を担いで町を回ります。",
+"若者たちが神輿を担いで町を回ります。",
+"若い人が神輿を担いで町を回る。"
+],
+"n": "若者が神輿を担いで町を回ります。",
+"x": "担ぐ → 担いで (て-Form). 町を回る = durch die Stadt ziehen.",
+"ak": [
+"わかものがみこしをかついでまちをまわります。",
+"わかものたちがみこしをかついでまちをまわります。",
+"わかいひとがみこしをかついでまちをまわる。"
+],
+"ar": [
+"Wakamono ga mikoshi o katsuide machi o mawarimasu.",
+"Wakamonotachi ga mikoshi o katsuide machi o mawarimasu.",
+"Wakai hito ga mikoshi o katsuide machi o mawaru."
+]
+},
+{
+"p": "Feste verbinden die Menschen in der Gemeinde.",
+"h": "地域; つなぐ (L34)",
+"a": [
+"祭りは地域の人々をつなぎます。",
+"祭りは地域の人をつなぎます。",
+"祭りが地域の人々をつなぐ。"
+],
+"n": "祭りは地域の人々をつなぎます。",
+"x": "つなぐ (L34) = verbinden, weitergeben.",
+"ak": [
+"まつりはちいきのひとびとをつなぎます。",
+"まつりはちいきのひとをつなぎます。",
+"まつりがちいきのひとびとをつなぐ。"
+],
+"ar": [
+"Matsuri wa chiiki no hitobito o tsunagimasu.",
+"Matsuri wa chiiki no hito o tsunagimasu.",
+"Matsuri ga chiiki no hitobito o tsunagu."
+]
+}
+],
+"tk": "にほん には いちねんちゅう、 かくちに さまざまなまつりが あります。 なかでも なつの まつりは とくにもりあがります。 きょうとの ぎおんまつりは せんねんいじょうの れきしが あり、 しちがつ の やまぼこじゅんこうでは、 たかさにじゅうごメートルにも なるごうかなだしが まちの なかを ゆっくりすすみます。 あおもりの ねぶたまつりでは、 むしゃなどを えがいたきょだいなとうろうが よるの まちを てらし、 「ラッセラー」と いうかけごえと ともに おどるひとびとの ねっきは すごいはくりょくです。 また、 おおくの まつりでは、 かみさまを のせたみこしを わかものが かついで まちを まわります。 まつりは かんこうきゃくに とっては けんぶつするたのしみですが、 ちいきの ひとびとに とっては、 いちねんかけて じゅんびを するたいせつなぎょうじで、 ひとと ひとを つなぐやくわりも あります。 ゆかたを きて やたいを まわるのも まつりの たのしみかたです。 まんきつするなら、 やどの よやくは はやめに。",
+"tr": "Nihon ni wa ichi nenchuu, kakuchi ni samazama na matsuri ga arimasu. Naka de mo natsu no matsuri wa tokuni moriagarimasu. Kyoto no Gion matsuri wa sen nen ijou no rekishi ga ari, shichigatsu no yamaboko junkou de wa, takasa nijuu go meetoru ni mo naru gouka na dashi ga machi no naka o yukkuri susumimasu. Aomori no nebuta matsuri de wa, musha nado o egaita kyodai na tourou ga yoru no machi o terashi, \"ras seraa\" to iu kakegoe to tomo ni odoru hitobito no nekki wa sugoi hakuryoku desu. Mata, ooku no matsuri de wa, kamisama o noseta mikoshi o wakamono ga katsuide machi o mawarimasu. Matsuri wa kankou kyaku ni totte wa kenbutsu suru tanoshimi desu ga, chiiki no hitobito ni totte wa, ichi nen kakete junbi o suru taisetsu na gyouji de, hito to hito o tsunagu yakuwari mo arimasu. Yukata o kite yatai o mawaru no mo matsuri no tanoshimikata desu. Mankitsu surunara, yado no yoyaku wa hayame ni."
+},
+{
+"topic": "Sport",
+"title": "Samurai Japan und das WBC-Finale 2023",
+"v": [
+{
+"t": "決勝",
+"m": "Finale",
+"y": "neutral",
+"e": "決勝でアメリカと戦いました。",
+"d": "Im Finale spielten sie gegen die USA.",
+"k": "けっしょう",
+"r": "kesshou",
+"ek": "けっしょうで アメリカと たたかいました。",
+"er": "Kesshou de Amerika to tatakaimashita."
+},
+{
+"t": "三振",
+"m": "Strikeout",
+"y": "Fachbegriff",
+"e": "最後のバッターを三振に取りました。",
+"d": "Er schlug den letzten Batter mit einem Strikeout aus.",
+"k": "さんしん",
+"r": "sanshin",
+"ek": "さいごの バッターを さんしんに とりました。",
+"er": "Saigo no battaa o sanshin ni torimashita."
+},
+{
+"t": "劇的",
+"m": "dramatisch",
+"y": "neutral",
+"e": "劇的な結末でした。",
+"d": "Es war ein dramatisches Ende.",
+"k": "げきてき",
+"r": "gekiteki",
+"ek": "げきてきなけつまつでした。",
+"er": "Gekiteki na ketsumatsu deshita."
+},
+{
+"t": "対決",
+"m": "Duell",
+"y": "neutral",
+"e": "夢の対決が実現しました。",
+"d": "Das Traumduell wurde Wirklichkeit.",
+"k": "たいけつ",
+"r": "taiketsu",
+"ek": "ゆめの たいけつが じつげんしました。",
+"er": "Yume no taiketsu ga jitsugen shimashita."
+},
+{
+"t": "胸を打つ",
+"m": "zu Herzen gehen",
+"y": "Redewendung",
+"e": "彼のスピーチは胸を打ちました。",
+"d": "Seine Rede ging zu Herzen.",
+"k": "むねをうつ",
+"r": "mune o utsu",
+"ek": "かれの スピーチは むねを うちました。",
+"er": "Kare no supiichi wa mune o uchimashita."
+},
+{
+"t": "憧れる",
+"m": "bewundern, sich sehnen nach",
+"y": "neutral",
+"e": "子どもの頃から彼に憧れていました。",
+"d": "Seit der Kindheit habe ich ihn bewundert.",
+"k": "あこがれる",
+"r": "akogareru",
+"ek": "こどもの ころから かれに あこがれて いました。",
+"er": "Kodomo no koro kara kare ni akogarete imashita."
+}
+],
+"text": "二〇二三年のワールド・ベースボール・クラシックで、日本代表「侍ジャパン」は三度目の優勝を果たしました。アメリカとの[[決勝]]は、野球史に残る[[劇的]]な試合でした。三対二で日本がリードして迎えた九回、マウンドに上がったのは大谷翔平でした。そして最後のバッターは、エンゼルスでチームメイトだった世界最高の打者、マイク・トラウト。まさに夢の[[対決]]です。フルカウントの末、大谷はスライダーでトラウトを[[三振]]に取り、優勝が決まりました。試合前、大谷はチームに「[[憧れる]]のをやめましょう」と話しました。相手を尊敬しすぎると、勝てないからです。この言葉は多くの人の[[胸を打ち]]、流行語にもなりました。{{重圧}}の中でも{{冷静}}だった大谷の姿は、まさに本番に強い選手そのものでした。",
+"de": "Bei der World Baseball Classic 2023 holte die japanische Nationalmannschaft „Samurai Japan“ ihren dritten Titel. Das Finale gegen die USA war ein dramatisches Spiel, das in die Baseballgeschichte einging. Im neunten Inning, als Japan mit 3:2 führte, betrat Shohei Ohtani den Wurfhügel. Und der letzte Batter war Mike Trout, der weltbeste Schlagmann und Ohtanis Teamkollege bei den Angels. Ein echtes Traumduell. Nach einem Full Count schlug Ohtani Trout mit einem Slider aus, und der Titel war entschieden. Vor dem Spiel hatte Ohtani zum Team gesagt: „Hören wir auf, sie zu bewundern.“ Denn wer den Gegner zu sehr verehrt, kann nicht gewinnen. Diese Worte gingen vielen zu Herzen und wurden sogar zum Modewort. Ohtani, der selbst unter Druck ruhig blieb, war genau der Typ Spieler, der im Ernstfall stark ist.",
+"tasks": [
+{
+"q": 1,
+"p": "決勝の最後の場面はどんな場面でしたか？",
+"h": "Wie war die letzte Szene? (大谷, トラウト, 三振)",
+"kw": [
+"大谷/おおたに|ootani/otani",
+"トラウト/とらうと|torauto",
+"三振/さんしん|sanshin"
+],
+"n": "大谷がマウンドに上がり、元チームメイトのトラウトを三振に取って、優勝が決まりました。",
+"x": "Romaji: Ooya ga maundo ni agari, moto chiimumeito no Torauto o sanshin ni totte, yuushou ga kimarimashita. · 〜を三振に取る = jemanden per Strikeout ausmachen."
+},
+{
+"q": 1,
+"p": "「憧れるのをやめましょう」とはどういう意味ですか？",
+"h": "Was bedeutet der Satz? (尊敬しすぎる, 勝てない)",
+"kw": [
+"尊敬/そんけい|sonkei",
+"勝て/かて|kate"
+],
+"n": "相手を尊敬しすぎると勝てないので、対等な気持ちで戦おうという意味です。",
+"x": "Romaji: Aite o sonkei shi sugiruto katenai node, taitou na kimochi de tatakaou to iu imi desu. · 対等 = gleichrangig. 〜よう = Lass uns … (Volitional)."
+},
+{
+"q": 1,
+"p": "あなたが憧れている人はいますか？その人のどこに憧れますか？",
+"h": "Wen bewunderst du? (〜に憧れています)",
+"kw": [
+"憧れ/あこがれ|akogare"
+],
+"n": "大谷選手に憧れています。才能だけでなく、毎日の地道な努力と謙虚な態度がすごいと思います。",
+"x": "Romaji: Ooya senshu ni akogarete imasu. Sainou dake de naku, mainichi no jimichi na doryoku to kenkyo na taido ga sugoi to omoimasu. · 〜に憧れる = jemanden bewundern. 謙虚 = bescheiden."
+}
+],
+"tk": "にせんにじゅうさんねんの ワールド・ベースボール・クラシックで、 にほん だいひょう「さむらいジャパン」は さんどめの ゆうしょうを はたしました。 アメリカとの けっしょうは、 やきゅうしに のこるげきてきなしあいでした。 さんたいに でにほん が リードして むかえたきゅうかい、 マウンドに あがったのは おおやしょうへいでした。 そしてさいごの バッターは、 エンゼルスで チームメイトだったせかいさいこうの だしゃ、 マイク・トラウト。 まさにゆめの たいけつです。 フルカウントの すえ、 おおやは スライダーで トラウトを さんしんに とり、 ゆうしょうが きまりました。 しあいまえ、 おおやは チームに「あこがれるのを やめましょう」と はなしました。 あいてを そんけいしすぎると、 かてないからです。 このことばは おおくの ひとの むねを うち、 りゅうこうごにも なりました。 じゅうあつの なかでも れいせいだったおおやの すがたは、 まさにほんばんに つよいせんしゅそのものでした。",
+"tr": "Nisen nijuu san nen no waarudo beesubooru kurashikku de, Nihon daihyou \"samurai Japan\" wa san dome no yuushou o hatashimashita. Amerika to no kesshou wa, yakyuushi ni nokoru gekiteki na shiai deshita. San tai ni de Nihon ga riido shite mukaeta kyuu kai, maundo ni agatta no wa Ooya Shouhei deshita. Soshite saigo no battaa wa, enzerusu de chiimumeito datta sekai saikou no dasha, Maiku Torauto. Masani yume no taiketsu desu. Furu kaunto no sue, Ooya wa suraidaa de Torauto o sanshin ni tori, yuushou ga kimarimashita. Shiai mae, Ooya wa chiimu ni \"akogareru no o yamemashou\" to hanashimashita. Aite o sonkei shi sugiruto, katenai kara desu. Kono kotoba wa ooku no hito no mune o uchi, ryuukou go ni mo narimashita. Juuatsu no naka de mo reisei datta Ooya no sugata wa, masani honban ni tsuyoi senshu sono mono deshita."
+}
+]

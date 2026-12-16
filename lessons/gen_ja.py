@@ -6,10 +6,19 @@ cut = cutlet.Cutlet(); cut.use_foreign_spelling = False
 KATA = re.compile(r'^[ァ-ヶー・]+$'); HAS_KANJI = re.compile(r'[一-龯々〆ヵヶ]')
 FIX = {"わたくし": "わたし"}
 def h(s): return ''.join(chr(ord(c) - 0x60) if 'ァ' <= c <= 'ヶ' else c for c in s)
-PRE = {"曜日":("ようび","youbi"),"日本":("にほん","Nihon"),"二本":("にほん","nihon"),"一本":("いっぽん","ippon"),"三本":("さんぼん","sanbon"),"四時":("よじ","yoji"),"七時":("しちじ","shichiji"),"九時":("くじ","kuji"),"四月":("しがつ","shigatsu"),"七月":("しちがつ","shichigatsu"),"九月":("くがつ","kugatsu"),"八月六日":("はちがつむいか","hachigatsu muika"),"六日":("むいか","muika"),"八日":("ようか","youka"),"二十日":("はつか","hatsuka"),"私":("わたし","watashi"),"開いています":("あいています","aite imasu"),"開いている":("あいている","aite iru"),"富士山":("ふじさん","Fujisan"),"山小屋":("やまごや","yamagoya"),"飛行機":("ひこうき","hikouki"),"東大寺":("とうだいじ","Toudaiji"),"宝物":("たからもの","takaramono"),"堂安":("どうあん","Doan"),"三回薬":("さんかい くすり","sankai kusuri"),"出島に入れる":("でじまに はいれる","Dejima ni haireru"),"鬼滅の刃":("きめつのやいば","Kimetsu no Yaiba"),"梅原大吾":("うめはらだいご","Umehara Daigo"),"浅野内匠頭":("あさのたくみのかみ","Asano Takuminokami"),"忠臣蔵":("ちゅうしんぐら","Chuushingura"),"忠義":("ちゅうぎ","chuugi"),"南アフリカ":("みなみアフリカ","Minami Afurika"),"屋久島":("やくしま","Yakushima"),"三十五日雨":("さんじゅうごにち あめ","sanjuugo nichi ame"),"羽生結弦":("はにゅうゆづる","Hanyuu Yuzuru"),"平昌":("ピョンチャン","Pyeongchang")}
+PRE = {"曜日":("ようび","youbi"),"日本":("にほん","Nihon"),"二本":("にほん","nihon"),"一本":("いっぽん","ippon"),"三本":("さんぼん","sanbon"),"四時":("よじ","yoji"),"七時":("しちじ","shichiji"),"九時":("くじ","kuji"),"四月":("しがつ","shigatsu"),"七月":("しちがつ","shichigatsu"),"九月":("くがつ","kugatsu"),"八月六日":("はちがつむいか","hachigatsu muika"),"六日":("むいか","muika"),"八日":("ようか","youka"),"二十日":("はつか","hatsuka"),"私":("わたし","watashi"),"開いています":("あいています","aite imasu"),"開いている":("あいている","aite iru"),"富士山":("ふじさん","Fujisan"),"山小屋":("やまごや","yamagoya"),"飛行機":("ひこうき","hikouki"),"東大寺":("とうだいじ","Toudaiji"),"宝物":("たからもの","takaramono"),"堂安":("どうあん","Doan"),"三回薬":("さんかい くすり","sankai kusuri"),"出島に入れる":("でじまに はいれる","Dejima ni haireru"),"鬼滅の刃":("きめつのやいば","Kimetsu no Yaiba"),"梅原大吾":("うめはらだいご","Umehara Daigo"),"浅野内匠頭":("あさのたくみのかみ","Asano Takuminokami"),"忠臣蔵":("ちゅうしんぐら","Chuushingura"),"忠義":("ちゅうぎ","chuugi"),"南アフリカ":("みなみアフリカ","Minami Afurika"),"屋久島":("やくしま","Yakushima"),"三十五日雨":("さんじゅうごにち あめ","sanjuugo nichi ame"),"羽生結弦":("はにゅうゆづる","Hanyuu Yuzuru"),"平昌":("ピョンチャン","Pyeongchang"),"白川郷":("しらかわごう","Shirakawagou"),"東レ":("トーレ","Tooree"),"一杯":("いっぱい","ippai"),"物価高":("ぶっかだか","bukkadaka"),"三対二":("さんたいに","san tai ni"),"二対一":("にたいいち","ni tai ichi"),"一対〇":("いちたいゼロ","ichi tai zero"),"日本国憲法":("にほんこくけんぽう","Nihonkoku kenpou")}
 PRE_RE = re.compile("(" + "|".join(sorted(map(re.escape, PRE), key=len, reverse=True)) + ")")
 def segs(s): return [x for x in PRE_RE.split(s) if x]
-def strip(s): return re.sub(r'\[\[|\]\]|\{\{|\}\}', '', s)
+KD = "〇一二三四五六七八九"
+def kanjinum(n):
+    out = ""
+    for val, ch in ((1000, "千"), (100, "百"), (10, "十")):
+        q, n = divmod(n, val)
+        if q: out += ("" if q == 1 else KD[q]) + ch
+    return out + (KD[n] if n else "")
+def years(s):
+    return re.sub(r"[〇一二三四五六七八九]{3,4}", lambda m: kanjinum(int("".join(str(KD.index(c)) for c in m.group()))) if "〇" in m.group() or len(m.group()) == 4 else m.group(), s)
+def strip(s): return years(re.sub(r'\[\[|\]\]|\{\{|\}\}', '', s))
 def kana(s, spaces=True):
     out = []
     words = []  # (surface, kana, pos1) oder fertige Kana-Strings
@@ -45,7 +54,7 @@ def roma(s):
     for a,b in RFIX: r = r.replace(a,b)
     r = re.sub(r"(\w) tari\b", r"\1tari", r)
     r = re.sub(r"(mashita|deshita|desu|masu|masen|nai|da|ta)(ga|kedo|kara|node)\b", r"\1 \2", r)
-    r = r.replace("masendeshita","masen deshita")
+    r = r.replace("masendeshita","masen deshita").replace("/", " ")
     r = re.sub(r"\bno de\b(?=[ ,.])", "node", r)
     r = re.sub(r"([.!?]\s+)([a-z])", lambda m: m.group(1)+m.group(2).upper(), r)
     r = re.sub(r'\bwo\b', 'o', r).replace('watakushi', 'watashi').replace('Watakushi', 'Watashi')
