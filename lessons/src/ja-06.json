@@ -1,0 +1,1256 @@
+[
+{
+"topic": "Reisen",
+"title": "Omotenashi im Ryokan",
+"v": [
+{
+"t": "おもてなし",
+"m": "Gastfreundschaft (japanisch)",
+"y": "neutral",
+"e": "日本のおもてなしは有名です。",
+"d": "Japanische Gastfreundschaft ist berühmt.",
+"k": "おもてなし",
+"r": "omotenashi",
+"ek": "にほん の おもてなしは ゆうめいです。",
+"er": "Nihon no omotenashi wa yuumei desu."
+},
+{
+"t": "旅館",
+"m": "traditionelles japanisches Gasthaus",
+"y": "neutral",
+"e": "京都の旅館に泊まりました。",
+"d": "Ich übernachtete in einem Ryokan in Kyoto.",
+"k": "りょかん",
+"r": "ryokan",
+"ek": "きょうとの りょかんに とまりました。",
+"er": "Kyoto no ryokan ni tomarimashita."
+},
+{
+"t": "女将",
+"m": "Wirtin eines Ryokan",
+"y": "Fachbegriff",
+"e": "女将が玄関で迎えてくれました。",
+"d": "Die Wirtin empfing uns am Eingang.",
+"k": "おかみ",
+"r": "okami",
+"ek": "おかみが げんかんで むかえて くれました。",
+"er": "Okami ga genkan de mukaete kuremashita."
+},
+{
+"t": "心遣い",
+"m": "Aufmerksamkeit, Rücksichtnahme",
+"y": "gehoben",
+"e": "細かい心遣いに感動しました。",
+"d": "Die kleinen Aufmerksamkeiten haben mich gerührt.",
+"k": "こころづかい",
+"r": "kokorozukai",
+"ek": "こまかいこころづかいに かんどうしました。",
+"er": "Komakai kokorozukai ni kandou shimashita."
+},
+{
+"t": "浴衣",
+"m": "Sommer-Kimono, Yukata",
+"y": "neutral",
+"e": "浴衣を着て温泉街を歩きました。",
+"d": "Im Yukata spazierte ich durch den Onsen-Ort.",
+"k": "ゆかた",
+"r": "yukata",
+"ek": "ゆかたを きて おんせんがいを あるきました。",
+"er": "Yukata o kite onsengai o arukimashita."
+},
+{
+"t": "満喫する",
+"m": "in vollen Zügen genießen",
+"y": "gehoben",
+"e": "日本の文化を満喫しました。",
+"d": "Ich habe die japanische Kultur in vollen Zügen genossen.",
+"k": "まんきつする",
+"r": "mankitsu suru",
+"ek": "にほん の ぶんかを まんきつしました。",
+"er": "Nihon no bunka o mankitsu shimashita."
+}
+],
+"text": "日本の[[おもてなし]]を本当に体験したいなら、ホテルではなく[[旅館]]に泊まるのがおすすめです。到着すると、着物姿の[[女将]]が玄関で迎えてくれ、部屋ではお茶とお菓子が用意されています。畳の部屋で[[浴衣]]に着替え、温泉に入った後は、部屋で季節の料理を一品ずつ味わいます。食事の間に布団が敷かれているのも旅館ならではです。客が何かを頼む前に、必要なものを察して準備する。こうした細かい[[心遣い]]こそが、おもてなしの本質だと言われています。料金はホテルより高いものの、日本文化を[[満喫]]できる貴重な経験になります。{{気さく}}な大阪の宿とはまた違う、静かな{{優雅}}さがあります。",
+"de": "Wer japanische Gastfreundschaft wirklich erleben will, sollte statt in einem Hotel in einem Ryokan übernachten. Bei der Ankunft empfängt einen die Wirtin im Kimono am Eingang, und im Zimmer stehen Tee und Süßigkeiten bereit. Man zieht sich im Tatami-Zimmer einen Yukata an, und nach dem heißen Bad genießt man im Zimmer Gang für Gang saisonale Gerichte. Dass während des Essens die Futons ausgebreitet werden, gibt es nur im Ryokan. Bevor der Gast um etwas bittet, ahnt man, was er braucht, und bereitet es vor. Gerade diese feinen Aufmerksamkeiten gelten als Kern der Omotenashi. Zwar ist der Preis höher als im Hotel, aber es wird eine wertvolle Erfahrung, bei der man die japanische Kultur in vollen Zügen genießen kann. Es hat eine stille Eleganz, anders als eine umgängliche Herberge in Osaka.",
+"tasks": [
+{
+"p": "Zwar ist es teurer als ein Hotel, aber es ist eine wertvolle Erfahrung.",
+"h": "〜ものの = zwar … aber (N2)",
+"a": [
+"ホテルより高いものの、貴重な経験になります。",
+"ホテルより高いものの、貴重な経験です。",
+"料金はホテルより高いものの、貴重な経験になる。"
+],
+"n": "ホテルより高いものの、貴重な経験になります。",
+"x": "〜ものの = obwohl/zwar (schriftlich, N2). Vergleich: AよりB = B ist mehr als A.",
+"ak": [
+"ホテルよりたかいものの、きちょうなけいけんになります。",
+"ホテルよりたかいものの、きちょうなけいけんです。",
+"りょうきんはホテルよりたかいものの、きちょうなけいけんになる。"
+],
+"ar": [
+"Hoteru yori takai mono no, kichou na keiken ni narimasu.",
+"Hoteru yori takai mono no, kichou na keiken desu.",
+"Ryoukin wa hoteru yori takai mono no, kichou na keiken ni naru."
+]
+},
+{
+"p": "Gerade diese Aufmerksamkeiten sind der Kern der Omotenashi.",
+"h": "〜こそ = gerade, eben",
+"a": [
+"こうした心遣いこそが、おもてなしの本質です。",
+"この心遣いこそ、おもてなしの本質です。",
+"こうした心遣いこそがおもてなしの本質だ。"
+],
+"n": "こうした心遣いこそが、おもてなしの本質です。",
+"x": "〜こそ betont: genau DAS. 本質 = Wesen, Kern.",
+"ak": [
+"こうしたこころづかいこそが、おもてなしのほんしつです。",
+"このこころづかいこそ、おもてなしのほんしつです。",
+"こうしたこころづかいこそがおもてなしのほんしつだ。"
+],
+"ar": [
+"Kou shita kokorozukai koso ga, omotenashi no honshitsu desu.",
+"Kono kokorozukai koso, omotenashi no honshitsu desu.",
+"Kou shita kokorozukai koso ga omotenashi no honshitsu da."
+]
+},
+{
+"p": "Das gibt es nur im Ryokan.",
+"h": "〜ならでは = typisch für, nur bei",
+"a": [
+"それは旅館ならではです。",
+"旅館ならではのことです。",
+"これは旅館ならではだ。"
+],
+"n": "それは旅館ならではです。",
+"x": "〜ならでは = einzigartig für … (oft: 〜ならではの + Nomen).",
+"ak": [
+"それはりょかんならではです。",
+"りょかんならではのことです。",
+"これはりょかんならではだ。"
+],
+"ar": [
+"Sore wa ryokan narade wa desu.",
+"Ryokan narade wa no koto desu.",
+"Kore wa ryokan narade wa da."
+]
+}
+],
+"tk": "にほん の おもてなしを ほんとうに たいけんしたいなら、 ホテルでは なくりょかんに とまるのが おすすめです。 とうちゃくすると、 きものすがたの おかみが げんかんで むかえて くれ、 へやでは おちゃと おかしが よういされて います。 たたみの へやで ゆかたに きがえ、 おんせんに はいったあとは、 へやで きせつの りょうりを いちひんずつ あじわいます。 しょくじの あいだに ふとんが しかれて いるのも りょかんならではです。 きゃくが なんかを たのむまえに、 ひつようなものを さっして じゅんびする。 こうしたこまかいこころづかいこそが、 おもてなしの ほんしつだと いわれて います。 りょうきんは ホテルより たかいものの、 にほん ぶんかを まんきつできるきちょうなけいけんに なります。 きさくなおおさかの やどとは またちがう、 しずかなゆうがさが あります。",
+"tr": "Nihon no omotenashi o hontou ni taiken shitainara, hoteru de wa naku ryokan ni tomaru no ga osusume desu. Touchaku suruto, kimono sugata no okami ga genkan de mukaete kure, heya de wa ocha to okashi ga youi sarete imasu. Tatami no heya de yukata ni kigae, onsen ni haitta ato wa, heya de kisetsu no ryouri o ichihin zutsu ajiwaimasu. Shokuji no aida ni futon ga shikarete iru no mo ryokan narade wa desu. Kyaku ga nan ka o tanomu mae ni, hitsuyou na mono o sasshite junbi suru. Kou shita komakai kokorozukai koso ga, omotenashi no honshitsu da to iwarete imasu. Ryoukin wa hoteru yori takai mono no, Nihon bunka o mankitsu dekiru kichou na keiken ni narimasu. Kisaku na Osaka no yado to wa mata chigau, shizuka na yuugasa ga arimasu."
+},
+{
+"topic": "Sport",
+"title": "Ichiro – der Meister der Kontinuität",
+"v": [
+{
+"t": "記録を破る",
+"m": "einen Rekord brechen",
+"y": "neutral",
+"e": "八十四年ぶりに記録を破りました。",
+"d": "Er brach einen Rekord, der 84 Jahre lang bestanden hatte.",
+"k": "きろくをやぶる",
+"r": "kiroku o yaburu",
+"ek": "はちじゅうよんねんぶりに きろくを やぶりました。",
+"er": "Hachijuu yon nenburi ni kiroku o yaburimashita."
+},
+{
+"t": "安打",
+"m": "Hit (Baseball)",
+"y": "Fachbegriff",
+"e": "一シーズンに二百本以上の安打を打ちました。",
+"d": "Er schlug über 200 Hits in einer Saison.",
+"k": "あんだ",
+"r": "anda",
+"ek": "いちシーズンに にひゃくぽんいじょうの あんだを うちました。",
+"er": "Ichi shiizun ni nihyakupon ijou no anda o uchimashita."
+},
+{
+"t": "地道",
+"m": "beständig, unauffällig fleißig",
+"y": "neutral",
+"e": "地道な努力が大切です。",
+"d": "Beständige Anstrengung ist wichtig.",
+"k": "じみち",
+"r": "jimichi",
+"ek": "じみちなどりょくが たいせつです。",
+"er": "Jimichi na doryoku ga taisetsu desu."
+},
+{
+"t": "継続",
+"m": "Fortsetzung, Beständigkeit",
+"y": "gehoben",
+"e": "継続は力なり。",
+"d": "Beständigkeit ist Stärke.",
+"k": "けいぞく",
+"r": "keizoku",
+"ek": "けいぞくは ちからなり。",
+"er": "Keizoku wa chikara nari."
+},
+{
+"t": "引退",
+"m": "Rücktritt (Karriereende)",
+"y": "neutral",
+"e": "四十五歳で引退しました。",
+"d": "Mit 45 beendete er seine Karriere.",
+"k": "いんたい",
+"r": "intai",
+"ek": "よんじゅうごさいで いんたいしました。",
+"er": "Yonjuu gosai de intai shimashita."
+},
+{
+"t": "偉業",
+"m": "große Leistung, Großtat",
+"y": "gehoben",
+"e": "それは歴史に残る偉業です。",
+"d": "Das ist eine historische Großtat.",
+"k": "いぎょう",
+"r": "igyou",
+"ek": "それは れきしに のこるいぎょうです。",
+"er": "Sore wa rekishi ni nokoru igyou desu."
+}
+],
+"text": "イチローは、日本とアメリカの両方で活躍した伝説的な野球選手です。二〇〇四年には、メジャーリーグで一シーズン二百六十二本の[[安打]]を打ち、八十四年間誰も破れなかった[[記録を破りました]]。体が大きくない彼が成功した理由は、[[地道]]な努力の[[継続]]でした。毎朝同じ時間に起き、同じ準備運動をし、試合前には同じものを食べるなど、決まったルーティンを何十年も守りました。「小さいことを積み重ねることが、とんでもないところへ行くただ一つの道だ」という言葉は有名です。二〇一九年、四十五歳で[[引退]]した時、東京ドームの観客は総立ちで彼の[[偉業]]をたたえました。{{冷静}}さと努力は、{{本番}}で結果を出すための基礎だったのです。",
+"de": "Ichiro ist ein legendärer Baseballspieler, der sowohl in Japan als auch in den USA erfolgreich war. 2004 schlug er in der Major League 262 Hits in einer Saison und brach damit einen Rekord, den 84 Jahre lang niemand hatte brechen können. Der Grund, warum er trotz seines nicht großen Körpers Erfolg hatte, war die Beständigkeit unauffälliger Anstrengung. Er stand jeden Morgen zur selben Zeit auf, machte dieselben Aufwärmübungen und aß vor Spielen dasselbe – jahrzehntelang hielt er an festen Routinen fest. Berühmt ist sein Satz: „Kleine Dinge aufeinanderzuschichten ist der einzige Weg, an einen unglaublichen Ort zu gelangen.“ Als er 2019 mit 45 Jahren seine Karriere beendete, ehrten die Zuschauer im Tokyo Dome seine Großtat stehend. Ruhe und Fleiß waren die Grundlage dafür, im Ernstfall Ergebnisse zu liefern.",
+"tasks": [
+{
+"q": 1,
+"p": "イチローが成功した理由は何ですか？",
+"h": "Warum war er erfolgreich? (地道, 継続, ルーティン)",
+"kw": [
+"地道/じみち|jimichi",
+"継続/けいぞく|keizoku",
+"ルーティン/るーてぃん|ruutin/rutin"
+],
+"n": "地道な努力を継続し、決まったルーティンを何十年も守ったからです。",
+"x": "Romaji: Jimichi na doryoku o keizoku shi, kimatta ruutin o nanjuu nen mo mamotta kara desu. · 何十年も = jahrzehntelang. 守る (L1) = einhalten."
+},
+{
+"q": 1,
+"p": "「小さいことを積み重ねる」とはどういう意味だと思いますか？",
+"h": "Was bedeutet „kleine Dinge aufschichten“? (毎日, 少しずつ)",
+"kw": [
+"毎日/まいにち|mainichi",
+"少しずつ/すこしずつ|sukoshi zutsu",
+"続け/つづけ|tsuzuke"
+],
+"n": "毎日少しずつ努力を続ければ、最後には大きな結果につながるという意味だと思います。",
+"x": "Romaji: Mainichi sukoshi zutsu doryoku o tsuzukereba, saigo ni wa ookina kekka ni tsunagaru to iu imi da to omoimasu. · 〜につながる = zu … führen."
+},
+{
+"q": 1,
+"p": "あなたが継続していることや、継続したい習慣は何ですか？",
+"h": "Was setzt du fort / möchtest du dir angewöhnen? (継続)",
+"kw": [
+"継続/けいぞく|keizoku",
+"毎日/まいにち|mainichi/毎週/まいしゅう|maishuu"
+],
+"n": "毎日家計簿をつけることを継続しています。これからは毎朝三十分歩く習慣も続けたいです。",
+"x": "Romaji: Mainichi kakeibo o tsukeru koto o keizoku shite imasu. Kore kara wa maiasa sanjuu fun aruku shuukan mo tsuzuketai desu. · 家計簿をつける = Haushaltsbuch führen. これからは = ab jetzt."
+}
+],
+"tk": "イチローは、 にほん とアメリカの りょうほうで かつやくしたでんせつてきなやきゅうせんしゅです。 に〇〇よんねんには、 メジャーリーグで いちシーズンにひゃくろくじゅうにほん の あんだを うち、 はちじゅうよんねんかんだれも やぶれなかったきろくを やぶりました。 からだが おおきくないかれが せいこうしたりゆうは、 じみちなどりょくの けいぞくでした。 まいあさおなじじかんに おき、 おなじじゅんびうんどうを し、 しあいまえには おなじものを たべるなど、 きまったルーティンを なんじゅうねんも まもりました。 「ちいさいことを つみかさねることが、 とんでもないところへ いくただひとつの みちだ」と いうことばは ゆうめいです。 に〇いちきゅうねん、 よんじゅうごさいで いんたいしたとき、 とうきょうドームの かんきゃくは そうだちで かれの いぎょうを たたえました。 れいせいさと どりょくは、 ほんばんで けっかを だすための きそだったのです。",
+"tr": "Ichiroo wa, Nihon to Amerika no ryouhou de katsuyaku shita densetsuteki na yakyuu senshu desu. Ni rei rei yon nen ni wa, mejaa riigu de ichi shiizun nihyaku rokujuu nihon no anda o uchi, hachijuu yon nenkan dare mo yaburenakatta kiroku o yaburimashita. Karada ga ookiku nai kare ga seikou shita riyuu wa, jimichi na doryoku no keizoku deshita. Maiasa onaji jikan ni oki, onaji junbi undou o shi, shiai mae ni wa onaji mono o taberu nado, kimatta ruutin o nanjuu nen mo mamorimashita. \"chiisai koto o tsumikasaneru koto ga, tondemo nai tokoro e iku tada hitotsu no michi da\" to iu kotoba wa yuumei desu. Ni rei ichi kyuu nen, yonjuu gosai de intai shita toki, Tokyo doomu no kankyaku wa soudachi de kare no igyou o tataemashita. Reiseisa to doryoku wa, honban de kekka o dasu tame no kiso datta no desu."
+},
+{
+"topic": "Alltag",
+"title": "Die Luft lesen",
+"v": [
+{
+"t": "空気を読む",
+"m": "die Stimmung erfassen („die Luft lesen“)",
+"y": "Redewendung",
+"e": "彼は空気が読めない。",
+"d": "Er kann die Stimmung nicht erfassen.",
+"k": "くうきをよむ",
+"r": "kuuki o yomu",
+"ek": "かれは くうきが よめない。",
+"er": "Kare wa kuuki ga yomenai."
+},
+{
+"t": "本音",
+"m": "wahre Meinung",
+"y": "neutral",
+"e": "本音を言ってください。",
+"d": "Sag bitte, was du wirklich denkst.",
+"k": "ほんね",
+"r": "honne",
+"ek": "ほんねを いって ください。",
+"er": "Honne o itte kudasai."
+},
+{
+"t": "建前",
+"m": "offizielle/höfliche Fassade",
+"y": "neutral",
+"e": "それは建前にすぎません。",
+"d": "Das ist nur Fassade.",
+"k": "たてまえ",
+"r": "tatemae",
+"ek": "それは たてまえに すぎません。",
+"er": "Sore wa tatemae ni sugimasen."
+},
+{
+"t": "察する",
+"m": "erahnen, erspüren",
+"y": "gehoben",
+"e": "相手の気持ちを察しました。",
+"d": "Ich erspürte die Gefühle des anderen.",
+"k": "さっする",
+"r": "sassuru",
+"ek": "あいての きもちを さっしました。",
+"er": "Aite no kimochi o sasshimashita."
+},
+{
+"t": "曖昧",
+"m": "vage, zweideutig",
+"y": "neutral",
+"e": "返事が曖昧でした。",
+"d": "Die Antwort war vage.",
+"k": "あいまい",
+"r": "aimai",
+"ek": "へんじが あいまいでした。",
+"er": "Henji ga aimai deshita."
+},
+{
+"t": "気を遣う",
+"m": "Rücksicht nehmen, sich bemühen",
+"y": "neutral",
+"e": "上司に気を遣って疲れました。",
+"d": "Ich bin müde, weil ich so viel Rücksicht auf den Chef nehmen musste.",
+"k": "きをつかう",
+"r": "ki o tsukau",
+"ek": "じょうしに きを つかって つかれました。",
+"er": "Joushi ni ki o tsukatte tsukaremashita."
+}
+],
+"text": "日本の社会でよく使われる言葉に「[[空気を読む]]」があります。言葉ではっきり言われなくても、その場の雰囲気や相手の気持ちを[[察して]]行動するという意味です。例えば、会議で誰も反対しない時、本当は賛成しているわけではなく、反対しにくい空気があるだけかもしれません。日本人は人間関係を大切にするため、[[本音]]と[[建前]]を使い分けることがあります。誘いを断る時も「ちょっと考えておきます」のように[[曖昧]]な表現を使い、相手に[[気を遣います]]。外国人にはわかりにくいですが、これは相手を傷つけないための工夫でもあります。ただ、空気を読みすぎて疲れてしまう人も少なくありません。{{結束}}を大事にする文化の裏側です。",
+"de": "Ein in der japanischen Gesellschaft häufig verwendeter Ausdruck ist „die Luft lesen“. Er bedeutet, die Stimmung der Situation und die Gefühle des anderen zu erspüren und entsprechend zu handeln, auch wenn nichts klar ausgesprochen wird. Wenn zum Beispiel in einer Besprechung niemand widerspricht, heißt das vielleicht nicht, dass alle zustimmen, sondern nur, dass es schwer ist zu widersprechen. Weil Japaner zwischenmenschliche Beziehungen schätzen, unterscheiden sie manchmal zwischen wahrer Meinung und höflicher Fassade. Auch beim Ablehnen einer Einladung benutzen sie vage Ausdrücke wie „Ich denke mal darüber nach“ und nehmen Rücksicht auf den anderen. Für Ausländer ist das schwer zu verstehen, aber es ist auch ein Kniff, um den anderen nicht zu verletzen. Allerdings sind nicht wenige erschöpft, weil sie zu sehr die Luft lesen. Das ist die Kehrseite einer Kultur, die Zusammenhalt wichtig nimmt.",
+"tasks": [
+{
+"p": "Das heißt nicht unbedingt, dass alle zustimmen.",
+"h": "〜わけではない (L31)",
+"a": [
+"みんなが賛成しているわけではありません。",
+"全員が賛成しているわけではありません。",
+"みんな賛成しているわけではない。"
+],
+"n": "みんなが賛成しているわけではありません。",
+"x": "〜わけではない relativiert: nicht unbedingt.",
+"ak": [
+"みんながさんせいしているわけではありません。",
+"ぜんいんがさんせいしているわけではありません。",
+"みんなさんせいしているわけではない。"
+],
+"ar": [
+"Minna ga sansei shite iru wake de wa arimasen.",
+"Zen'in ga sansei shite iru wake de wa arimasen.",
+"Minna sansei shite iru wake de wa nai."
+]
+},
+{
+"p": "Man benutzt vage Ausdrücke, um den anderen nicht zu verletzen.",
+"h": "〜ないために / 〜ないように; 曖昧",
+"a": [
+"相手を傷つけないために、曖昧な表現を使います。",
+"相手を傷つけないように、曖昧な表現を使います。",
+"相手を傷つけないため、曖昧な表現を使う。"
+],
+"n": "相手を傷つけないように、曖昧な表現を使います。",
+"x": "〜ないように/〜ないために = damit nicht / um nicht zu.",
+"ak": [
+"あいてをきずつけないために、あいまいなひょうげんをつかいます。",
+"あいてをきずつけないように、あいまいなひょうげんをつかいます。",
+"あいてをきずつけないため、あいまいなひょうげんをつかう。"
+],
+"ar": [
+"Aite o kizutsukenai tame ni, aimai na hyougen o tsukaimasu.",
+"Aite o kizutsukenai you ni, aimai na hyougen o tsukaimasu.",
+"Aite o kizutsukenai tame, aimai na hyougen o tsukau."
+]
+},
+{
+"p": "Sag bitte, was du wirklich denkst.",
+"h": "本音を言う",
+"a": [
+"本音を言ってください。",
+"本音で話してください。",
+"本音を言って。"
+],
+"n": "本音を言ってください。",
+"x": "本音で話す = offen reden.",
+"ak": [
+"ほんねをいってください。",
+"ほんねではなしてください。",
+"ほんねをいって。"
+],
+"ar": [
+"Honne o itte kudasai.",
+"Honne de hanashite kudasai.",
+"Honne o itte."
+]
+}
+],
+"tk": "にほん の しゃかいで よくつかわれることばに「くうきを よむ」が あります。 ことばで はっきりいわれなくても、 そのばの ふんいきや あいての きもちを さっして こうどうすると いういみです。 たとえば、 かいぎで だれも はんたいしないとき、 ほんとうは さんせいして いるわけでは なく、 はんたいしにくいくうきが あるだけかも しれません。 にほん ひとは にんげんかんけいを たいせつにするため、 ほんねと たてまえを つかいわけることが あります。 さそいを ことわるときも「ちょっとかんがえて おきます」の ようにあいまいなひょうげんを つかい、 あいてに きを つかいます。 がいこくにんには わかりにくいですが、 これは あいてを きずつけないための くふうでも あります。 ただ、 くうきを よみすぎて つかれて しまうひとも すくなくありません。 けっそくを だいじにするぶんかの うらがわです。",
+"tr": "Nihon no shakai de yoku tsukawareru kotoba ni \"kuuki o yomu\" ga arimasu. Kotoba de hakkiri iwarenakute mo, sono ba no fun'iki ya aite no kimochi o sasshite koudou suru to iu imi desu. Tatoeba, kaigi de dare mo hantai shinai toki, hontou wa sansei shite iru wake de wa naku, hantai shinikui kuuki ga aru dake ka mo shiremasen. Nihon hito wa ningen kankei o taisetsu ni suru tame, honne to tatemae o tsukaiwakeru koto ga arimasu. Sasoi o kotowaru toki mo \"chotto kangaete okimasu\" no you ni aimai na hyougen o tsukai, aite ni ki o tsukaimasu. Gaikokunin ni wa wakarinikui desu ga, kore wa aite o kizutsukenai tame no kufuu de mo arimasu. Tada, kuuki o yomi sugite tsukarete shimau hito mo sukunaku arimasen. Kessoku o daiji ni suru bunka no uragawa desu."
+},
+{
+"topic": "Gaming",
+"title": "Shigeru Miyamoto – Spielen mit Gefühl",
+"v": [
+{
+"t": "生みの親",
+"m": "Schöpfer, geistiger Vater",
+"y": "neutral",
+"e": "宮本茂はマリオの生みの親です。",
+"d": "Shigeru Miyamoto ist der Schöpfer von Mario.",
+"k": "うみのおや",
+"r": "uminooya",
+"ek": "みやもとしげるは マリオの うみのおやです。",
+"er": "Miyamoto Shigeru wa Mario no uminooya desu."
+},
+{
+"t": "直感的",
+"m": "intuitiv",
+"y": "neutral",
+"e": "操作が直感的です。",
+"d": "Die Steuerung ist intuitiv.",
+"k": "ちょっかんてき",
+"r": "chokkanteki",
+"ek": "そうさが ちょっかんてきです。",
+"er": "Sousa ga chokkanteki desu."
+},
+{
+"t": "試行錯誤",
+"m": "Versuch und Irrtum",
+"y": "gehoben",
+"e": "試行錯誤を繰り返しました。",
+"d": "Er probierte immer wieder aus.",
+"k": "しこうさくご",
+"r": "shikou sakugo",
+"ek": "しこうさくごを くりかえしました。",
+"er": "Shikou sakugo o kurikaeshimashita."
+},
+{
+"t": "こだわる",
+"m": "Wert legen auf, pingelig sein",
+"y": "neutral",
+"e": "細部にこだわります。",
+"d": "Er legt Wert auf Details.",
+"k": "こだわる",
+"r": "kodawaru",
+"ek": "さいぶに こだわります。",
+"er": "Saibu ni kodawarimasu."
+},
+{
+"t": "手触り",
+"m": "Haptik, Spielgefühl",
+"y": "neutral",
+"e": "ゲームの手触りが大事です。",
+"d": "Das Spielgefühl ist wichtig.",
+"k": "てざわり",
+"r": "tezawari",
+"ek": "ゲームの てざわりが だいじです。",
+"er": "Geemu no tezawari ga daiji desu."
+},
+{
+"t": "遊び心",
+"m": "Verspieltheit, Humor",
+"y": "neutral",
+"e": "遊び心を忘れないでください。",
+"d": "Vergiss die Verspieltheit nicht.",
+"k": "あそびごころ",
+"r": "asobigokoro",
+"ek": "あそびごころを わすれないで ください。",
+"er": "Asobigokoro o wasurenaide kudasai."
+}
+],
+"text": "宮本茂は、マリオやゼルダ、ドンキーコングの[[生みの親]]として世界中で知られています。彼のゲーム作りの特徴は、説明書を読まなくても遊べる[[直感的]]なデザインです。例えば、スーパーマリオの最初のステージは、プレイヤーが自然にジャンプやキノコの使い方を学べるように作られています。宮本は、キャラクターが動いた時の気持ちよさ、つまり[[手触り]]に強く[[こだわり]]、何度も[[試行錯誤]]を重ねました。子どもの頃、京都の山や洞窟を探検した経験が、ゼルダの冒険のもとになったそうです。「大人になっても[[遊び心]]を忘れないことが大切だ」と彼は言います。彼のゲームが{{旅館}}の{{おもてなし}}のように、遊ぶ人を先回りして考えているのは偶然ではありません。",
+"de": "Shigeru Miyamoto ist weltweit als Schöpfer von Mario, Zelda und Donkey Kong bekannt. Das Besondere an seiner Art, Spiele zu machen, ist ein intuitives Design, bei dem man spielen kann, ohne eine Anleitung zu lesen. Die erste Stage von Super Mario ist zum Beispiel so gebaut, dass der Spieler das Springen und die Verwendung der Pilze ganz natürlich lernt. Miyamoto legte großen Wert darauf, wie angenehm es sich anfühlt, wenn eine Figur sich bewegt – also auf das Spielgefühl –, und probierte immer wieder aus. Seine Kindheitserfahrungen beim Erkunden von Bergen und Höhlen in Kyoto sollen die Grundlage für die Abenteuer in Zelda gewesen sein. „Es ist wichtig, auch als Erwachsener die Verspieltheit nicht zu vergessen“, sagt er. Dass seine Spiele wie die Gastfreundschaft im Ryokan im Voraus an den Spieler denken, ist kein Zufall.",
+"tasks": [
+{
+"q": 1,
+"p": "宮本茂のゲームデザインの特徴は何ですか？",
+"h": "Was ist das Besondere? (直感的, 説明書)",
+"kw": [
+"直感的/ちょっかんてき|chokkanteki",
+"説明書/せつめいしょ|setsumeisho"
+],
+"n": "説明書を読まなくても遊べる、直感的なデザインです。",
+"x": "Romaji: Setsumeisho o yomanakute mo asoberu, chokkanteki na dezain desu. · 〜なくても = auch ohne zu …"
+},
+{
+"q": 1,
+"p": "ゼルダの冒険のもとになったのは何ですか？",
+"h": "Woher kam die Idee? (子どもの頃, 探検)",
+"kw": [
+"子どもの頃/こどものころ|kodomo no koro",
+"探検/たんけん|tanken",
+"洞窟/どうくつ|doukutsu/dokutsu"
+],
+"n": "子どもの頃、京都の山や洞窟を探検した経験です。",
+"x": "Romaji: Kodomo no koro, Kyoto no yama ya doukutsu o tanken shita keiken desu. · 〜のもとになる = Grundlage für … sein."
+},
+{
+"q": 1,
+"p": "あなたが仕事や趣味でこだわっていることは何ですか？",
+"h": "Worauf legst du Wert? (〜にこだわっています)",
+"kw": [
+"こだわ|kodawa"
+],
+"n": "動画を作る時は、音とテンポにこだわっています。一秒の差でも何度も直します。",
+"x": "Romaji: Douga o tsukuru toki wa, oto to tenpo ni kodawatte imasu. Ichi byou no sa de mo nan do mo naoshimasu. · 〜にこだわる = auf … Wert legen. 直す = korrigieren."
+}
+],
+"tk": "みやもとしげるは、 マリオや ゼルダ、 ドンキーコングの うみのおやと して せかいちゅうで しられて います。 かれの ゲームつくりの とくちょうは、 せつめいしょを よまなくても あそべるちょっかんてきなデザインです。 たとえば、 スーパーマリオの さいしょの ステージは、 プレイヤーが しぜんにジャンプや キノコの つかいかたを まなべるようにつくられて います。 みやもとは、 キャラクターが うごいたときの きもちよさ、 つまりてざわりに つよくこだわり、 なんども しこうさくごを かさねました。 こどもの ころ、 きょうとの やまや どうくつを たんけんしたけいけんが、 ゼルダの ぼうけんの もとに なったそうです。 「おとなに なっても あそびごころを わすれないことが たいせつだ」と かれは いいます。 かれの ゲームが りょかんの おもてなしの ように、 あそぶひとを さきまわりして かんがえて いるのは ぐうぜんでは ありません。",
+"tr": "Miyamoto Shigeru wa, Mario ya Zeruda, donkii Kongu no uminooya to shite sekaichuu de shirarete imasu. Kare no geemu tsukuri no tokuchou wa, setsumeisho o yomanakute mo asoberu chokkanteki na dezain desu. Tatoeba, suupaa Mario no saisho no suteeji wa, pureiyaa ga shizen ni janpu ya kinoko no tsukaikata o manaberu you ni tsukurarete imasu. Miyamoto wa, kyarakutaa ga ugoita toki no kimochi yosa, tsumari tezawari ni tsuyoku kodawari, nan do mo shikou sakugo o kasanemashita. Kodomo no koro, Kyoto no yama ya doukutsu o tanken shita keiken ga, Zeruda no bouken no moto ni natta sou desu. \"otona ni natte mo asobigokoro o wasurenai koto ga taisetsu da\" to kare wa iimasu. Kare no geemu ga ryokan no omotenashi no you ni, asobu hito o sakimawari shite kangaete iru no wa guuzen de wa arimasen."
+},
+{
+"topic": "Geschichte",
+"title": "Die Nachkriegsverfassung",
+"v": [
+{
+"t": "憲法",
+"m": "Verfassung",
+"y": "Fachbegriff",
+"e": "新しい憲法が作られました。",
+"d": "Eine neue Verfassung wurde geschaffen.",
+"k": "けんぽう",
+"r": "kenpou",
+"ek": "あたらしいけんぽうが つくられました。",
+"er": "Atarashii kenpou ga tsukuraremashita."
+},
+{
+"t": "施行",
+"m": "Inkrafttreten",
+"y": "Fachbegriff",
+"e": "憲法は千九百四十七年に施行されました。",
+"d": "Die Verfassung trat 1947 in Kraft.",
+"k": "しこう",
+"r": "shikou",
+"ek": "けんぽうは せんきゅうひゃくよんじゅうななねんに しこうされました。",
+"er": "Kenpou wa sen kyuuhyaku yonjuu nana nen ni shikou saremashita."
+},
+{
+"t": "放棄する",
+"m": "verzichten, aufgeben (offiziell)",
+"y": "gehoben",
+"e": "日本は戦争を放棄しました。",
+"d": "Japan verzichtete auf Krieg.",
+"k": "ほうきする",
+"r": "houki suru",
+"ek": "にほん は せんそうを ほうきしました。",
+"er": "Nihon wa sensou o houki shimashita."
+},
+{
+"t": "平和主義",
+"m": "Pazifismus",
+"y": "Fachbegriff",
+"e": "平和主義は憲法の柱です。",
+"d": "Pazifismus ist eine Säule der Verfassung.",
+"k": "へいわしゅぎ",
+"r": "heiwa shugi",
+"ek": "へいわしゅぎは けんぽうの はしらです。",
+"er": "Heiwa shugi wa kenpou no hashira desu."
+},
+{
+"t": "改正",
+"m": "Änderung (Gesetz)",
+"y": "Fachbegriff",
+"e": "憲法の改正について議論しています。",
+"d": "Man diskutiert über eine Verfassungsänderung.",
+"k": "かいせい",
+"r": "kaisei",
+"ek": "けんぽうの かいせいに ついて ぎろんして います。",
+"er": "Kenpou no kaisei ni tsuite giron shite imasu."
+},
+{
+"t": "一度も",
+"m": "kein einziges Mal",
+"y": "neutral",
+"e": "一度も改正されていません。",
+"d": "Sie wurde kein einziges Mal geändert.",
+"k": "いちども",
+"r": "ichi do mo",
+"ek": "いちども かいせいされて いません。",
+"er": "Ichi do mo kaisei sarete imasen."
+}
+],
+"text": "第二次世界大戦の後、アメリカを中心とする連合国の占領の下で、日本は新しい[[憲法]]を作りました。日本国憲法は千九百四十六年に公布され、翌年の五月三日に[[施行されました]]。この日は今も「憲法記念日」という祝日です。新しい憲法では、主権は天皇ではなく国民にあるとされ、女性にも男性と同じ権利が認められました。最も有名なのは第九条で、日本は戦争を[[放棄し]]、軍隊を持たないと定めています。この[[平和主義]]は戦後日本の{{象徴}}となりました。一方で、自衛隊の存在と第九条の関係については、長い間議論が続いています。憲法はこれまで[[一度も]][[改正]]されておらず、世界でも珍しい例です。",
+"de": "Nach dem Zweiten Weltkrieg schuf Japan unter der Besatzung der Alliierten, angeführt von den USA, eine neue Verfassung. Die Verfassung Japans wurde 1946 verkündet und trat am 3. Mai des folgenden Jahres in Kraft. Dieser Tag ist bis heute ein Feiertag, der „Verfassungsgedenktag“. In der neuen Verfassung liegt die Souveränität nicht beim Kaiser, sondern beim Volk, und Frauen wurden dieselben Rechte wie Männern zuerkannt. Am bekanntesten ist Artikel 9, der festlegt, dass Japan auf Krieg verzichtet und kein Militär unterhält. Dieser Pazifismus wurde zum Symbol des Nachkriegsjapan. Andererseits wird seit Langem über das Verhältnis zwischen der Existenz der Selbstverteidigungsstreitkräfte und Artikel 9 diskutiert. Die Verfassung wurde bisher kein einziges Mal geändert – ein auch weltweit seltener Fall.",
+"tasks": [
+{
+"p": "Die Verfassung trat 1947 in Kraft.",
+"h": "施行される (Passiv)",
+"a": [
+"憲法は千九百四十七年に施行されました。",
+"憲法は1947年に施行されました。",
+"憲法は一九四七年に施行された。"
+],
+"n": "憲法は千九百四十七年に施行されました。",
+"x": "施行される = in Kraft treten (wörtl. „durchgeführt werden“).",
+"ak": [
+"けんぽうはせんきゅうひゃくよんじゅうななねんにしこうされました。",
+"けんぽうは1947ねんにしこうされました。",
+"けんぽうはいちきゅうよんななねんにしこうされた。"
+],
+"ar": [
+"Kenpou wa sen kyuuhyaku yonjuu nana nen ni shikou saremashita.",
+"Kenpou wa 1947 nen ni shikou saremashita.",
+"Kenpou wa ichi kyuu yon nana nen ni shikou sareta."
+]
+},
+{
+"p": "Japan verzichtete auf Krieg.",
+"h": "放棄する",
+"a": [
+"日本は戦争を放棄しました。",
+"日本は戦争を放棄した。"
+],
+"n": "日本は戦争を放棄しました。",
+"x": "放棄する = offiziell verzichten (Rechte, Krieg, Erbe).",
+"ak": [
+"にほんはせんそうをほうきしました。",
+"にほんはせんそうをほうきした。"
+],
+"ar": [
+"Nihon wa sensou o houki shimashita.",
+"Nihon wa sensou o houki shita."
+]
+},
+{
+"p": "Sie wurde bisher kein einziges Mal geändert.",
+"h": "一度も + Verneinung; 改正されていない",
+"a": [
+"これまで一度も改正されていません。",
+"今まで一度も改正されていません。",
+"これまで一度も改正されていない。"
+],
+"n": "これまで一度も改正されていません。",
+"x": "一度も〜ない = kein einziges Mal. ている-Form für Zustand bis heute.",
+"ak": [
+"これまでいちどもかいせいされていません。",
+"いままでいちどもかいせいされていません。",
+"これまでいちどもかいせいされていない。"
+],
+"ar": [
+"Kore made ichi do mo kaisei sarete imasen.",
+"Ima made ichi do mo kaisei sarete imasen.",
+"Kore made ichi do mo kaisei sarete inai."
+]
+}
+],
+"tk": "だいにじせかいたいせんの あと、 アメリカを ちゅうしんと するれんごうこくの せんりょうの もとで、 にほん はあたらしいけんぽうを つくりました。 にほん こっけんほうは せんきゅうひゃくよんじゅうろくねんに こうふされ、 よくねんの ごがつみっかに しこうされました。 このひは いまも「けんぽうきねんにち」と いうしゅくじつです。 あたらしいけんぽうでは、 しゅけんは てんのうでは なくこくみんに あると され、 じょせいにも だんせいと おなじけんりが みとめられました。 もっともゆうめいなのは だいきゅうじょうで、 にほん は せんそうを ほうきし、 ぐんたいを もたないと さだめて います。 このへいわしゅぎは せんごにほん の しょうちょうと なりました。 いっぽうで、 じえいたいの そんざいと だいきゅうじょうの かんけいに ついては、 ながいあいだぎろんが つづいて います。 けんぽうは これまで いちども かいせいされて おらず、 せかいでも めずらしいれいです。",
+"tr": "Dainiji sekai taisen no ato, Amerika o chuushin to suru rengoukoku no senryou no moto de, Nihon ha atarashii kenpou o tsukurimashita. Nihon kokken hou wa sen kyuuhyaku yonjuu roku nen ni koufu sare, yokunen no go gatsu mikka ni shikou saremashita. Kono hi wa ima mo \"kenpou kinen nichi\" to iu shukujitsu desu. Atarashii kenpou de wa, shuken wa tennou de wa naku kokumin ni aru to sare, josei ni mo dansei to onaji kenri ga mitomeraremashita. Mottomo yuumei na no wa daikyuu jou de, Nihon wa sensou o houki shi, guntai o motanai to sadamete imasu. Kono heiwa shugi wa sengo Nihon no shouchou to narimashita. Ippou de, jieitai no sonzai to daikyuu jou no kankei ni tsuite wa, nagai aida giron ga tsuzuite imasu. Kenpou wa kore made ichi do mo kaisei sarete orazu, sekai de mo mezurashii rei desu."
+},
+{
+"topic": "Wirtschaft",
+"title": "Kleine Firmen ohne Nachfolger",
+"v": [
+{
+"t": "中小企業",
+"m": "kleine und mittlere Unternehmen",
+"y": "Fachbegriff",
+"e": "日本の会社の九十九パーセントは中小企業です。",
+"d": "99 % der Firmen in Japan sind KMU.",
+"k": "ちゅうしょうきぎょう",
+"r": "chuushoukigyou",
+"ek": "にほん の かいしゃの きゅうじゅうきゅうパーセントは ちゅうしょうきぎょうです。",
+"er": "Nihon no kaisha no kyuujuu kyuu paasento wa chuushoukigyou desu."
+},
+{
+"t": "後継者",
+"m": "Nachfolger",
+"y": "neutral",
+"e": "後継者が見つかりません。",
+"d": "Es findet sich kein Nachfolger.",
+"k": "こうけいしゃ",
+"r": "koukeisha",
+"ek": "こうけいしゃが みつかりません。",
+"er": "Koukeisha ga mitsukarimasen."
+},
+{
+"t": "廃業",
+"m": "Geschäftsaufgabe",
+"y": "Fachbegriff",
+"e": "黒字なのに廃業しました。",
+"d": "Obwohl sie Gewinn machte, gab sie das Geschäft auf.",
+"k": "はいぎょう",
+"r": "haigyou",
+"ek": "くろじなのに はいぎょうしました。",
+"er": "Kuroji na no ni haigyou shimashita."
+},
+{
+"t": "職人",
+"m": "Handwerker(meister)",
+"y": "neutral",
+"e": "職人の技術は素晴らしいです。",
+"d": "Die Technik der Handwerker ist großartig.",
+"k": "しょくにん",
+"r": "shokunin",
+"ek": "しょくにんの ぎじゅつは すばらしいです。",
+"er": "Shokunin no gijutsu wa subarashii desu."
+},
+{
+"t": "受け継ぐ",
+"m": "übernehmen, erben (Tradition)",
+"y": "neutral",
+"e": "父の店を受け継ぎました。",
+"d": "Ich habe den Laden meines Vaters übernommen.",
+"k": "うけつぐ",
+"r": "uketsugu",
+"ek": "ちちの みせを うけつぎました。",
+"er": "Chichi no mise o uketsugimashita."
+},
+{
+"t": "存続",
+"m": "Fortbestand",
+"y": "gehoben",
+"e": "会社の存続が危ないです。",
+"d": "Der Fortbestand der Firma ist gefährdet.",
+"k": "そんぞく",
+"r": "sonzoku",
+"ek": "かいしゃの そんぞくが あぶないです。",
+"er": "Kaisha no sonzoku ga abunai desu."
+}
+],
+"text": "日本の会社の九十九パーセント以上は[[中小企業]]で、働く人の約七割がそこで働いています。中には、百年以上続く老舗や、世界でそこしか作れない部品を持つ町工場もあります。しかし今、多くの中小企業が[[後継者]]不足という問題に直面しています。社長の平均年齢は六十歳を超え、子どもが会社を継がないケースが増えています。その結果、利益が出ているにもかかわらず[[廃業]]する会社が少なくありません。こうした会社が消えると、[[職人]]の技術も一緒に失われてしまいます。最近は、外部の人や他の会社に事業を[[受け継いで]]もらう「事業承継」の仕組みが広がっています。日本経済の[[存続]]にかかわる大切な課題です。{{少子化}}とも深く関係しています。",
+"de": "Über 99 Prozent der japanischen Unternehmen sind kleine und mittlere Betriebe, und etwa 70 Prozent der Beschäftigten arbeiten dort. Darunter sind traditionsreiche Geschäfte, die über hundert Jahre bestehen, und kleine Fabriken, die Teile herstellen, die nur sie weltweit fertigen können. Doch heute stehen viele KMU vor dem Problem fehlender Nachfolger. Das Durchschnittsalter der Firmenchefs liegt über 60, und es gibt immer mehr Fälle, in denen die Kinder die Firma nicht übernehmen. Infolgedessen geben nicht wenige Firmen trotz Gewinn das Geschäft auf. Wenn solche Firmen verschwinden, geht auch das Können der Handwerker verloren. In letzter Zeit verbreitet sich das System der „Unternehmensnachfolge“, bei dem Außenstehende oder andere Firmen das Geschäft übernehmen. Das ist eine wichtige Aufgabe, die den Fortbestand der japanischen Wirtschaft betrifft. Sie hängt auch eng mit dem Geburtenrückgang zusammen.",
+"tasks": [
+{
+"q": 1,
+"p": "どうして利益が出ているのに廃業する会社があるのですか？",
+"h": "Warum schließen profitable Firmen? (後継者)",
+"kw": [
+"後継者/こうけいしゃ|koukeisha/kokeisha",
+"継が/つが|tsuga"
+],
+"n": "後継者がいなくて、子どもが会社を継がないからです。",
+"x": "Romaji: Koukeisha ga inakute, kodomo ga kaisha o tsuganai kara desu. · にもかかわらず = trotz (N2, schriftlich). 継ぐ = übernehmen, nachfolgen."
+},
+{
+"q": 1,
+"p": "中小企業が消えると、何が失われますか？",
+"h": "Was geht verloren? (職人, 技術)",
+"kw": [
+"職人/しょくにん|shokunin",
+"技術/ぎじゅつ|gijutsu"
+],
+"n": "職人の技術や、そこでしか作れない部品が失われてしまいます。",
+"x": "Romaji: Shokunin no gijutsu ya, soko de shika tsukurenai buhin ga ushinawarete shimaimasu. · 失われる = verloren gehen (Passiv von 失う)."
+},
+{
+"q": 1,
+"p": "ドイツでも同じような問題がありますか？",
+"h": "Gibt es das in Deutschland auch? (〜と思います)",
+"kw": [
+"ドイツ/どいつ|doitsu",
+"後継者/こうけいしゃ|koukeisha/kokeisha",
+"職人/しょくにん|shokunin"
+],
+"n": "はい、ドイツでもパン屋や町の職人の店で後継者が見つからない問題があると思います。",
+"x": "Romaji: Hai, Doitsu de mo panya ya machi no shokunin no mise de koukeisha ga mitsukaranai mondai ga aru to omoimasu. · 〜が見つからない = … wird nicht gefunden."
+}
+],
+"tk": "にほん の かいしゃの きゅうじゅうきゅうパーセントいじょうは ちゅうしょうきぎょうで、 はたらくひとの やくななわりが そこで はたらいて います。 なかには、 ひゃくねんいじょうつづくしにせや、 せかいで そこしか つくれないぶひんを もつまちこうじょうも あります。 しかしいま、 おおくの ちゅうしょうきぎょうが こうけいしゃふそくと いうもんだいに ちょくめんして います。 しゃちょうの へいきんねんれいは ろくじゅうさいを こえ、 こどもが かいしゃを つがないケースが ふえて います。 そのけっか、 りえきが でて いるにも かかわらずはいぎょうするかいしゃが すくなくありません。 こうしたかいしゃが きえると、 しょくにんの ぎじゅつも いっしょに うしなわれて しまいます。 さいきんは、 がいぶの ひとや ほかの かいしゃに じぎょうを うけついで もらう「じぎょうしょうけい」の しくみが ひろがって います。 にほん けいざいの そんぞくに かかわるたいせつなかだいです。 しょうしかとも ふかくかんけいして います。",
+"tr": "Nihon no kaisha no kyuujuu kyuu paasento ijou wa chuushoukigyou de, hataraku hito no yakunana wari ga soko de hataraite imasu. Naka ni wa, hyaku nen ijou tsuzuku shinise ya, sekai de soko shika tsukurenai buhin o motsu machi koujou mo arimasu. Shikashi ima, ooku no chuushoukigyou ga koukeisha fusoku to iu mondai ni chokumen shite imasu. Shachou no heikin nenrei wa rokujuusai o koe, kodomo ga kaisha o tsuganai keesu ga fuete imasu. Sono kekka, rieki ga dete iru ni mo kakawarazu haigyou suru kaisha ga sukunaku arimasen. Kou shita kaisha ga kieruto, shokunin no gijutsu mo issho ni ushinawarete shimaimasu. Saikin wa, gaibu no hito ya hoka no kaisha ni jigyou o uketsuide morau \"jigyou shoukei\" no shikumi ga hirogatte imasu. Nihon keizai no sonzoku ni kakawaru taisetsu na kadai desu. Shoushika to mo fukaku kankei shite imasu."
+},
+{
+"topic": "Reisen",
+"title": "Yakushima – der Urwald",
+"v": [
+{
+"t": "原生林",
+"m": "Urwald",
+"y": "gehoben",
+"e": "島には原生林が残っています。",
+"d": "Auf der Insel ist Urwald erhalten.",
+"k": "げんせいりん",
+"r": "genseirin",
+"ek": "しまには げんせいりんが のこって います。",
+"er": "Shima ni wa genseirin ga nokotte imasu."
+},
+{
+"t": "樹齢",
+"m": "Alter eines Baumes",
+"y": "Fachbegriff",
+"e": "樹齢は数千年と言われています。",
+"d": "Das Alter des Baumes soll mehrere tausend Jahre betragen.",
+"k": "じゅれい",
+"r": "jurei",
+"ek": "じゅれいは すうせんねんと いわれて います。",
+"er": "Jurei wa suusen nen to iwarete imasu."
+},
+{
+"t": "世界遺産",
+"m": "Welterbe",
+"y": "neutral",
+"e": "屋久島は世界遺産です。",
+"d": "Yakushima ist Welterbe.",
+"k": "せかいいさん",
+"r": "sekai isan",
+"ek": "やくしま は せかいいさんです。",
+"er": "Yakushima wa sekai isan desu."
+},
+{
+"t": "神秘的",
+"m": "mystisch, geheimnisvoll",
+"y": "neutral",
+"e": "森は神秘的な雰囲気でした。",
+"d": "Der Wald hatte eine mystische Atmosphäre.",
+"k": "しんぴてき",
+"r": "shinpiteki",
+"ek": "もりは しんぴてきなふんいきでした。",
+"er": "Mori wa shinpiteki na fun'iki deshita."
+},
+{
+"t": "足を踏み入れる",
+"m": "einen Fuß setzen, betreten",
+"y": "gehoben",
+"e": "初めて森に足を踏み入れました。",
+"d": "Ich betrat zum ersten Mal den Wald.",
+"k": "あしをふみいれる",
+"r": "ashi o fumiireru",
+"ek": "はじめてもりに あしを ふみいれました。",
+"er": "Hajimete mori ni ashi o fumiiremashita."
+},
+{
+"t": "苔",
+"m": "Moos",
+"y": "neutral",
+"e": "岩が苔に覆われています。",
+"d": "Die Felsen sind mit Moos bedeckt.",
+"k": "こけ",
+"r": "koke",
+"ek": "いわが こけに おおわれて います。",
+"er": "Iwa ga koke ni oowarete imasu."
+}
+],
+"text": "鹿児島県の南にある屋久島は、千九百九十三年に日本で最初の[[世界遺産]]の一つに登録されました。島の大部分は山で、「一か月に三十五日雨が降る」と言われるほど雨が多い場所です。そのおかげで、島には古い杉の[[原生林]]が残り、岩や木は緑の[[苔]]に覆われています。中でも有名なのが縄文杉で、[[樹齢]]は二千年から七千年とも言われています。縄文杉まで往復十時間ほど歩く道は厳しいですが、森に[[足を踏み入れる]]と、[[神秘的]]な雰囲気に包まれます。アニメ映画『もののけ姫』の森のモデルになったとも言われています。自然を守るため、{{規制}}もあり、ガイドと一緒に{{気軽}}に歩くことをおすすめします。",
+"de": "Yakushima, südlich der Präfektur Kagoshima, wurde 1993 als eines der ersten Welterbestätten Japans eingetragen. Der Großteil der Insel ist gebirgig, und es regnet so viel, dass man sagt, „es regnet 35 Tage im Monat“. Dank dessen ist auf der Insel ein Urwald aus alten Zedern erhalten, und Felsen und Bäume sind mit grünem Moos bedeckt. Am berühmtesten ist die Jomon-Zeder, deren Alter auf 2.000 bis 7.000 Jahre geschätzt wird. Der Weg zur Jomon-Zeder, für den man hin und zurück etwa zehn Stunden geht, ist hart, aber wenn man den Wald betritt, umhüllt einen eine mystische Atmosphäre. Er soll auch das Vorbild für den Wald im Anime-Film „Prinzessin Mononoke“ gewesen sein. Zum Schutz der Natur gibt es auch Regeln, und es wird empfohlen, unkompliziert mit einem Guide zu wandern.",
+"tasks": [
+{
+"p": "Es regnet so viel, dass man sagt, es regne 35 Tage im Monat.",
+"h": "〜と言われるほど = so sehr, dass man sagt",
+"a": [
+"一か月に三十五日雨が降ると言われるほど雨が多いです。",
+"一か月に三十五日雨が降ると言われるほど、雨が多いです。"
+],
+"n": "一か月に三十五日雨が降ると言われるほど雨が多いです。",
+"x": "〜ほど = in dem Maße, dass … (Gradangabe).",
+"ak": [
+"いちかげつにさんじゅうごにちあめがふるといわれるほどあめがおおいです。",
+"いちかげつにさんじゅうごにちあめがふるといわれるほど、あめがおおいです。"
+],
+"ar": [
+"Ichi kagetsu ni sanjuugo nichi ame ga furu to iwareru hodo ame ga ooi desu.",
+"Ichi kagetsu ni sanjuugo nichi ame ga furu to iwareru hodo, ame ga ooi desu."
+]
+},
+{
+"p": "Die Felsen sind mit Moos bedeckt.",
+"h": "覆われている (Passiv-Zustand)",
+"a": [
+"岩は苔に覆われています。",
+"岩が苔に覆われています。",
+"岩は苔で覆われている。"
+],
+"n": "岩は苔に覆われています。",
+"x": "覆う = bedecken → 覆われている = bedeckt sein.",
+"ak": [
+"いわはこけにおおわれています。",
+"いわがこけにおおわれています。",
+"いわはこけでおおわれている。"
+],
+"ar": [
+"Iwa wa koke ni oowarete imasu.",
+"Iwa ga koke ni oowarete imasu.",
+"Iwa wa koke de oowarete iru."
+]
+},
+{
+"p": "Wenn man den Wald betritt, umhüllt einen eine mystische Atmosphäre.",
+"h": "〜と; 足を踏み入れる; 包まれる",
+"a": [
+"森に足を踏み入れると、神秘的な雰囲気に包まれます。",
+"森に足を踏み入れると神秘的な雰囲気に包まれます。"
+],
+"n": "森に足を踏み入れると、神秘的な雰囲気に包まれます。",
+"x": "包まれる = umhüllt werden (Passiv von 包む).",
+"ak": [
+"もりにあしをふみいれると、しんぴてきなふんいきにつつまれます。",
+"もりにあしをふみいれるとしんぴてきなふんいきにつつまれます。"
+],
+"ar": [
+"Mori ni ashi o fumiireruto, shinpiteki na fun'iki ni tsutsumaremasu.",
+"Mori ni ashi o fumiireruto shinpiteki na fun'iki ni tsutsumaremasu."
+]
+}
+],
+"tk": "かごしまけんの みなみに あるやくしま は、 せんきゅうひゃくきゅうじゅうさんねんに にほん でさいしょの せかいいさんの ひとつに とうろくされました。 しまの だいぶぶんは やまで、 「いちかげつに さんじゅうごにち あめ が ふる」と いわれるほど あめが おおいばしょです。 そのおかげで、 しまには ふるいすぎの げんせいりんが のこり、 いわや きは みどりの こけに おおわれて います。 なかでも ゆうめいなのが じょうもんすぎで、 じゅれいは にせんねんから ななせんねんとも いわれて います。 じょうもんすぎまで おうふくじゅうじかんほど あるくみちは きびしいですが、 もりに あしを ふみいれると、 しんぴてきなふんいきに つつまれます。 アニメえいが『もののけひめ』の もりの モデルに なったとも いわれて います。 しぜんを まもるため、 きせいも あり、 ガイドと いっしょに きがるにあるくことを おすすめします。",
+"tr": "Kagoshima ken no minami ni aru Yakushima wa, sen kyuuhyaku kyuujuu san nen ni Nihon de saisho no sekai isan no hitotsu ni touroku saremashita. Shima no daibubun wa yama de, \"ichi kagetsu ni sanjuugo nichi ame ga furu\" to iwareru hodo ame ga ooi basho desu. Sono okage de, shima ni wa furui sugi no genseirin ga nokori, iwa ya ki wa midori no koke ni oowarete imasu. Naka de mo yuumei na no ga joumon sugi de, jurei wa nisen nen kara nanasen nen to mo iwarete imasu. Joumon sugi made oufuku juu jikan hodo aruku michi wa kibishii desu ga, mori ni ashi o fumiireruto, shinpiteki na fun'iki ni tsutsumaremasu. Anime eiga \"mononoke hime\" no mori no moderu ni natta to mo iwarete imasu. Shizen o mamoru tame, kisei mo ari, gaido to issho ni kigaru ni aruku koto o osusume shimasu."
+},
+{
+"topic": "Sport",
+"title": "Yuzuru Hanyu – Eleganz unter Druck",
+"v": [
+{
+"t": "演技",
+"m": "Darbietung, Kür",
+"y": "neutral",
+"e": "完璧な演技でした。",
+"d": "Es war eine perfekte Darbietung.",
+"k": "えんぎ",
+"r": "engi",
+"ek": "かんぺきなえんぎでした。",
+"er": "Kanpeki na engi deshita."
+},
+{
+"t": "連覇",
+"m": "Titelverteidigung, aufeinanderfolgende Siege",
+"y": "Fachbegriff",
+"e": "オリンピックで連覇しました。",
+"d": "Er verteidigte den Olympiatitel.",
+"k": "れんぱ",
+"r": "renpa",
+"ek": "オリンピックで れんぱしました。",
+"er": "Orinpikku de renpa shimashita."
+},
+{
+"t": "怪我",
+"m": "Verletzung",
+"y": "neutral",
+"e": "大会直前に怪我をしました。",
+"d": "Kurz vor dem Turnier verletzte er sich.",
+"k": "けが",
+"r": "kega",
+"ek": "たいかいちょくぜんに けがを しました。",
+"er": "Taikai chokuzen ni kega o shimashita."
+},
+{
+"t": "乗り越える",
+"m": "überwinden",
+"y": "neutral",
+"e": "困難を乗り越えました。",
+"d": "Er überwand die Schwierigkeiten.",
+"k": "のりこえる",
+"r": "norikoeru",
+"ek": "こんなんを のりこえました。",
+"er": "Konnan o norikoemashita."
+},
+{
+"t": "重圧",
+"m": "Druck (psychisch)",
+"y": "gehoben",
+"e": "大きな重圧の中で滑りました。",
+"d": "Er lief unter großem Druck.",
+"k": "じゅうあつ",
+"r": "juuatsu",
+"ek": "おおきなじゅうあつの なかで すべりました。",
+"er": "Ookina juuatsu no naka de suberimashita."
+},
+{
+"t": "華麗",
+"m": "prachtvoll, elegant",
+"y": "gehoben",
+"e": "華麗なジャンプを決めました。",
+"d": "Er stand einen prachtvollen Sprung.",
+"k": "かれい",
+"r": "karei",
+"ek": "かれいなジャンプを きめました。",
+"er": "Karei na janpu o kimemashita."
+}
+],
+"text": "羽生結弦は、フィギュアスケートの歴史に名を残す選手です。二〇一四年のソチと二〇一八年の平昌オリンピックで金メダルを取り、男子シングルで六十六年ぶりの[[連覇]]を果たしました。特に平昌の前は、右足首の大きな[[怪我]]のため、三か月近く氷の上で練習できませんでした。多くの人が出場は無理だと思っていましたが、彼は[[重圧]]の中でその困難を[[乗り越え]]、[[華麗]]な[[演技]]で優勝しました。また、二〇一一年の東日本大震災では、練習していたリンクが被害を受け、彼自身も被災者でした。その経験から、被災地への支援を続けています。ファンの間では、{{完璧}}を求める{{継続}}的な努力が尊敬されています。",
+"de": "Yuzuru Hanyu ist ein Läufer, der sich einen Namen in der Geschichte des Eiskunstlaufs gemacht hat. Er gewann bei den Olympischen Spielen 2014 in Sotschi und 2018 in Pyeongchang Gold und schaffte im Herren-Einzel die erste Titelverteidigung seit 66 Jahren. Besonders vor Pyeongchang konnte er wegen einer schweren Verletzung am rechten Knöchel fast drei Monate nicht auf dem Eis trainieren. Viele hielten eine Teilnahme für unmöglich, aber er überwand diese Schwierigkeiten unter großem Druck und gewann mit einer prachtvollen Kür. Außerdem wurde beim großen Ostjapan-Erdbeben 2011 die Eisbahn, auf der er trainierte, beschädigt, und er selbst war ein Betroffener. Aus dieser Erfahrung heraus unterstützt er weiterhin die Katastrophengebiete. Unter Fans wird seine beständige Anstrengung, die Perfektion anstrebt, respektiert.",
+"tasks": [
+{
+"q": 1,
+"p": "平昌オリンピックの前、羽生選手はどんな状況でしたか？",
+"h": "Wie war seine Lage vor Pyeongchang? (怪我, 練習できない)",
+"kw": [
+"怪我/けが|kega",
+"足首/あしくび|ashikubi",
+"練習/れんしゅう|renshuu/renshu"
+],
+"n": "右足首の大きな怪我のため、三か月近く氷の上で練習できませんでした。",
+"x": "Romaji: Migi ashikubi no ookina kega no tame, san kagetsu chikaku koori no ue de renshuu dekimasen deshita. · 〜のため = wegen (schriftlich)."
+},
+{
+"q": 1,
+"p": "羽生選手が被災地を支援しているのはなぜですか？",
+"h": "Warum unterstützt er die Katastrophengebiete? (被災者)",
+"kw": [
+"震災/しんさい|shinsai",
+"被災/ひさい|hisai",
+"経験/けいけん|keiken"
+],
+"n": "二〇一一年の震災で、彼自身も被災者だったからです。",
+"x": "Romaji: Ni rei ichi ichi nen no shinsai de, kare jishin mo hisaisha datta kara desu. · 彼自身 = er selbst."
+},
+{
+"q": 1,
+"p": "あなたが重圧を乗り越えた経験を話してください。",
+"h": "Erzähl, wie du Druck überwunden hast. (乗り越える)",
+"kw": [
+"乗り越え/のりこえ|norikoe",
+"重圧/じゅうあつ|juuatsu/プレッシャー|puresshaa"
+],
+"n": "新しいポジションを任された時、大きなプレッシャーを感じましたが、チームと話し合って乗り越えました。",
+"x": "Romaji: Atarashii pojishon o makasareta toki, ookina puresshaa o kanjimashita ga, chiimu to hanashiatte norikoemashita. · 任される = anvertraut bekommen. 話し合う = besprechen."
+}
+],
+"tk": "はにゅうゆづる は、 フィギュアスケートの れきしに なを のこすせんしゅです。 に〇いちよんねんの ソチと に〇いちはちねんの ピョンチャン オリンピックで きんメダルを とり、 だんしシングルで ろくじゅうろくねんぶりの れんぱを はたしました。 とくにピョンチャン の まえは、 みぎあしくびの おおきなけがの ため、 さんかげつちかくこおりの うえで れんしゅうできませんでした。 おおくの ひとが しゅつじょうは むりだと おもって いましたが、 かれは じゅうあつの なかで そのこんなんを のりこえ、 かれいなえんぎで ゆうしょうしました。 また、 に〇いちいちねんの ひがしにほん だいしんさいでは、 れんしゅうして いたリンクが ひがいを うけ、 かれじしんも ひさいしゃでした。 そのけいけんから、 ひさいちへの しえんを つづけて います。 ファンの あいだでは、 かんぺきを もとめるけいぞくてきなどりょくが そんけいされて います。",
+"tr": "Hanyuu Yuzuru wa, figyua sukeeto no rekishi ni na o nokosu senshu desu. Ni rei ichi yon nen no So chi to ni rei ichi hachi nen no Pyeongchang orinpikku de kin medaru o tori, danshi shinguru de rokujuu roku nenburi no renpa o hatashimashita. Tokuni Pyeongchang no mae wa, migi ashikubi no ookina kega no tame, san kagetsu chikaku koori no ue de renshuu dekimasen deshita. Ooku no hito ga shutsujou wa muri da to omotte imashita ga, kare wa juuatsu no naka de sono konnan o norikoe, karei na engi de yuushou shimashita. Mata, ni rei ichi ichi nen no higashi Nihon daishinsai de wa, renshuu shite ita rinku ga higai o uke, kare jishin mo hisaisha deshita. Sono keiken kara, hisai chi e no shien o tsuzukete imasu. Fan no aida de wa, kanpeki o motomeru keizokuteki na doryoku ga sonkei sarete imasu."
+},
+{
+"topic": "Alltag",
+"title": "Heiraten in Japan heute",
+"v": [
+{
+"t": "晩婚化",
+"m": "Trend zu später Heirat",
+"y": "Fachbegriff",
+"e": "晩婚化が進んでいます。",
+"d": "Der Trend zur späten Heirat nimmt zu.",
+"k": "ばんこんか",
+"r": "bankonka",
+"ek": "ばんこんかが すすんで います。",
+"er": "Bankonka ga susunde imasu."
+},
+{
+"t": "共働き",
+"m": "Doppelverdiener (beide arbeiten)",
+"y": "neutral",
+"e": "うちは共働きです。",
+"d": "Bei uns arbeiten beide.",
+"k": "ともばたらき",
+"r": "tomobataraki",
+"ek": "うちは ともばたらきです。",
+"er": "Uchi wa tomobataraki desu."
+},
+{
+"t": "分担する",
+"m": "aufteilen (Aufgaben)",
+"y": "neutral",
+"e": "家事を分担しています。",
+"d": "Wir teilen uns die Hausarbeit.",
+"k": "ぶんたんする",
+"r": "buntan suru",
+"ek": "かじを ぶんたんして います。",
+"er": "Kaji o buntan shite imasu."
+},
+{
+"t": "価値観",
+"m": "Wertvorstellungen",
+"y": "neutral",
+"e": "価値観が合う人がいいです。",
+"d": "Ich möchte jemanden mit passenden Werten.",
+"k": "かちかん",
+"r": "kachikan",
+"ek": "かちかんが あうひとが いいです。",
+"er": "Kachikan ga au hito ga ii desu."
+},
+{
+"t": "未婚",
+"m": "unverheiratet",
+"y": "neutral",
+"e": "未婚の人が増えています。",
+"d": "Unverheiratete werden mehr.",
+"k": "みこん",
+"r": "mikon",
+"ek": "みこんの ひとが ふえて います。",
+"er": "Mikon no hito ga fuete imasu."
+},
+{
+"t": "負担",
+"m": "Last, Belastung",
+"y": "neutral",
+"e": "女性の負担が大きいです。",
+"d": "Die Belastung der Frauen ist groß.",
+"k": "ふたん",
+"r": "futan",
+"ek": "じょせいの ふたんが おおきいです。",
+"er": "Josei no futan ga ookii desu."
+}
+],
+"text": "日本では結婚に対する考え方が大きく変わってきました。平均的な初婚年齢は男性が約三十一歳、女性が約三十歳で、[[晩婚化]]が進んでいます。五十歳の時点で一度も結婚したことがない[[未婚]]の人も、男性の約四人に一人に増えました。理由としては、経済的な不安や、結婚しなくても幸せに生きられるという[[価値観]]の変化が挙げられます。また、今は[[共働き]]の家庭が多いにもかかわらず、家事や子育ての多くを女性が担っていて、その[[負担]]が問題になっています。若い世代では、夫婦で家事を[[分担する]]のが当たり前だと考える人が増えています。{{少子化}}の大きな原因の一つとも言われています。",
+"de": "In Japan hat sich die Einstellung zur Ehe stark gewandelt. Das durchschnittliche Alter bei der ersten Heirat liegt bei Männern bei etwa 31 und bei Frauen bei etwa 30 Jahren; der Trend zur späten Heirat nimmt zu. Auch die Zahl derer, die mit 50 noch nie verheiratet waren, ist gestiegen – bei Männern auf etwa jeden Vierten. Als Gründe werden wirtschaftliche Unsicherheit und ein Wandel der Werte genannt, wonach man auch ohne Heirat glücklich leben kann. Außerdem tragen Frauen trotz der vielen Doppelverdiener-Haushalte den Großteil der Hausarbeit und Kindererziehung, und diese Belastung ist zum Problem geworden. In der jungen Generation halten es immer mehr für selbstverständlich, dass sich Ehepaare die Hausarbeit teilen. Es gilt auch als eine der Hauptursachen für den Geburtenrückgang.",
+"tasks": [
+{
+"p": "Bei uns arbeiten beide, deshalb teilen wir uns die Hausarbeit.",
+"h": "共働き; 分担する; だから",
+"a": [
+"うちは共働きなので、家事を分担しています。",
+"うちは共働きだから、家事を分担しています。",
+"共働きなので、家事を分担しています。"
+],
+"n": "うちは共働きなので、家事を分担しています。",
+"x": "Nomen + なので = weil es … ist. うち = bei uns, unsere Familie.",
+"ak": [
+"うちはともばたらきなので、かじをぶんたんしています。",
+"うちはともばたらきだから、かじをぶんたんしています。",
+"ともばたらきなので、かじをぶんたんしています。"
+],
+"ar": [
+"Uchi wa tomobataraki na node, kaji o buntan shite imasu.",
+"Uchi wa tomobataraki da kara, kaji o buntan shite imasu.",
+"Tomobataraki na node, kaji o buntan shite imasu."
+]
+},
+{
+"p": "Trotz vieler Doppelverdiener tragen Frauen die Hauptlast.",
+"h": "〜にもかかわらず (N2)",
+"a": [
+"共働きが多いにもかかわらず、女性の負担が大きいです。",
+"共働きの家庭が多いにもかかわらず、女性の負担が大きいです。"
+],
+"n": "共働きの家庭が多いにもかかわらず、女性の負担が大きいです。",
+"x": "〜にもかかわらず = trotz, obwohl (formell).",
+"ak": [
+"ともばたらきがおおいにもかかわらず、じょせいのふたんがおおきいです。",
+"ともばたらきのかていがおおいにもかかわらず、じょせいのふたんがおおきいです。"
+],
+"ar": [
+"Tomobataraki ga ooi ni mo kakawarazu, josei no futan ga ookii desu.",
+"Tomobataraki no katei ga ooi ni mo kakawarazu, josei no futan ga ookii desu."
+]
+},
+{
+"p": "Ich möchte jemanden mit passenden Werten heiraten.",
+"h": "価値観が合う",
+"a": [
+"価値観が合う人と結婚したいです。",
+"価値観の合う人と結婚したいです。",
+"価値観が合う人と結婚したい。"
+],
+"n": "価値観が合う人と結婚したいです。",
+"x": "Im Relativsatz kann が zu の werden: 価値観の合う人.",
+"ak": [
+"かちかんがあうひととけっこんしたいです。",
+"かちかんのあうひととけっこんしたいです。",
+"かちかんがあうひととけっこんしたい。"
+],
+"ar": [
+"Kachikan ga au hito to kekkon shitai desu.",
+"Kachikan no au hito to kekkon shitai desu.",
+"Kachikan ga au hito to kekkon shitai."
+]
+}
+],
+"tk": "にほん では けっこんに たいするかんがえかたが おおきくかわって きました。 へいきんてきなしょこんねんれいは だんせいが やくさんじゅういちさい、 じょせいが やくさんじゅうさいで、 ばんこんかが すすんで います。 ごじゅうさいの じてんで いちども けっこんしたことが ないみこんの ひとも、 だんせいの やくよんにんに ひとりに ふえました。 りゆうと しては、 けいざいてきなふあんや、 けっこんしなくても しあわせにいきられると いうかちかんの へんかが あげられます。 また、 いまは ともばたらきの かていが おおいにも かかわらず、 かじや こそだての おおくを じょせいが になって いて、 そのふたんが もんだいに なって います。 わかいせだいでは、 ふうふで かじを ぶんたんするのが あたりまえだと かんがえるひとが ふえて います。 しょうしかの おおきなげんいんの ひとつとも いわれて います。",
+"tr": "Nihon de wa kekkon ni taisuru kangaekata ga ookiku kawatte kimashita. Heikinteki na shokon nenrei wa dansei ga yakusanjuu ichisai, josei ga yakusanjuusai de, bankonka ga susunde imasu. Gojuusai no jiten de ichi do mo kekkon shita koto ga nai mikon no hito mo, dansei no yakuyonnin ni hitori ni fuemashita. Riyuu to shite wa, keizaiteki na fuan ya, kekkon shinakute mo shiawase ni ikirareru to iu kachikan no henka ga ageraremasu. Mata, ima wa tomobataraki no katei ga ooi ni mo kakawarazu, kaji ya kosodate no ooku o josei ga ninatte ite, sono futan ga mondai ni natte imasu. Wakai sedai de wa, fuufu de kaji o buntan suru no ga atarimae da to kangaeru hito ga fuete imasu. Shoushika no ookina gen'in no hitotsu to mo iwarete imasu."
+},
+{
+"topic": "Gaming",
+"title": "Let's Plays und VTuber",
+"v": [
+{
+"t": "実況",
+"m": "Live-Kommentar, Let's Play",
+"y": "Umgangssprache",
+"e": "ゲーム実況を見るのが好きです。",
+"d": "Ich schaue gern Let's Plays.",
+"k": "じっきょう",
+"r": "jikkyou",
+"ek": "ゲームじっきょうを みるのが すきです。",
+"er": "Geemu jikkyou o miru no ga suki desu."
+},
+{
+"t": "視聴者",
+"m": "Zuschauer (Stream, TV)",
+"y": "neutral",
+"e": "視聴者が十万人を超えました。",
+"d": "Die Zuschauerzahl überstieg 100.000.",
+"k": "しちょうしゃ",
+"r": "shichousha",
+"ek": "しちょうしゃが じゅうまんにんを こえました。",
+"er": "Shichousha ga juu mannin o koemashita."
+},
+{
+"t": "投げ銭",
+"m": "Spende im Stream (Superchat)",
+"y": "Umgangssprache",
+"e": "投げ銭で生活しています。",
+"d": "Er lebt von Spenden im Stream.",
+"k": "なげせん",
+"r": "nagesen",
+"ek": "なげせんで せいかつして います。",
+"er": "Nagesen de seikatsu shite imasu."
+},
+{
+"t": "仮想",
+"m": "virtuell",
+"y": "Fachbegriff",
+"e": "仮想のキャラクターで活動しています。",
+"d": "Er ist mit einer virtuellen Figur aktiv.",
+"k": "かそう",
+"r": "kasou",
+"ek": "かそうの キャラクターで かつどうして います。",
+"er": "Kasou no kyarakutaa de katsudou shite imasu."
+},
+{
+"t": "収益化",
+"m": "Monetarisierung",
+"y": "Fachbegriff",
+"e": "チャンネルの収益化に成功しました。",
+"d": "Die Monetarisierung des Kanals gelang.",
+"k": "しゅうえきか",
+"r": "shuuekika",
+"ek": "チャンネルの しゅうえきかに せいこうしました。",
+"er": "Channeru no shuuekika ni seikou shimashita."
+},
+{
+"t": "匿名",
+"m": "anonym",
+"y": "neutral",
+"e": "匿名で活動したい人もいます。",
+"d": "Manche wollen anonym aktiv sein.",
+"k": "とくめい",
+"r": "tokumei",
+"ek": "とくめいで かつどうしたいひとも います。",
+"er": "Tokumei de katsudou shitai hito mo imasu."
+}
+],
+"text": "日本では、ゲームをしながら話す「ゲーム[[実況]]」がとても人気です。特に最近注目されているのがVTuberです。VTuberは、本人の顔を出さず、アニメのような[[仮想]]のキャラクターの姿で配信します。動きや表情は、カメラで本人の動きを読み取って、リアルタイムでキャラクターに反映させます。[[匿名]]で活動できるので、顔を出すことに抵抗がある人でも始めやすいのが特徴です。人気のVTuberには数百万人の登録者がいて、[[視聴者]]からの[[投げ銭]]で一回の配信に数百万円を稼ぐこともあります。ホロライブなどの事務所が[[収益化]]を支え、海外にもファンが広がっています。{{はまる}}人も多く、まさに新しい{{産業}}になりつつあります。",
+"de": "In Japan sind „Let's Plays“, bei denen man beim Spielen redet, sehr beliebt. Besonders viel Aufmerksamkeit bekommen in letzter Zeit VTuber. VTuber zeigen nicht ihr eigenes Gesicht, sondern streamen in Gestalt einer virtuellen, anime-artigen Figur. Bewegungen und Mimik werden per Kamera erfasst und in Echtzeit auf die Figur übertragen. Da man anonym aktiv sein kann, können auch Menschen leicht anfangen, die Hemmungen haben, ihr Gesicht zu zeigen. Beliebte VTuber haben Millionen Abonnenten und verdienen manchmal mit Spenden der Zuschauer mehrere Millionen Yen in einem einzigen Stream. Agenturen wie Hololive unterstützen die Monetarisierung, und die Fans breiten sich auch im Ausland aus. Viele sind regelrecht süchtig, und es entwickelt sich gerade zu einer neuen Industrie.",
+"tasks": [
+{
+"q": 1,
+"p": "VTuberは普通の配信者とどう違いますか？",
+"h": "Wie unterscheiden sich VTuber? (顔, 仮想, キャラクター)",
+"kw": [
+"顔/かお|kao",
+"仮想/かそう|kasou/kaso",
+"キャラクター/きゃらくたー|kyarakutaa/kyarakuta"
+],
+"n": "本人の顔を出さず、仮想のキャラクターの姿で配信するところが違います。",
+"x": "Romaji: Honnin no kao o dasazu, kasou no kyarakutaa no sugata de haishin suru tokoro ga chigaimasu. · 〜ず = ohne zu (schriftlich für 〜ないで)."
+},
+{
+"q": 1,
+"p": "VTuberはどうやってお金を稼いでいますか？",
+"h": "Wie verdienen VTuber Geld? (投げ銭, 事務所)",
+"kw": [
+"投げ銭/なげせん|nagesen",
+"視聴者/しちょうしゃ|shichousha/shichosha"
+],
+"n": "視聴者からの投げ銭や、事務所による収益化で稼いでいます。",
+"x": "Romaji: Shichousha kara no nagesen ya, jimusho ni yoru shuuekika de kaseide imasu. · 〜による = durch, mittels."
+},
+{
+"q": 1,
+"p": "あなたが動画や配信を始めるとしたら、顔を出しますか？",
+"h": "Würdest du dein Gesicht zeigen? (〜としたら)",
+"kw": [
+"顔/かお|kao",
+"出/だ|da"
+],
+"n": "最初は匿名で、顔を出さずに始めると思います。慣れたら顔を出すかもしれません。",
+"x": "Romaji: Saisho wa tokumei de, kao o dasazu ni hajimeru to omoimasu. Naretara kao o dasu ka mo shiremasen. · 〜としたら = angenommen, dass … 〜かもしれません = vielleicht."
+}
+],
+"tk": "にほん では、 ゲームを しながら はなす「ゲームじっきょう」が とてもにんきです。 とくにさいきんちゅうもくされて いるのが VTuberです。 VTuberは、 ほんにんの かおを ださず、 アニメの ようなかそうの キャラクターの すがたで はいしんします。 うごきや ひょうじょうは、 カメラで ほんにんの うごきを よみとって、 リアルタイムで キャラクターに はんえいさせます。 とくめいで かつどうできるので、 かおを だすことに ていこうが あるひとでも はじめやすいのが とくちょうです。 にんきの VTuberには すうひゃくまんにんの とうろくしゃが いて、 しちょうしゃからの なげせんで いちかいの はいしんに すうひゃくまんえんを かせぐことも あります。 ホロライブなどの じむしょが しゅうえきかを ささえ、 かいがいにも ファンが ひろがって います。 はまるひとも おおく、 まさにあたらしいさんぎょうに なりつつ あります。",
+"tr": "Nihon de wa, geemu o shinagara hanasu \"geemu jikkyou\" ga totemo ninki desu. Tokuni saikin chuumoku sarete iru no ga Vtuber desu. VTuber wa, honnin no kao o dasazu, anime no you na kasou no kyarakutaa no sugata de haishin shimasu. Ugoki ya hyoujou wa, kamera de honnin no ugoki o yomitotte, riaru taimu de kyarakutaa ni han'ei sasemasu. Tokumei de katsudou dekiru node, kao o dasu koto ni teikou ga aru hito de mo hajimeyasui no ga tokuchou desu. Ninki no VTuber ni wa suuhyaku mannin no tourokusha ga ite, shichousha kara no nagesen de ichi kai no haishin ni suuhyaku man en o kasegu koto mo arimasu. Horo raibu nado no jimusho ga shuuekika o sasae, kaigai ni mo fan ga hirogatte imasu. Hamaru hito mo ooku, masani atarashii sangyou ni naritsutsu arimasu."
+}
+]
