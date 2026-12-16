@@ -1,0 +1,1268 @@
+[
+{
+"topic": "Geschichte",
+"title": "Abschottung und Dejima",
+"v": [
+{
+"t": "鎖国",
+"m": "Abschließung des Landes",
+"y": "Fachbegriff",
+"e": "江戸幕府は鎖国をしました。",
+"d": "Das Edo-Shogunat schottete das Land ab.",
+"k": "さこく",
+"r": "sakoku",
+"ek": "えどばくふは さこくを しました。",
+"er": "Edo bakufu wa sakoku o shimashita."
+},
+{
+"t": "貿易",
+"m": "Handel (Außenhandel)",
+"y": "neutral",
+"e": "オランダとだけ貿易をしました。",
+"d": "Man trieb nur mit den Niederlanden Handel.",
+"k": "ぼうえき",
+"r": "boueki",
+"ek": "オランダとだけ ぼうえきを しました。",
+"er": "Oranda to dake boueki o shimashita."
+},
+{
+"t": "禁止する",
+"m": "verbieten",
+"y": "neutral",
+"e": "キリスト教は禁止されました。",
+"d": "Das Christentum wurde verboten.",
+"k": "きんしする",
+"r": "kinshi suru",
+"ek": "キリストきょうは きんしされました。",
+"er": "Kirisutokyou wa kinshi saremashita."
+},
+{
+"t": "例外",
+"m": "Ausnahme",
+"y": "neutral",
+"e": "出島は例外でした。",
+"d": "Dejima war eine Ausnahme.",
+"k": "れいがい",
+"r": "reigai",
+"ek": "でじまは れいがいでした。",
+"er": "Dejima wa reigai deshita."
+},
+{
+"t": "限られる",
+"m": "beschränkt sein",
+"y": "neutral",
+"e": "入れる人は限られていました。",
+"d": "Nur wenige durften hinein.",
+"k": "かぎられる",
+"r": "kagirareru",
+"ek": "いれるひとは かぎられて いました。",
+"er": "Ireru hito wa kagirarete imashita."
+},
+{
+"t": "情報",
+"m": "Information",
+"y": "neutral",
+"e": "外国の情報が入ってきました。",
+"d": "Informationen aus dem Ausland kamen herein.",
+"k": "じょうほう",
+"r": "jouhou",
+"ek": "がいこくの じょうほうが はいって きました。",
+"er": "Gaikoku no jouhou ga haitte kimashita."
+}
+],
+"text": "江戸時代の約二百年間、日本は「[[鎖国]]」という政策をとっていました。幕府はキリスト教が広がることを恐れて、日本人が外国へ行くことも、外国人が自由に来ることも[[禁止しました]]。ただし、[[例外]]もありました。長崎の出島という小さな人工の島では、オランダ人との[[貿易]]が続けられました。出島に入れる日本人は[[限られて]]いましたが、そこから医学や科学などの西洋の[[情報]]が入ってきました。この知識は「蘭学」と呼ばれ、後の明治時代の近代化を{{支える}}ことになりました。鎖国は完全に国を閉じたわけではなかったのです。",
+"de": "Etwa 200 Jahre lang verfolgte Japan in der Edo-Zeit eine Politik der „Abschließung des Landes“. Aus Angst vor der Ausbreitung des Christentums verbot das Shogunat sowohl Japanern, ins Ausland zu reisen, als auch Ausländern, frei ins Land zu kommen. Es gab jedoch Ausnahmen. Auf Dejima, einer kleinen künstlichen Insel in Nagasaki, wurde der Handel mit den Niederländern fortgesetzt. Nur wenige Japaner durften Dejima betreten, aber von dort kamen westliche Informationen wie Medizin und Naturwissenschaften herein. Dieses Wissen wurde „Rangaku“ (Hollandkunde) genannt und stützte später die Modernisierung der Meiji-Zeit. Die Abschottung bedeutete also nicht, dass das Land völlig geschlossen war.",
+"tasks": [
+{
+"p": "Das Shogunat verbot den Japanern, ins Ausland zu reisen.",
+"h": "〜ことを禁止する",
+"a": [
+"幕府は日本人が外国へ行くことを禁止しました。",
+"幕府は日本人が外国に行くことを禁止しました。",
+"幕府は日本人の海外渡航を禁止しました。"
+],
+"n": "幕府は日本人が外国へ行くことを禁止しました。",
+"x": "Verb + こと macht einen Satz zum Objekt: „das Ins-Ausland-Gehen“.",
+"ak": [
+"ばくふはにほんひとががいこくへいくことをきんししました。",
+"ばくふはにほんひとががいこくにいくことをきんししました。",
+"ばくふはにほんひとのかいがいとこうをきんししました。"
+],
+"ar": [
+"Bakufu wa Nihon hito ga gaikoku e iku koto o kinshi shimashita.",
+"Bakufu wa Nihon hito ga gaikoku ni iku koto o kinshi shimashita.",
+"Bakufu wa Nihon hito no kaigai tokou o kinshi shimashita."
+]
+},
+{
+"p": "Es gab jedoch auch Ausnahmen.",
+"h": "ただし = jedoch; 例外",
+"a": [
+"ただし、例外もありました。",
+"でも、例外もありました。",
+"しかし、例外もありました。"
+],
+"n": "ただし、例外もありました。",
+"x": "ただし schränkt eine vorherige Aussage ein (jedoch, allerdings).",
+"ak": [
+"ただし、れいがいもありました。",
+"でも、れいがいもありました。",
+"しかし、れいがいもありました。"
+],
+"ar": [
+"Tadashi, reigai mo arimashita.",
+"De mo, reigai mo arimashita.",
+"Shikashi, reigai mo arimashita."
+]
+},
+{
+"p": "Das heißt nicht, dass das Land völlig geschlossen war.",
+"h": "〜わけではない = das heißt nicht, dass",
+"a": [
+"国を完全に閉じたわけではありませんでした。",
+"完全に国を閉じたわけではなかった。",
+"国が完全に閉じられたわけではありませんでした。"
+],
+"n": "国を完全に閉じたわけではありませんでした。",
+"x": "〜わけではない relativiert eine naheliegende Annahme: „nicht unbedingt / nicht ganz“.",
+"ak": [
+"くにをかんぜんにとじたわけではありませんでした。",
+"かんぜんにくにをとじたわけではなかった。",
+"くにがかんぜんにとじられたわけではありませんでした。"
+],
+"ar": [
+"Kuni o kanzen ni tojita wake de wa arimasen deshita.",
+"Kanzen ni kuni o tojita wake de wa nakatta.",
+"Kuni ga kanzen ni tojirareta wake de wa arimasen deshita."
+]
+}
+],
+"tk": "えどじだいの やくにひゃくねんかん、 にほん は「さこく」と いうせいさくを とって いました。 ばくふは キリストきょうが ひろがることを おそれて、 にほん ひとが がいこくへ いくことも、 がいこくにんが じゆうに くることも きんししました。 ただし、 れいがいも ありました。 ながさきの でじまと いうちいさなじんこうの しまでは、 オランダにんとの ぼうえきが つづけられました。 でじまに はいれる にほん ひとは かぎられて いましたが、 そこから いがくや かがくなどの せいようの じょうほうが はいって きました。 このちしきは「らんがく」と よばれ、 あとの めいじじだいの きんだいかを ささえることに なりました。 さこくは かんぜんにくにを とじたわけでは なかったのです。",
+"tr": "Edo jidai no yakunihyaku nenkan, Nihon wa \"sakoku\" to iu seisaku o totte imashita. Bakufu wa Kirisutokyou ga hirogaru koto o osorete, Nihon hito ga gaikoku e iku koto mo, gaikokunin ga jiyuu ni kuru koto mo kinshi shimashita. Tadashi, reigai mo arimashita. Nagasaki no Dejima to iu chiisana jinkou no shima de wa, Orandanin to no boueki ga tsuzukeraremashita. Dejima ni haireru Nihon hito wa kagirarete imashita ga, soko kara igaku ya kagaku nado no seiyou no jouhou ga haitte kimashita. Kono chishiki wa \"rangaku\" to yobare, ato no Meiji jidai no kindaika o sasaeru koto ni narimashita. Sakoku wa kanzen ni kuni o tojita wake de wa nakatta no desu."
+},
+{
+"topic": "Wirtschaft",
+"title": "Toyota und Kaizen",
+"v": [
+{
+"t": "改善",
+"m": "Verbesserung (Kaizen)",
+"y": "Fachbegriff",
+"e": "毎日少しずつ改善します。",
+"d": "Man verbessert jeden Tag ein bisschen.",
+"k": "かいぜん",
+"r": "kaizen",
+"ek": "まいにちすこしずつ かいぜんします。",
+"er": "Mainichi sukoshi zutsu kaizen shimasu."
+},
+{
+"t": "無駄",
+"m": "Verschwendung; nutzlos",
+"y": "neutral",
+"e": "時間の無駄をなくします。",
+"d": "Man beseitigt Zeitverschwendung.",
+"k": "むだ",
+"r": "muda",
+"ek": "じかんの むだを なくします。",
+"er": "Jikan no muda o nakushimasu."
+},
+{
+"t": "効率",
+"m": "Effizienz",
+"y": "Fachbegriff",
+"e": "効率が上がりました。",
+"d": "Die Effizienz ist gestiegen.",
+"k": "こうりつ",
+"r": "kouritsu",
+"ek": "こうりつが あがりました。",
+"er": "Kouritsu ga agarimashita."
+},
+{
+"t": "生産",
+"m": "Produktion",
+"y": "Fachbegriff",
+"e": "生産を止めました。",
+"d": "Man hat die Produktion angehalten.",
+"k": "せいさん",
+"r": "seisan",
+"ek": "せいさんを とめました。",
+"er": "Seisan o tomemashita."
+},
+{
+"t": "取り組む",
+"m": "sich einer Sache annehmen, angehen",
+"y": "neutral",
+"e": "全員で問題に取り組みます。",
+"d": "Alle gehen das Problem gemeinsam an.",
+"k": "とりくむ",
+"r": "torikumu",
+"ek": "ぜんいんで もんだいに とりくみます。",
+"er": "Zen'in de mondai ni torikumimasu."
+},
+{
+"t": "在庫",
+"m": "Lagerbestand",
+"y": "Fachbegriff",
+"e": "在庫をできるだけ少なくします。",
+"d": "Man hält den Lagerbestand möglichst klein.",
+"k": "ざいこ",
+"r": "zaiko",
+"ek": "ざいこを できるだけ すくなくします。",
+"er": "Zaiko o dekiru dake sukunaku shimasu."
+}
+],
+"text": "トヨタは世界で最も多くの車を売る会社の一つです。その成功の秘密は「[[改善]]」という考え方にあると言われています。改善とは、大きな変化ではなく、毎日の仕事の中で小さな[[無駄]]を見つけて、少しずつ良くしていくことです。工場で働く人は誰でも問題を見つけたら、[[生産]]ラインを止めることができます。また、「ジャスト・イン・タイム」という方法で、必要な部品を必要な時に必要な量だけ作り、[[在庫]]を減らしています。こうして[[効率]]を上げてきました。この考え方は今では世界中の会社が[[取り組んで]]います。ただ、コロナの時には部品が{{足りなく}}なり、弱点も見えました。",
+"de": "Toyota ist eine der Firmen, die weltweit die meisten Autos verkaufen. Das Geheimnis seines Erfolgs soll in der Denkweise „Kaizen“ liegen. Kaizen bedeutet nicht große Veränderungen, sondern bei der täglichen Arbeit kleine Verschwendungen zu finden und Schritt für Schritt besser zu werden. Jeder, der in der Fabrik arbeitet, kann die Produktionslinie anhalten, wenn er ein Problem entdeckt. Außerdem stellt man mit der Methode „Just-in-time“ die nötigen Teile zur nötigen Zeit in der nötigen Menge her und reduziert so den Lagerbestand. Auf diese Weise hat man die Effizienz gesteigert. Heute wenden Firmen auf der ganzen Welt diese Denkweise an. In der Corona-Zeit fehlten allerdings Teile, und Schwächen wurden sichtbar.",
+"tasks": [
+{
+"q": 1,
+"p": "「改善」とはどういう考え方ですか？",
+"h": "Was ist Kaizen? (無駄, 少しずつ)",
+"kw": [
+"無駄/むだ|muda",
+"少しずつ/すこしずつ|sukoshi zutsu",
+"良く/よく|yoku"
+],
+"n": "毎日の仕事の中で小さな無駄を見つけて、少しずつ良くしていく考え方です。",
+"x": "Romaji: Mainichi no shigoto no naka de chiisana muda o mitsukete, sukoshi zutsu yoku shite iku kangaekata desu. · 〜ていく = allmählich weiter … (Entwicklung in die Zukunft)."
+},
+{
+"q": 1,
+"p": "「ジャスト・イン・タイム」のメリットとデメリットは何ですか？",
+"h": "Vor- und Nachteile (在庫, 足りない)",
+"kw": [
+"在庫/ざいこ|zaiko",
+"足りな/たりな|tarina",
+"効率/こうりつ|kouritsu/koritsu"
+],
+"n": "メリットは在庫が減って効率が上がることです。デメリットは、問題がある時に部品が足りなくなることです。",
+"x": "Romaji: Meritto wa zaiko ga hette kouritsu ga agaru koto desu. Demeritto wa, mondai ga aru toki ni buhin ga tarinaku naru koto desu. · メリット/デメリット = Vor-/Nachteil (Japanglish)."
+},
+{
+"q": 1,
+"p": "あなたの仕事で改善できることは何ですか？",
+"h": "Was könntest du bei deiner Arbeit verbessern? (〜ことです)",
+"kw": [
+"改善/かいぜん|kaizen",
+"仕事/しごと|shigoto"
+],
+"n": "報告書を作るのに時間がかかるので、AIを使って自動化すれば、無駄が減ると思います。",
+"x": "Romaji: Houkokusho o tsukuru no ni jikan ga kakaru node, AI o tsukatte jidouka sureba, muda ga heru to omoimasu. · 〜のに時間がかかる = es dauert lange, um … 自動化 = Automatisierung."
+}
+],
+"tk": "トヨタは せかいで もっともおおくの くるまを うるかいしゃの ひとつです。 そのせいこうの ひみつは「かいぜん」と いうかんがえかたに あると いわれて います。 かいぜんとは、 おおきなへんかでは なく、 まいにちの しごとの なかで ちいさなむだを みつけて、 すこしずつ よくして いくことです。 こうじょうで はたらくひとは だれでも もんだいを みつけたら、 せいさんラインを とめることが できます。 また、 「ジャスト・イン・タイム」と いうほうほうで、 ひつようなぶひんを ひつようなときに ひつようなりょうだけ つくり、 ざいこを へらして います。 こうして こうりつを あげて きました。 このかんがえかたは いまでは せかいちゅうの かいしゃが とりくんで います。 ただ、 コロナの ときには ぶひんが たりなくなり、 じゃくてんも みえました。",
+"tr": "Toyota wa sekai de mottomo ooku no kuruma o uru kaisha no hitotsu desu. Sono seikou no himitsu wa \"kaizen\" to iu kangaekata ni aru to iwarete imasu. Kaizen to wa, ookina henka de wa naku, mainichi no shigoto no naka de chiisana muda o mitsukete, sukoshi zutsu yoku shite iku koto desu. Koujou de hataraku hito wa dare de mo mondai o mitsuketara, seisan rain o tomeru koto ga dekimasu. Mata, \"jasuto/in/taimu\" to iu houhou de, hitsuyou na buhin o hitsuyou na toki ni hitsuyou na ryou dake tsukuri, zaiko o herashite imasu. Kou shite kouritsu o agete kimashita. Kono kangaekata wa ima de wa sekaichuu no kaisha ga torikunde imasu. Tada, korona no toki ni wa buhin ga tarinaku nari, jakuten mo miemashita."
+},
+{
+"topic": "Reisen",
+"title": "Okinawa – ein anderes Japan",
+"v": [
+{
+"t": "独特",
+"m": "eigentümlich, einzigartig",
+"y": "neutral",
+"e": "沖縄には独特の文化があります。",
+"d": "Okinawa hat eine einzigartige Kultur.",
+"k": "どくとく",
+"r": "dokutoku",
+"ek": "おきなわには どくとくの ぶんかが あります。",
+"er": "Okinawa ni wa dokutoku no bunka ga arimasu."
+},
+{
+"t": "長生き",
+"m": "langes Leben, Langlebigkeit",
+"y": "neutral",
+"e": "沖縄の人は長生きです。",
+"d": "Die Menschen in Okinawa leben lange.",
+"k": "ながいき",
+"r": "nagaiki",
+"ek": "おきなわの ひとは ながいきです。",
+"er": "Okinawa no hito wa nagaiki desu."
+},
+{
+"t": "のんびり",
+"m": "gemächlich, entspannt",
+"y": "Umgangssprache",
+"e": "島でのんびり過ごしました。",
+"d": "Ich habe entspannte Tage auf der Insel verbracht.",
+"k": "のんびり",
+"r": "nonbiri",
+"ek": "しまで のんびりすごしました。",
+"er": "Shima de nonbiri sugoshimashita."
+},
+{
+"t": "基地",
+"m": "(Militär-)Stützpunkt",
+"y": "Fachbegriff",
+"e": "沖縄には米軍基地が多いです。",
+"d": "In Okinawa gibt es viele US-Stützpunkte.",
+"k": "きち",
+"r": "kichi",
+"ek": "おきなわには べいぐんきちが おおいです。",
+"er": "Okinawa ni wa beigun kichi ga ooi desu."
+},
+{
+"t": "王国",
+"m": "Königreich",
+"y": "neutral",
+"e": "昔は琉球王国でした。",
+"d": "Früher war es das Königreich Ryukyu.",
+"k": "おうこく",
+"r": "oukoku",
+"ek": "むかしは りゅうきゅうおうこくでした。",
+"er": "Mukashi wa Ryuukyuu oukoku deshita."
+},
+{
+"t": "過ごす",
+"m": "(Zeit) verbringen",
+"y": "neutral",
+"e": "夏休みを海で過ごしました。",
+"d": "Ich habe die Sommerferien am Meer verbracht.",
+"k": "すごす",
+"r": "sugosu",
+"ek": "なつやすみを うみで すごしました。",
+"er": "Natsuyasumi o umi de sugoshimashita."
+}
+],
+"text": "沖縄は日本の一番南にある県で、百六十以上の島からできています。昔は琉球[[王国]]という別の国で、中国や東南アジアと交流していたため、言葉や音楽、料理などに[[独特]]の文化があります。きれいな海と暖かい気候のおかげで、一年中観光客が訪れます。沖縄の人は[[長生き]]することでも有名で、野菜や豆腐をたくさん食べる食生活や、人とのつながりを大切にする生活がその理由だと言われています。時間の流れも[[のんびり]]していて、「なんくるないさ（なんとかなるよ）」という言葉があります。一方で、日本にある米軍[[基地]]の約七割が沖縄に集中していて、今も大きな問題です。ゆっくり[[過ごす]]なら、離島がおすすめです。",
+"de": "Okinawa ist die südlichste Präfektur Japans und besteht aus über 160 Inseln. Früher war es ein eigenes Land, das Königreich Ryukyu, und stand im Austausch mit China und Südostasien; deshalb hat es eine einzigartige Kultur in Sprache, Musik, Küche usw. Dank des schönen Meeres und des warmen Klimas kommen das ganze Jahr über Touristen. Die Menschen in Okinawa sind auch für ihr langes Leben berühmt; als Gründe gelten eine Ernährung mit viel Gemüse und Tofu und ein Leben, in dem man die Verbindung zu anderen schätzt. Auch die Zeit vergeht gemächlich, und es gibt den Ausdruck „Nankurunaisa“ (Das wird schon). Andererseits konzentrieren sich etwa 70 Prozent der US-Stützpunkte in Japan auf Okinawa, was bis heute ein großes Problem ist. Wer die Zeit entspannt verbringen will, dem sind die kleineren Inseln zu empfehlen.",
+"tasks": [
+{
+"p": "Dank des warmen Klimas kommen das ganze Jahr Touristen.",
+"h": "〜のおかげで = dank",
+"a": [
+"暖かい気候のおかげで、一年中観光客が来ます。",
+"暖かい気候のおかげで一年中観光客が訪れます。",
+"暖かい気候のおかげで、一年中観光客が訪れます。"
+],
+"n": "暖かい気候のおかげで、一年中観光客が訪れます。",
+"x": "〜のおかげで für positive Ursachen; 〜のせいで für negative.",
+"ak": [
+"あたたかいきこうのおかげで、いちねんちゅうかんこうきゃくがきます。",
+"あたたかいきこうのおかげでいちねんちゅうかんこうきゃくがおとずれます。",
+"あたたかいきこうのおかげで、いちねんちゅうかんこうきゃくがおとずれます。"
+],
+"ar": [
+"Atatakai kikou no okage de, ichi nenchuu kankou kyaku ga kimasu.",
+"Atatakai kikou no okage de ichi nenchuu kankou kyaku ga otozuremasu.",
+"Atatakai kikou no okage de, ichi nenchuu kankou kyaku ga otozuremasu."
+]
+},
+{
+"p": "Die Menschen in Okinawa leben lange.",
+"h": "長生きする",
+"a": [
+"沖縄の人は長生きします。",
+"沖縄の人は長生きです。",
+"沖縄の人々は長生きする。"
+],
+"n": "沖縄の人は長生きです。",
+"x": "長生き kann als Nomen (です) oder Verb (する) benutzt werden.",
+"ak": [
+"おきなわのひとはながいきします。",
+"おきなわのひとはながいきです。",
+"おきなわのひとびとはながいきする。"
+],
+"ar": [
+"Okinawa no hito wa nagaiki shimasu.",
+"Okinawa no hito wa nagaiki desu.",
+"Okinawa no hitobito wa nagaiki suru."
+]
+},
+{
+"p": "Ich habe entspannte Tage auf der Insel verbracht.",
+"h": "のんびり過ごす",
+"a": [
+"島でのんびり過ごしました。",
+"島でのんびりと過ごしました。",
+"島でのんびり過ごした。"
+],
+"n": "島でのんびり過ごしました。",
+"x": "Lautmalerische Adverbien wie のんびり stehen direkt vor dem Verb.",
+"ak": [
+"しまでのんびりすごしました。",
+"しまでのんびりとすごしました。",
+"しまでのんびりすごした。"
+],
+"ar": [
+"Shima de nonbiri sugoshimashita.",
+"Shima de nonbiri to sugoshimashita.",
+"Shima de nonbiri sugoshita."
+]
+}
+],
+"tk": "おきなわは にほん の いちばんみなみに あるけんで、 ひゃくろくじゅういじょうの しまから できて います。 むかしは りゅうきゅうおうこくと いうべつの くにで、 ちゅうごくや とうなんアジアと こうりゅうして いたため、 ことばや おんがく、 りょうりなどに どくとくの ぶんかが あります。 きれいなうみと あたたかいきこうの おかげで、 いちねんちゅうかんこうきゃくが おとずれます。 おきなわの ひとは ながいきすることでも ゆうめいで、 やさいや とうふを たくさんたべるしょくせいかつや、 ひととの つながりを たいせつにするせいかつが そのりゆうだと いわれて います。 じかんの ながれも のんびりして いて、 「なんくるないさ（なんとか なるよ）」と いうことばが あります。 いっぽうで、 にほん に あるべいぐんきちの やくななわりが おきなわに しゅうちゅうして いて、 いまも おおきなもんだいです。 ゆっくりすごすなら、 りとうが おすすめです。",
+"tr": "Okinawa wa Nihon no ichiban minami ni aru ken de, hyaku rokujuu ijou no shima kara dekite imasu. Mukashi wa Ryuukyuu oukoku to iu betsu no kuni de, Chuugoku ya tounan Ajia to kouryuu shite ita tame, kotoba ya ongaku, ryouri nado ni dokutoku no bunka ga arimasu. Kirei na umi to atatakai kikou no okage de, ichi nenchuu kankou kyaku ga otozuremasu. Okinawa no hito wa nagaiki suru koto de mo yuumei de, yasai ya toufu o takusan taberu shoku seikatsu ya, hito to no tsunagari o taisetsu ni suru seikatsu ga sono riyuu da to iwarete imasu. Jikan no nagare mo nonbiri shite ite, \"nan kurunai sa (nan to ka naru yo)\" to iu kotoba ga arimasu. Ippou de, Nihon ni aru beigun kichi no yakunana wari ga Okinawa ni shuuchuu shite ite, ima mo ookina mondai desu. Yukkuri sugosunara, ritou ga osusume desu."
+},
+{
+"topic": "Sport",
+"title": "Hakone Ekiden",
+"v": [
+{
+"t": "駅伝",
+"m": "Langstreckenstaffellauf",
+"y": "Fachbegriff",
+"e": "お正月は駅伝を見ます。",
+"d": "An Neujahr schaue ich Ekiden.",
+"k": "えきでん",
+"r": "ekiden",
+"ek": "おしょうがつは えきでんを みます。",
+"er": "Oshougatsu wa ekiden o mimasu."
+},
+{
+"t": "区間",
+"m": "Abschnitt, Etappe",
+"y": "Fachbegriff",
+"e": "一つの区間は約二十キロです。",
+"d": "Ein Abschnitt ist etwa 20 km lang.",
+"k": "くかん",
+"r": "kukan",
+"ek": "ひとつの くかんは やくにじゅうキロです。",
+"er": "Hitotsu no kukan wa yakunijuu kiro desu."
+},
+{
+"t": "つなぐ",
+"m": "verbinden, weitergeben",
+"y": "neutral",
+"e": "たすきを次の選手につなぎます。",
+"d": "Man gibt die Schärpe an den nächsten Läufer weiter.",
+"k": "つなぐ",
+"r": "tsunagu",
+"ek": "たすきを つぎの せんしゅに つなぎます。",
+"er": "Tasuki o tsugi no senshu ni tsunagimasu."
+},
+{
+"t": "沿道",
+"m": "Straßenrand",
+"y": "Fachbegriff",
+"e": "沿道でたくさんの人が応援しました。",
+"d": "Viele Menschen feuerten am Straßenrand an.",
+"k": "えんどう",
+"r": "endou",
+"ek": "えんどうで たくさんの ひとが おうえんしました。",
+"er": "Endou de takusan no hito ga ouen shimashita."
+},
+{
+"t": "粘る",
+"m": "durchhalten, nicht aufgeben",
+"y": "neutral",
+"e": "最後まで粘りました。",
+"d": "Er hielt bis zum Schluss durch.",
+"k": "ねばる",
+"r": "nebaru",
+"ek": "さいごまで ねばりました。",
+"er": "Saigo made nebarimashita."
+},
+{
+"t": "責任",
+"m": "Verantwortung",
+"y": "neutral",
+"e": "チームへの責任を感じます。",
+"d": "Ich spüre Verantwortung gegenüber dem Team.",
+"k": "せきにん",
+"r": "sekinin",
+"ek": "チームへの せきにんを かんじます。",
+"er": "Chiimu e no sekinin o kanjimasu."
+}
+],
+"text": "毎年一月二日と三日に行われる箱根[[駅伝]]は、日本のお正月の風物詩です。東京の大学の陸上チームが、東京から箱根の山までの往復約二百十七キロを、十人でリレーします。選手は一人約二十キロの[[区間]]を走り、「たすき」という布を次の選手に[[つなぎます]]。たすきが途切れないように、苦しくても最後まで[[粘る]]姿に、多くの人が{{感動}}します。チームのために走るので、選手は大きな[[責任]]を感じています。テレビの視聴率は約三十パーセントで、[[沿道]]には毎年百万人以上が{{応援}}に集まります。箱根の山を登る五区は特に厳しい区間です。",
+"de": "Der Hakone Ekiden, der jedes Jahr am 2. und 3. Januar stattfindet, gehört zum japanischen Neujahr dazu. Leichtathletikteams von Tokioter Universitäten laufen mit zehn Läufern als Staffel die etwa 217 km hin und zurück von Tokio bis in die Berge von Hakone. Jeder Läufer läuft einen Abschnitt von etwa 20 km und gibt ein Tuch, die „Tasuki“, an den nächsten weiter. Viele sind bewegt davon, wie die Läufer trotz Qualen bis zum Ende durchhalten, damit die Tasuki nicht abreißt. Da sie für das Team laufen, spüren die Läufer große Verantwortung. Die Einschaltquote liegt bei etwa 30 Prozent, und jedes Jahr kommen über eine Million Menschen an den Straßenrand, um anzufeuern. Der fünfte Abschnitt, der die Berge von Hakone hinaufführt, ist besonders hart.",
+"tasks": [
+{
+"q": 1,
+"p": "箱根駅伝はどんな大会ですか？",
+"h": "Was für ein Wettkampf ist es? (大学, リレー, 往復)",
+"kw": [
+"大学/だいがく|daigaku",
+"リレー/りれー|riree/rire",
+"往復/おうふく|oufuku/ofuku"
+],
+"n": "東京の大学のチームが、東京と箱根の間の往復約二百十七キロを十人でリレーする大会です。",
+"x": "Romaji: Tokyo no daigaku no chiimu ga, Tokyo to Hakone no aida no oufuku yakunihyaku juu nana kiro o juunin de riree suru taikai desu. · 往復 = hin und zurück. 〜でリレーする = als Staffel laufen."
+},
+{
+"q": 1,
+"p": "どうして多くの人が感動しますか？",
+"h": "Warum sind viele bewegt? (粘る, たすき)",
+"kw": [
+"粘/ねば|neba",
+"たすき|tasuki",
+"最後/さいご|saigo"
+],
+"n": "たすきが途切れないように、苦しくても最後まで粘って走るからです。",
+"x": "Romaji: Tasuki ga togirenai you ni, kurushikute mo saigo made nebatte hashirukara desu. · 〜ように = damit. 苦しくても = auch wenn es qualvoll ist."
+},
+{
+"q": 1,
+"p": "あなたは誰かのために粘ったことがありますか？",
+"h": "Hast du für jemanden durchgehalten? (〜ために, 粘る)",
+"kw": [
+"ために|tame ni",
+"粘/ねば|neba"
+],
+"n": "はい、家族のために、仕事が大変な時も最後まで粘りました。",
+"x": "Romaji: Hai, kazoku no tame ni, shigoto ga taihen na toki mo saigo made nebarimashita. · 〜のために = für (jemanden/einen Zweck)."
+}
+],
+"tk": "まいとしいちがつふたかと みっかに おこなわれるはこねえきでんは、 にほん の おしょうがつの ふうぶつしです。 とうきょうの だいがくの りくじょうチームが、 とうきょうから はこねの やままでの おうふくやくにひゃくじゅうななキロを、 じゅうにんで リレーします。 せんしゅは ひとりやくにじゅうキロの くかんを はしり、 「たすき」と いうぬのを つぎの せんしゅに つなぎます。 たすきが とぎれないように、 くるしくても さいごまで ねばるすがたに、 おおくの ひとが かんどうします。 チームの ために はしるので、 せんしゅは おおきなせきにんを かんじて います。 テレビの しちょうりつは やくさんじゅうパーセントで、 えんどうには まいとしひゃくまんにんいじょうが おうえんに あつまります。 はこねの やまを のぼるごくは とくにきびしいくかんです。",
+"tr": "Maitoshi ichi gatsu futaka to mikka ni okonawareru Hakone ekiden wa, Nihon no oshougatsu no fuubutsu shi desu. Tokyo no daigaku no rikujou chiimu ga, Tokyo kara Hakone no yama made no oufuku yakunihyaku juu nana kiro o, juunin de riree shimasu. Senshu wa hitori yakunijuu kiro no kukan o hashiri, \"tasuki\" to iu nuno o tsugi no senshu ni tsunagimasu. Tasuki ga togirenai you ni, kurushikute mo saigo made nebaru sugata ni, ooku no hito ga kandou shimasu. Chiimu no tame ni hashiru node, senshu wa ookina sekinin o kanjite imasu. Terebi no shichou ritsu wa yakusanjuu paasento de, endou ni wa maitoshi hyaku mannin ijou ga ouen ni atsumarimasu. Hakone no yama o noboru go ku wa tokuni kibishii kukan desu."
+},
+{
+"topic": "Alltag",
+"title": "Neujahr in Japan",
+"v": [
+{
+"t": "大掃除",
+"m": "großer Hausputz",
+"y": "neutral",
+"e": "年末に大掃除をします。",
+"d": "Zum Jahresende macht man großen Hausputz.",
+"k": "だいそうじ",
+"r": "daisouji",
+"ek": "ねんまつに だいそうじを します。",
+"er": "Nenmatsu ni daisouji o shimasu."
+},
+{
+"t": "初詣",
+"m": "erster Schrein-/Tempelbesuch im Jahr",
+"y": "neutral",
+"e": "元日に初詣に行きました。",
+"d": "Am Neujahrstag ging ich zum ersten Schreinbesuch.",
+"k": "はつもうで",
+"r": "hatsumoude",
+"ek": "がんじつに はつもうでに いきました。",
+"er": "Ganjitsu ni hatsumoude ni ikimashita."
+},
+{
+"t": "お年玉",
+"m": "Neujahrsgeld (für Kinder)",
+"y": "neutral",
+"e": "子どもたちはお年玉をもらいます。",
+"d": "Die Kinder bekommen Neujahrsgeld.",
+"k": "おとしだま",
+"r": "otoshidama",
+"ek": "こどもたちは おとしだまを もらいます。",
+"er": "Kodomotachi wa otoshidama o moraimasu."
+},
+{
+"t": "年賀状",
+"m": "Neujahrskarte",
+"y": "neutral",
+"e": "年賀状を百枚書きました。",
+"d": "Ich habe hundert Neujahrskarten geschrieben.",
+"k": "ねんがじょう",
+"r": "nengajou",
+"ek": "ねんがじょうを ひゃくまいかきました。",
+"er": "Nengajou o hyakumai kakimashita."
+},
+{
+"t": "縁起がいい",
+"m": "glückbringend",
+"y": "neutral",
+"e": "この食べ物は縁起がいいです。",
+"d": "Dieses Essen bringt Glück.",
+"k": "えんぎがいい",
+"r": "engi ga ii",
+"ek": "このたべものは えんぎが いいです。",
+"er": "Kono tabemono wa engi ga ii desu."
+},
+{
+"t": "実家",
+"m": "Elternhaus",
+"y": "neutral",
+"e": "お正月は実家に帰ります。",
+"d": "Zu Neujahr fahre ich ins Elternhaus.",
+"k": "じっか",
+"r": "jikka",
+"ek": "おしょうがつは じっかに かえります。",
+"er": "Oshougatsu wa jikka ni kaerimasu."
+}
+],
+"text": "日本で一番大切な行事はお正月です。十二月の終わりには、家をきれいにするために[[大掃除]]をします。多くの人が[[実家]]に帰り、大みそかには年越しそばを食べます。細く長いそばは、長生きの意味があって[[縁起がいい]]と言われています。夜中の十二時にはお寺の鐘が百八回鳴らされます。一月一日には神社やお寺へ[[初詣]]に行き、新しい年の幸せを祈ります。家では「おせち料理」という特別な料理を食べ、子どもたちは親戚から[[お年玉]]をもらいます。また、友達や会社の人に[[年賀状]]を送る習慣がありますが、最近はメールやSNSで済ませる人が増えています。",
+"de": "Das wichtigste Fest in Japan ist Neujahr. Ende Dezember macht man einen großen Hausputz, um das Haus sauber zu machen. Viele fahren in ihr Elternhaus, und an Silvester isst man Toshikoshi-Soba. Die dünnen, langen Nudeln stehen für ein langes Leben und gelten als glückbringend. Um Mitternacht werden die Tempelglocken 108-mal geschlagen. Am 1. Januar geht man zum ersten Schrein- oder Tempelbesuch und betet für Glück im neuen Jahr. Zu Hause isst man ein besonderes Essen namens „Osechi-Ryori“, und die Kinder bekommen von Verwandten Neujahrsgeld. Außerdem ist es üblich, Freunden und Kollegen Neujahrskarten zu schicken, aber in letzter Zeit erledigen es immer mehr Leute per Mail oder über soziale Netzwerke.",
+"tasks": [
+{
+"p": "Zu Neujahr fahre ich ins Elternhaus.",
+"h": "実家に帰る",
+"a": [
+"お正月は実家に帰ります。",
+"お正月に実家に帰ります。",
+"正月は実家に帰る。"
+],
+"n": "お正月は実家に帰ります。",
+"x": "帰る = zurückkehren (nach Hause/zum Ursprungsort). Ziel mit に.",
+"ak": [
+"おしょうがつはじっかにかえります。",
+"おしょうがつにじっかにかえります。",
+"しょうがつはじっかにかえる。"
+],
+"ar": [
+"Oshougatsu wa jikka ni kaerimasu.",
+"Oshougatsu ni jikka ni kaerimasu.",
+"Shougatsu wa jikka ni kaeru."
+]
+},
+{
+"p": "Man betet für Glück im neuen Jahr.",
+"h": "〜を祈る",
+"a": [
+"新しい年の幸せを祈ります。",
+"新年の幸せを祈ります。",
+"新しい年の幸せを祈る。"
+],
+"n": "新しい年の幸せを祈ります。",
+"x": "祈る (L19) = beten; das, wofür man betet, steht mit を.",
+"ak": [
+"あたらしいとしのしあわせをいのります。",
+"しんねんのしあわせをいのります。",
+"あたらしいとしのしあわせをいのる。"
+],
+"ar": [
+"Atarashii toshi no shiawase o inorimasu.",
+"Shinnen no shiawase o inorimasu.",
+"Atarashii toshi no shiawase o inoru."
+]
+},
+{
+"p": "Immer mehr Leute erledigen es per Mail.",
+"h": "〜で済ませる; 増えている",
+"a": [
+"メールで済ませる人が増えています。",
+"メールで済ます人が増えています。",
+"メールで済ませる人が増えている。"
+],
+"n": "メールで済ませる人が増えています。",
+"x": "済ませる = erledigen (mit einfachen Mitteln). 〜人が増えている = immer mehr Leute …",
+"ak": [
+"メールですませるひとがふえています。",
+"メールですますひとがふえています。",
+"メールですませるひとがふえている。"
+],
+"ar": [
+"Meeru de sumaseru hito ga fuete imasu.",
+"Meeru de sumasu hito ga fuete imasu.",
+"Meeru de sumaseru hito ga fuete iru."
+]
+}
+],
+"tk": "にほん でいちばんたいせつなぎょうじは おしょうがつです。 じゅうにがつの おわりには、 いえを きれいにするために だいそうじを します。 おおくの ひとが じっかに かえり、 おおみそかには としこしそばを たべます。 ほそくながいそばは、 ながいきの いみが あって えんぎが いいと いわれて います。 よなかの じゅうにじには おてらの かねが ひゃくはちかいならされます。 いちがつついたちには じんじゃや おてらへ はつもうでに いき、 あたらしいとしの しあわせを いのります。 いえでは「おせちりょうり」と いうとくべつなりょうりを たべ、 こどもたちは しんせきから おとしだまを もらいます。 また、 ともだちや かいしゃの ひとに ねんがじょうを おくるしゅうかんが ありますが、 さいきんは メールや SNSで すませるひとが ふえて います。",
+"tr": "Nihon de ichiban taisetsu na gyouji wa oshougatsu desu. Juu ni gatsu no owari ni wa, ie o kirei ni suru tame ni daisouji o shimasu. Ooku no hito ga jikka ni kaeri, oomisoka ni wa toshikoshi soba o tabemasu. Hosoku nagai soba wa, nagaiki no imi ga atte engi ga ii to iwarete imasu. Yonaka no juu ni ji ni wa otera no kane ga hyaku hachi kai narasaremasu. Ichi gatsu tsuitachi ni wa jinja ya otera e hatsumoude ni iki, atarashii toshi no shiawase o inorimasu. Ie de wa \"osechi ryouri\" to iu tokubetsu na ryouri o tabe, kodomotachi wa shinseki kara otoshidama o moraimasu. Mata, tomodachi ya kaisha no hito ni nengajou o okuru shuukan ga arimasu ga, saikin wa meeru ya SNS de sumaseru hito ga fuete imasu."
+},
+{
+"topic": "Gaming",
+"title": "Sony und die PlayStation",
+"v": [
+{
+"t": "開発する",
+"m": "entwickeln",
+"y": "neutral",
+"e": "新しいゲーム機を開発しました。",
+"d": "Man entwickelte eine neue Konsole.",
+"k": "かいはつする",
+"r": "kaihatsu suru",
+"ek": "あたらしいゲームきを かいはつしました。",
+"er": "Atarashii geemu ki o kaihatsu shimashita."
+},
+{
+"t": "競争",
+"m": "Wettbewerb, Konkurrenz",
+"y": "neutral",
+"e": "競争が激しくなりました。",
+"d": "Der Wettbewerb wurde härter.",
+"k": "きょうそう",
+"r": "kyousou",
+"ek": "きょうそうが はげしくなりました。",
+"er": "Kyousou ga hageshiku narimashita."
+},
+{
+"t": "性能",
+"m": "Leistung (Technik)",
+"y": "Fachbegriff",
+"e": "性能がとても高いです。",
+"d": "Die Leistung ist sehr hoch.",
+"k": "せいのう",
+"r": "seinou",
+"ek": "せいのうが とてもたかいです。",
+"er": "Seinou ga totemo takai desu."
+},
+{
+"t": "発表する",
+"m": "bekannt geben, vorstellen",
+"y": "neutral",
+"e": "新製品を発表しました。",
+"d": "Man stellte ein neues Produkt vor.",
+"k": "はっぴょうする",
+"r": "happyou suru",
+"ek": "しんせいひんを はっぴょうしました。",
+"er": "Shinseihin o happyou shimashita."
+},
+{
+"t": "市場",
+"m": "Markt",
+"y": "Fachbegriff",
+"e": "ゲーム市場は大きいです。",
+"d": "Der Spielemarkt ist groß.",
+"k": "しじょう",
+"r": "shijou",
+"ek": "ゲームしじょうは おおきいです。",
+"er": "Geemu shijou wa ookii desu."
+},
+{
+"t": "断る",
+"m": "ablehnen, absagen",
+"y": "neutral",
+"e": "任天堂は提案を断りました。",
+"d": "Nintendo lehnte den Vorschlag ab.",
+"k": "ことわる",
+"r": "kotowaru",
+"ek": "にんてんどうは ていあんを ことわりました。",
+"er": "Nintendou wa teian o kotowarimashita."
+}
+],
+"text": "プレイステーションが生まれたきっかけは、意外にも任天堂との関係でした。もともとソニーは任天堂と一緒にゲーム機を[[開発して]]いましたが、千九百九十一年に任天堂が突然その計画を[[断りました]]。怒ったソニーのエンジニア、久多良木健は、自分たちだけでゲーム機を作ることにしました。千九百九十四年に[[発表された]]プレイステーションは、CD-ROMを使い、三Dの[[性能]]が高かったので、大人のゲーマーにも人気が出ました。こうしてソニーはゲーム[[市場]]に入り、任天堂やセガとの激しい[[競争]]が始まりました。今ではPS5まで続く人気シリーズになっています。{{夢中}}になった人も多いでしょう。",
+"de": "Der Anlass für die Entstehung der PlayStation war überraschenderweise die Beziehung zu Nintendo. Ursprünglich entwickelte Sony zusammen mit Nintendo eine Konsole, doch 1991 sagte Nintendo das Projekt plötzlich ab. Der wütende Sony-Ingenieur Ken Kutaragi beschloss, allein eine Konsole zu bauen. Die 1994 vorgestellte PlayStation nutzte CD-ROMs und hatte eine starke 3D-Leistung, sodass sie auch bei erwachsenen Gamern beliebt wurde. So stieg Sony in den Spielemarkt ein, und ein harter Wettbewerb mit Nintendo und Sega begann. Heute ist daraus eine beliebte Reihe geworden, die bis zur PS5 reicht. Viele dürften sich darin verloren haben.",
+"tasks": [
+{
+"q": 1,
+"p": "プレイステーションが生まれたきっかけは何ですか？",
+"h": "Was war der Anlass? (任天堂, 断る)",
+"kw": [
+"任天堂/にんてんどう|nintendou/nintendo",
+"断/ことわ|kotowa"
+],
+"n": "任天堂がソニーとの共同開発の計画を断ったことがきっかけです。",
+"x": "Romaji: Nintendou ga Sonii to no kyoudou kaihatsu no keikaku o kotowatta koto ga kikkake desu. · きっかけ = Anlass, Auslöser. 〜ことがきっかけ = Anlass war, dass …"
+},
+{
+"q": 1,
+"p": "プレイステーションはなぜ人気が出ましたか？",
+"h": "Warum wurde sie beliebt? (CD-ROM, 性能)",
+"kw": [
+"性能/せいのう|seinou/seino",
+"大人/おとな|otona",
+"CD/しーでぃー|cd/shiidii"
+],
+"n": "CD-ROMを使い、三Dの性能が高かったので、大人のゲーマーにも人気が出ました。",
+"x": "Romaji: CD-ROM o tsukai, san D no seinou ga takakatta node, otona no geemaa ni mo ninki ga demashita. · 人気が出る = beliebt werden."
+},
+{
+"q": 1,
+"p": "誰かに断られて、逆にがんばったことはありますか？",
+"h": "Wurdest du abgelehnt und hast dich dann extra angestrengt? (断られる)",
+"kw": [
+"断られ/ことわられ|kotowarare",
+"がんば|ganba"
+],
+"n": "はい、昇進の面接で一度断られましたが、そのおかげでもっとがんばって、次は合格しました。",
+"x": "Romaji: Hai, shoushin no mensetsu de ichi do kotowararemashita ga, sono okage de motto ganbatte, tsugi wa goukaku shimashita. · 断られる = abgelehnt werden (Passiv). そのおかげで = dadurch (positiv)."
+}
+],
+"tk": "プレイステーションが うまれたきっかけは、 いがいにも にんてんどうとの かんけいでした。 もともとソニーは にんてんどうと いっしょに ゲームきを かいはつして いましたが、 せんきゅうひゃくきゅうじゅういちねんに にんてんどうが とつぜんそのけいかくを ことわりました。 おこったソニーの エンジニア、 くたらぎけんは、 じぶんたちだけで ゲームきを つくることに しました。 せんきゅうひゃくきゅうじゅうよんねんに はっぴょうされたプレイステーションは、 CD-ROMを つかい、 さんDの せいのうが たかかったので、 おとなの ゲーマーにも にんきが でました。 こうして ソニーは ゲームしじょうに はいり、 にんてんどうや セガとの はげしいきょうそうが はじまりました。 いまでは PS5まで つづくにんきシリーズに なって います。 むちゅうになったひとも おおいでしょう。",
+"tr": "Purei suteeshon ga umareta kikkake wa, igai ni mo nintendou to no kankei deshita. Motomoto Sonii wa nintendou to issho ni geemu ki o kaihatsu shite imashita ga, sen kyuuhyaku kyuujuu ichi nen ni nintendou ga totsuzen sono keikaku o kotowarimashita. Okotta Sonii no enjinia, Kutaragi Ken wa, jibuntachi dake de geemu ki o tsukuru koto ni shimashita. Sen kyuuhyaku kyuujuu yon nen ni happyou sareta purei suteeshon wa, CD-ROM o tsukai, san D no seinou ga takakatta node, otona no geemaa ni mo ninki ga demashita. Kou shite Sonii wa geemu shijou ni hairi, nintendou ya Sega to no hageshii kyousou ga hajimarimashita. Ima de wa PS5 made tsuzuku ninki shiriizu ni natte imasu. Muchuu ni natta hito mo ooideshou."
+},
+{
+"topic": "Geschichte",
+"title": "Der Wiederaufbau nach dem Krieg",
+"v": [
+{
+"t": "復興",
+"m": "Wiederaufbau",
+"y": "gehoben",
+"e": "町の復興には時間がかかりました。",
+"d": "Der Wiederaufbau der Stadt dauerte lange.",
+"k": "ふっこう",
+"r": "fukkou",
+"ek": "まちの ふっこうには じかんが かかりました。",
+"er": "Machi no fukkou ni wa jikan ga kakarimashita."
+},
+{
+"t": "焼け野原",
+"m": "abgebranntes Ödland, Trümmerfeld",
+"y": "gehoben",
+"e": "東京は焼け野原になりました。",
+"d": "Tokio wurde zu einem Trümmerfeld.",
+"k": "やけのはら",
+"r": "yake nohara",
+"ek": "とうきょうは やけのはらに なりました。",
+"er": "Tokyo wa yake nohara ni narimashita."
+},
+{
+"t": "高度経済成長",
+"m": "Phase des Hochwachstums",
+"y": "Fachbegriff",
+"e": "高度経済成長で生活が豊かになりました。",
+"d": "Durch das Hochwachstum wurde das Leben wohlhabend.",
+"k": "こうどけいざいせいちょう",
+"r": "koudo keizai seichou",
+"ek": "こうどけいざいせいちょうで せいかつが ゆたかになりました。",
+"er": "Koudo keizai seichou de seikatsu ga yutaka ni narimashita."
+},
+{
+"t": "奇跡",
+"m": "Wunder",
+"y": "neutral",
+"e": "それは「奇跡」と呼ばれました。",
+"d": "Das wurde „Wunder“ genannt.",
+"k": "きせき",
+"r": "kiseki",
+"ek": "それは「きせき」と よばれました。",
+"er": "Sore wa \"kiseki\" to yobaremashita."
+},
+{
+"t": "豊か",
+"m": "wohlhabend, reich",
+"y": "neutral",
+"e": "豊かな国になりました。",
+"d": "Es wurde ein wohlhabendes Land.",
+"k": "ゆたか",
+"r": "yutaka",
+"ek": "ゆたかなくにに なりました。",
+"er": "Yutaka na kuni ni narimashita."
+},
+{
+"t": "象徴",
+"m": "Symbol",
+"y": "gehoben",
+"e": "新幹線は復興の象徴です。",
+"d": "Der Shinkansen ist ein Symbol des Wiederaufbaus.",
+"k": "しょうちょう",
+"r": "shouchou",
+"ek": "しんかんせんは ふっこうの しょうちょうです。",
+"er": "Shinkansen wa fukkou no shouchou desu."
+}
+],
+"text": "千九百四十五年に戦争が終わった時、東京や大阪などの大きな町は空襲で[[焼け野原]]になっていました。食べ物も仕事も足りず、人々の生活はとても苦しかったです。しかし、日本は驚くほど速く[[復興]]しました。千九百五十年代の半ばから、[[高度経済成長]]が始まり、経済は毎年約十パーセントずつ成長しました。テレビ、洗濯機、冷蔵庫が家庭に広がり、生活はどんどん[[豊か]]になりました。千九百六十四年の東京オリンピックと、同じ年に開業した新幹線は、新しい日本の[[象徴]]になりました。世界はこれを「日本の[[奇跡]]」と呼びました。ドイツの「経済の奇跡」とよく比べられます。{{焼け野原}}からの{{復興}}は、多くの人の努力の結果でした。",
+"de": "Als der Krieg 1945 endete, waren große Städte wie Tokio und Osaka durch Luftangriffe zu Trümmerfeldern geworden. Es fehlte an Essen und Arbeit, und das Leben der Menschen war sehr hart. Doch Japan erholte sich erstaunlich schnell. Ab Mitte der 1950er-Jahre begann die Phase des Hochwachstums, und die Wirtschaft wuchs jährlich um etwa zehn Prozent. Fernseher, Waschmaschinen und Kühlschränke verbreiteten sich in den Haushalten, und das Leben wurde immer wohlhabender. Die Olympischen Spiele in Tokio 1964 und der im selben Jahr eröffnete Shinkansen wurden zu Symbolen des neuen Japan. Die Welt nannte das „das japanische Wunder“. Es wird oft mit dem deutschen „Wirtschaftswunder“ verglichen. Der Wiederaufbau aus dem Trümmerfeld war das Ergebnis der Anstrengungen vieler Menschen.",
+"tasks": [
+{
+"p": "Japan erholte sich erstaunlich schnell.",
+"h": "驚くほど = erstaunlich; 復興する",
+"a": [
+"日本は驚くほど速く復興しました。",
+"日本は驚くほど早く復興しました。",
+"日本は驚くほど速く復興した。"
+],
+"n": "日本は驚くほど速く復興しました。",
+"x": "〜ほど = so sehr, dass … 驚くほど速い = so schnell, dass man staunt.",
+"ak": [
+"にほんはおどろくほどはやくふっこうしました。",
+"にほんはおどろくほどはやくふっこうしました。",
+"にほんはおどろくほどはやくふっこうした。"
+],
+"ar": [
+"Nihon wa odoroku hodo hayaku fukkou shimashita.",
+"Nihon wa odoroku hodo hayaku fukkou shimashita.",
+"Nihon wa odoroku hodo hayaku fukkou shita."
+]
+},
+{
+"p": "Das Leben wurde immer wohlhabender.",
+"h": "どんどん = immer mehr; 豊かになる",
+"a": [
+"生活はどんどん豊かになりました。",
+"生活がどんどん豊かになりました。",
+"生活はますます豊かになりました。"
+],
+"n": "生活はどんどん豊かになりました。",
+"x": "な-Adjektiv + になる = … werden. どんどん/ますます = immer mehr.",
+"ak": [
+"せいかつはどんどんゆたかになりました。",
+"せいかつがどんどんゆたかになりました。",
+"せいかつはますますゆたかになりました。"
+],
+"ar": [
+"Seikatsu wa dondon yutaka ni narimashita.",
+"Seikatsu ga dondon yutaka ni narimashita.",
+"Seikatsu wa masumasu yutaka ni narimashita."
+]
+},
+{
+"p": "Es wird oft mit dem deutschen Wirtschaftswunder verglichen.",
+"h": "〜と比べる – Passiv 比べられる",
+"a": [
+"ドイツの経済の奇跡とよく比べられます。",
+"よくドイツの経済の奇跡と比べられます。",
+"ドイツの「経済の奇跡」とよく比べられる。"
+],
+"n": "ドイツの経済の奇跡とよく比べられます。",
+"x": "〜と比べる = mit … vergleichen. Passiv: 比べられる.",
+"ak": [
+"ドイツのけいざいのきせきとよくくらべられます。",
+"よくドイツのけいざいのきせきとくらべられます。",
+"ドイツの「けいざいのきせき」とよくくらべられる。"
+],
+"ar": [
+"Doitsu no keizai no kiseki to yoku kuraberaremasu.",
+"Yoku Doitsu no keizai no kiseki to kuraberaremasu.",
+"Doitsu no \"keizai no kiseki\" to yoku kuraberareru."
+]
+}
+],
+"tk": "せんきゅうひゃくよんじゅうごねんに せんそうが おわったとき、 とうきょうや おおさかなどの おおきなまちは くうしゅうで やけのはらに なって いました。 たべものも しごとも たりず、 ひとびとの せいかつは とてもくるしかったです。 しかし、 にほん は おどろくほど はやくふっこうしました。 せんきゅうひゃくごじゅうねんだいの なかばから、 こうどけいざいせいちょうが はじまり、 けいざいは まいとしやくじゅうパーセントずつ せいちょうしました。 テレビ、 せんたくき、 れいぞうこが かていに ひろがり、 せいかつは どんどんゆたかになりました。 せんきゅうひゃくろくじゅうよんねんの とうきょうオリンピックと、 おなじとしに かいぎょうしたしんかんせんは、 あたらしいにほん の しょうちょうに なりました。 せかいは これを「にほん の きせき」と よびました。 ドイツの「けいざいの きせき」と よくくらべられます。 やけのはらからの ふっこうは、 おおくの ひとの どりょくの けっかでした。",
+"tr": "Sen kyuuhyaku yonjuu go nen ni sensou ga owatta toki, Tokyo ya Osaka nado no ookina machi wa kuushuu de yake nohara ni natte imashita. Tabemono mo shigoto mo tarizu, hitobito no seikatsu wa totemo kurushikatta desu. Shikashi, Nihon wa odoroku hodo hayaku fukkou shimashita. Sen kyuuhyaku gojuu nen dai no nakaba kara, koudo keizai seichou ga hajimari, keizai wa maitoshi yakujuu paasento zutsu seichou shimashita. Terebi, sentaku ki, reizouko ga katei ni hirogari, seikatsu wa dondon yutaka ni narimashita. Sen kyuuhyaku rokujuu yon nen no Tokyo orinpikku to, onaji toshi ni kaigyou shita shinkansen wa, atarashii Nihon no shouchou ni narimashita. Sekai wa kore o \" Nihon no kiseki\" to yobimashita. Doitsu no \"keizai no kiseki\" to yoku kuraberaremasu. Yake nohara kara no fukkou wa, ooku no hito no doryoku no kekka deshita."
+},
+{
+"topic": "Wirtschaft",
+"title": "Überarbeitung und Arbeitsreform",
+"v": [
+{
+"t": "過労死",
+"m": "Tod durch Überarbeitung (Karoshi)",
+"y": "Fachbegriff",
+"e": "過労死は深刻な問題です。",
+"d": "Tod durch Überarbeitung ist ein ernstes Problem.",
+"k": "かろうし",
+"r": "karou shi",
+"ek": "かろうしは しんこくなもんだいです。",
+"er": "Karou shi wa shinkoku na mondai desu."
+},
+{
+"t": "長時間労働",
+"m": "lange Arbeitszeiten",
+"y": "Fachbegriff",
+"e": "長時間労働を減らさなければなりません。",
+"d": "Man muss die langen Arbeitszeiten reduzieren.",
+"k": "ちょうじかんろうどう",
+"r": "choujikan roudou",
+"ek": "ちょうじかんろうどうを へらさなければ なりません。",
+"er": "Choujikan roudou o herasanakereba narimasen."
+},
+{
+"t": "働き方",
+"m": "Arbeitsweise",
+"y": "neutral",
+"e": "働き方を見直しました。",
+"d": "Ich habe meine Arbeitsweise überdacht.",
+"k": "はたらきかた",
+"r": "hatarakikata",
+"ek": "はたらきかたを みなおしました。",
+"er": "Hatarakikata o minaoshimashita."
+},
+{
+"t": "有給休暇",
+"m": "bezahlter Urlaub",
+"y": "Fachbegriff",
+"e": "有給休暇をあまり取りません。",
+"d": "Man nimmt kaum bezahlten Urlaub.",
+"k": "ゆうきゅうきゅうか",
+"r": "yuukyuu kyuuka",
+"ek": "ゆうきゅうきゅうかを あまりとりません。",
+"er": "Yuukyuu kyuuka o amari torimasen."
+},
+{
+"t": "見直す",
+"m": "überdenken, überprüfen",
+"y": "neutral",
+"e": "制度を見直す必要があります。",
+"d": "Das System muss überdacht werden.",
+"k": "みなおす",
+"r": "minaosu",
+"ek": "せいどを みなおすひつようが あります。",
+"er": "Seido o minaosu hitsuyou ga arimasu."
+},
+{
+"t": "深刻",
+"m": "ernst, schwerwiegend",
+"y": "neutral",
+"e": "状況は深刻です。",
+"d": "Die Lage ist ernst.",
+"k": "しんこく",
+"r": "shinkoku",
+"ek": "じょうきょうは しんこくです。",
+"er": "Joukyou wa shinkoku desu."
+}
+],
+"text": "日本には「[[過労死]]」という言葉があります。働きすぎが原因で病気になったり、自ら命を絶ったりすることを意味し、英語でも「karoshi」として知られています。日本では長い間、[[長時間労働]]が当たり前で、{{上司}}より先に帰りにくい雰囲気もありました。また、[[有給休暇]]があっても、周りに{{遠慮}}して取らない人が多かったです。二〇一五年に若い社員が亡くなった事件をきっかけに、問題の[[深刻]]さが改めて注目されました。政府は「[[働き方]]改革」を始め、残業時間に上限を作り、有給休暇を取ることを義務にしました。少しずつですが、会社も働き方を[[見直して]]います。",
+"de": "Im Japanischen gibt es das Wort „Karoshi“. Es bezeichnet Krankheit oder Suizid infolge von Überarbeitung und ist auch im Englischen als „karoshi“ bekannt. In Japan waren lange Arbeitszeiten lange selbstverständlich, und es herrschte eine Atmosphäre, in der man schwer vor dem Vorgesetzten nach Hause gehen konnte. Außerdem nahmen viele ihren bezahlten Urlaub aus Rücksicht auf die Kollegen nicht, obwohl sie ihn hatten. Anlässlich des Todes einer jungen Angestellten 2015 wurde erneut auf den Ernst des Problems aufmerksam gemacht. Die Regierung startete eine „Arbeitsstilreform“, führte eine Obergrenze für Überstunden ein und machte das Nehmen von bezahltem Urlaub zur Pflicht. Langsam überdenken auch die Firmen ihre Arbeitsweise.",
+"tasks": [
+{
+"q": 1,
+"p": "どうして有給休暇を取らない人が多かったのですか？",
+"h": "Warum nahmen viele keinen Urlaub? (遠慮)",
+"kw": [
+"遠慮/えんりょ|enryo",
+"周り/まわり|mawari"
+],
+"n": "周りに遠慮して、休みにくい雰囲気があったからです。",
+"x": "Romaji: Mawari ni enryo shite, yasuminikui fun'iki ga atta kara desu. · 〜にくい = schwer zu … 休みにくい = man kann schwer freinehmen."
+},
+{
+"q": 1,
+"p": "政府はどんな改革をしましたか？",
+"h": "Welche Reform gab es? (上限, 義務)",
+"kw": [
+"上限/じょうげん|jougen/jogen",
+"義務/ぎむ|gimu",
+"残業/ざんぎょう|zangyou/zangyo"
+],
+"n": "残業時間に上限を作り、有給休暇を取ることを義務にしました。",
+"x": "Romaji: Zangyou jikan ni jougen o tsukuri, yuukyuu kyuuka o toru koto o gimu ni shimashita. · 〜を義務にする = zur Pflicht machen."
+},
+{
+"q": 1,
+"p": "あなたの会社の働き方で見直したいことは何ですか？",
+"h": "Was würdest du an der Arbeitsweise ändern? (見直す)",
+"kw": [
+"見直/みなお|minao",
+"会議/かいぎ|kaigi/時間/じかん|jikan"
+],
+"n": "会議が多すぎるので、本当に必要な会議だけにして、時間を見直したいです。",
+"x": "Romaji: Kaigi ga oo sugiru node, hontou ni hitsuyou na kaigi dake ni shite, jikan o minaoshitai desu. · 〜すぎる (L8) = zu viel. 〜だけにする = auf … beschränken."
+}
+],
+"tk": "にほん には「かろうし」と いうことばが あります。 はたらきすぎが げんいんで びょうきに なったり、 みずからいのちを たったり することを いみし、 えいごでも「karoshi」と して しられて います。 にほん では ながいあいだ、 ちょうじかんろうどうが あたりまえで、 じょうしより さきに かえりにくいふんいきも ありました。 また、 ゆうきゅうきゅうかが あっても、 まわりに えんりょして とらないひとが おおかったです。 に〇いちごねんに わかいしゃいんが なくなったじけんを きっかけに、 もんだいの しんこくさが あらためてちゅうもくされました。 せいふは「はたらきかたかいかく」を はじめ、 ざんぎょうじかんに じょうげんを つくり、 ゆうきゅうきゅうかを とることを ぎむに しました。 すこしずつですが、 かいしゃも はたらきかたを みなおして います。",
+"tr": "Nihon ni wa \"karou shi\" to iu kotoba ga arimasu. Hatarakisugi ga gen'in de byouki ni nattari, mizukara inochi o tattari suru koto o imi shi, eigo de mo \"karoshi\" to shite shirarete imasu. Nihon de wa nagai aida, choujikan roudou ga atarimae de, joushi yori saki ni kaerinikui fun'iki mo arimashita. Mata, yuukyuu kyuuka ga atte mo, mawari ni enryo shite toranai hito ga ookatta desu. Ni rei ichi go nen ni wakai shain ga nakunatta jiken o kikkake ni, mondai no shinkokusa ga aratamete chuumoku saremashita. Seifu wa \"hatarakikata kaikaku\" o hajime, zangyou jikan ni jougen o tsukuri, yuukyuu kyuuka o toru koto o gimu ni shimashita. Sukoshi zutsu desu ga, kaisha mo hatarakikata o minaoshite imasu."
+},
+{
+"topic": "Reisen",
+"title": "Mit dem Shinkansen unterwegs",
+"v": [
+{
+"t": "新幹線",
+"m": "Shinkansen (Hochgeschwindigkeitszug)",
+"y": "neutral",
+"e": "新幹線で大阪へ行きます。",
+"d": "Ich fahre mit dem Shinkansen nach Osaka.",
+"k": "しんかんせん",
+"r": "shinkansen",
+"ek": "しんかんせんで おおさかへ いきます。",
+"er": "Shinkansen de Osaka e ikimasu."
+},
+{
+"t": "指定席",
+"m": "reservierter Sitzplatz",
+"y": "neutral",
+"e": "指定席を予約しました。",
+"d": "Ich habe einen Platz reserviert.",
+"k": "していせき",
+"r": "shitei seki",
+"ek": "していせきを よやくしました。",
+"er": "Shitei seki o yoyaku shimashita."
+},
+{
+"t": "駅弁",
+"m": "Bahnhofs-Bento",
+"y": "neutral",
+"e": "駅弁を買って電車で食べます。",
+"d": "Man kauft ein Bahnhofs-Bento und isst es im Zug.",
+"k": "えきべん",
+"r": "ekiben",
+"ek": "えきべんを かって でんしゃで たべます。",
+"er": "Ekiben o katte densha de tabemasu."
+},
+{
+"t": "正確",
+"m": "genau, pünktlich",
+"y": "neutral",
+"e": "新幹線は時間がとても正確です。",
+"d": "Der Shinkansen ist sehr pünktlich.",
+"k": "せいかく",
+"r": "seikaku",
+"ek": "しんかんせんは じかんが とてもせいかくです。",
+"er": "Shinkansen wa jikan ga totemo seikaku desu."
+},
+{
+"t": "揺れる",
+"m": "wackeln, schwanken",
+"y": "neutral",
+"e": "ほとんど揺れません。",
+"d": "Er wackelt fast gar nicht.",
+"k": "ゆれる",
+"r": "yureru",
+"ek": "ほとんどゆれません。",
+"er": "Hotondo yuremasen."
+},
+{
+"t": "窓側",
+"m": "Fensterseite",
+"y": "neutral",
+"e": "窓側の席から富士山が見えます。",
+"d": "Vom Fensterplatz aus sieht man den Fuji.",
+"k": "まどがわ",
+"r": "madogawa",
+"ek": "まどがわの せきから ふじさん が みえます。",
+"er": "Madogawa no seki kara Fujisan ga miemasu."
+}
+],
+"text": "日本を旅行するなら、一度は[[新幹線]]に乗ってみたいものです。東京から大阪まで約五百キロを、二時間半ほどで走ります。新幹線の時間はとても[[正確]]で、平均の遅れは一分以下だそうです。速いのに、車内はほとんど[[揺れない]]ので、コーヒーもこぼれません。混む時期は[[指定席]]を予約したほうが安心です。東京から西へ向かう時は、E席の[[窓側]]に座ると、天気が良ければ富士山が見えます。そして、新幹線の旅の楽しみといえば[[駅弁]]です。各地の名物が入ったお弁当を選ぶのも楽しいです。外国人観光客は「ジャパン・レール・パス」を使うとお得です。{{遅れる}}ことが少ないので、乗り換えも{{安心}}です。",
+"de": "Wer in Japan reist, möchte wohl einmal mit dem Shinkansen fahren. Er legt die etwa 500 km von Tokio nach Osaka in rund zweieinhalb Stunden zurück. Der Shinkansen ist sehr pünktlich; die durchschnittliche Verspätung soll unter einer Minute liegen. Obwohl er so schnell ist, wackelt er im Inneren fast gar nicht, sodass nicht einmal der Kaffee überschwappt. In Stoßzeiten ist es sicherer, einen Platz zu reservieren. Wenn man von Tokio nach Westen fährt und sich auf den Fensterplatz E setzt, sieht man bei gutem Wetter den Fuji. Und zum Vergnügen einer Shinkansen-Reise gehört das Bahnhofs-Bento. Es macht Spaß, ein Bento mit Spezialitäten aus der jeweiligen Region auszuwählen. Für ausländische Touristen lohnt sich der „Japan Rail Pass“. Da Verspätungen selten sind, ist auch das Umsteigen beruhigend.",
+"tasks": [
+{
+"p": "Obwohl er schnell ist, wackelt er kaum.",
+"h": "〜のに = obwohl",
+"a": [
+"速いのに、ほとんど揺れません。",
+"速いのにほとんど揺れません。",
+"速いのに、あまり揺れません。"
+],
+"n": "速いのに、ほとんど揺れません。",
+"x": "〜のに = obwohl (mit Überraschung). ほとんど + Verneinung = kaum.",
+"ak": [
+"はやいのに、ほとんどゆれません。",
+"はやいのにほとんどゆれません。",
+"はやいのに、あまりゆれません。"
+],
+"ar": [
+"Hayai no ni, hotondo yuremasen.",
+"Hayai no ni hotondo yuremasen.",
+"Hayai no ni, amari yuremasen."
+]
+},
+{
+"p": "Es ist sicherer, einen Platz zu reservieren.",
+"h": "〜たほうがいい / 安心",
+"a": [
+"指定席を予約したほうが安心です。",
+"指定席を予約したほうがいいです。",
+"指定席を予約したほうが安心だ。"
+],
+"n": "指定席を予約したほうが安心です。",
+"x": "た-Form + ほうが = es ist besser/sicherer, wenn man …",
+"ak": [
+"していせきをよやくしたほうがあんしんです。",
+"していせきをよやくしたほうがいいです。",
+"していせきをよやくしたほうがあんしんだ。"
+],
+"ar": [
+"Shitei seki o yoyaku shita hou ga anshin desu.",
+"Shitei seki o yoyaku shita hou ga ii desu.",
+"Shitei seki o yoyaku shita hou ga anshin da."
+]
+},
+{
+"p": "Wenn das Wetter gut ist, sieht man den Fuji.",
+"h": "〜ければ; 見える",
+"a": [
+"天気が良ければ富士山が見えます。",
+"天気がよければ、富士山が見えます。",
+"天気が良ければ、富士山が見える。"
+],
+"n": "天気が良ければ、富士山が見えます。",
+"x": "いい → よければ (ば-Form). 見える = sichtbar sein (Objekt mit が).",
+"ak": [
+"てんきがよければふじさんがみえます。",
+"てんきがよければ、ふじさんがみえます。",
+"てんきがよければ、ふじさんがみえる。"
+],
+"ar": [
+"Tenki ga yokereba Fujisan ga miemasu.",
+"Tenki ga yokereba, Fujisan ga miemasu.",
+"Tenki ga yokereba, Fujisan ga mieru."
+]
+}
+],
+"tk": "にほん を りょこうするなら、 いちどは しんかんせんに のって みたいものです。 とうきょうから おおさかまで やくごひゃくキロを、 にじかんはんほどで はしります。 しんかんせんの じかんは とてもせいかくで、 へいきんの おくれは いちふんいかだそうです。 はやいのに、 しゃないは ほとんどゆれないので、 コーヒーも こぼれません。 こむじきは していせきを よやくしたほうが あんしんです。 とうきょうから にしへ むかうときは、 Eせきの まどがわに すわると、 てんきが よければ ふじさん が みえます。 そして、 しんかんせんの たびの たのしみと いえば えきべんです。 かくちの めいぶつが はいったおべんとうを えらぶのも たのしいです。 がいこくにんかんこうきゃくは「ジャパン・レール・パス」を つかうと おとくです。 おくれることが すくないので、 のりかえも あんしんです。",
+"tr": "Nihon o ryokou surunara, ichi do wa shinkansen ni notte mitai mono desu. Tokyo kara Osaka made yakugohyaku kiro o, ni jikan han hodo de hashirimasu. Shinkansen no jikan wa totemo seikaku de, heikin no okure wa ichi fun ika da sou desu. Hayai no ni, shanai wa hotondo yurenai node, koohii mo koboremasen. Komu jiki wa shitei seki o yoyaku shita hou ga anshin desu. Tokyo kara nishi e mukau toki wa, E seki no madogawa ni suwaruto, tenki ga yokereba Fujisan ga miemasu. Soshite, shinkansen no tabi no tanoshimi to ieba ekiben desu. Kakuchi no meibutsu ga haitta obento o erabu no mo tanoshii desu. Gaikokunin kankou kyaku wa \"Japan/reeru/pasu\" o tsukauto otoku desu. Okureru koto ga sukunai node, norikae mo anshin desu."
+},
+{
+"topic": "Sport",
+"title": "Nadeshiko – Weltmeisterinnen 2011",
+"v": [
+{
+"t": "優勝する",
+"m": "den Titel gewinnen",
+"y": "neutral",
+"e": "日本はワールドカップで優勝しました。",
+"d": "Japan gewann die Weltmeisterschaft.",
+"k": "ゆうしょうする",
+"r": "yuushou suru",
+"ek": "にほん は ワールドカップで ゆうしょうしました。",
+"er": "Nihon wa waarudo kappu de yuushou shimashita."
+},
+{
+"t": "震災",
+"m": "Erdbebenkatastrophe",
+"y": "neutral",
+"e": "震災で多くの人が家を失いました。",
+"d": "Durch das Erdbeben verloren viele ihr Zuhause.",
+"k": "しんさい",
+"r": "shinsai",
+"ek": "しんさいで おおくの ひとが いえを うしないました。",
+"er": "Shinsai de ooku no hito ga ie o ushinaimashita."
+},
+{
+"t": "励ます",
+"m": "ermutigen, aufmuntern",
+"y": "neutral",
+"e": "選手たちは被災者を励ましました。",
+"d": "Die Spielerinnen ermutigten die Betroffenen.",
+"k": "はげます",
+"r": "hagemasu",
+"ek": "せんしゅたちは ひさいしゃを はげましました。",
+"er": "Senshutachi wa hisaisha o hagemashimashita."
+},
+{
+"t": "諦める",
+"m": "aufgeben",
+"y": "neutral",
+"e": "最後まで諦めませんでした。",
+"d": "Sie gaben bis zum Schluss nicht auf.",
+"k": "あきらめる",
+"r": "akirameru",
+"ek": "さいごまで あきらめませんでした。",
+"er": "Saigo made akiramemasen deshita."
+},
+{
+"t": "勇気",
+"m": "Mut",
+"y": "neutral",
+"e": "その試合は人々に勇気を与えました。",
+"d": "Das Spiel gab den Menschen Mut.",
+"k": "ゆうき",
+"r": "yuuki",
+"ek": "そのしあいは ひとびとに ゆうきを あたえました。",
+"er": "Sono shiai wa hitobito ni yuuki o ataemashita."
+},
+{
+"t": "同点",
+"m": "Gleichstand, Ausgleich",
+"y": "Fachbegriff",
+"e": "試合終了直前に同点に追いつきました。",
+"d": "Kurz vor Schluss glichen sie aus.",
+"k": "どうてん",
+"r": "douten",
+"ek": "しあいしゅうりょうちょくぜんに どうてんに おいつきました。",
+"er": "Shiai shuuryou chokuzen ni douten ni oitsukimashita."
+}
+],
+"text": "二〇一一年三月、東日本大[[震災]]が起き、約二万人が亡くなりました。日本中が悲しみに包まれていたその年の七月、ドイツで開かれた女子ワールドカップで、日本代表「なでしこジャパン」が奇跡を起こしました。準々決勝では開催国のドイツを破り、決勝では強いアメリカと対戦しました。二回リードされましたが、選手たちは[[諦めず]]、延長戦の終わり近くに澤穂希が[[同点]]ゴールを決めました。そしてPK戦で勝ち、日本は初めて[[優勝しました]]。被災地の人々を[[励ます]]ために戦ったなでしこの姿は、日本中に[[勇気]]を与えました。{{逆転}}ではなく{{粘り}}の勝利でした。",
+"de": "Im März 2011 ereignete sich das große Ostjapan-Erdbeben, und etwa 20.000 Menschen starben. Im Juli jenes Jahres, als ganz Japan in Trauer war, vollbrachte die Nationalmannschaft „Nadeshiko Japan“ bei der Frauen-WM in Deutschland ein Wunder. Im Viertelfinale schlug sie Gastgeber Deutschland, und im Finale traf sie auf die starken USA. Zweimal lag Japan zurück, doch die Spielerinnen gaben nicht auf, und gegen Ende der Verlängerung erzielte Homare Sawa den Ausgleich. Japan gewann im Elfmeterschießen und holte zum ersten Mal den Titel. Das Auftreten der Nadeshiko, die kämpften, um die Menschen in den Katastrophengebieten zu ermutigen, gab ganz Japan Mut. Es war kein Sieg durch Wende, sondern durch Durchhaltevermögen.",
+"tasks": [
+{
+"q": 1,
+"p": "なでしこジャパンは決勝でどうやって勝ちましたか？",
+"h": "Wie gewannen sie das Finale? (同点, PK戦)",
+"kw": [
+"同点/どうてん|douten/doten",
+"PK|pk|ぴーけー"
+],
+"n": "二回リードされましたが、延長戦の終わりに澤選手が同点ゴールを決めて、PK戦で勝ちました。",
+"x": "Romaji: Ni kai riido saremashita ga, enchousen no owari ni Sawa senshu ga douten gooru o kimete, PKsen de kachimashita. · リードされる = in Rückstand geraten (Passiv). 延長戦 = Verlängerung."
+},
+{
+"q": 1,
+"p": "なでしこの優勝は日本の人々にとってどんな意味がありましたか？",
+"h": "Was bedeutete der Sieg? (震災, 勇気, 励ます)",
+"kw": [
+"震災/しんさい|shinsai",
+"勇気/ゆうき|yuuki/yuki",
+"励/はげ|hage"
+],
+"n": "震災で悲しんでいた人々を励まし、日本中に勇気を与えました。",
+"x": "Romaji: Shinsai de kanashinde ita hitobito o hagemashi, Nihon naka ni yuuki o ataemashita. · 〜にとって = für. 勇気を与える = Mut geben."
+},
+{
+"q": 1,
+"p": "あなたが諦めなかった経験を教えてください。",
+"h": "Erzähl von etwas, bei dem du nicht aufgegeben hast. (諦めずに)",
+"kw": [
+"諦め/あきらめ|akirame"
+],
+"n": "借金がたくさんありましたが、諦めずに毎月少しずつ返して、半分まで減らしました。",
+"x": "Romaji: Shakkin ga takusan arimashita ga, akiramezu ni maitsuki sukoshi zutsu kaeshite, hanbun made herashimashita. · 〜ずに = ohne zu … (諦めずに = ohne aufzugeben)."
+}
+],
+"tk": "に〇いちいちねんさんがつ、 ひがしにほん だいしんさいが おき、 やくにまんにんが なくなりました。 にほん なかが かなしみに つつまれて いたそのとしの しちがつ 、 ドイツで ひらかれたじょしワールドカップで、 にほん だいひょう「なでしこジャパン」が きせきを おこしました。 じゅんじゅんけっしょうでは かいさいこくの ドイツを やぶり、 けっしょうでは つよいアメリカと たいせんしました。 にかいリードされましたが、 せんしゅたちは あきらめず、 えんちょうせんの おわりちかくに さわほまれが どうてんゴールを きめました。 そしてPKせんで かち、 にほん は はじめてゆうしょうしました。 ひさいちの ひとびとを はげますために たたかったなでしこの すがたは、 にほん なかに ゆうきを あたえました。 ぎゃくてんでは なくねばりの しょうりでした。",
+"tr": "Ni rei ichi ichi nen san gatsu, higashi Nihon daishinsai ga oki, yakuni mannin ga nakunarimashita. Nihon naka ga kanashimi ni tsutsumarete ita sono toshi no shichigatsu\\1 Doitsu de hirakareta joshi waarudo kappu de, Nihon daihyou \"nadeshiko Japan\" ga kiseki o okoshimashita. Junjunkesshou de wa kaisaikoku no Doitsu o yaburi, kesshou de wa tsuyoi Amerika to taisen shimashita. Ni kai riido saremashita ga, senshutachi wa akiramezu, enchousen no owari chikaku ni Sawa Homare ga douten gooru o kimemashita. Soshite PKsen de kachi, Nihon wa hajimete yuushou shimashita. Hisai chi no hitobito o hagemasu tame ni tatakatta nadeshiko no sugata wa, Nihon naka ni yuuki o ataemashita. Gyakuten de wa naku nebari no shouri deshita."
+}
+]
