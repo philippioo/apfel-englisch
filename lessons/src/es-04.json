@@ -1,0 +1,862 @@
+[
+{
+"topic": "Geschichte",
+"title": "Felipe II y la Armada Invencible",
+"v": [
+{
+"t": "la flota",
+"m": "die Flotte",
+"y": "neutral",
+"e": "La flota tenía 130 barcos.",
+"d": "Die Flotte hatte 130 Schiffe."
+},
+{
+"t": "desafiar",
+"m": "herausfordern, trotzen",
+"y": "gehoben",
+"e": "Inglaterra desafió al rey español.",
+"d": "England forderte den spanischen König heraus."
+},
+{
+"t": "hundirse",
+"m": "sinken, untergehen",
+"y": "neutral",
+"e": "Muchos barcos se hundieron en la tormenta.",
+"d": "Viele Schiffe sanken im Sturm."
+},
+{
+"t": "la derrota",
+"m": "die Niederlage",
+"y": "neutral",
+"e": "Fue una derrota humillante.",
+"d": "Es war eine demütigende Niederlage."
+},
+{
+"t": "a raíz de",
+"m": "infolge von, nach",
+"y": "gehoben",
+"e": "A raíz de la derrota, cambió la estrategia.",
+"d": "Infolge der Niederlage änderte sich die Strategie."
+},
+{
+"t": "declararse en bancarrota",
+"m": "Bankrott erklären",
+"y": "Fachbegriff",
+"e": "El Estado se declaró en bancarrota varias veces.",
+"d": "Der Staat erklärte mehrmals Bankrott."
+}
+],
+"text": "En el siglo XVI, Felipe II gobernaba un imperio tan grande que se decía que en él nunca se ponía el sol. Sin embargo, la Inglaterra protestante de Isabel I lo [[desafiaba]] constantemente: apoyaba a los rebeldes de los Países Bajos y sus corsarios atacaban los barcos españoles que volvían de América. En 1588, Felipe envió una enorme [[flota]] de unos ciento treinta barcos, llamada con orgullo la Armada Invencible, para invadir Inglaterra. El plan fracasó. Los barcos ingleses, más pequeños y rápidos, la hostigaron en el canal de la Mancha, y después terribles tormentas hundieron a muchos barcos en las costas de Irlanda y Escocia. La [[derrota]] fue un golpe para el prestigio español, aunque el imperio siguió siendo poderoso durante décadas. [[A raíz de]] tantas guerras, la Corona tuvo que [[declararse en bancarrota]] varias veces. Ni siquiera el oro de América bastaba para {{salir adelante}}; muchos barcos [[se hundieron]] también con sus ilusiones.",
+"de": "Im 16. Jahrhundert regierte Philipp II. ein so großes Reich, dass man sagte, darin gehe die Sonne nie unter. Doch das protestantische England Elisabeths I. forderte ihn ständig heraus: Es unterstützte die Rebellen in den Niederlanden, und seine Freibeuter griffen die spanischen Schiffe an, die aus Amerika zurückkehrten. 1588 schickte Philipp eine riesige Flotte von etwa hundertdreißig Schiffen, stolz die Unbesiegbare Armada genannt, um England zu erobern. Der Plan scheiterte. Die kleineren und schnelleren englischen Schiffe bedrängten sie im Ärmelkanal, und danach versenkten schreckliche Stürme viele Schiffe an den Küsten Irlands und Schottlands. Die Niederlage war ein Schlag für das spanische Ansehen, auch wenn das Reich noch jahrzehntelang mächtig blieb. Infolge so vieler Kriege musste die Krone mehrmals Bankrott erklären. Nicht einmal das Gold Amerikas reichte, um voranzukommen; viele Schiffe gingen auch mit ihren Hoffnungen unter.",
+"tasks": [
+{
+"p": "Das Reich war so groß, dass die Sonne nie unterging.",
+"h": "tan … que; ponerse (el sol)",
+"a": [
+"El imperio era tan grande que el sol nunca se ponía.",
+"El imperio era tan grande que nunca se ponía el sol.",
+"El imperio era tan grande que el sol no se ponía nunca."
+],
+"n": "El imperio era tan grande que nunca se ponía el sol.",
+"x": "„tan + Adjektiv + que“ = so …, dass. „ponerse el sol“ = untergehen (Sonne)."
+},
+{
+"p": "Infolge der Niederlage verlor Spanien an Ansehen.",
+"h": "a raíz de; perder prestigio",
+"a": [
+"A raíz de la derrota, España perdió prestigio.",
+"A raíz de la derrota España perdió prestigio.",
+"A raíz de la derrota, España perdió su prestigio."
+],
+"n": "A raíz de la derrota, España perdió prestigio.",
+"x": "„a raíz de“ = infolge (wörtl. an der Wurzel von). Gehoben, typisch für Nachrichten."
+},
+{
+"p": "Viele Schiffe sanken an den Küsten Irlands.",
+"h": "hundirse – Indefinido",
+"a": [
+"Muchos barcos se hundieron en las costas de Irlanda.",
+"Muchos barcos se hundieron frente a las costas de Irlanda.",
+"Muchos barcos se hundieron en la costa de Irlanda."
+],
+"n": "Muchos barcos se hundieron frente a las costas de Irlanda.",
+"x": "„hundirse“ (reflexiv) = sinken; „hundir algo“ = etwas versenken."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "El precio del aceite de oliva",
+"v": [
+{
+"t": "la sequía",
+"m": "die Dürre",
+"y": "neutral",
+"e": "La sequía arruinó la cosecha.",
+"d": "Die Dürre ruinierte die Ernte."
+},
+{
+"t": "la cosecha",
+"m": "die Ernte",
+"y": "neutral",
+"e": "La cosecha fue la mitad de lo normal.",
+"d": "Die Ernte war halb so groß wie normal."
+},
+{
+"t": "dispararse",
+"m": "in die Höhe schießen",
+"y": "Umgangssprache",
+"e": "Los precios se dispararon.",
+"d": "Die Preise schossen in die Höhe."
+},
+{
+"t": "escasear",
+"m": "knapp sein, fehlen",
+"y": "neutral",
+"e": "El aceite empezó a escasear.",
+"d": "Das Öl wurde knapp."
+},
+{
+"t": "el consumidor",
+"m": "der Verbraucher",
+"y": "neutral",
+"e": "Los consumidores cambiaron de hábitos.",
+"d": "Die Verbraucher änderten ihre Gewohnheiten."
+},
+{
+"t": "recuperarse",
+"m": "sich erholen",
+"y": "neutral",
+"e": "El mercado se recuperó en 2025.",
+"d": "Der Markt erholte sich 2025."
+}
+],
+"text": "España produce casi la mitad del aceite de oliva del mundo, así que lo que pasa en sus olivares afecta a todo el planeta. En 2022 y 2023, una [[sequía]] histórica y temperaturas récord en primavera redujeron la [[cosecha]] a la mitad. Como el aceite empezó a [[escasear]], los precios [[se dispararon]]: una botella de un litro de aceite de oliva virgen extra pasó de unos cuatro euros a más de nueve. Algunos supermercados incluso pusieron alarmas antirrobo en las botellas. Muchos [[consumidores]] españoles, para quienes el aceite es básico en la cocina, se pasaron al aceite de girasol o compraron menos. Los agricultores, por su parte, sufrieron pérdidas a pesar de los precios altos. Con las lluvias de 2024, la producción por fin [[se recuperó]] y los precios bajaron. Pero los expertos advierten: con el cambio climático, las sequías serán cada vez más frecuentes, y lo vivido podría repetirse. Es una lección para quien quiera {{ahorrar}}: comprar en temporada y {{evitar}} las prisas.",
+"de": "Spanien produziert fast die Hälfte des weltweiten Olivenöls, daher betrifft das, was in seinen Olivenhainen passiert, den ganzen Planeten. 2022 und 2023 halbierten eine historische Dürre und Rekordtemperaturen im Frühling die Ernte. Als das Öl knapp wurde, schossen die Preise in die Höhe: Eine Literflasche natives Olivenöl extra stieg von rund vier Euro auf über neun. Manche Supermärkte brachten sogar Diebstahlsicherungen an den Flaschen an. Viele spanische Verbraucher, für die Öl in der Küche grundlegend ist, stiegen auf Sonnenblumenöl um oder kauften weniger. Die Landwirte wiederum erlitten trotz der hohen Preise Verluste. Mit den Regenfällen 2024 erholte sich die Produktion endlich, und die Preise sanken. Doch Experten warnen: Mit dem Klimawandel werden Dürren immer häufiger, und das Erlebte könnte sich wiederholen. Eine Lehre für alle, die sparen wollen: in der Saison kaufen und Hektik vermeiden.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué se disparó el precio del aceite de oliva?",
+"h": "la sequía, la cosecha, escasear",
+"kw": [
+"sequía",
+"cosecha"
+],
+"n": "Porque una sequía histórica redujo la cosecha a la mitad, el aceite empezó a escasear y los precios se dispararon.",
+"x": "„reducir a la mitad“ = halbieren."
+},
+{
+"q": 1,
+"p": "¿Cómo reaccionaron los consumidores españoles?",
+"h": "pasarse a, comprar menos",
+"kw": [
+"girasol",
+"menos"
+],
+"n": "Muchos se pasaron al aceite de girasol o compraron menos aceite de oliva.",
+"x": "„pasarse a algo“ = auf etwas umsteigen."
+},
+{
+"q": 1,
+"p": "¿Qué productos se han encarecido mucho para ti y cómo has reaccionado?",
+"h": "dispararse, el consumidor, ahorrar",
+"kw": [
+"precio",
+"compro",
+"ahorr"
+],
+"n": "La mantequilla y el café se han encarecido mucho. Ahora compro marca blanca y comparo precios para ahorrar.",
+"x": "„encarecerse“ = teurer werden. Perfekt für Entwicklungen bis heute."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Cuba, un país de contrastes",
+"v": [
+{
+"t": "el contraste",
+"m": "der Kontrast, Gegensatz",
+"y": "neutral",
+"e": "La Habana es una ciudad de contrastes.",
+"d": "Havanna ist eine Stadt der Gegensätze."
+},
+{
+"t": "la escasez",
+"m": "der Mangel, die Knappheit",
+"y": "gehoben",
+"e": "Hay escasez de medicinas.",
+"d": "Es gibt einen Mangel an Medikamenten."
+},
+{
+"t": "alojarse",
+"m": "übernachten, unterkommen",
+"y": "neutral",
+"e": "Nos alojamos en una casa particular.",
+"d": "Wir übernachteten in einer Privatunterkunft."
+},
+{
+"t": "regatear",
+"m": "feilschen, handeln",
+"y": "Umgangssprache",
+"e": "En el mercado hay que regatear.",
+"d": "Auf dem Markt muss man handeln."
+},
+{
+"t": "toparse con",
+"m": "stoßen auf, zufällig treffen",
+"y": "Umgangssprache",
+"e": "Nos topamos con un concierto en la calle.",
+"d": "Wir stießen zufällig auf ein Straßenkonzert."
+},
+{
+"t": "chocar",
+"m": "schockieren, überraschen; zusammenstoßen",
+"y": "Umgangssprache",
+"e": "Me chocó la pobreza.",
+"d": "Die Armut hat mich schockiert."
+}
+],
+"text": "Cuba fascina a los viajeros por sus [[contrastes]]. En La Habana, coches americanos de los años cincuenta circulan junto a edificios coloniales preciosos, pero muchos están a punto de derrumbarse. En lugar de un hotel, nosotros [[nos alojamos]] en una casa particular, la mejor manera de conocer la vida cotidiana. Nuestra anfitriona nos contó que la [[escasez]] de alimentos, medicinas y electricidad es diaria; los apagones pueden durar horas. Eso nos [[chocó]] mucho, sobre todo porque la gente era increíblemente amable. En Trinidad [[nos topamos con]] músicos tocando son cubano en cada esquina, y en el mercado aprendimos a [[regatear]] con humor. Viajar a Cuba es precioso, pero también te obliga a pensar. Un consejo: lleva efectivo en euros, porque las tarjetas extranjeras a menudo no funcionan, y {{pillarle el truco}} al sistema de dos monedas lleva su tiempo.",
+"de": "Kuba fasziniert Reisende durch seine Gegensätze. In Havanna fahren amerikanische Autos aus den Fünfzigern neben wunderschönen Kolonialgebäuden, von denen aber viele kurz vor dem Einsturz stehen. Statt in einem Hotel übernachteten wir in einer Privatunterkunft, dem besten Weg, den Alltag kennenzulernen. Unsere Gastgeberin erzählte uns, dass Mangel an Lebensmitteln, Medikamenten und Strom alltäglich ist; Stromausfälle können stundenlang dauern. Das schockierte uns sehr, vor allem, weil die Menschen unglaublich freundlich waren. In Trinidad stießen wir an jeder Ecke auf Musiker, die Son cubano spielten, und auf dem Markt lernten wir, mit Humor zu handeln. Nach Kuba zu reisen ist wunderschön, zwingt einen aber auch zum Nachdenken. Ein Tipp: Nimm Bargeld in Euro mit, weil ausländische Karten oft nicht funktionieren, und den Dreh beim System mit zwei Währungen rauszuhaben, dauert seine Zeit.",
+"tasks": [
+{
+"p": "Wir übernachteten in einer Privatunterkunft.",
+"h": "alojarse en",
+"a": [
+"Nos alojamos en una casa particular.",
+"Nos alojamos en una casa privada.",
+"Nos quedamos en una casa particular."
+],
+"n": "Nos alojamos en una casa particular.",
+"x": "„casa particular“ = Privatunterkunft (in Kuba ein fester Begriff)."
+},
+{
+"p": "Die Armut hat mich sehr schockiert.",
+"h": "chocar – wie gustar",
+"a": [
+"Me chocó mucho la pobreza.",
+"La pobreza me chocó mucho.",
+"Me ha chocado mucho la pobreza."
+],
+"n": "Me chocó mucho la pobreza.",
+"x": "„chocar“ in dieser Bedeutung funktioniert wie „gustar“: me chocó = es schockierte mich."
+},
+{
+"p": "An jeder Ecke stießen wir auf Musiker.",
+"h": "toparse con; en cada esquina",
+"a": [
+"En cada esquina nos topamos con músicos.",
+"Nos topamos con músicos en cada esquina.",
+"En cada esquina, nos topamos con músicos."
+],
+"n": "Nos topamos con músicos en cada esquina.",
+"x": "„la esquina“ = die Ecke (außen, Straße); „el rincón“ = die Ecke (innen, Zimmer)."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "La Masía: la cantera del Barça",
+"v": [
+{
+"t": "la cantera",
+"m": "die Nachwuchsschmiede",
+"y": "Fachbegriff",
+"e": "El Barça confía en su cantera.",
+"d": "Barça setzt auf seinen Nachwuchs."
+},
+{
+"t": "debutar",
+"m": "debütieren",
+"y": "Fachbegriff",
+"e": "Debutó con dieciséis años.",
+"d": "Er debütierte mit sechzehn Jahren."
+},
+{
+"t": "fichar por",
+"m": "unterschreiben bei, wechseln zu",
+"y": "Fachbegriff",
+"e": "Messi fichó por el PSG en 2021.",
+"d": "Messi wechselte 2021 zu PSG."
+},
+{
+"t": "despedirse de",
+"m": "sich verabschieden von",
+"y": "neutral",
+"e": "Se despidió del club entre lágrimas.",
+"d": "Er verabschiedete sich unter Tränen vom Verein."
+},
+{
+"t": "tomar el relevo",
+"m": "die Nachfolge antreten",
+"y": "Redewendung",
+"e": "Lamine Yamal tomó el relevo.",
+"d": "Lamine Yamal trat die Nachfolge an."
+},
+{
+"t": "formarse",
+"m": "ausgebildet werden",
+"y": "neutral",
+"e": "Se formó en la Masía desde niño.",
+"d": "Er wurde von Kind an in La Masia ausgebildet."
+}
+],
+"text": "La Masía es la famosa [[cantera]] del FC Barcelona, una escuela donde jóvenes futbolistas viven, estudian y entrenan. Allí [[se formaron]] algunos de los mejores jugadores de la historia, como Xavi, Iniesta y, sobre todo, Lionel Messi, que llegó de Argentina con trece años. Messi [[debutó]] en el primer equipo con diecisiete y ganó todo: diez Ligas, cuatro Champions y ocho Balones de Oro. En 2021, por problemas económicos del club, tuvo que [[despedirse del]] Barça entre lágrimas y [[fichó por]] el Paris Saint-Germain. Muchos pensaron que la Masía ya no produciría estrellas, pero se equivocaron. En 2023, un chico de quince años llamado Lamine Yamal debutó, y un año después ya era campeón de Europa con España. Para muchos aficionados, él ha [[tomado el relevo]] de Messi. La filosofía del club sigue siendo la misma: el talento se cultiva, no solo se compra. Así, la cantera {{remonta}} incluso las crisis económicas.",
+"de": "La Masia ist die berühmte Nachwuchsschmiede des FC Barcelona, eine Schule, in der junge Fußballer wohnen, lernen und trainieren. Dort wurden einige der besten Spieler der Geschichte ausgebildet, wie Xavi, Iniesta und vor allem Lionel Messi, der mit dreizehn Jahren aus Argentinien kam. Messi debütierte mit siebzehn in der ersten Mannschaft und gewann alles: zehn Meisterschaften, vier Champions-League-Titel und acht Ballon d'Or. 2021 musste er sich wegen finanzieller Probleme des Vereins unter Tränen von Barça verabschieden und wechselte zu Paris Saint-Germain. Viele dachten, La Masia würde keine Stars mehr hervorbringen, aber sie irrten sich. 2023 debütierte ein fünfzehnjähriger Junge namens Lamine Yamal, und ein Jahr später war er schon Europameister mit Spanien. Für viele Fans hat er Messis Nachfolge angetreten. Die Philosophie des Vereins bleibt dieselbe: Talent wird gefördert, nicht nur gekauft. So holt die Nachwuchsschmiede sogar Finanzkrisen wieder auf.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué es la Masía y qué jugadores se formaron allí?",
+"h": "la cantera, formarse",
+"kw": [
+"cantera",
+"Messi",
+"Iniesta",
+"Xavi"
+],
+"n": "Es la cantera del Barça, donde los jóvenes viven, estudian y entrenan. Allí se formaron Xavi, Iniesta y Messi, entre otros.",
+"x": "„entre otros“ = unter anderem."
+},
+{
+"q": 1,
+"p": "¿Por qué tuvo que irse Messi del Barça en 2021?",
+"h": "problemas económicos, despedirse de, fichar por",
+"kw": [
+"económic",
+"PSG",
+"Paris"
+],
+"n": "Por los problemas económicos del club. Tuvo que despedirse entre lágrimas y fichó por el PSG.",
+"x": "„por“ = wegen (Ursache), „para“ = um zu (Zweck)."
+},
+{
+"q": 1,
+"p": "¿Es mejor formar talentos propios o fichar estrellas? Da tu opinión.",
+"h": "la cantera, fichar por, tomar el relevo",
+"kw": [
+"cantera",
+"fichar",
+"creo"
+],
+"n": "Creo que es mejor formar talentos propios, porque los jugadores de la cantera sienten los colores y cuestan menos. Pero a veces hace falta fichar a alguien con experiencia.",
+"x": "„sentir los colores“ = sich mit dem Verein identifizieren. „hace falta“ = es ist nötig."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "El teletrabajo",
+"v": [
+{
+"t": "el teletrabajo",
+"m": "das Homeoffice, die Telearbeit",
+"y": "neutral",
+"e": "Hago teletrabajo dos días a la semana.",
+"d": "Ich arbeite zwei Tage pro Woche im Homeoffice."
+},
+{
+"t": "conciliar",
+"m": "vereinbaren (Familie und Beruf)",
+"y": "Fachbegriff",
+"e": "Así puedo conciliar trabajo y familia.",
+"d": "So kann ich Arbeit und Familie vereinbaren."
+},
+{
+"t": "la jornada",
+"m": "der Arbeitstag, die Arbeitszeit",
+"y": "neutral",
+"e": "Mi jornada empieza a las ocho.",
+"d": "Mein Arbeitstag beginnt um acht."
+},
+{
+"t": "echar horas",
+"m": "viele Stunden arbeiten, Überstunden schieben",
+"y": "Umgangssprache",
+"e": "En casa acabo echando más horas.",
+"d": "Zu Hause arbeite ich am Ende mehr Stunden."
+},
+{
+"t": "difuminarse",
+"m": "verschwimmen",
+"y": "gehoben",
+"e": "Los límites entre trabajo y vida se difuminan.",
+"d": "Die Grenzen zwischen Arbeit und Leben verschwimmen."
+},
+{
+"t": "el aislamiento",
+"m": "die Isolation",
+"y": "gehoben",
+"e": "El aislamiento afecta a la motivación.",
+"d": "Die Isolation beeinträchtigt die Motivation."
+}
+],
+"text": "Desde la pandemia, el [[teletrabajo]] forma parte de la vida de millones de españoles. Sus ventajas parecen claras: ahorras tiempo y dinero en desplazamientos, puedes [[conciliar]] mejor la vida familiar y trabajas con menos interrupciones. Sin embargo, las encuestas muestran también el lado negativo. Muchas personas reconocen que en casa acaban [[echando]] más [[horas]], porque los límites entre el trabajo y la vida privada [[se difuminan]]: el portátil está siempre en la mesa del salón. Otros sufren [[aislamiento]] y echan de menos el contacto con los compañeros, las conversaciones en la máquina de café o las comidas juntos. Por eso, muchas empresas han optado por un modelo híbrido, con dos o tres días en la oficina. Los expertos recomiendan fijar un horario claro para la [[jornada]], tener un espacio de trabajo separado y apagar el ordenador a una hora concreta. Al fin y al cabo, el objetivo es {{ponerse de acuerdo}} entre productividad y bienestar.",
+"de": "Seit der Pandemie gehört das Homeoffice zum Leben von Millionen Spaniern. Die Vorteile scheinen klar: Man spart Zeit und Geld für den Arbeitsweg, kann Familie und Beruf besser vereinbaren und arbeitet mit weniger Unterbrechungen. Umfragen zeigen jedoch auch die Kehrseite. Viele geben zu, dass sie zu Hause am Ende mehr Stunden arbeiten, weil die Grenzen zwischen Arbeit und Privatleben verschwimmen: Der Laptop steht immer auf dem Wohnzimmertisch. Andere leiden unter Isolation und vermissen den Kontakt mit den Kollegen, die Gespräche am Kaffeeautomaten oder das gemeinsame Mittagessen. Deshalb haben sich viele Firmen für ein hybrides Modell entschieden, mit zwei oder drei Tagen im Büro. Experten empfehlen, feste Arbeitszeiten festzulegen, einen getrennten Arbeitsplatz zu haben und den Computer zu einer bestimmten Uhrzeit auszuschalten. Letztlich geht es darum, Produktivität und Wohlbefinden in Einklang zu bringen.",
+"tasks": [
+{
+"p": "Zu Hause arbeite ich am Ende mehr Stunden.",
+"h": "acabar + Gerundium; echar horas",
+"a": [
+"En casa acabo echando más horas.",
+"En casa termino echando más horas.",
+"En casa acabo trabajando más horas."
+],
+"n": "En casa acabo echando más horas.",
+"x": "„acabar + Gerundium“ = am Ende etwas tun (oft ungewollt)."
+},
+{
+"p": "Die Grenzen zwischen Arbeit und Privatleben verschwimmen.",
+"h": "difuminarse",
+"a": [
+"Los límites entre el trabajo y la vida privada se difuminan.",
+"Los límites entre trabajo y vida privada se difuminan.",
+"Las fronteras entre el trabajo y la vida privada se difuminan."
+],
+"n": "Los límites entre el trabajo y la vida privada se difuminan.",
+"x": "Reflexive Verben beschreiben oft Vorgänge, die „von selbst“ passieren."
+},
+{
+"p": "Experten empfehlen, den Computer um sechs auszuschalten.",
+"h": "recomendar + Infinitiv; apagar",
+"a": [
+"Los expertos recomiendan apagar el ordenador a las seis.",
+"Los expertos recomiendan apagar el ordenador a las 6.",
+"Los expertos recomiendan apagar la computadora a las seis."
+],
+"n": "Los expertos recomiendan apagar el ordenador a las seis.",
+"x": "„apagar“ = ausschalten, „encender“ = einschalten. „el ordenador“ (Spanien) = „la computadora“ (Lateinamerika)."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Aprender idiomas jugando",
+"v": [
+{
+"t": "sumergirse en",
+"m": "eintauchen in",
+"y": "gehoben",
+"e": "Los juegos te sumergen en otro idioma.",
+"d": "Spiele lassen dich in eine andere Sprache eintauchen."
+},
+{
+"t": "los subtítulos",
+"m": "die Untertitel",
+"y": "neutral",
+"e": "Juego con subtítulos en español.",
+"d": "Ich spiele mit spanischen Untertiteln."
+},
+{
+"t": "de forma lúdica",
+"m": "spielerisch",
+"y": "gehoben",
+"e": "Aprendes de forma lúdica.",
+"d": "Du lernst spielerisch."
+},
+{
+"t": "retener",
+"m": "behalten, sich merken",
+"y": "neutral",
+"e": "Retengo mejor las palabras en contexto.",
+"d": "Ich behalte Wörter im Kontext besser."
+},
+{
+"t": "la constancia",
+"m": "die Beständigkeit, Ausdauer",
+"y": "neutral",
+"e": "La clave es la constancia.",
+"d": "Der Schlüssel ist Beständigkeit."
+},
+{
+"t": "cambiar el idioma",
+"m": "die Sprache umstellen",
+"y": "neutral",
+"e": "Cambié el idioma de la consola al español.",
+"d": "Ich habe die Sprache der Konsole auf Spanisch umgestellt."
+}
+],
+"text": "¿Se puede aprender un idioma jugando a videojuegos? Muchos estudios dicen que sí, al menos en parte. Cuando [[cambias el idioma]] de un juego que te gusta, [[te sumerges en]] situaciones reales: tienes que entender instrucciones, diálogos y misiones para avanzar. Como quieres saber qué pasa en la historia, la motivación es mucho más alta que con un libro de texto. Además, las palabras se aprenden en contexto, y así se [[retienen]] mejor. Los juegos de rol con muchos diálogos son ideales, sobre todo si activas los [[subtítulos]] para leer y escuchar a la vez. Eso sí, los juegos no sustituyen una clase: ayudan con la comprensión y el vocabulario, pero no tanto con la gramática o la expresión oral. La clave, como siempre, es la [[constancia]]: un poco cada día. Aplicaciones como esta, que enseñan [[de forma lúdica]], siguen la misma idea. Quien se {{apunta a}} jugar en español nunca vuelve a sentirse {{solo}} frente al idioma.",
+"de": "Kann man eine Sprache lernen, indem man Videospiele spielt? Viele Studien sagen ja, zumindest teilweise. Wenn du bei einem Spiel, das dir gefällt, die Sprache umstellst, tauchst du in echte Situationen ein: Du musst Anweisungen, Dialoge und Aufträge verstehen, um weiterzukommen. Da du wissen willst, wie die Geschichte weitergeht, ist die Motivation viel höher als mit einem Lehrbuch. Außerdem lernt man Wörter im Kontext und behält sie so besser. Rollenspiele mit vielen Dialogen sind ideal, vor allem, wenn du die Untertitel aktivierst, um gleichzeitig zu lesen und zu hören. Allerdings ersetzen Spiele keinen Unterricht: Sie helfen beim Verstehen und beim Wortschatz, aber weniger bei der Grammatik oder beim Sprechen. Der Schlüssel ist wie immer Beständigkeit: jeden Tag ein bisschen. Apps wie diese, die spielerisch unterrichten, folgen derselben Idee. Wer mitmacht und auf Spanisch spielt, fühlt sich mit der Sprache nie wieder allein.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué aprender con videojuegos puede ser eficaz?",
+"h": "la motivación, en contexto, retener",
+"kw": [
+"motivación",
+"contexto"
+],
+"n": "Porque la motivación es muy alta y las palabras se aprenden en contexto, así que se retienen mejor.",
+"x": "„eficaz“ = wirksam. Passiv mit „se“: „se aprenden, se retienen“."
+},
+{
+"q": 1,
+"p": "¿Cuáles son los límites de los videojuegos para aprender idiomas?",
+"h": "gramática, expresión oral, sustituir",
+"kw": [
+"gramática",
+"oral",
+"sustitu"
+],
+"n": "No sustituyen una clase: ayudan con la comprensión y el vocabulario, pero no tanto con la gramática o la expresión oral.",
+"x": "„no tanto con“ = nicht so sehr bei."
+},
+{
+"q": 1,
+"p": "¿A qué juego jugarías en español y por qué?",
+"h": "cambiar el idioma, sumergirse en, los subtítulos",
+"kw": [
+"jugaría",
+"porque"
+],
+"n": "Jugaría a 'Red Dead Redemption 2' en español con subtítulos, porque ya conozco la historia y podría concentrarme en el idioma.",
+"x": "Konditional „jugaría, podría“. „concentrarse EN“."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "El Guernica de Picasso",
+"v": [
+{
+"t": "plasmar",
+"m": "darstellen, festhalten",
+"y": "gehoben",
+"e": "Picasso plasmó el horror de la guerra.",
+"d": "Picasso hielt den Schrecken des Krieges fest."
+},
+{
+"t": "el lienzo",
+"m": "die Leinwand (Malerei)",
+"y": "Fachbegriff",
+"e": "El lienzo mide casi ocho metros.",
+"d": "Die Leinwand misst fast acht Meter."
+},
+{
+"t": "ser testigo de",
+"m": "Zeuge sein von",
+"y": "gehoben",
+"e": "Fue testigo de la destrucción.",
+"d": "Er war Zeuge der Zerstörung."
+},
+{
+"t": "conmover",
+"m": "bewegen, rühren",
+"y": "gehoben",
+"e": "La obra conmueve a millones de visitantes.",
+"d": "Das Werk bewegt Millionen Besucher."
+},
+{
+"t": "la denuncia",
+"m": "die Anklage, Kritik, Anzeige",
+"y": "gehoben",
+"e": "El cuadro es una denuncia contra la guerra.",
+"d": "Das Bild ist eine Anklage gegen den Krieg."
+},
+{
+"t": "regresar",
+"m": "zurückkehren",
+"y": "gehoben",
+"e": "El cuadro regresó a España en 1981.",
+"d": "Das Bild kehrte 1981 nach Spanien zurück."
+}
+],
+"text": "El 26 de abril de 1937, durante la Guerra Civil, aviones de la Legión Cóndor alemana bombardearon Guernica, una pequeña ciudad vasca. Era día de mercado, y cientos de civiles murieron. Pablo Picasso, que vivía en París, leyó la noticia en los periódicos y, horrorizado, empezó a pintar. En solo cinco semanas terminó un enorme [[lienzo]] de casi ocho metros en blanco, negro y gris. En él [[plasmó]] el sufrimiento: una madre que grita con su hijo muerto, un caballo herido, un toro, un soldado destrozado. Picasso no [[fue testigo de]] la masacre, pero su obra se convirtió en la [[denuncia]] más famosa contra la guerra. El pintor decidió que el cuadro no [[regresaría]] a España hasta que volviera la democracia. Por eso llegó a Madrid en 1981, después de la muerte de Franco. Hoy, en el Museo Reina Sofía, sigue [[conmoviendo]] a millones de visitantes. Lejos de envejecer, su mensaje resulta {{imprescindible}} en cada nueva guerra.",
+"de": "Am 26. April 1937, während des Bürgerkriegs, bombardierten Flugzeuge der deutschen Legion Condor Guernica, eine kleine baskische Stadt. Es war Markttag, und Hunderte Zivilisten starben. Pablo Picasso, der in Paris lebte, las die Nachricht in den Zeitungen und begann entsetzt zu malen. In nur fünf Wochen vollendete er eine riesige, fast acht Meter breite Leinwand in Weiß, Schwarz und Grau. Darauf hielt er das Leid fest: eine schreiende Mutter mit ihrem toten Kind, ein verwundetes Pferd, einen Stier, einen zerschmetterten Soldaten. Picasso war kein Zeuge des Massakers, aber sein Werk wurde zur berühmtesten Anklage gegen den Krieg. Der Maler bestimmte, dass das Bild erst nach Spanien zurückkehren sollte, wenn die Demokratie zurückgekehrt wäre. Deshalb kam es 1981 nach Madrid, nach Francos Tod. Heute bewegt es im Museo Reina Sofía weiterhin Millionen Besucher. Statt zu altern, wirkt seine Botschaft in jedem neuen Krieg unverzichtbar.",
+"tasks": [
+{
+"p": "Das Bild sollte erst zurückkehren, wenn die Demokratie zurückgekehrt wäre.",
+"h": "no … hasta que + Subjuntivo Imperfecto",
+"a": [
+"El cuadro no regresaría hasta que volviera la democracia.",
+"El cuadro no volvería hasta que volviera la democracia.",
+"El cuadro no regresaría hasta que regresara la democracia."
+],
+"n": "El cuadro no regresaría hasta que volviera la democracia.",
+"x": "„hasta que“ + zukünftiges Ereignis (aus Sicht der Vergangenheit) → Subjuntivo Imperfecto."
+},
+{
+"p": "Picasso hielt den Schrecken des Krieges fest.",
+"h": "plasmar",
+"a": [
+"Picasso plasmó el horror de la guerra.",
+"Picasso plasmó los horrores de la guerra."
+],
+"n": "Picasso plasmó el horror de la guerra.",
+"x": "„plasmar“ = gestalten, darstellen – typisch für Kunst und Ideen („plasmar una idea“)."
+},
+{
+"p": "Das Werk bewegt immer noch Millionen Besucher.",
+"h": "seguir + Gerundium; conmover (o→ue)",
+"a": [
+"La obra sigue conmoviendo a millones de visitantes.",
+"La obra todavía conmueve a millones de visitantes.",
+"La obra aún conmueve a millones de visitantes."
+],
+"n": "La obra sigue conmoviendo a millones de visitantes.",
+"x": "„seguir + Gerundium“ = immer noch, weiterhin. Persönliches „a“ vor „millones de visitantes“."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Pisos turísticos: ¿quién paga el precio?",
+"v": [
+{
+"t": "la vivienda",
+"m": "der Wohnraum, die Wohnung",
+"y": "neutral",
+"e": "El acceso a la vivienda es un problema.",
+"d": "Der Zugang zu Wohnraum ist ein Problem."
+},
+{
+"t": "expulsar",
+"m": "verdrängen, vertreiben",
+"y": "gehoben",
+"e": "El turismo expulsa a los vecinos.",
+"d": "Der Tourismus verdrängt die Anwohner."
+},
+{
+"t": "la licencia",
+"m": "die Lizenz, Genehmigung",
+"y": "Fachbegriff",
+"e": "No renovarán las licencias.",
+"d": "Man wird die Lizenzen nicht verlängern."
+},
+{
+"t": "poner límites",
+"m": "Grenzen setzen",
+"y": "neutral",
+"e": "La ciudad quiere poner límites al turismo.",
+"d": "Die Stadt will dem Tourismus Grenzen setzen."
+},
+{
+"t": "la gentrificación",
+"m": "die Gentrifizierung",
+"y": "Fachbegriff",
+"e": "La gentrificación cambia los barrios.",
+"d": "Die Gentrifizierung verändert die Viertel."
+},
+{
+"t": "salir perdiendo",
+"m": "den Kürzeren ziehen",
+"y": "Umgangssprache",
+"e": "Al final, los vecinos salen perdiendo.",
+"d": "Am Ende ziehen die Anwohner den Kürzeren."
+}
+],
+"text": "En los barrios céntricos de Barcelona, Málaga o Palma, cada vez más pisos se alquilan a turistas a través de plataformas digitales. Para los propietarios es rentable: un piso turístico genera en una semana lo que un alquiler normal en un mes. Pero quienes [[salen perdiendo]] son los vecinos. La oferta de [[vivienda]] para residentes disminuye, los alquileres suben y los comercios de toda la vida son sustituidos por tiendas de souvenirs. Este proceso de [[gentrificación]] [[expulsa]] a familias que llevaban generaciones en el barrio. Ante las protestas, varias ciudades han decidido [[poner límites]]. Barcelona anunció que no renovará ninguna [[licencia]] de piso turístico a partir de 2028, lo que significa eliminar unos diez mil. Los propietarios hablan de un ataque a la propiedad privada; las asociaciones vecinales, de una medida necesaria. Lo cierto es que encontrar un equilibrio no será fácil. Como en la época de la {{burbuja inmobiliaria}}, el ladrillo vuelve a dividir el país, y muchos jóvenes ya no pueden {{independizarse}}.",
+"de": "In den zentralen Vierteln von Barcelona, Málaga oder Palma werden immer mehr Wohnungen über digitale Plattformen an Touristen vermietet. Für die Eigentümer ist das rentabel: Eine Ferienwohnung bringt in einer Woche so viel ein wie eine normale Vermietung in einem Monat. Doch den Kürzeren ziehen die Anwohner. Das Wohnungsangebot für Einheimische schrumpft, die Mieten steigen, und alteingesessene Geschäfte werden durch Souvenirläden ersetzt. Dieser Gentrifizierungsprozess verdrängt Familien, die seit Generationen im Viertel lebten. Angesichts der Proteste haben mehrere Städte beschlossen, Grenzen zu setzen. Barcelona kündigte an, ab 2028 keine einzige Lizenz für Ferienwohnungen mehr zu verlängern, was die Abschaffung von rund zehntausend bedeutet. Die Eigentümer sprechen von einem Angriff auf das Privateigentum, die Nachbarschaftsvereine von einer notwendigen Maßnahme. Sicher ist, dass es nicht leicht wird, ein Gleichgewicht zu finden. Wie zur Zeit der Blase spaltet der Wohnungsbau das Land erneut, und viele junge Leute können nicht mehr von zu Hause ausziehen.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué los pisos turísticos son un problema para los vecinos?",
+"h": "la vivienda, el alquiler, la gentrificación",
+"kw": [
+"alquiler",
+"vivienda",
+"expuls"
+],
+"n": "Porque reducen la vivienda para residentes, hacen subir el alquiler y expulsan a familias que llevaban años en el barrio.",
+"x": "„llevar + Zeit + en“ = seit … irgendwo sein: „llevaban años en el barrio“."
+},
+{
+"q": 1,
+"p": "¿Qué ha decidido Barcelona y cómo reaccionan los distintos grupos?",
+"h": "la licencia, poner límites",
+"kw": [
+"licencia",
+"2028",
+"propietarios"
+],
+"n": "Barcelona no renovará ninguna licencia de piso turístico a partir de 2028. Los propietarios lo ven como un ataque, y las asociaciones vecinales como una medida necesaria.",
+"x": "„ninguna“ nach dem Verb + „no“ davor: doppelte Verneinung ist korrekt."
+},
+{
+"q": 1,
+"p": "¿Debería prohibirse alquilar pisos a turistas? Argumenta.",
+"h": "poner límites, salir perdiendo, el equilibrio",
+"kw": [
+"límite",
+"vivienda",
+"turistas"
+],
+"n": "No creo que haya que prohibirlo del todo, pero sí poner límites claros en los barrios donde falta vivienda. Si no, los vecinos siempre salen perdiendo.",
+"x": "„No creo que + Subjuntivo“ – verneinte Meinung verlangt Subjuntivo: „haya“."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Canarias: volcanes y mar de nubes",
+"v": [
+{
+"t": "el volcán",
+"m": "der Vulkan",
+"y": "neutral",
+"e": "El Teide es el volcán más alto de España.",
+"d": "Der Teide ist der höchste Vulkan Spaniens."
+},
+{
+"t": "la erupción",
+"m": "der Ausbruch",
+"y": "neutral",
+"e": "La erupción duró 85 días.",
+"d": "Der Ausbruch dauerte 85 Tage."
+},
+{
+"t": "el sendero",
+"m": "der Wanderweg, Pfad",
+"y": "neutral",
+"e": "Seguimos un sendero muy empinado.",
+"d": "Wir folgten einem sehr steilen Pfad."
+},
+{
+"t": "el mirador",
+"m": "der Aussichtspunkt",
+"y": "neutral",
+"e": "Desde el mirador se ve La Gomera.",
+"d": "Vom Aussichtspunkt sieht man La Gomera."
+},
+{
+"t": "el mar de nubes",
+"m": "das Wolkenmeer",
+"y": "neutral",
+"e": "Caminamos por encima del mar de nubes.",
+"d": "Wir wanderten über dem Wolkenmeer."
+},
+{
+"t": "quedarse boquiabierto",
+"m": "mit offenem Mund dastehen, staunen",
+"y": "Umgangssprache",
+"e": "Al ver el cráter nos quedamos boquiabiertos.",
+"d": "Als wir den Krater sahen, standen wir mit offenem Mund da."
+}
+],
+"text": "Muchos alemanes conocen las Canarias por sus playas, pero las islas esconden algunos de los paisajes más espectaculares de Europa. Todas son de origen volcánico. En Tenerife, el Teide, con 3.715 metros, es el [[volcán]] más alto de España. Quien sube temprano por los [[senderos]] del parque nacional camina a menudo por encima del [[mar de nubes]], una imagen que deja a todos [[boquiabiertos]]. En La Palma, la naturaleza mostró su lado más peligroso en 2021: una [[erupción]] que duró ochenta y cinco días destruyó más de mil casas. Hoy se puede visitar la zona con guías y ver cómo la vida vuelve poco a poco. En La Gomera, los [[miradores]] ofrecen vistas sobre barrancos profundos y bosques de laurisilva casi prehistóricos. Un consejo: lleva ropa de abrigo, porque en la cumbre puede hacer frío incluso en verano. Y no olvides {{hidratarte}}: el sol de altura es engañoso. Igual que en Perú, conviene {{aclimatarse}}.",
+"de": "Viele Deutsche kennen die Kanaren wegen ihrer Strände, doch die Inseln verbergen einige der spektakulärsten Landschaften Europas. Alle sind vulkanischen Ursprungs. Auf Teneriffa ist der Teide mit 3.715 Metern der höchste Vulkan Spaniens. Wer früh auf den Wanderwegen des Nationalparks aufsteigt, läuft oft über dem Wolkenmeer, ein Anblick, bei dem allen der Mund offen stehen bleibt. Auf La Palma zeigte die Natur 2021 ihre gefährlichste Seite: Ein Ausbruch, der fünfundachtzig Tage dauerte, zerstörte mehr als tausend Häuser. Heute kann man das Gebiet mit Führern besuchen und sehen, wie das Leben nach und nach zurückkehrt. Auf La Gomera bieten die Aussichtspunkte Blicke auf tiefe Schluchten und fast urzeitliche Lorbeerwälder. Ein Tipp: Nimm warme Kleidung mit, weil es auf dem Gipfel selbst im Sommer kalt sein kann. Und vergiss nicht, genug zu trinken: Die Höhensonne täuscht. Wie in Peru sollte man sich akklimatisieren.",
+"tasks": [
+{
+"p": "Als wir den Krater sahen, standen wir mit offenem Mund da.",
+"h": "al + Infinitiv; quedarse boquiabierto",
+"a": [
+"Al ver el cráter nos quedamos boquiabiertos.",
+"Al ver el cráter, nos quedamos boquiabiertos.",
+"Cuando vimos el cráter, nos quedamos boquiabiertos."
+],
+"n": "Al ver el cráter, nos quedamos boquiabiertos.",
+"x": "„boquiabierto“ = boca + abierta. Plural, weil „nosotros“."
+},
+{
+"p": "Vom Aussichtspunkt sieht man La Gomera.",
+"h": "se ve – unpersönlich",
+"a": [
+"Desde el mirador se ve La Gomera.",
+"Desde el mirador se puede ver La Gomera.",
+"Desde el mirador, se ve La Gomera."
+],
+"n": "Desde el mirador se ve La Gomera.",
+"x": "„man sieht“ → „se ve“. „desde“ = von … aus."
+},
+{
+"p": "Nimm warme Kleidung mit, weil es auf dem Gipfel kalt sein kann.",
+"h": "llevar (Imperativ: lleva); hacer frío",
+"a": [
+"Lleva ropa de abrigo, porque en la cumbre puede hacer frío.",
+"Lleva ropa de abrigo porque en la cumbre puede hacer frío.",
+"Lleva ropa abrigada, porque en la cumbre puede hacer frío.",
+"Lleva ropa de abrigo, porque puede hacer frío en la cumbre."
+],
+"n": "Lleva ropa de abrigo, porque en la cumbre puede hacer frío.",
+"x": "Wetter mit „hacer“: hace frío/calor. „ropa de abrigo“ = warme Kleidung."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "El Mundial de 2010",
+"v": [
+{
+"t": "la prórroga",
+"m": "die Verlängerung",
+"y": "Fachbegriff",
+"e": "El partido se decidió en la prórroga.",
+"d": "Das Spiel wurde in der Verlängerung entschieden."
+},
+{
+"t": "hacer historia",
+"m": "Geschichte schreiben",
+"y": "Redewendung",
+"e": "Aquel equipo hizo historia.",
+"d": "Diese Mannschaft schrieb Geschichte."
+},
+{
+"t": "la euforia",
+"m": "die Euphorie",
+"y": "neutral",
+"e": "La euforia se apoderó del país.",
+"d": "Die Euphorie ergriff das Land."
+},
+{
+"t": "a falta de",
+"m": "vor Ende, wenn noch … fehlen",
+"y": "neutral",
+"e": "Marcó a falta de cuatro minutos.",
+"d": "Er traf vier Minuten vor Schluss."
+},
+{
+"t": "ilusionarse",
+"m": "sich Hoffnungen machen, sich begeistern",
+"y": "neutral",
+"e": "Todo el país se ilusionó con la selección.",
+"d": "Das ganze Land begeisterte sich für die Nationalmannschaft."
+},
+{
+"t": "el tiki-taka",
+"m": "das Kurzpassspiel (Tiki-Taka)",
+"y": "Fachbegriff",
+"e": "El tiki-taka dominó el fútbol mundial.",
+"d": "Das Tiki-Taka dominierte den Weltfußball."
+}
+],
+"text": "El 11 de julio de 2010, en Johannesburgo, la selección española [[hizo historia]]: ganó su primer Mundial. El estilo del equipo, el [[tiki-taka]], basado en pases cortos y en tener siempre el balón, había fascinado al mundo. En semifinales, España venció a Alemania por 1 a 0 con un gol de cabeza de Puyol, una noche dolorosa para los aficionados alemanes. La final contra los Países Bajos fue dura, con muchas faltas y tarjetas. Después de noventa minutos sin goles, el partido llegó a la [[prórroga]]. Entonces, [[a falta de]] cuatro minutos para el final, Andrés Iniesta recibió el balón y marcó el gol más importante de la historia del fútbol español. En las calles de Madrid, Barcelona y Sevilla estalló la [[euforia]]: millones de personas celebraron juntas, sin importar de qué equipo eran. Durante unos años, todo el país [[se ilusionó]] y se sintió unido. Por una vez, la {{rivalidad}} entre Madrid y Barça quedó en segundo plano.",
+"de": "Am 11. Juli 2010 schrieb die spanische Nationalmannschaft in Johannesburg Geschichte: Sie gewann ihre erste Weltmeisterschaft. Der Stil der Mannschaft, das Tiki-Taka, basierend auf kurzen Pässen und ständigem Ballbesitz, hatte die Welt fasziniert. Im Halbfinale besiegte Spanien Deutschland 1:0 durch ein Kopfballtor von Puyol, eine schmerzhafte Nacht für die deutschen Fans. Das Finale gegen die Niederlande war hart, mit vielen Fouls und Karten. Nach neunzig torlosen Minuten ging das Spiel in die Verlängerung. Dann, vier Minuten vor Schluss, bekam Andrés Iniesta den Ball und erzielte das wichtigste Tor der spanischen Fußballgeschichte. Auf den Straßen von Madrid, Barcelona und Sevilla brach Euphorie aus: Millionen Menschen feierten gemeinsam, egal, für welchen Verein sie waren. Ein paar Jahre lang machte sich das ganze Land Hoffnungen und fühlte sich vereint. Ausnahmsweise trat die Rivalität zwischen Madrid und Barça in den Hintergrund.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué era el tiki-taka?",
+"h": "pases cortos, el balón",
+"kw": [
+"pases",
+"balón"
+],
+"n": "Era el estilo de juego de España, basado en pases cortos y en tener siempre el balón.",
+"x": "„basado en“ = basierend auf."
+},
+{
+"q": 1,
+"p": "¿Cómo se decidió la final de 2010?",
+"h": "la prórroga, a falta de, Iniesta",
+"kw": [
+"prórroga",
+"Iniesta"
+],
+"n": "Se decidió en la prórroga: a falta de cuatro minutos, Iniesta marcó el gol de la victoria.",
+"x": "„marcar un gol“ = ein Tor erzielen (Synonym zu „meter un gol“)."
+},
+{
+"q": 1,
+"p": "¿Recuerdas dónde viste un partido histórico? Cuéntalo.",
+"h": "hacer historia, la euforia, ilusionarse",
+"kw": [
+"vi",
+"partido",
+"recuerdo"
+],
+"n": "Recuerdo que vi la final del Mundial de 2014 con mis amigos en un bar. Cuando Götze marcó en la prórroga, la euforia fue increíble.",
+"x": "„Recuerdo que + Indikativ“. Indefinido für die einzelnen Ereignisse."
+}
+]
+}
+]
