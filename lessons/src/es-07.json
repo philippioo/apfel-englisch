@@ -1,0 +1,857 @@
+[
+{
+"topic": "Geschichte",
+"title": "Atahualpa y la caída de los incas",
+"v": [
+{
+"t": "tender una trampa",
+"m": "eine Falle stellen",
+"y": "Redewendung",
+"e": "Pizarro le tendió una trampa.",
+"d": "Pizarro stellte ihm eine Falle."
+},
+{
+"t": "la emboscada",
+"m": "der Hinterhalt",
+"y": "gehoben",
+"e": "Cayeron en una emboscada.",
+"d": "Sie gerieten in einen Hinterhalt."
+},
+{
+"t": "el rescate",
+"m": "das Lösegeld; die Rettung",
+"y": "neutral",
+"e": "Pagaron un rescate enorme.",
+"d": "Sie zahlten ein riesiges Lösegeld."
+},
+{
+"t": "a traición",
+"m": "heimtückisch, verräterisch",
+"y": "gehoben",
+"e": "Lo mataron a traición.",
+"d": "Sie töteten ihn heimtückisch."
+},
+{
+"t": "la codicia",
+"m": "die Gier, Habgier",
+"y": "gehoben",
+"e": "La codicia no tenía límites.",
+"d": "Die Gier kannte keine Grenzen."
+},
+{
+"t": "ejecutar",
+"m": "hinrichten; ausführen",
+"y": "neutral",
+"e": "Fue ejecutado en 1533.",
+"d": "Er wurde 1533 hingerichtet."
+}
+],
+"text": "En 1532, el imperio inca se extendía a lo largo de los Andes, desde el actual Ecuador hasta Chile, y acababa de salir de una guerra civil entre dos hermanos. El vencedor, Atahualpa, aceptó reunirse en la ciudad de Cajamarca con un pequeño grupo de españoles dirigido por Francisco Pizarro. No sabía que le habían [[tendido una trampa]]. Los españoles, escondidos con caballos y cañones, atacaron por sorpresa; en la [[emboscada]] murieron miles de incas y el emperador fue capturado. Para recuperar la libertad, Atahualpa ofreció un [[rescate]] increíble: llenar una habitación de oro y dos de plata. Los incas cumplieron, pero la [[codicia]] de los conquistadores no tenía límites. En lugar de liberarlo, lo acusaron de traición y lo [[ejecutaron]] en 1533. Para muchos historiadores, fue un asesinato cometido [[a traición]]. Al igual que en México, una {{epidemia}} y las divisiones internas facilitaron la conquista. Aún hoy, en Perú, la figura del último inca {{conmueve}} y {{provoca}} debates.",
+"de": "1532 erstreckte sich das Inkareich entlang der Anden, vom heutigen Ecuador bis Chile, und hatte gerade einen Bürgerkrieg zwischen zwei Brüdern hinter sich. Der Sieger, Atahualpa, willigte ein, sich in der Stadt Cajamarca mit einer kleinen Gruppe Spanier unter Francisco Pizarro zu treffen. Er wusste nicht, dass man ihm eine Falle gestellt hatte. Die Spanier, mit Pferden und Kanonen versteckt, griffen überraschend an; im Hinterhalt starben Tausende Inkas, und der Kaiser wurde gefangen genommen. Um seine Freiheit zurückzuerlangen, bot Atahualpa ein unglaubliches Lösegeld: einen Raum mit Gold und zwei mit Silber zu füllen. Die Inkas hielten Wort, doch die Gier der Eroberer kannte keine Grenzen. Statt ihn freizulassen, warfen sie ihm Verrat vor und richteten ihn 1533 hin. Für viele Historiker war es ein heimtückischer Mord. Wie in Mexiko erleichterten eine Seuche und innere Spaltungen die Eroberung. Bis heute bewegt die Gestalt des letzten Inka die Menschen in Peru und löst Debatten aus.",
+"tasks": [
+{
+"p": "Er wusste nicht, dass man ihm eine Falle gestellt hatte.",
+"h": "Pluscuamperfecto; tender una trampa (unpersönlich 3. Pl.)",
+"a": [
+"No sabía que le habían tendido una trampa.",
+"No sabía que le tendieron una trampa."
+],
+"n": "No sabía que le habían tendido una trampa.",
+"x": "Vorzeitigkeit in der Vergangenheit → Pluscuamperfecto. „le“ = ihm (indirektes Objekt)."
+},
+{
+"p": "Statt ihn freizulassen, richteten sie ihn hin.",
+"h": "en lugar de + Infinitiv; Objektpronomen",
+"a": [
+"En lugar de liberarlo, lo ejecutaron.",
+"En vez de liberarlo, lo ejecutaron.",
+"En lugar de dejarlo libre, lo ejecutaron."
+],
+"n": "En lugar de liberarlo, lo ejecutaron.",
+"x": "Pronomen hängen an den Infinitiv („liberarlo“), stehen aber vor dem konjugierten Verb („lo ejecutaron“)."
+},
+{
+"p": "Die Gier der Eroberer kannte keine Grenzen.",
+"h": "la codicia; no tener límites",
+"a": [
+"La codicia de los conquistadores no tenía límites.",
+"La codicia de los conquistadores no conocía límites."
+],
+"n": "La codicia de los conquistadores no tenía límites.",
+"x": "Imperfecto für einen andauernden Zustand („no tenía“)."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Startups en Barcelona y Madrid",
+"v": [
+{
+"t": "el ecosistema",
+"m": "das Ökosystem (Gründerszene)",
+"y": "Fachbegriff",
+"e": "Barcelona tiene un ecosistema startup muy activo.",
+"d": "Barcelona hat eine sehr aktive Startup-Szene."
+},
+{
+"t": "captar inversión",
+"m": "Investitionen einwerben",
+"y": "Fachbegriff",
+"e": "Captaron diez millones de inversión.",
+"d": "Sie warben zehn Millionen an Investitionen ein."
+},
+{
+"t": "el inversor",
+"m": "der Investor",
+"y": "Fachbegriff",
+"e": "Los inversores buscan crecimiento rápido.",
+"d": "Investoren suchen schnelles Wachstum."
+},
+{
+"t": "escalar",
+"m": "skalieren",
+"y": "Fachbegriff",
+"e": "Es difícil escalar un negocio local.",
+"d": "Es ist schwer, ein lokales Geschäft zu skalieren."
+},
+{
+"t": "dar el salto",
+"m": "den Sprung wagen",
+"y": "Redewendung",
+"e": "Dieron el salto al mercado europeo.",
+"d": "Sie wagten den Sprung auf den europäischen Markt."
+},
+{
+"t": "el unicornio",
+"m": "das Einhorn (Startup über 1 Mrd. $)",
+"y": "Fachbegriff",
+"e": "Glovo se convirtió en unicornio.",
+"d": "Glovo wurde zum Einhorn."
+}
+],
+"text": "Durante años, España no era precisamente conocida por sus empresas tecnológicas. Hoy, Barcelona y Madrid figuran entre los [[ecosistemas]] de startups que más crecen en Europa. Cada febrero, el Mobile World Congress atrae a Barcelona a más de cien mil profesionales, y muchos emprendedores aprovechan para presentar sus ideas a [[inversores]] internacionales. Algunas empresas han logrado convertirse en [[unicornios]], es decir, en startups valoradas en más de mil millones de dólares. Glovo, la aplicación de reparto fundada en Barcelona, es el ejemplo más conocido. Wallapop o Cabify también nacieron aquí. ¿Por qué ahora? La calidad de vida y unos sueldos más bajos que en Londres o París atraen a ingenieros extranjeros. Sin embargo, sigue siendo más difícil [[captar inversión]] que en otros países, y muchas startups tienen que [[dar el salto]] al extranjero para [[escalar]]. Además, la burocracia que ya sufría Carlos con su cafetería sigue siendo un obstáculo. Aun así, nadie quiere {{tirar la toalla}}: el sector está {{en racha}}.",
+"de": "Jahrelang war Spanien nicht gerade für seine Technologiefirmen bekannt. Heute gehören Barcelona und Madrid zu den am schnellsten wachsenden Startup-Ökosystemen Europas. Jeden Februar zieht der Mobile World Congress mehr als hunderttausend Fachleute nach Barcelona, und viele Gründer nutzen die Gelegenheit, internationalen Investoren ihre Ideen vorzustellen. Einige Firmen sind zu Einhörnern geworden, also zu Startups, die mit über einer Milliarde Dollar bewertet werden. Glovo, die in Barcelona gegründete Liefer-App, ist das bekannteste Beispiel. Auch Wallapop oder Cabify sind hier entstanden. Warum gerade jetzt? Die Lebensqualität und niedrigere Gehälter als in London oder Paris ziehen ausländische Ingenieure an. Es ist jedoch immer noch schwieriger als in anderen Ländern, Investitionen einzuwerben, und viele Startups müssen den Sprung ins Ausland wagen, um zu skalieren. Außerdem bleibt die Bürokratie, unter der schon Carlos mit seinem Café litt, ein Hindernis. Trotzdem will niemand das Handtuch werfen: Die Branche hat einen Lauf.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué Barcelona y Madrid atraen a ingenieros extranjeros?",
+"h": "calidad de vida, sueldos",
+"kw": [
+"calidad de vida",
+"sueldos"
+],
+"n": "Por la calidad de vida y porque los sueldos son más bajos que en Londres o París, lo que también atrae a las empresas.",
+"x": "„por“ + Nomen für Gründe; „porque“ + Satz."
+},
+{
+"q": 1,
+"p": "¿Qué dificultades siguen teniendo las startups españolas?",
+"h": "captar inversión, escalar, burocracia",
+"kw": [
+"inversión",
+"burocracia",
+"extranjero"
+],
+"n": "Les cuesta más captar inversión que en otros países, a menudo tienen que dar el salto al extranjero para escalar, y la burocracia sigue siendo un obstáculo.",
+"x": "„seguir siendo“ = weiterhin sein."
+},
+{
+"q": 1,
+"p": "Si tuvieras una startup, ¿qué problema intentarías resolver?",
+"h": "Irrealis: si tuviera …, intentaría …",
+"kw": [
+"intentaría",
+"problema"
+],
+"n": "Si tuviera una startup, intentaría resolver la gestión de deudas personales: una aplicación sencilla que te ayude a planificar pagos y ahorrar.",
+"x": "„una aplicación que te ayude“ – Relativsatz mit Subjuntivo, weil es (noch) nicht existiert."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Patagonia, el fin del mundo",
+"v": [
+{
+"t": "imponente",
+"m": "imposant, gewaltig",
+"y": "gehoben",
+"e": "El glaciar es imponente.",
+"d": "Der Gletscher ist gewaltig."
+},
+{
+"t": "el glaciar",
+"m": "der Gletscher",
+"y": "neutral",
+"e": "El glaciar Perito Moreno avanza cada día.",
+"d": "Der Perito-Moreno-Gletscher rückt jeden Tag vor."
+},
+{
+"t": "desprenderse",
+"m": "sich lösen, abbrechen",
+"y": "neutral",
+"e": "Un bloque de hielo se desprendió.",
+"d": "Ein Eisblock brach ab."
+},
+{
+"t": "a la intemperie",
+"m": "unter freiem Himmel, ungeschützt",
+"y": "gehoben",
+"e": "Dormimos a la intemperie.",
+"d": "Wir schliefen unter freiem Himmel."
+},
+{
+"t": "las inclemencias del tiempo",
+"m": "die Unbilden des Wetters",
+"y": "gehoben",
+"e": "Hay que estar preparado para las inclemencias del tiempo.",
+"d": "Man muss auf die Unbilden des Wetters vorbereitet sein."
+},
+{
+"t": "el fin del mundo",
+"m": "das Ende der Welt",
+"y": "neutral",
+"e": "Ushuaia se llama la ciudad del fin del mundo.",
+"d": "Ushuaia heißt die Stadt am Ende der Welt."
+}
+],
+"text": "La Patagonia, compartida por Argentina y Chile, es una de las regiones más salvajes del planeta. Sus paisajes son [[imponentes]]: montañas de granito, lagos de color turquesa y estepas inmensas donde se pueden recorrer cientos de kilómetros sin ver a nadie. Uno de sus mayores espectáculos es el [[glaciar]] Perito Moreno. Desde las pasarelas se escucha cómo cruje el hielo y, de vez en cuando, un bloque enorme [[se desprende]] y cae al lago con un estruendo. En Chile, el parque Torres del Paine atrae a senderistas de todo el mundo, aunque quien acampa [[a la intemperie]] debe estar preparado para las [[inclemencias del tiempo]]: el viento puede superar los cien kilómetros por hora y en un mismo día hay sol, lluvia y nieve. Más al sur, Ushuaia presume de ser la ciudad del [[fin del mundo]], punto de partida de los barcos hacia la Antártida. Como en las Canarias, uno se queda boquiabierto; aquí, además, uno aprende a ser humilde ante la naturaleza. Es un viaje que {{deja huella}}.",
+"de": "Patagonien, das sich Argentinien und Chile teilen, ist eine der wildesten Regionen der Erde. Seine Landschaften sind gewaltig: Granitberge, türkisfarbene Seen und riesige Steppen, in denen man Hunderte Kilometer zurücklegen kann, ohne jemanden zu sehen. Eines der größten Schauspiele ist der Perito-Moreno-Gletscher. Von den Stegen aus hört man das Eis knacken, und ab und zu löst sich ein riesiger Block und stürzt mit Getöse in den See. In Chile zieht der Nationalpark Torres del Paine Wanderer aus aller Welt an, doch wer unter freiem Himmel zeltet, muss auf die Unbilden des Wetters vorbereitet sein: Der Wind kann über hundert Kilometer pro Stunde erreichen, und an ein und demselben Tag gibt es Sonne, Regen und Schnee. Weiter südlich rühmt sich Ushuaia, die Stadt am Ende der Welt zu sein, Ausgangspunkt der Schiffe in die Antarktis. Wie auf den Kanaren steht man mit offenem Mund da; hier lernt man außerdem Demut vor der Natur. Es ist eine Reise, die Spuren hinterlässt.",
+"tasks": [
+{
+"p": "Ab und zu bricht ein riesiger Eisblock ab.",
+"h": "de vez en cuando; desprenderse",
+"a": [
+"De vez en cuando se desprende un enorme bloque de hielo.",
+"De vez en cuando, un bloque de hielo enorme se desprende.",
+"De vez en cuando se desprende un bloque de hielo enorme."
+],
+"n": "De vez en cuando se desprende un enorme bloque de hielo.",
+"x": "„de vez en cuando“ = ab und zu. Bei intransitiven Verben steht das Subjekt oft nach dem Verb."
+},
+{
+"p": "Wer zeltet, muss auf schlechtes Wetter vorbereitet sein.",
+"h": "quien + Indikativ; estar preparado para",
+"a": [
+"Quien acampa debe estar preparado para las inclemencias del tiempo.",
+"Quien acampa tiene que estar preparado para el mal tiempo.",
+"Quien acampa debe estar preparado para el mal tiempo."
+],
+"n": "Quien acampa debe estar preparado para las inclemencias del tiempo.",
+"x": "„quien“ = wer (verallgemeinernd). „deber + Infinitiv“ = müssen (Pflicht/Empfehlung)."
+},
+{
+"p": "Man kann Hunderte Kilometer zurücklegen, ohne jemanden zu sehen.",
+"h": "se puede; sin + Infinitiv; ver a nadie",
+"a": [
+"Se pueden recorrer cientos de kilómetros sin ver a nadie.",
+"Se puede recorrer cientos de kilómetros sin ver a nadie.",
+"Puedes recorrer cientos de kilómetros sin ver a nadie."
+],
+"n": "Se pueden recorrer cientos de kilómetros sin ver a nadie.",
+"x": "„sin ver a nadie“ – nach „sin“ steht „nadie“ (nicht „alguien“). Persönliches „a“ vor „nadie“."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Barcelona 92: el antes y el después",
+"v": [
+{
+"t": "la sede",
+"m": "der Austragungsort, Sitz",
+"y": "Fachbegriff",
+"e": "Barcelona fue elegida sede en 1986.",
+"d": "Barcelona wurde 1986 zum Austragungsort gewählt."
+},
+{
+"t": "marcar un antes y un después",
+"m": "einen Wendepunkt markieren",
+"y": "Redewendung",
+"e": "Los Juegos marcaron un antes y un después.",
+"d": "Die Spiele markierten einen Wendepunkt."
+},
+{
+"t": "el voluntario",
+"m": "der freiwillige Helfer",
+"y": "neutral",
+"e": "Participaron treinta y cinco mil voluntarios.",
+"d": "Fünfunddreißigtausend Freiwillige machten mit."
+},
+{
+"t": "dar a conocer",
+"m": "bekannt machen",
+"y": "neutral",
+"e": "Los Juegos dieron a conocer la ciudad al mundo.",
+"d": "Die Spiele machten die Stadt weltweit bekannt."
+},
+{
+"t": "la ceremonia de inauguración",
+"m": "die Eröffnungsfeier",
+"y": "neutral",
+"e": "La ceremonia de inauguración fue espectacular.",
+"d": "Die Eröffnungsfeier war spektakulär."
+},
+{
+"t": "de espaldas al mar",
+"m": "mit dem Rücken zum Meer",
+"y": "Redewendung",
+"e": "La ciudad vivía de espaldas al mar.",
+"d": "Die Stadt lebte mit dem Rücken zum Meer."
+}
+],
+"text": "Antes de 1992, Barcelona era una ciudad industrial que vivía [[de espaldas al mar]]: entre el centro y la costa había fábricas, vías de tren y zonas abandonadas. Cuando fue elegida [[sede]] de los Juegos Olímpicos, el ayuntamiento aprovechó la oportunidad para transformarla. Se construyeron playas, un paseo marítimo, nuevas rondas de circunvalación y la Villa Olímpica, que después se convirtió en un barrio residencial. La [[ceremonia de inauguración]], con un arquero que encendió el pebetero con una flecha, dio la vuelta al mundo. Más de treinta y cinco mil [[voluntarios]] ayudaron a que todo funcionara. España ganó trece medallas de oro, su mejor resultado hasta entonces. Pero el verdadero legado fue urbano: los Juegos [[dieron a conocer]] Barcelona al mundo y [[marcaron un antes y un después]] en su historia, convirtiéndola en uno de los destinos turísticos más populares de Europa. A diferencia de los Juegos que dejaron ruinas, Barcelona {{dio un giro}} positivo, aunque no sin {{mala fama}} entre algunos vecinos.",
+"de": "Vor 1992 war Barcelona eine Industriestadt, die mit dem Rücken zum Meer lebte: Zwischen Zentrum und Küste lagen Fabriken, Gleise und verlassene Gelände. Als die Stadt zum Austragungsort der Olympischen Spiele gewählt wurde, nutzte die Stadtverwaltung die Gelegenheit, sie umzugestalten. Man baute Strände, eine Strandpromenade, neue Ringstraßen und das Olympische Dorf, das später zu einem Wohnviertel wurde. Die Eröffnungsfeier, bei der ein Bogenschütze das Feuer mit einem Pfeil entzündete, ging um die Welt. Mehr als fünfunddreißigtausend Freiwillige halfen, dass alles funktionierte. Spanien gewann dreizehn Goldmedaillen, sein bis dahin bestes Ergebnis. Das eigentliche Erbe war jedoch städtebaulich: Die Spiele machten Barcelona weltweit bekannt und markierten einen Wendepunkt in seiner Geschichte, der es zu einem der beliebtesten Reiseziele Europas machte. Anders als Spiele, die Ruinen hinterließen, nahm Barcelona eine positive Wende, wenn auch bei manchen Anwohnern nicht ohne schlechten Ruf.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Cómo era Barcelona antes de 1992?",
+"h": "de espaldas al mar, industrial",
+"kw": [
+"industrial",
+"espaldas",
+"fábricas"
+],
+"n": "Era una ciudad industrial que vivía de espaldas al mar, con fábricas, vías de tren y zonas abandonadas en la costa.",
+"x": "Imperfecto für Beschreibungen in der Vergangenheit."
+},
+{
+"q": 1,
+"p": "¿Por qué se dice que los Juegos marcaron un antes y un después?",
+"h": "transformar, dar a conocer, turismo",
+"kw": [
+"transform",
+"conocer",
+"playas"
+],
+"n": "Porque transformaron la ciudad con playas, nuevas carreteras y barrios, y la dieron a conocer al mundo como destino turístico.",
+"x": "Pronomen „la“ für Barcelona: „la dieron a conocer“."
+},
+{
+"q": 1,
+"p": "¿Qué evento ha marcado un antes y un después en tu vida?",
+"h": "marcar un antes y un después",
+"kw": [
+"antes y un después",
+"cuando"
+],
+"n": "El nacimiento de mi hijo marcó un antes y un después en mi vida. Desde entonces pienso mucho más en el futuro y en organizar bien mis finanzas.",
+"x": "„desde entonces“ = seitdem."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Cuando el trabajo te desborda",
+"v": [
+{
+"t": "estar quemado",
+"m": "ausgebrannt sein",
+"y": "Umgangssprache",
+"e": "Después de tres años sin vacaciones, estaba quemado.",
+"d": "Nach drei Jahren ohne Urlaub war er ausgebrannt."
+},
+{
+"t": "estar desbordado",
+"m": "überfordert sein",
+"y": "neutral",
+"e": "Estoy desbordado de trabajo.",
+"d": "Ich bin mit Arbeit überfordert."
+},
+{
+"t": "la carga de trabajo",
+"m": "die Arbeitsbelastung",
+"y": "Fachbegriff",
+"e": "La carga de trabajo es excesiva.",
+"d": "Die Arbeitsbelastung ist zu hoch."
+},
+{
+"t": "desahogarse",
+"m": "sich Luft machen, sich aussprechen",
+"y": "Umgangssprache",
+"e": "Necesitaba desahogarme con alguien.",
+"d": "Ich musste mich bei jemandem aussprechen."
+},
+{
+"t": "poner freno a",
+"m": "bremsen, Einhalt gebieten",
+"y": "Redewendung",
+"e": "Hay que poner freno a las horas extra.",
+"d": "Man muss den Überstunden Einhalt gebieten."
+},
+{
+"t": "pedir ayuda",
+"m": "um Hilfe bitten",
+"y": "neutral",
+"e": "Pedir ayuda no es un signo de debilidad.",
+"d": "Um Hilfe zu bitten ist kein Zeichen von Schwäche."
+}
+],
+"text": "Según varias encuestas, casi la mitad de los trabajadores españoles dice sentir estrés con frecuencia, y el síndrome de estar '[[quemado]]' ya está reconocido por la Organización Mundial de la Salud. Las causas suelen ser parecidas: una [[carga de trabajo]] excesiva, plazos imposibles, la sensación de tener que estar siempre disponible en el móvil y poco reconocimiento. Al principio, uno se siente [[desbordado]] solo en momentos puntuales; con el tiempo, aparecen el insomnio, la irritabilidad y la falta de motivación. Los psicólogos insisten en que no hay que esperar a llegar al límite. El primer paso es [[desahogarse]] con alguien de confianza y reconocer el problema. Después, conviene [[poner freno a]] los hábitos que empeoran la situación: responder correos a medianoche o renunciar a las pausas. Hablar con el jefe sobre prioridades también ayuda más de lo que parece. Y si los síntomas no mejoran, [[pedir ayuda]] profesional no es un signo de debilidad. Nadie debería {{echar horas}} hasta romperse, y {{a regañadientes}} se aprende que descansar también es trabajo.",
+"de": "Mehreren Umfragen zufolge gibt fast die Hälfte der spanischen Beschäftigten an, häufig Stress zu empfinden, und das Burnout-Syndrom ist inzwischen von der Weltgesundheitsorganisation anerkannt. Die Ursachen ähneln sich meist: eine zu hohe Arbeitsbelastung, unmögliche Fristen, das Gefühl, auf dem Handy immer erreichbar sein zu müssen, und wenig Anerkennung. Anfangs fühlt man sich nur in einzelnen Momenten überfordert; mit der Zeit kommen Schlaflosigkeit, Reizbarkeit und fehlende Motivation dazu. Psychologen betonen, dass man nicht warten sollte, bis man am Limit ist. Der erste Schritt ist, sich bei einer Vertrauensperson auszusprechen und das Problem anzuerkennen. Danach sollte man den Gewohnheiten Einhalt gebieten, die die Lage verschlimmern: E-Mails um Mitternacht beantworten oder auf Pausen verzichten. Mit dem Chef über Prioritäten zu sprechen, hilft auch mehr, als man denkt. Und wenn die Symptome nicht besser werden, ist es kein Zeichen von Schwäche, professionelle Hilfe zu suchen. Niemand sollte Überstunden schieben, bis er zerbricht, und widerwillig lernt man, dass Ausruhen auch Arbeit ist.",
+"tasks": [
+{
+"p": "Ich bin in letzter Zeit mit Arbeit überfordert.",
+"h": "estar desbordado de; últimamente",
+"a": [
+"Últimamente estoy desbordado de trabajo.",
+"Estoy desbordado de trabajo últimamente.",
+"Últimamente estoy desbordada de trabajo."
+],
+"n": "Últimamente estoy desbordado de trabajo.",
+"x": "„últimamente“ = in letzter Zeit (nicht „letztendlich“!)."
+},
+{
+"p": "Man sollte nicht warten, bis man am Limit ist.",
+"h": "no hay que + esperar a + Infinitiv",
+"a": [
+"No hay que esperar a llegar al límite.",
+"No hay que esperar a estar al límite.",
+"No hay que esperar hasta llegar al límite."
+],
+"n": "No hay que esperar a llegar al límite.",
+"x": "„esperar a + Infinitiv“ = warten, bis. Bei gleichem Subjekt kein Subjuntivo nötig."
+},
+{
+"p": "Um Hilfe zu bitten ist kein Zeichen von Schwäche.",
+"h": "Infinitiv als Subjekt; pedir ayuda",
+"a": [
+"Pedir ayuda no es un signo de debilidad.",
+"Pedir ayuda no es una señal de debilidad."
+],
+"n": "Pedir ayuda no es un signo de debilidad.",
+"x": "„el signo“ und „la señal“ – beide bedeuten Zeichen. „debilidad“ = Schwäche."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "El fenómeno Pokémon GO",
+"v": [
+{
+"t": "la realidad aumentada",
+"m": "die erweiterte Realität (AR)",
+"y": "Fachbegriff",
+"e": "El juego usa realidad aumentada.",
+"d": "Das Spiel nutzt erweiterte Realität."
+},
+{
+"t": "arrasar",
+"m": "einschlagen, alles abräumen",
+"y": "Umgangssprache",
+"e": "El juego arrasó en todo el mundo.",
+"d": "Das Spiel schlug weltweit ein."
+},
+{
+"t": "el fenómeno",
+"m": "das Phänomen",
+"y": "neutral",
+"e": "Fue un fenómeno social.",
+"d": "Es war ein gesellschaftliches Phänomen."
+},
+{
+"t": "la moda pasajera",
+"m": "die vorübergehende Mode, Eintagsfliege",
+"y": "neutral",
+"e": "Muchos pensaban que sería una moda pasajera.",
+"d": "Viele dachten, es sei eine Eintagsfliege."
+},
+{
+"t": "perder fuelle",
+"m": "an Schwung verlieren",
+"y": "Redewendung",
+"e": "Después del verano, el juego perdió fuelle.",
+"d": "Nach dem Sommer verlor das Spiel an Schwung."
+},
+{
+"t": "a pie",
+"m": "zu Fuß",
+"y": "neutral",
+"e": "Hay que recorrer la ciudad a pie.",
+"d": "Man muss die Stadt zu Fuß erkunden."
+}
+],
+"text": "En el verano de 2016, algo extraño ocurrió en las ciudades de todo el mundo: miles de personas caminaban por los parques mirando el móvil, se juntaban en plazas a medianoche y gritaban de alegría frente a una fuente. Era Pokémon GO, un juego que usaba la [[realidad aumentada]] para que los jugadores atraparan Pokémon en el mundo real. El juego [[arrasó]]: en pocas semanas se descargó más de cien millones de veces y se convirtió en un auténtico [[fenómeno]] social. A diferencia de otros juegos, obligaba a salir de casa y a moverse [[a pie]]; algunos médicos incluso lo recomendaban contra el sedentarismo. También hubo problemas: accidentes de gente distraída, jugadores que entraban en propiedades privadas y quejas de vecinos. Muchos pensaron que sería una [[moda pasajera]], y es cierto que después del verano el juego [[perdió fuelle]]. Sin embargo, años después sigue teniendo millones de jugadores fieles y genera cientos de millones al año. Como los juegos retro, despierta {{nostalgia}}, y para muchos {{dejó huella}} en su forma de ver la ciudad.",
+"de": "Im Sommer 2016 geschah in Städten auf der ganzen Welt etwas Seltsames: Tausende Menschen liefen mit Blick aufs Handy durch Parks, versammelten sich um Mitternacht auf Plätzen und jubelten vor einem Brunnen. Es war Pokémon GO, ein Spiel, das erweiterte Realität nutzte, damit die Spieler Pokémon in der echten Welt fangen konnten. Das Spiel schlug ein: Innerhalb weniger Wochen wurde es über hundert Millionen Mal heruntergeladen und wurde zu einem echten gesellschaftlichen Phänomen. Anders als andere Spiele zwang es dazu, das Haus zu verlassen und sich zu Fuß zu bewegen; manche Ärzte empfahlen es sogar gegen Bewegungsmangel. Es gab aber auch Probleme: Unfälle abgelenkter Menschen, Spieler, die Privatgrundstücke betraten, und Beschwerden von Anwohnern. Viele dachten, es sei eine Eintagsfliege, und tatsächlich verlor das Spiel nach dem Sommer an Schwung. Doch Jahre später hat es immer noch Millionen treue Spieler und bringt jährlich Hunderte Millionen ein. Wie Retro-Spiele weckt es Nostalgie, und für viele hat es geprägt, wie sie die Stadt sehen.",
+"tasks": [
+{
+"q": 1,
+"p": "¿En qué se diferenciaba Pokémon GO de otros juegos?",
+"h": "realidad aumentada, a pie, salir de casa",
+"kw": [
+"salir",
+"pie",
+"real"
+],
+"n": "Obligaba a salir de casa y moverse a pie, porque usaba la realidad aumentada para atrapar Pokémon en el mundo real.",
+"x": "„obligar a + Infinitiv“ = zwingen zu."
+},
+{
+"q": 1,
+"p": "¿Fue Pokémon GO una moda pasajera? Justifica tu respuesta con el texto.",
+"h": "la moda pasajera, perder fuelle, jugadores fieles",
+"kw": [
+"fuelle",
+"millones",
+"fieles"
+],
+"n": "No del todo. Es verdad que perdió fuelle después del verano de 2016, pero años después sigue teniendo millones de jugadores fieles y genera mucho dinero.",
+"x": "„No del todo“ = nicht ganz. Gute Einleitung für nuancierte Antworten."
+},
+{
+"q": 1,
+"p": "¿Qué juego o moda arrasó cuando eras más joven? ¿Sigue existiendo?",
+"h": "arrasar, el fenómeno, la moda pasajera",
+"kw": [
+"arrasó",
+"moda"
+],
+"n": "Cuando tenía diez años arrasaron las cartas de Pokémon. Todos en el colegio las coleccionaban. No fue una moda pasajera: hoy las cartas antiguas valen una fortuna.",
+"x": "Imperfecto für Gewohnheiten („coleccionaban“), Indefinido für das Ereignis („arrasaron“)."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "El Grito de Dolores",
+"v": [
+{
+"t": "sublevarse",
+"m": "sich auflehnen, revoltieren",
+"y": "gehoben",
+"e": "Los campesinos se sublevaron.",
+"d": "Die Bauern lehnten sich auf."
+},
+{
+"t": "el grito",
+"m": "der Ruf, Schrei",
+"y": "neutral",
+"e": "El Grito marca el inicio de la independencia.",
+"d": "Der Ruf markiert den Beginn der Unabhängigkeit."
+},
+{
+"t": "la Corona",
+"m": "die Krone (Monarchie)",
+"y": "Fachbegriff",
+"e": "No querían obedecer a la Corona española.",
+"d": "Sie wollten der spanischen Krone nicht gehorchen."
+},
+{
+"t": "consumarse",
+"m": "vollendet werden",
+"y": "gehoben",
+"e": "La independencia se consumó en 1821.",
+"d": "Die Unabhängigkeit wurde 1821 vollendet."
+},
+{
+"t": "el caudillo",
+"m": "der Anführer (militärisch)",
+"y": "gehoben",
+"e": "Fue un caudillo muy popular.",
+"d": "Er war ein sehr beliebter Anführer."
+},
+{
+"t": "conmemorar",
+"m": "gedenken, feiern",
+"y": "gehoben",
+"e": "Cada año se conmemora el Grito.",
+"d": "Jedes Jahr wird des Rufs gedacht."
+}
+],
+"text": "En la madrugada del 16 de septiembre de 1810, el cura Miguel Hidalgo hizo sonar la campana de la iglesia de Dolores, un pequeño pueblo de México, y llamó a sus fieles a [[sublevarse]] contra el mal gobierno. Ese llamamiento, conocido como el [[Grito]] de Dolores, marcó el inicio de la guerra de independencia. Miles de campesinos e indígenas, cansados de la desigualdad, se unieron a Hidalgo, que se convirtió en un [[caudillo]] popular. Sin embargo, su ejército era desorganizado, y un año después fue capturado y fusilado. Paradójicamente, la independencia [[se consumó]] en 1821 gracias a un acuerdo con militares conservadores que, tras los cambios políticos en España, ya no querían depender de la [[Corona]]. Hoy, cada 15 de septiembre por la noche, el presidente de México repite el Grito desde el Palacio Nacional ante miles de personas, para [[conmemorar]] aquel momento. Como Bolívar en el sur, Hidalgo es un símbolo, aunque su {{sueño}} tampoco se cumplió del todo; la independencia {{marcó un antes y un después}}.",
+"de": "In den frühen Morgenstunden des 16. September 1810 ließ der Pfarrer Miguel Hidalgo die Glocke der Kirche von Dolores läuten, einem kleinen Dorf in Mexiko, und rief seine Gläubigen auf, sich gegen die schlechte Regierung aufzulehnen. Dieser Aufruf, bekannt als Grito de Dolores, markierte den Beginn des Unabhängigkeitskriegs. Tausende Bauern und Indigene, müde von der Ungleichheit, schlossen sich Hidalgo an, der zu einem volkstümlichen Anführer wurde. Sein Heer war jedoch unorganisiert, und ein Jahr später wurde er gefangen genommen und erschossen. Paradoxerweise wurde die Unabhängigkeit 1821 dank einer Einigung mit konservativen Militärs vollendet, die nach den politischen Veränderungen in Spanien nicht mehr von der Krone abhängen wollten. Heute wiederholt der mexikanische Präsident jedes Jahr am Abend des 15. September den Grito vom Nationalpalast aus vor Tausenden Menschen, um jenes Moments zu gedenken. Wie Bolívar im Süden ist Hidalgo ein Symbol, auch wenn sich sein Traum ebenfalls nicht ganz erfüllte; die Unabhängigkeit markierte einen Wendepunkt.",
+"tasks": [
+{
+"p": "Er rief seine Gläubigen auf, sich aufzulehnen.",
+"h": "llamar a alguien a + Infinitiv; sublevarse",
+"a": [
+"Llamó a sus fieles a sublevarse.",
+"Llamó a sus fieles a que se sublevaran.",
+"Pidió a sus fieles que se sublevaran."
+],
+"n": "Llamó a sus fieles a sublevarse.",
+"x": "„llamar a alguien a hacer algo“ = jemanden zu etwas aufrufen."
+},
+{
+"p": "Die Unabhängigkeit wurde 1821 vollendet.",
+"h": "consumarse",
+"a": [
+"La independencia se consumó en 1821.",
+"En 1821 se consumó la independencia."
+],
+"n": "La independencia se consumó en 1821.",
+"x": "Reflexive Konstruktion statt Passiv mit „fue“."
+},
+{
+"p": "Jedes Jahr gedenkt man dieses Moments.",
+"h": "conmemorar – unpersönliches se",
+"a": [
+"Cada año se conmemora aquel momento.",
+"Cada año se conmemora ese momento.",
+"Todos los años se conmemora aquel momento."
+],
+"n": "Cada año se conmemora aquel momento.",
+"x": "„conmemorar algo“ – direktes Objekt, im Deutschen Genitiv („gedenken“)."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "España, potencia solar",
+"v": [
+{
+"t": "a la vanguardia",
+"m": "an der Spitze, Vorreiter",
+"y": "gehoben",
+"e": "España está a la vanguardia de las renovables.",
+"d": "Spanien ist Vorreiter bei den Erneuerbaren."
+},
+{
+"t": "el parque eólico",
+"m": "der Windpark",
+"y": "Fachbegriff",
+"e": "Construyeron un parque eólico en la sierra.",
+"d": "Man baute einen Windpark in den Bergen."
+},
+{
+"t": "la placa solar",
+"m": "das Solarmodul",
+"y": "neutral",
+"e": "Pusimos placas solares en el tejado.",
+"d": "Wir haben Solarmodule aufs Dach gesetzt."
+},
+{
+"t": "el autoconsumo",
+"m": "der Eigenverbrauch (Solarstrom)",
+"y": "Fachbegriff",
+"e": "El autoconsumo reduce la factura de la luz.",
+"d": "Eigenverbrauch senkt die Stromrechnung."
+},
+{
+"t": "abaratar",
+"m": "verbilligen",
+"y": "neutral",
+"e": "Las renovables abaratan la electricidad.",
+"d": "Die Erneuerbaren verbilligen den Strom."
+},
+{
+"t": "la transición energética",
+"m": "die Energiewende",
+"y": "Fachbegriff",
+"e": "La transición energética crea empleo.",
+"d": "Die Energiewende schafft Arbeitsplätze."
+}
+],
+"text": "Con más de dos mil quinientas horas de sol al año en muchas regiones y vientos constantes en la meseta, España tiene condiciones ideales para las energías renovables, y por fin las está aprovechando. Hoy más de la mitad de su electricidad procede del sol, el viento y el agua, y el país se ha colocado [[a la vanguardia]] de la [[transición energética]] en Europa. En La Mancha y Andalucía se extienden enormes huertos solares, y en las sierras de Galicia y Castilla giran miles de aerogeneradores en [[parques eólicos]]. Además, cada vez más familias y empresas apuestan por el [[autoconsumo]]: instalan [[placas solares]] en el tejado y reducen su factura de la luz. Las renovables han ayudado a [[abaratar]] la electricidad en las horas de sol, algo que atrae a fábricas extranjeras. No todo es positivo, sin embargo: en algunos pueblos de la España vaciada, los vecinos protestan porque las instalaciones ocupan tierras agrícolas y cambian el paisaje. Como con el turismo, hay que {{poner límites}} y {{ponerse de acuerdo}} con quienes viven allí.",
+"de": "Mit über zweitausendfünfhundert Sonnenstunden pro Jahr in vielen Regionen und beständigem Wind auf der Hochebene hat Spanien ideale Bedingungen für erneuerbare Energien, und es nutzt sie endlich. Heute stammt mehr als die Hälfte seines Stroms aus Sonne, Wind und Wasser, und das Land hat sich an die Spitze der Energiewende in Europa gesetzt. In La Mancha und Andalusien erstrecken sich riesige Solarparks, und in den Bergen Galiciens und Kastiliens drehen sich Tausende Windräder in Windparks. Außerdem setzen immer mehr Familien und Unternehmen auf Eigenverbrauch: Sie installieren Solarmodule auf dem Dach und senken ihre Stromrechnung. Die Erneuerbaren haben geholfen, den Strom in den Sonnenstunden zu verbilligen, was ausländische Fabriken anzieht. Doch nicht alles ist positiv: In einigen Dörfern des entvölkerten Spaniens protestieren Anwohner, weil die Anlagen Ackerland belegen und die Landschaft verändern. Wie beim Tourismus muss man Grenzen setzen und sich mit denen einigen, die dort leben.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué tiene España condiciones ideales para las renovables?",
+"h": "horas de sol, viento",
+"kw": [
+"sol",
+"viento"
+],
+"n": "Porque tiene más de dos mil quinientas horas de sol al año en muchas regiones y vientos constantes en la meseta.",
+"x": "„horas de sol“ = Sonnenstunden."
+},
+{
+"q": 1,
+"p": "¿Qué es el autoconsumo y qué ventaja tiene?",
+"h": "placas solares, factura de la luz",
+"kw": [
+"placas",
+"factura"
+],
+"n": "Es producir tu propia electricidad, por ejemplo con placas solares en el tejado. La ventaja es que reduces tu factura de la luz.",
+"x": "„la factura de la luz“ = Stromrechnung („la luz“ = umgangssprachlich Strom)."
+},
+{
+"q": 1,
+"p": "¿Instalarías placas solares en tu casa? ¿Qué te frenaría?",
+"h": "el autoconsumo, abaratar, Konditional",
+"kw": [
+"instalaría",
+"coste",
+"dinero",
+"precio"
+],
+"n": "Me gustaría, porque a largo plazo abarataría mi factura. Lo que me frena es la inversión inicial: primero quiero pagar mis deudas.",
+"x": "„Lo que me frena es …“ = Was mich bremst, ist … „a largo plazo“ = langfristig."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Sevilla: Semana Santa y Feria",
+"v": [
+{
+"t": "la procesión",
+"m": "die Prozession",
+"y": "neutral",
+"e": "La procesión salió a medianoche.",
+"d": "Die Prozession zog um Mitternacht los."
+},
+{
+"t": "el paso",
+"m": "der Prozessionswagen (Heiligenfigur)",
+"y": "Fachbegriff",
+"e": "Los costaleros llevan el paso.",
+"d": "Die Träger tragen den Prozessionswagen."
+},
+{
+"t": "el fervor",
+"m": "die Inbrunst, der Eifer",
+"y": "gehoben",
+"e": "La gente reza con fervor.",
+"d": "Die Leute beten inbrünstig."
+},
+{
+"t": "la caseta",
+"m": "das Festzelt (Feria)",
+"y": "Fachbegriff",
+"e": "Muchas casetas son privadas.",
+"d": "Viele Festzelte sind privat."
+},
+{
+"t": "vestirse de flamenca",
+"m": "sich im Flamenco-Kleid anziehen",
+"y": "neutral",
+"e": "Las mujeres se visten de flamenca.",
+"d": "Die Frauen tragen Flamenco-Kleider."
+},
+{
+"t": "a rebosar",
+"m": "brechend voll",
+"y": "Umgangssprache",
+"e": "Las calles estaban a rebosar.",
+"d": "Die Straßen waren brechend voll."
+}
+],
+"text": "Sevilla vive cada primavera dos fiestas que muestran sus dos caras. Primero llega la Semana Santa. Durante siete días, más de sesenta hermandades recorren la ciudad en [[procesión]], algunas durante más de doce horas. Los [[pasos]], enormes plataformas con imágenes de Cristo y de la Virgen, pesan hasta dos toneladas y los llevan costaleros escondidos debajo, que avanzan al ritmo de la música. Las calles están [[a rebosar]], y en la madrugada del Viernes Santo, el [[fervor]] es tan intenso que incluso los no creyentes se emocionan. Dos semanas después, la ciudad cambia por completo con la Feria de Abril. En un recinto iluminado con miles de farolillos se montan más de mil [[casetas]], donde la gente come, bebe y baila sevillanas hasta el amanecer. Muchas mujeres [[se visten de flamenca]]. La mayoría de las casetas son privadas, así que lo ideal es ir con alguien de Sevilla. Igual que en las bodas, aquí se {{tira la casa por la ventana}}; y como en la Nochebuena, la familia se {{reúne}}.",
+"de": "Sevilla erlebt jeden Frühling zwei Feste, die seine zwei Gesichter zeigen. Zuerst kommt die Karwoche. Sieben Tage lang ziehen über sechzig Bruderschaften in Prozessionen durch die Stadt, manche mehr als zwölf Stunden lang. Die Pasos, riesige Plattformen mit Christus- und Marienfiguren, wiegen bis zu zwei Tonnen und werden von darunter verborgenen Trägern getragen, die im Takt der Musik vorrücken. Die Straßen sind brechend voll, und in der Nacht zum Karfreitag ist die Inbrunst so stark, dass selbst Nichtgläubige gerührt sind. Zwei Wochen später verwandelt sich die Stadt mit der Feria de Abril völlig. Auf einem mit Tausenden Lampions beleuchteten Gelände werden über tausend Festzelte aufgebaut, in denen die Leute bis zum Morgengrauen essen, trinken und Sevillanas tanzen. Viele Frauen tragen Flamenco-Kleider. Die meisten Zelte sind privat, also geht man am besten mit jemandem aus Sevilla hin. Wie bei Hochzeiten lässt man es hier richtig krachen; und wie an Heiligabend kommt die Familie zusammen.",
+"tasks": [
+{
+"p": "Die Straßen waren brechend voll.",
+"h": "estar a rebosar – Imperfecto",
+"a": [
+"Las calles estaban a rebosar.",
+"Las calles estaban llenas a rebosar."
+],
+"n": "Las calles estaban a rebosar.",
+"x": "„rebosar“ = überlaufen. „a rebosar“ = randvoll."
+},
+{
+"p": "Die Inbrunst ist so stark, dass selbst Nichtgläubige gerührt sind.",
+"h": "tan … que; incluso; emocionarse",
+"a": [
+"El fervor es tan intenso que incluso los no creyentes se emocionan.",
+"El fervor es tan fuerte que hasta los no creyentes se emocionan.",
+"El fervor es tan intenso que hasta los no creyentes se emocionan."
+],
+"n": "El fervor es tan intenso que incluso los no creyentes se emocionan.",
+"x": "„incluso“ und „hasta“ = sogar. „emocionarse“ = gerührt sein."
+},
+{
+"p": "Am besten geht man mit jemandem aus Sevilla hin.",
+"h": "lo ideal es + Infinitiv",
+"a": [
+"Lo ideal es ir con alguien de Sevilla.",
+"Lo mejor es ir con alguien de Sevilla."
+],
+"n": "Lo ideal es ir con alguien de Sevilla.",
+"x": "„lo ideal/lo mejor es + Infinitiv“ = am besten …"
+}
+]
+},
+{
+"topic": "Sport",
+"title": "El Real Madrid y las noches mágicas",
+"v": [
+{
+"t": "darse por vencido",
+"m": "sich geschlagen geben",
+"y": "neutral",
+"e": "Nunca se dan por vencidos.",
+"d": "Sie geben sich nie geschlagen."
+},
+{
+"t": "in extremis",
+"m": "in letzter Sekunde",
+"y": "gehoben",
+"e": "Empataron in extremis.",
+"d": "Sie glichen in letzter Sekunde aus."
+},
+{
+"t": "la épica",
+"m": "das Heldenhafte, die Dramatik",
+"y": "gehoben",
+"e": "Al Madrid le encanta la épica.",
+"d": "Madrid liebt die Dramatik."
+},
+{
+"t": "dar algo por perdido",
+"m": "etwas verloren geben",
+"y": "Redewendung",
+"e": "Nadie debe dar el partido por perdido.",
+"d": "Niemand darf das Spiel verloren geben."
+},
+{
+"t": "el ADN",
+"m": "die DNA (Identität)",
+"y": "Umgangssprache",
+"e": "Ganar está en el ADN del club.",
+"d": "Gewinnen liegt in der DNA des Vereins."
+},
+{
+"t": "la remontada",
+"m": "die Aufholjagd",
+"y": "neutral",
+"e": "Fue una remontada histórica.",
+"d": "Es war eine historische Aufholjagd."
+}
+],
+"text": "Pocos clubes tienen una relación tan especial con una competición como el Real Madrid con la Copa de Europa. Ha ganado quince títulos, más que nadie, y muchos de ellos de forma casi increíble. En la temporada 2021-22, el equipo parecía eliminado en varias rondas. Contra el PSG, el Chelsea y el Manchester City iba perdiendo a falta de pocos minutos, pero marcó goles [[in extremis]] y siguió adelante. Contra el City, dos goles de Rodrygo en el minuto noventa y noventa y uno forzaron la prórroga, y el Bernabéu vivió una [[remontada]] que nadie olvidará. Los aficionados hablan del '[[ADN]] Madrid': la convicción de que nunca hay que [[darse por vencido]] ni [[dar]] un partido [[por perdido]]. A sus rivales, esta [[épica]] les desespera; para los madridistas, forma parte de su identidad. Para los aficionados neutrales, es simplemente fútbol en estado puro. Ancelotti, el entrenador, resumió el secreto con calma: confianza y experiencia. Al igual que Alonso, el club nunca {{tira la toalla}}, y su historia ha {{dado a conocer}} esa mentalidad al mundo.",
+"de": "Wenige Vereine haben eine so besondere Beziehung zu einem Wettbewerb wie Real Madrid zum Europapokal. Es hat fünfzehn Titel gewonnen, mehr als jeder andere, viele davon auf fast unglaubliche Weise. In der Saison 2021/22 schien die Mannschaft in mehreren Runden ausgeschieden. Gegen PSG, Chelsea und Manchester City lag sie wenige Minuten vor Schluss zurück, erzielte aber Tore in letzter Sekunde und kam weiter. Gegen City erzwangen zwei Tore von Rodrygo in der 90. und 91. Minute die Verlängerung, und das Bernabéu erlebte eine Aufholjagd, die niemand vergessen wird. Die Fans sprechen von der „Madrid-DNA“: der Überzeugung, dass man sich nie geschlagen geben und kein Spiel verloren geben darf. Die Rivalen bringt diese Dramatik zur Verzweiflung; für die Madridistas gehört sie zu ihrer Identität. Für neutrale Fans ist es einfach Fußball in Reinform. Trainer Ancelotti fasste das Geheimnis gelassen zusammen: Vertrauen und Erfahrung. Wie Alonso wirft der Verein nie das Handtuch, und seine Geschichte hat diese Mentalität in der Welt bekannt gemacht.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué ocurrió en la temporada 2021-22 de la Champions?",
+"h": "in extremis, la remontada, eliminado",
+"kw": [
+"extremis",
+"remontada",
+"eliminado",
+"perdiendo"
+],
+"n": "El Madrid parecía eliminado varias veces, pero marcó goles in extremis contra el PSG, el Chelsea y el City y terminó ganando la competición.",
+"x": "„terminar + Gerundium“ = schließlich etwas tun."
+},
+{
+"q": 1,
+"p": "¿Qué significa el 'ADN Madrid' para los aficionados?",
+"h": "darse por vencido, dar por perdido",
+"kw": [
+"vencido",
+"perdido",
+"nunca"
+],
+"n": "Significa la convicción de que nunca hay que darse por vencido ni dar un partido por perdido.",
+"x": "„ni“ nach einer Verneinung = und auch nicht."
+},
+{
+"q": 1,
+"p": "¿Recuerdas una remontada de tu equipo? Cuéntala.",
+"h": "la remontada, in extremis, la épica",
+"kw": [
+"remontada",
+"gol",
+"perdíamos"
+],
+"n": "Sí, una vez el Gladbach perdía 0-2 en casa y en los últimos diez minutos marcó tres goles. El último llegó in extremis y el estadio se volvió loco.",
+"x": "Imperfecto für die Ausgangslage („perdía“), Indefinido für die Ereignisse („marcó“)."
+}
+]
+}
+]
