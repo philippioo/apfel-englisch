@@ -1,0 +1,858 @@
+[
+{
+"topic": "Alltag",
+"title": "Una boda española",
+"v": [
+{
+"t": "los novios",
+"m": "das Brautpaar",
+"y": "neutral",
+"e": "Los novios llegaron tarde a su propia fiesta.",
+"d": "Das Brautpaar kam zu spät zu seiner eigenen Feier."
+},
+{
+"t": "el banquete",
+"m": "das Festessen",
+"y": "neutral",
+"e": "El banquete duró cuatro horas.",
+"d": "Das Festessen dauerte vier Stunden."
+},
+{
+"t": "la barra libre",
+"m": "die offene Bar (Getränke frei)",
+"y": "Umgangssprache",
+"e": "Después de la cena hubo barra libre.",
+"d": "Nach dem Essen gab es freie Getränke."
+},
+{
+"t": "tirar la casa por la ventana",
+"m": "das Geld mit vollen Händen ausgeben",
+"y": "Redewendung",
+"e": "Para la boda tiraron la casa por la ventana.",
+"d": "Für die Hochzeit ließen sie es richtig krachen."
+},
+{
+"t": "el sobre",
+"m": "der Umschlag (Geldgeschenk)",
+"y": "Umgangssprache",
+"e": "Los invitados suelen dar un sobre.",
+"d": "Die Gäste geben meist einen Umschlag."
+},
+{
+"t": "de etiqueta",
+"m": "mit Kleiderordnung, festlich",
+"y": "gehoben",
+"e": "La boda era de etiqueta.",
+"d": "Die Hochzeit hatte eine strenge Kleiderordnung."
+}
+],
+"text": "Si te invitan a una boda en España, prepárate para un día muy largo. La ceremonia suele empezar a media tarde, y después los invitados van a una finca o a un hotel para el cóctel y el [[banquete]], que puede durar hasta cuatro horas. A diferencia de Alemania, normalmente no se hace una lista de regalos: la costumbre es dar un [[sobre]] con dinero, a menudo entre cien y doscientos euros por persona, una cantidad que debería cubrir lo que cuesta tu cubierto. Tras la cena empieza el baile, con [[barra libre]] hasta las cinco o seis de la mañana. Muchas familias [[tiran la casa por la ventana]]: una boda media cuesta más de veinte mil euros. Si la boda es [[de etiqueta]], los hombres llevan traje oscuro, y nunca hay que vestirse de blanco. Y un detalle importante: los [[novios]] siempre son los últimos en irse. Para quienes viven fuera, cuesta {{acostumbrarse a}} tanta fiesta.",
+"de": "Wenn du zu einer Hochzeit in Spanien eingeladen bist, stell dich auf einen sehr langen Tag ein. Die Zeremonie beginnt meist am späten Nachmittag, danach fahren die Gäste zu einem Landgut oder Hotel zum Empfang und zum Festessen, das bis zu vier Stunden dauern kann. Anders als in Deutschland gibt es normalerweise keine Geschenkeliste: Üblich ist ein Umschlag mit Geld, oft zwischen hundert und zweihundert Euro pro Person, ein Betrag, der die Kosten deines Gedecks decken sollte. Nach dem Essen beginnt der Tanz, mit freien Getränken bis fünf oder sechs Uhr morgens. Viele Familien lassen es richtig krachen: Eine durchschnittliche Hochzeit kostet über zwanzigtausend Euro. Wenn die Hochzeit eine Kleiderordnung hat, tragen Männer einen dunklen Anzug, und man darf sich nie weiß kleiden. Und ein wichtiges Detail: Das Brautpaar geht immer als Letztes. Wer im Ausland lebt, muss sich an so viel Feiern erst gewöhnen.",
+"tasks": [
+{
+"p": "Die Gäste geben normalerweise einen Umschlag mit Geld.",
+"h": "soler + Infinitiv; el sobre",
+"a": [
+"Los invitados suelen dar un sobre con dinero.",
+"Normalmente los invitados dan un sobre con dinero.",
+"Los invitados normalmente dan un sobre con dinero."
+],
+"n": "Los invitados suelen dar un sobre con dinero.",
+"x": "„soler“ (o→ue) + Infinitiv drückt Gewohnheit aus – sehr natürlich im Spanischen."
+},
+{
+"p": "Für die Hochzeit ließen sie es richtig krachen.",
+"h": "tirar la casa por la ventana – Indefinido",
+"a": [
+"Para la boda tiraron la casa por la ventana.",
+"Tiraron la casa por la ventana para la boda.",
+"Para la boda, tiraron la casa por la ventana."
+],
+"n": "Para la boda tiraron la casa por la ventana.",
+"x": "Wörtlich: „das Haus aus dem Fenster werfen“ – keine Kosten scheuen."
+},
+{
+"p": "Das Brautpaar ist immer das Letzte, das geht.",
+"h": "ser los últimos en + Infinitiv",
+"a": [
+"Los novios siempre son los últimos en irse.",
+"Los novios son siempre los últimos en irse.",
+"Los novios siempre son los últimos en marcharse."
+],
+"n": "Los novios siempre son los últimos en irse.",
+"x": "„ser el primero/último EN + Infinitiv“ – mit „en“, nicht „que“."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Desarrollar un juego en solitario",
+"v": [
+{
+"t": "en solitario",
+"m": "allein, im Alleingang",
+"y": "neutral",
+"e": "Desarrolló el juego en solitario.",
+"d": "Er entwickelte das Spiel im Alleingang."
+},
+{
+"t": "el micromecenazgo",
+"m": "das Crowdfunding",
+"y": "Fachbegriff",
+"e": "Financió el proyecto con micromecenazgo.",
+"d": "Er finanzierte das Projekt per Crowdfunding."
+},
+{
+"t": "el presupuesto",
+"m": "das Budget",
+"y": "neutral",
+"e": "Tenía un presupuesto muy pequeño.",
+"d": "Er hatte ein sehr kleines Budget."
+},
+{
+"t": "lanzar",
+"m": "veröffentlichen, herausbringen",
+"y": "Fachbegriff",
+"e": "Lanzaron el juego en Steam.",
+"d": "Sie veröffentlichten das Spiel auf Steam."
+},
+{
+"t": "las reseñas",
+"m": "die Rezensionen, Bewertungen",
+"y": "neutral",
+"e": "El juego tiene reseñas muy positivas.",
+"d": "Das Spiel hat sehr positive Bewertungen."
+},
+{
+"t": "contra viento y marea",
+"m": "allen Widrigkeiten zum Trotz",
+"y": "Redewendung",
+"e": "Siguió adelante contra viento y marea.",
+"d": "Er machte allen Widrigkeiten zum Trotz weiter."
+}
+],
+"text": "Detrás de muchos juegos independientes no hay un gran estudio, sino una sola persona. Desarrollar un videojuego [[en solitario]] significa ser a la vez programador, artista, músico y responsable de marketing. El [[presupuesto]] suele ser mínimo, así que muchos creadores recurren al [[micromecenazgo]]: presentan su idea en plataformas como Kickstarter y los futuros jugadores pagan por adelantado. Uno de los casos más famosos es el de Stardew Valley, creado por un solo desarrollador estadounidense durante más de cuatro años, trabajando hasta doce horas al día. Cuando por fin lo [[lanzó]] en 2016, las [[reseñas]] fueron excelentes, y hoy ha vendido más de cuarenta millones de copias. Pero por cada éxito hay cientos de proyectos que nunca se terminan. Quienes lo consiguen suelen tener una combinación de talento, {{constancia}} y mucha paciencia: siguen adelante [[contra viento y marea]], aunque nadie crea en ellos. Por eso, cuando juegas un juego indie, piensa en las horas que alguien {{echó}} por él.",
+"de": "Hinter vielen Indie-Spielen steckt kein großes Studio, sondern eine einzige Person. Ein Videospiel im Alleingang zu entwickeln bedeutet, gleichzeitig Programmierer, Künstler, Musiker und Marketingverantwortlicher zu sein. Das Budget ist meist minimal, daher greifen viele Entwickler auf Crowdfunding zurück: Sie stellen ihre Idee auf Plattformen wie Kickstarter vor, und die künftigen Spieler zahlen im Voraus. Einer der berühmtesten Fälle ist Stardew Valley, das ein einziger amerikanischer Entwickler über mehr als vier Jahre erschuf, mit bis zu zwölf Stunden Arbeit am Tag. Als er es 2016 endlich veröffentlichte, waren die Bewertungen hervorragend, und heute hat es mehr als vierzig Millionen Exemplare verkauft. Doch auf jeden Erfolg kommen Hunderte Projekte, die nie fertig werden. Wer es schafft, hat meist eine Mischung aus Talent, Beständigkeit und viel Geduld: Diese Leute machen allen Widrigkeiten zum Trotz weiter, auch wenn niemand an sie glaubt. Denk also beim Spielen eines Indie-Spiels an die Stunden, die jemand hineingesteckt hat.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué significa desarrollar un juego en solitario?",
+"h": "programador, artista, músico",
+"kw": [
+"programador",
+"artista",
+"todo"
+],
+"n": "Significa hacerlo todo uno mismo: programar, dibujar, componer la música y ocuparse del marketing.",
+"x": "„uno mismo“ = man selbst. „ocuparse de“ = sich kümmern um."
+},
+{
+"q": 1,
+"p": "¿Cómo funciona el micromecenazgo?",
+"h": "presentar la idea, pagar por adelantado",
+"kw": [
+"pagan",
+"adelantado",
+"idea"
+],
+"n": "El creador presenta su idea en una plataforma, y los futuros jugadores pagan por adelantado para financiar el proyecto.",
+"x": "„por adelantado“ = im Voraus (Synonym: de antemano)."
+},
+{
+"q": 1,
+"p": "¿Hay algún proyecto que hayas sacado adelante contra viento y marea?",
+"h": "contra viento y marea, la constancia",
+"kw": [
+"proyecto",
+"conseguí",
+"logré"
+],
+"n": "Sí, este año empecé a perder peso y a ordenar mis finanzas. Hubo semanas difíciles, pero seguí contra viento y marea y ya veo resultados.",
+"x": "„empezar a + Infinitiv“. „ya veo“ = ich sehe schon."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Córdoba, la joya de Al-Ándalus",
+"v": [
+{
+"t": "el esplendor",
+"m": "die Blütezeit, der Glanz",
+"y": "gehoben",
+"e": "Córdoba vivió su máximo esplendor en el siglo X.",
+"d": "Córdoba erlebte seine höchste Blüte im 10. Jahrhundert."
+},
+{
+"t": "florecer",
+"m": "aufblühen",
+"y": "gehoben",
+"e": "La ciencia floreció en la ciudad.",
+"d": "Die Wissenschaft blühte in der Stadt auf."
+},
+{
+"t": "el califato",
+"m": "das Kalifat",
+"y": "Fachbegriff",
+"e": "El califato de Córdoba era muy poderoso.",
+"d": "Das Kalifat von Córdoba war sehr mächtig."
+},
+{
+"t": "traducir",
+"m": "übersetzen",
+"y": "neutral",
+"e": "Tradujeron textos griegos al árabe.",
+"d": "Sie übersetzten griechische Texte ins Arabische."
+},
+{
+"t": "la decadencia",
+"m": "der Niedergang",
+"y": "gehoben",
+"e": "Después llegó la decadencia.",
+"d": "Danach kam der Niedergang."
+},
+{
+"t": "fragmentarse",
+"m": "zerfallen, sich aufsplittern",
+"y": "gehoben",
+"e": "El califato se fragmentó en reinos pequeños.",
+"d": "Das Kalifat zerfiel in kleine Königreiche."
+}
+],
+"text": "En el siglo X, Córdoba era probablemente la ciudad más grande y moderna de Europa occidental. Como capital del [[califato]] omeya, vivía su máximo [[esplendor]]: tenía calles iluminadas por la noche, cientos de baños públicos y una biblioteca con unos cuatrocientos mil libros, en una época en la que la mayoría de las bibliotecas europeas tenían unas pocas docenas. La ciencia, la medicina y la filosofía [[florecieron]]. Sabios musulmanes, judíos y cristianos [[tradujeron]] obras de la Antigüedad griega, que más tarde llegaron al resto de Europa. Pensadores como Averroes y Maimónides nacieron en esta ciudad. Su símbolo más famoso es la Mezquita, con su bosque de columnas y arcos rojos y blancos. Sin embargo, a principios del siglo XI, las luchas por el poder provocaron la [[decadencia]]: el califato [[se fragmentó]] en pequeños reinos rivales, más fáciles de conquistar para los cristianos. Como en Granada, quedó un {{legado}} enorme; quien visita la Mezquita hoy suele {{quedarse boquiabierto}}.",
+"de": "Im 10. Jahrhundert war Córdoba wahrscheinlich die größte und modernste Stadt Westeuropas. Als Hauptstadt des Kalifats der Umayyaden erlebte sie ihre höchste Blüte: Sie hatte nachts beleuchtete Straßen, Hunderte öffentliche Bäder und eine Bibliothek mit rund vierhunderttausend Büchern, zu einer Zeit, als die meisten europäischen Bibliotheken ein paar Dutzend hatten. Wissenschaft, Medizin und Philosophie blühten auf. Muslimische, jüdische und christliche Gelehrte übersetzten Werke der griechischen Antike, die später ins übrige Europa gelangten. Denker wie Averroes und Maimonides wurden in dieser Stadt geboren. Ihr berühmtestes Symbol ist die Mezquita mit ihrem Säulenwald und den rot-weißen Bögen. Doch Anfang des 11. Jahrhunderts führten Machtkämpfe zum Niedergang: Das Kalifat zerfiel in kleine rivalisierende Königreiche, die für die Christen leichter zu erobern waren. Wie in Granada blieb ein enormes Erbe; wer heute die Mezquita besucht, steht meist mit offenem Mund da.",
+"tasks": [
+{
+"p": "Die Wissenschaft blühte in Córdoba auf.",
+"h": "florecer – Indefinido",
+"a": [
+"La ciencia floreció en Córdoba.",
+"En Córdoba floreció la ciencia.",
+"En Córdoba, la ciencia floreció."
+],
+"n": "En Córdoba floreció la ciencia.",
+"x": "Im Spanischen steht das Subjekt oft nach dem Verb, wenn eine Ortsangabe vorn steht."
+},
+{
+"p": "Sie übersetzten griechische Texte ins Arabische.",
+"h": "traducir – unregelmäßiges Indefinido (-duje)",
+"a": [
+"Tradujeron textos griegos al árabe.",
+"Ellos tradujeron textos griegos al árabe."
+],
+"n": "Tradujeron textos griegos al árabe.",
+"x": "Verben auf -ducir: traduje, tradujiste, tradujo, tradujimos, tradujeron (ohne i!)."
+},
+{
+"p": "Das Kalifat zerfiel in kleine Königreiche.",
+"h": "fragmentarse en",
+"a": [
+"El califato se fragmentó en pequeños reinos.",
+"El califato se fragmentó en reinos pequeños."
+],
+"n": "El califato se fragmentó en pequeños reinos.",
+"x": "„pequeños reinos“: Adjektiv vor dem Nomen betont eher die Eigenschaft – beide Stellungen sind möglich."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "La fuga de cerebros",
+"v": [
+{
+"t": "la fuga de cerebros",
+"m": "die Abwanderung von Fachkräften (Braindrain)",
+"y": "Fachbegriff",
+"e": "La fuga de cerebros preocupa al gobierno.",
+"d": "Der Braindrain beunruhigt die Regierung."
+},
+{
+"t": "la precariedad",
+"m": "die prekäre Lage, Unsicherheit",
+"y": "gehoben",
+"e": "La precariedad laboral afecta a los jóvenes.",
+"d": "Prekäre Arbeitsverhältnisse betreffen die Jungen."
+},
+{
+"t": "el contrato temporal",
+"m": "der befristete Vertrag",
+"y": "Fachbegriff",
+"e": "Encadenó contratos temporales.",
+"d": "Er hangelte sich von einem befristeten Vertrag zum nächsten."
+},
+{
+"t": "mileurista",
+"m": "jemand, der ca. 1000 € verdient",
+"y": "Umgangssprache",
+"e": "Ser mileurista ya es casi un lujo.",
+"d": "Tausend Euro zu verdienen ist schon fast Luxus."
+},
+{
+"t": "emigrar",
+"m": "auswandern",
+"y": "neutral",
+"e": "Emigró a Alemania en 2013.",
+"d": "Sie wanderte 2013 nach Deutschland aus."
+},
+{
+"t": "atraer",
+"m": "anziehen, anlocken",
+"y": "neutral",
+"e": "Hay que atraer talento de vuelta.",
+"d": "Man muss Talente zurückholen."
+}
+],
+"text": "Tras la crisis de 2008, miles de jóvenes españoles con títulos universitarios no encontraban trabajo, o solo conseguían [[contratos temporales]] mal pagados. A la generación de los treinta se la llamó [[mileurista]], porque con suerte ganaban mil euros al mes; poco después, incluso eso parecía un lujo. Ante esta [[precariedad]], muchos decidieron [[emigrar]]. Ingenieros, médicos y enfermeras se fueron a Alemania, el Reino Unido o los Países Bajos, donde los sueldos eran el doble. Los medios hablaron de una [[fuga de cerebros]]: España había invertido en su formación, y otros países se beneficiaban de ella. Hoy la situación ha mejorado algo, y el gobierno ofrece ventajas fiscales para [[atraer]] a los que se fueron. Sin embargo, muchos dudan en volver: han formado una familia fuera y temen la {{escasez}} de buenos empleos. Como dice una ingeniera que vive en Múnich: 'Echo de menos el sol, pero aquí no tengo que {{echar horas}} gratis.'",
+"de": "Nach der Krise 2008 fanden Tausende junge Spanier mit Uniabschluss keine Arbeit oder bekamen nur schlecht bezahlte befristete Verträge. Die Generation der Dreißigjährigen nannte man „Mileuristas“, weil sie mit Glück tausend Euro im Monat verdienten; kurz darauf wirkte selbst das wie Luxus. Angesichts dieser prekären Lage beschlossen viele auszuwandern. Ingenieure, Ärzte und Pflegekräfte gingen nach Deutschland, Großbritannien oder in die Niederlande, wo die Gehälter doppelt so hoch waren. Die Medien sprachen von einem Braindrain: Spanien hatte in ihre Ausbildung investiert, und andere Länder profitierten davon. Heute hat sich die Lage etwas verbessert, und die Regierung bietet Steuervorteile, um die Ausgewanderten zurückzuholen. Viele zögern jedoch zurückzukehren: Sie haben im Ausland eine Familie gegründet und fürchten den Mangel an guten Jobs. Wie eine Ingenieurin sagt, die in München lebt: „Ich vermisse die Sonne, aber hier muss ich keine unbezahlten Überstunden schieben.“",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué emigraron tantos jóvenes españoles después de 2008?",
+"h": "la precariedad, contratos temporales, sueldos",
+"kw": [
+"trabajo",
+"sueldo",
+"temporal"
+],
+"n": "Porque no encontraban trabajo o solo tenían contratos temporales mal pagados, y en otros países los sueldos eran mucho más altos.",
+"x": "Imperfecto für die Hintergrundsituation: „no encontraban“."
+},
+{
+"q": 1,
+"p": "¿Qué es la 'fuga de cerebros' y por qué es un problema para España?",
+"h": "formación, beneficiarse",
+"kw": [
+"formación",
+"otros países"
+],
+"n": "Es la emigración de personas muy formadas. Es un problema porque España paga su formación, pero otros países se benefician de su trabajo.",
+"x": "„beneficiarse de“ = profitieren von."
+},
+{
+"q": 1,
+"p": "¿Te irías a trabajar a otro país? ¿Con qué condiciones?",
+"h": "emigrar, atraer, Konditional",
+"kw": [
+"iría",
+"sueldo",
+"país"
+],
+"n": "Me iría si el sueldo fuera mucho mejor y pudiera llevar a mi familia. Pero ahora mismo prefiero quedarme y crecer en mi empresa.",
+"x": "Konditional + „si + Subjuntivo Imperfecto“: „Me iría si … fuera“."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Buenos Aires, la ciudad del tango",
+"v": [
+{
+"t": "porteño",
+"m": "aus Buenos Aires",
+"y": "neutral",
+"e": "Los porteños hablan con mucho acento.",
+"d": "Die Leute aus Buenos Aires sprechen mit starkem Akzent."
+},
+{
+"t": "perderse por",
+"m": "(absichtlich) umherstreifen in",
+"y": "Umgangssprache",
+"e": "Me encanta perderme por sus calles.",
+"d": "Ich liebe es, durch ihre Straßen zu streifen."
+},
+{
+"t": "la milonga",
+"m": "die Milonga (Tanzabend für Tango)",
+"y": "Fachbegriff",
+"e": "Fuimos a una milonga en San Telmo.",
+"d": "Wir gingen zu einer Milonga in San Telmo."
+},
+{
+"t": "el asado",
+"m": "das Grillfest, Asado",
+"y": "neutral",
+"e": "El domingo hicimos un asado.",
+"d": "Am Sonntag haben wir gegrillt."
+},
+{
+"t": "el voseo",
+"m": "das Duzen mit „vos“",
+"y": "Fachbegriff",
+"e": "En Argentina se usa el voseo.",
+"d": "In Argentinien duzt man mit „vos“."
+},
+{
+"t": "el colectivo",
+"m": "der Stadtbus (Argentinien)",
+"y": "Umgangssprache",
+"e": "Tomamos el colectivo hasta La Boca.",
+"d": "Wir nahmen den Bus bis La Boca."
+}
+],
+"text": "Buenos Aires tiene algo de París, algo de Madrid y algo completamente propio. Lo mejor es [[perderse por]] sus barrios: San Telmo, con sus casas antiguas y su mercado de antigüedades los domingos; La Boca, con sus casas de colores; o Palermo, lleno de cafés y parques. Para moverse por la ciudad, los [[porteños]] usan el subte o el [[colectivo]], como llaman al autobús. Algo que sorprende a los españoles es el [[voseo]]: en lugar de 'tú tienes', aquí se dice 'vos tenés'. Por la noche, no te pierdas una [[milonga]], donde parejas de todas las edades bailan tango hasta la madrugada; aunque no sepas bailar, mirar ya es un espectáculo. Y si te invitan a un [[asado]], acepta: la carne argentina tiene fama mundial y la comida dura horas. Un consejo: la economía es inestable y los precios cambian rápido, así que infórmate antes. Como en Cuba, también aquí hay muchos {{contrastes}}, y a veces {{chocan}}.",
+"de": "Buenos Aires hat etwas von Paris, etwas von Madrid und etwas ganz Eigenes. Am besten streift man durch die Viertel: San Telmo mit seinen alten Häusern und dem sonntäglichen Antiquitätenmarkt; La Boca mit seinen bunten Häusern; oder Palermo voller Cafés und Parks. Um sich in der Stadt zu bewegen, nutzen die Porteños die U-Bahn („Subte“) oder den „Colectivo“, wie sie den Bus nennen. Was Spanier überrascht, ist der Voseo: Statt „tú tienes“ sagt man hier „vos tenés“. Lass dir abends keine Milonga entgehen, wo Paare jeden Alters bis in die frühen Morgenstunden Tango tanzen; auch wenn du nicht tanzen kannst, ist schon das Zuschauen ein Spektakel. Und wenn du zu einem Asado eingeladen wirst, sag zu: Argentinisches Fleisch ist weltberühmt, und das Essen dauert Stunden. Ein Tipp: Die Wirtschaft ist instabil und die Preise ändern sich schnell, also informier dich vorher. Wie in Kuba gibt es auch hier viele Gegensätze, und manchmal prallen sie aufeinander.",
+"tasks": [
+{
+"p": "Ich liebe es, durch ihre Straßen zu streifen.",
+"h": "encantar + perderse por",
+"a": [
+"Me encanta perderme por sus calles.",
+"Me encanta perderme por las calles."
+],
+"n": "Me encanta perderme por sus calles.",
+"x": "„encantar“ wie „gustar“. Reflexivpronomen am Infinitiv: „perderme“."
+},
+{
+"p": "Auch wenn du nicht tanzen kannst, lohnt sich das Zuschauen.",
+"h": "aunque + Subjuntivo; merecer/valer la pena",
+"a": [
+"Aunque no sepas bailar, mirar vale la pena.",
+"Aunque no sepas bailar, vale la pena mirar.",
+"Aunque no sepas bailar, merece la pena mirar."
+],
+"n": "Aunque no sepas bailar, vale la pena mirar.",
+"x": "„aunque + Subjuntivo“ = auch wenn (hypothetisch). „saber bailar“ = tanzen können."
+},
+{
+"p": "Wir nahmen den Bus bis La Boca.",
+"h": "tomar el colectivo",
+"a": [
+"Tomamos el colectivo hasta La Boca.",
+"Cogimos el colectivo hasta La Boca.",
+"Tomamos el autobús hasta La Boca."
+],
+"n": "Tomamos el colectivo hasta La Boca.",
+"x": "In Argentinien NIE „coger“ verwenden (dort vulgär) – „tomar“ ist sicher."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "El Cholo Simeone y el Atlético",
+"v": [
+{
+"t": "partido a partido",
+"m": "von Spiel zu Spiel",
+"y": "Redewendung",
+"e": "Vamos partido a partido.",
+"d": "Wir denken von Spiel zu Spiel."
+},
+{
+"t": "plantar cara a",
+"m": "die Stirn bieten",
+"y": "Redewendung",
+"e": "El Atlético plantó cara a los grandes.",
+"d": "Atlético bot den Großen die Stirn."
+},
+{
+"t": "el banquillo",
+"m": "die Trainerbank, Ersatzbank",
+"y": "Fachbegriff",
+"e": "Lleva más de diez años en el banquillo.",
+"d": "Er sitzt seit über zehn Jahren auf der Trainerbank."
+},
+{
+"t": "aguerrido",
+"m": "kampfstark, abgehärtet",
+"y": "gehoben",
+"e": "Es un equipo aguerrido.",
+"d": "Es ist eine kampfstarke Mannschaft."
+},
+{
+"t": "sufrir",
+"m": "leiden",
+"y": "neutral",
+"e": "Al Atleti le gusta sufrir.",
+"d": "Atleti leidet gern."
+},
+{
+"t": "el planteamiento",
+"m": "die taktische Ausrichtung",
+"y": "Fachbegriff",
+"e": "Su planteamiento es muy defensivo.",
+"d": "Seine taktische Ausrichtung ist sehr defensiv."
+}
+],
+"text": "Cuando Diego 'el Cholo' Simeone llegó al [[banquillo]] del Atlético de Madrid en 2011, el club vivía a la sombra del Real Madrid y del Barça. El argentino cambió su historia. Con un [[planteamiento]] defensivo, mucha intensidad y un equipo [[aguerrido]], el Atlético empezó a [[plantar cara a]] los grandes. En 2014 ganó la Liga en la última jornada en el Camp Nou, y llegó dos veces a la final de la Champions, aunque las perdió ambas contra el Madrid. Su filosofía se resume en una frase famosa: '[[Partido a partido]]'. No hay que pensar en el título, sino solo en el próximo rival. Los aficionados atléticos tienen fama de [[sufrir]] más que nadie, pero también de ser los más fieles. Simeone es hoy uno de los entrenadores mejor pagados del mundo y lleva más de una década en el club, algo casi único en el fútbol moderno. Para muchos, él {{tomó el relevo}} de una tradición de lucha. Como en Gladbach, la {{afición}} es el alma del club.",
+"de": "Als Diego „el Cholo“ Simeone 2011 auf die Trainerbank von Atlético Madrid kam, stand der Verein im Schatten von Real Madrid und Barça. Der Argentinier veränderte seine Geschichte. Mit einer defensiven Ausrichtung, viel Intensität und einer kampfstarken Mannschaft begann Atlético, den Großen die Stirn zu bieten. 2014 gewann es am letzten Spieltag im Camp Nou die Meisterschaft und erreichte zweimal das Champions-League-Finale, verlor aber beide gegen Real. Seine Philosophie lässt sich in einem berühmten Satz zusammenfassen: „Von Spiel zu Spiel.“ Man soll nicht an den Titel denken, sondern nur an den nächsten Gegner. Die Atlético-Fans gelten als die, die mehr leiden als alle anderen, aber auch als die treuesten. Simeone ist heute einer der bestbezahlten Trainer der Welt und seit über einem Jahrzehnt im Verein, was im modernen Fußball fast einzigartig ist. Für viele hat er das Erbe einer Kämpfertradition angetreten. Wie in Gladbach sind die Fans die Seele des Vereins.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Cómo cambió Simeone al Atlético de Madrid?",
+"h": "planteamiento, aguerrido, plantar cara",
+"kw": [
+"plantar cara",
+"defensiv",
+"intensidad"
+],
+"n": "Con un planteamiento defensivo y mucha intensidad, convirtió al Atlético en un equipo aguerrido que planta cara a los grandes.",
+"x": "„convertir a alguien en“ = jemanden zu etwas machen."
+},
+{
+"q": 1,
+"p": "¿Qué significa la filosofía 'partido a partido'?",
+"h": "próximo rival, título",
+"kw": [
+"próximo",
+"rival",
+"título"
+],
+"n": "Significa no pensar en el título ni en el futuro, sino solo en el próximo rival.",
+"x": "„no … ni …, sino …“ = weder … noch …, sondern …"
+},
+{
+"q": 1,
+"p": "¿Podrías aplicar 'partido a partido' a tus propios objetivos? ¿Cómo?",
+"h": "partido a partido, sufrir",
+"kw": [
+"partido a partido",
+"semana",
+"objetivo"
+],
+"n": "Sí. Con mis deudas y mi peso intento ir partido a partido: no pienso en el objetivo final, sino en cumplir mi plan cada semana.",
+"x": "„intentar + Infinitiv“. „cumplir un plan“ = einen Plan einhalten."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Ir de tapas",
+"v": [
+{
+"t": "ir de tapas",
+"m": "Tapas essen gehen (von Bar zu Bar)",
+"y": "Umgangssprache",
+"e": "Los viernes vamos de tapas.",
+"d": "Freitags gehen wir Tapas essen."
+},
+{
+"t": "la caña",
+"m": "das kleine Bier vom Fass",
+"y": "Umgangssprache",
+"e": "Ponme una caña, por favor.",
+"d": "Ein kleines Bier, bitte."
+},
+{
+"t": "la ración",
+"m": "die Portion (größer als eine Tapa)",
+"y": "neutral",
+"e": "Pedimos una ración de calamares.",
+"d": "Wir bestellten eine Portion Calamares."
+},
+{
+"t": "picar",
+"m": "naschen, eine Kleinigkeit essen",
+"y": "Umgangssprache",
+"e": "¿Pedimos algo para picar?",
+"d": "Bestellen wir etwas zum Knabbern?"
+},
+{
+"t": "invitar a alguien",
+"m": "jemanden einladen (bezahlen)",
+"y": "neutral",
+"e": "Hoy te invito yo.",
+"d": "Heute lade ich dich ein."
+},
+{
+"t": "pagar a medias",
+"m": "halbe-halbe machen",
+"y": "Umgangssprache",
+"e": "¿Pagamos a medias?",
+"d": "Machen wir halbe-halbe?"
+}
+],
+"text": "[[Ir de tapas]] es mucho más que comer: es una forma de vida. La idea es ir de bar en bar con amigos, tomar algo de pie en la barra y [[picar]] un poco en cada sitio. En muchos bares de Granada o León, si pides una [[caña]] o un vino, te ponen una tapa gratis; en otras ciudades se paga aparte. Si tenéis más hambre, podéis pedir una [[ración]], que es más grande y se comparte en el centro de la mesa. Hay algunas normas no escritas. En España no es habitual que cada uno pague lo suyo: normalmente una persona [[invita a]] todos en un bar y otra paga la siguiente ronda. Entre amigos también es común [[pagar a medias]] al final. Y no te preocupes por las servilletas en el suelo: en algunos bares tradicionales, es señal de que la comida es buena. Eso sí, vete con hambre y sin prisa. Como en el Atleti, se va {{partido a partido}}: bar a bar. Después, más de uno necesita {{echarse una siesta}}.",
+"de": "Tapas essen gehen ist viel mehr als essen: Es ist eine Lebensart. Die Idee ist, mit Freunden von Bar zu Bar zu ziehen, im Stehen an der Theke etwas zu trinken und überall ein bisschen zu naschen. In vielen Bars in Granada oder León bekommt man zu einem kleinen Bier oder einem Wein eine Tapa gratis; in anderen Städten zahlt man extra. Wenn ihr mehr Hunger habt, könnt ihr eine Ración bestellen, die größer ist und in der Mitte des Tisches geteilt wird. Es gibt einige ungeschriebene Regeln. In Spanien ist es nicht üblich, dass jeder für sich zahlt: Normalerweise lädt in einer Bar eine Person alle ein, und eine andere zahlt die nächste Runde. Unter Freunden ist es auch üblich, am Ende halbe-halbe zu machen. Und keine Sorge wegen der Servietten auf dem Boden: In manchen traditionellen Bars ist das ein Zeichen, dass das Essen gut ist. Aber geh hungrig und ohne Eile hin. Wie bei Atleti geht man von Spiel zu Spiel: von Bar zu Bar. Danach braucht so mancher einen Mittagsschlaf.",
+"tasks": [
+{
+"p": "Heute lade ich dich ein.",
+"h": "invitar – Subjektpronomen zur Betonung",
+"a": [
+"Hoy te invito yo.",
+"Hoy invito yo.",
+"Hoy te invito."
+],
+"n": "Hoy te invito yo.",
+"x": "„yo“ am Ende betont: ICH zahle. „invitar“ heißt in der Bar immer „bezahlen“."
+},
+{
+"p": "Es ist nicht üblich, dass jeder für sich zahlt.",
+"h": "no es habitual que + Subjuntivo",
+"a": [
+"No es habitual que cada uno pague lo suyo.",
+"No es normal que cada uno pague lo suyo.",
+"No es habitual que cada uno pague por separado."
+],
+"n": "No es habitual que cada uno pague lo suyo.",
+"x": "Unpersönliche Wertung + „que“ → Subjuntivo: „que cada uno pague“."
+},
+{
+"p": "Bestellen wir etwas zum Knabbern?",
+"h": "pedir algo para picar",
+"a": [
+"¿Pedimos algo para picar?",
+"¿Pedimos algo de picar?"
+],
+"n": "¿Pedimos algo para picar?",
+"x": "Vorschlag mit Präsens in Frageform: „¿Pedimos …?“ = Sollen wir … bestellen?"
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "La guerra de las consolas",
+"v": [
+{
+"t": "la exclusiva",
+"m": "der Exklusivtitel",
+"y": "Fachbegriff",
+"e": "Zelda es una exclusiva de Nintendo.",
+"d": "Zelda ist ein Nintendo-Exklusivtitel."
+},
+{
+"t": "la consola portátil",
+"m": "die Handheld-Konsole",
+"y": "Fachbegriff",
+"e": "La Switch es también una consola portátil.",
+"d": "Die Switch ist auch eine Handheld-Konsole."
+},
+{
+"t": "salir a la venta",
+"m": "auf den Markt kommen",
+"y": "neutral",
+"e": "La consola salió a la venta en junio.",
+"d": "Die Konsole kam im Juni auf den Markt."
+},
+{
+"t": "el catálogo",
+"m": "das Spieleangebot, der Katalog",
+"y": "neutral",
+"e": "Tiene un catálogo enorme.",
+"d": "Sie hat ein riesiges Spieleangebot."
+},
+{
+"t": "apostar por",
+"m": "setzen auf",
+"y": "Umgangssprache",
+"e": "Microsoft apuesta por la suscripción.",
+"d": "Microsoft setzt auf das Abo."
+},
+{
+"t": "la retrocompatibilidad",
+"m": "die Abwärtskompatibilität",
+"y": "Fachbegriff",
+"e": "La retrocompatibilidad es muy importante.",
+"d": "Die Abwärtskompatibilität ist sehr wichtig."
+}
+],
+"text": "Desde hace décadas, Nintendo, Sony y Microsoft compiten por los jugadores, y cada una [[apuesta por]] una estrategia diferente. Sony, con PlayStation, se centra en grandes [[exclusivas]] narrativas como God of War o The Last of Us, que solo se pueden jugar en su consola. Microsoft, en cambio, apuesta por la suscripción: con Game Pass, los jugadores pagan una cuota mensual y acceden a un [[catálogo]] de cientos de juegos, y además ha empezado a lanzar sus títulos también en otras plataformas. Nintendo va por su propio camino. Su Switch, que [[salió a la venta]] en 2017, es a la vez [[consola portátil]] y de sobremesa, y vendió más de 140 millones de unidades. Su sucesora, la Switch 2, mantiene la [[retrocompatibilidad]], algo que los jugadores valoran mucho. ¿Quién gana la guerra? Depende de lo que busques: historias épicas, variedad o diversión para toda la familia. Al final, los jugadores salen ganando cuando hay competencia, como cuando un equipo {{planta cara}} a otro.",
+"de": "Seit Jahrzehnten konkurrieren Nintendo, Sony und Microsoft um die Spieler, und jede Firma setzt auf eine andere Strategie. Sony konzentriert sich mit PlayStation auf große erzählerische Exklusivtitel wie God of War oder The Last of Us, die man nur auf ihrer Konsole spielen kann. Microsoft dagegen setzt auf das Abo: Mit dem Game Pass zahlen Spieler eine Monatsgebühr und haben Zugang zu einem Katalog von Hunderten Spielen, und außerdem bringt Microsoft seine Titel inzwischen auch auf anderen Plattformen heraus. Nintendo geht seinen eigenen Weg. Seine Switch, die 2017 auf den Markt kam, ist zugleich Handheld- und Heimkonsole und verkaufte sich über 140 Millionen Mal. Ihre Nachfolgerin, die Switch 2, bleibt abwärtskompatibel, was Spieler sehr schätzen. Wer gewinnt den Krieg? Das hängt davon ab, was du suchst: epische Geschichten, Vielfalt oder Spaß für die ganze Familie. Am Ende gewinnen die Spieler, wenn es Konkurrenz gibt, wie wenn ein Team einem anderen die Stirn bietet.",
+"tasks": [
+{
+"q": 1,
+"p": "¿En qué se diferencian las estrategias de Sony y Microsoft?",
+"h": "exclusivas, suscripción, catálogo",
+"kw": [
+"exclusiva",
+"suscripción",
+"Game Pass"
+],
+"n": "Sony apuesta por grandes exclusivas narrativas, mientras que Microsoft apuesta por la suscripción con Game Pass y un catálogo enorme.",
+"x": "„mientras que“ = während (Gegensatz)."
+},
+{
+"q": 1,
+"p": "¿Por qué tuvo tanto éxito la Switch?",
+"h": "consola portátil y de sobremesa",
+"kw": [
+"portátil",
+"sobremesa"
+],
+"n": "Porque es a la vez una consola portátil y de sobremesa, y se puede jugar en casa o fuera.",
+"x": "„a la vez“ = gleichzeitig."
+},
+{
+"q": 1,
+"p": "¿Qué consola tienes o tendrías y por qué?",
+"h": "apostar por, el catálogo, la exclusiva",
+"kw": [
+"consola",
+"porque"
+],
+"n": "Tengo una PlayStation, porque me encantan las exclusivas con buenas historias. Pero si tuviera más tiempo, apostaría por una Switch para jugar en el tren.",
+"x": "„si tuviera …, apostaría …“ – Irrealis der Gegenwart."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "La Inquisición española",
+"v": [
+{
+"t": "perseguir",
+"m": "verfolgen",
+"y": "neutral",
+"e": "La Inquisición perseguía a los herejes.",
+"d": "Die Inquisition verfolgte die Ketzer."
+},
+{
+"t": "convertirse a",
+"m": "übertreten zu (Religion)",
+"y": "neutral",
+"e": "Muchos se convirtieron al cristianismo.",
+"d": "Viele traten zum Christentum über."
+},
+{
+"t": "sospechoso de",
+"m": "verdächtig (des …)",
+"y": "neutral",
+"e": "Era sospechoso de practicar el judaísmo.",
+"d": "Er wurde verdächtigt, das Judentum zu praktizieren."
+},
+{
+"t": "denunciar",
+"m": "anzeigen, denunzieren",
+"y": "neutral",
+"e": "Los vecinos se denunciaban entre sí.",
+"d": "Die Nachbarn zeigten sich gegenseitig an."
+},
+{
+"t": "la hoguera",
+"m": "der Scheiterhaufen",
+"y": "neutral",
+"e": "Algunos murieron en la hoguera.",
+"d": "Einige starben auf dem Scheiterhaufen."
+},
+{
+"t": "el miedo",
+"m": "die Angst",
+"y": "neutral",
+"e": "La sociedad vivía con miedo.",
+"d": "Die Gesellschaft lebte in Angst."
+}
+],
+"text": "En 1478, los Reyes Católicos fundaron el Tribunal de la Inquisición para vigilar la fe de sus súbditos. Su objetivo principal eran los conversos, judíos y musulmanes que [[se habían convertido al]] cristianismo, a menudo por obligación. Muchos eran [[sospechosos de]] seguir practicando su antigua religión en secreto. La Inquisición los [[perseguía]], los interrogaba, a veces bajo tortura, y en los casos más graves los condenaba a morir en la [[hoguera]]. Un aspecto terrible era que cualquiera podía [[denunciar]] a otra persona de forma anónima, por envidia o por venganza, así que la sociedad vivía con [[miedo]]. Los historiadores calculan que unas tres mil personas fueron ejecutadas en tres siglos y medio, menos de lo que dice la leyenda negra, pero el daño a la convivencia fue enorme. El tribunal no se abolió definitivamente hasta 1834. Fue lo contrario del {{esplendor}} tolerante de Córdoba, y una sombra que Picasso habría sabido {{plasmar}}.",
+"de": "1478 gründeten die Katholischen Könige das Inquisitionsgericht, um den Glauben ihrer Untertanen zu überwachen. Hauptziel waren die Konvertiten, Juden und Muslime, die zum Christentum übergetreten waren, oft unter Zwang. Viele wurden verdächtigt, ihre alte Religion heimlich weiter zu praktizieren. Die Inquisition verfolgte sie, verhörte sie, manchmal unter Folter, und verurteilte sie in den schwersten Fällen zum Tod auf dem Scheiterhaufen. Ein schrecklicher Aspekt war, dass jeder einen anderen anonym anzeigen konnte, aus Neid oder Rache, sodass die Gesellschaft in Angst lebte. Historiker schätzen, dass in dreieinhalb Jahrhunderten rund dreitausend Menschen hingerichtet wurden, weniger als die „schwarze Legende“ behauptet, aber der Schaden für das Zusammenleben war enorm. Das Gericht wurde erst 1834 endgültig abgeschafft. Es war das Gegenteil der toleranten Blütezeit Córdobas und ein Schatten, den Picasso darzustellen gewusst hätte.",
+"tasks": [
+{
+"p": "Viele waren zum Christentum übergetreten.",
+"h": "convertirse a – Pluscuamperfecto",
+"a": [
+"Muchos se habían convertido al cristianismo.",
+"Muchas personas se habían convertido al cristianismo."
+],
+"n": "Muchos se habían convertido al cristianismo.",
+"x": "Reflexivpronomen vor „había“: „se habían convertido“. „a + el = al“."
+},
+{
+"p": "Jeder konnte einen anderen anonym anzeigen.",
+"h": "cualquiera; denunciar; de forma anónima",
+"a": [
+"Cualquiera podía denunciar a otra persona de forma anónima.",
+"Cualquiera podía denunciar a otro de forma anónima.",
+"Cualquiera podía denunciar anónimamente a otra persona."
+],
+"n": "Cualquiera podía denunciar a otra persona de forma anónima.",
+"x": "„cualquiera“ = jeder Beliebige. „de forma + Adjektiv“ ersetzt oft ein Adverb auf -mente."
+},
+{
+"p": "Das Gericht wurde erst 1834 abgeschafft.",
+"h": "no … hasta (= erst); abolirse",
+"a": [
+"El tribunal no se abolió hasta 1834.",
+"El tribunal no fue abolido hasta 1834.",
+"El tribunal no se abolió definitivamente hasta 1834."
+],
+"n": "El tribunal no se abolió hasta 1834.",
+"x": "Deutsches „erst“ (zeitlich) → „no … hasta“. Sehr typische Struktur!"
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "La España vaciada",
+"v": [
+{
+"t": "la España vaciada",
+"m": "das entvölkerte (ländliche) Spanien",
+"y": "Fachbegriff",
+"e": "La España vaciada pide más inversión.",
+"d": "Das entvölkerte Spanien fordert mehr Investitionen."
+},
+{
+"t": "despoblarse",
+"m": "sich entvölkern",
+"y": "gehoben",
+"e": "El pueblo se despobló en treinta años.",
+"d": "Das Dorf entvölkerte sich in dreißig Jahren."
+},
+{
+"t": "el éxodo rural",
+"m": "die Landflucht",
+"y": "Fachbegriff",
+"e": "El éxodo rural empezó en los años sesenta.",
+"d": "Die Landflucht begann in den Sechzigern."
+},
+{
+"t": "los servicios públicos",
+"m": "die öffentlichen Dienstleistungen",
+"y": "neutral",
+"e": "Faltan servicios públicos básicos.",
+"d": "Es fehlen grundlegende öffentliche Dienstleistungen."
+},
+{
+"t": "repoblar",
+"m": "wieder besiedeln",
+"y": "gehoben",
+"e": "El programa quiere repoblar la zona.",
+"d": "Das Programm will die Gegend wieder besiedeln."
+},
+{
+"t": "la conexión a internet",
+"m": "der Internetanschluss",
+"y": "neutral",
+"e": "Sin buena conexión a internet nadie viene.",
+"d": "Ohne guten Internetanschluss kommt niemand."
+}
+],
+"text": "Mientras Madrid y Barcelona crecen sin parar, en el interior del país hay miles de pueblos que [[se están despoblando]]. Esta realidad se conoce como [[la España vaciada]]. Provincias como Soria o Teruel tienen menos habitantes por kilómetro cuadrado que Laponia. El [[éxodo rural]] empezó en los años sesenta, cuando los jóvenes se fueron a las ciudades en busca de trabajo, y nunca se detuvo. Hoy, muchos pueblos solo tienen personas mayores; cuando cierra la escuela, la tienda o el consultorio médico, la situación empeora todavía más. Los habitantes reclaman mejores [[servicios públicos]], transporte y, sobre todo, una buena [[conexión a internet]]. Con el teletrabajo, algunos ayuntamientos ven una oportunidad para [[repoblar]] sus pueblos: ofrecen casas baratas o incluso gratis a familias que quieran mudarse. Algunos proyectos funcionan, otros fracasan. La lucha contra la despoblación será larga, y para muchos pueblos es casi un {{tiki-taka}} contra el tiempo: cada pase cuenta. Por suerte, algunos jóvenes {{regresan}}.",
+"de": "Während Madrid und Barcelona unaufhörlich wachsen, gibt es im Landesinneren Tausende Dörfer, die sich entvölkern. Diese Realität ist als „das entvölkerte Spanien“ bekannt. Provinzen wie Soria oder Teruel haben weniger Einwohner pro Quadratkilometer als Lappland. Die Landflucht begann in den Sechzigern, als die Jungen auf der Suche nach Arbeit in die Städte gingen, und hörte nie auf. Heute leben in vielen Dörfern nur noch ältere Menschen; wenn die Schule, der Laden oder die Arztpraxis schließt, verschlimmert sich die Lage noch mehr. Die Bewohner fordern bessere öffentliche Dienstleistungen, Verkehrsverbindungen und vor allem einen guten Internetanschluss. Mit dem Homeoffice sehen manche Gemeinden eine Chance, ihre Dörfer wieder zu besiedeln: Sie bieten Familien, die umziehen wollen, billige oder sogar kostenlose Häuser an. Manche Projekte funktionieren, andere scheitern. Der Kampf gegen die Entvölkerung wird lang, und für viele Dörfer ist es fast ein Tiki-Taka gegen die Zeit: Jeder Pass zählt. Zum Glück kehren einige Junge zurück.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué es 'la España vaciada' y cómo empezó?",
+"h": "despoblarse, el éxodo rural",
+"kw": [
+"éxodo",
+"pueblos",
+"ciudades"
+],
+"n": "Son las zonas del interior que se están despoblando. Empezó con el éxodo rural de los años sesenta, cuando los jóvenes se fueron a las ciudades.",
+"x": "„estar + Gerundium“ für laufende Prozesse: „se están despoblando“."
+},
+{
+"q": 1,
+"p": "¿Qué piden los habitantes de los pueblos?",
+"h": "servicios públicos, conexión a internet",
+"kw": [
+"servicios",
+"internet",
+"transporte"
+],
+"n": "Piden mejores servicios públicos, transporte y, sobre todo, una buena conexión a internet.",
+"x": "„pedir“ (e→i): piden."
+},
+{
+"q": 1,
+"p": "¿Te mudarías a un pueblo pequeño si pudieras teletrabajar? ¿Por qué (no)?",
+"h": "repoblar, el teletrabajo, Konditional",
+"kw": [
+"mudaría",
+"pueblo"
+],
+"n": "Quizás sí, si tuviera buena conexión y un médico cerca. La vida sería más barata y tranquila, pero echaría de menos a mis amigos y el fútbol.",
+"x": "„quizás“ = vielleicht. „echar de menos a“ + Personen (persönliches a)."
+}
+]
+}
+]
