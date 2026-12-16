@@ -547,19 +547,162 @@ function renderGarden(){const T=totalXP();$("gardenHome").innerHTML=gardenSVG(fa
  $("forestTxt").textContent=full===0?"Jedes XP in jeder Sprache lässt deinen Baum wachsen. Bei "+XP_TREE+" XP trägt er 12 Äpfel, und ein neuer Samen wird gepflanzt.":full+(full===1?" ausgewachsener Apfelbaum":" ausgewachsene Apfelbäume")+" – jeder steht für "+XP_TREE+" XP, egal in welcher Sprache."}
 function renderAll(){renderGarden();mini("homePip","happy");renderTop();renderMap();renderEndless();renderSounds();renderStats();renderTutor()}
 
-// ---------- Lehrer: endloser Langzeit-Kurs mit KI ----------
-// Jede Lektion: 1 Vokabel-Upgrade · 2 Praxis-Text · 3 aktive Übung · 4 Korrektur.
-// Wiederholung (Spaced Repetition): Vokabeln und Fehler kommen 3, 7 und 14 Lektionen später wieder.
-// Steigerung: alle 10 Lektionen eine Stufe schwieriger. Alles pro Sprache getrennt gespeichert.
+// ---------- Lehrer: Langzeit-Kurs ----------
+// Standard: 100 fest geschriebene Lektionen pro Sprache (lessons/<sprache>.json), läuft ohne API und offline.
+// Je Lektion: 1 Vokabel-Upgrade · 2 Text/Dialog · 3 aktive Übung · 4 Auflösung mit Muttersprachler-Version.
+// Wiederholung: Vokabeln aus den Lektionen N−3, N−7, N−14 als Abfrage, eigene Fehler kommen nach 3, 7 und 14 Lektionen
+// als Extra-Aufgaben zurück. Die Texte selbst bauen ältere Vokabeln ein (gelb markiert). Alle 10 Lektionen steigt das Niveau.
+// Optional: KI-Modus mit eigenem Claude-API-Schlüssel für Lektionen nach Nr. 100 und freie Korrektur.
 const TOPICS=["Geschichte","Wirtschaft","Reisen","Sport","Alltag","Gaming"];
 const REVIEW_GAPS=[3,7,14];
-const LEVELS={en:["B1+ (fortgeschrittene Grundlagen)","B2 (selbstständig)","B2+ (sicher, idiomatisch)","C1 (fließend, nuanciert)","C1+ (sehr gewandt)","C2 (nahezu muttersprachlich)"],
- es:["B1+ (fortgeschrittene Grundlagen)","B2 (selbstständig)","B2+ (sicher, idiomatisch)","C1 (fließend, nuanciert)","C1+ (sehr gewandt)","C2 (nahezu muttersprachlich)"],
- ja:["JLPT N4–N3 (fortgeschrittene Grundlagen)","JLPT N3","JLPT N3+ (Alltag sicher)","JLPT N2","JLPT N2+","JLPT N1"]};
-S.T=Object.assign({key:"",model:"claude-sonnet-5-5",topics:TOPICS.slice()},S.T||{});
-for(const k in LANGS)S.L[k].tutor=Object.assign({n:0,cur:null,vocab:[],errors:[],titles:[]},S.L[k].tutor||{});
-const TU=()=>P().tutor;
+const LEVELS={en:["B1+","B2","B2","B2+","B2+","C1","C1","C1+","C1+","C2"],es:["B1+","B2","B2","B2+","B2+","C1","C1","C1+","C1+","C2"],ja:["N4–N3","N3","N3","N3+","N3+","N2","N2","N2+","N2+","N1"]};
+const lvl=n=>LEVELS[S.lang][Math.min(9,Math.floor((n-1)/10))];
+S.T=Object.assign({key:"",model:"claude-sonnet-5-5",mode:"offline",topics:TOPICS.slice()},S.T||{});
+for(const k in LANGS)S.L[k].tutor=Object.assign({n:0,cur:null,vocab:[],errors:[],titles:[],o:null},S.L[k].tutor||{});
+for(const k in LANGS)S.L[k].tutor.o=Object.assign({n:0,wrong:[],draft:null,last:null},S.L[k].tutor.o||{});
+const TU=()=>P().tutor,TO=()=>P().tutor.o;
+const PACK={};
+async function loadPack(lang){if(PACK[lang])return PACK[lang];const r=await fetch("lessons/"+lang+".json");if(!r.ok)throw new Error("Lektionen konnten nicht geladen werden.");PACK[lang]=await r.json();return PACK[lang]}
+
+// --- Antworten prüfen (ohne KI) ---
+const sim=(a,b)=>{if(!a&&!b)return 1;const m=Math.max(a.length,b.length);return m?1-lev(a,b)/m:0};
+const romN=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ou/g,"o").replace(/uu/g,"u").replace(/oo/g,"o").replace(/aa/g,"a").replace(/ii/g,"i").replace(/ee/g,"e").replace(/[^a-z]/g,"");
+function checkTask(task,input){const s=String(input||"").trim();if(!s)return{v:0,sc:0};
+ if(task.q){const kws=task.kw||[];if(!kws.length)return{v:1,sc:.5};
+  const ni=S.lang==="ja"?(/[a-z]/i.test(s)?romN(s):jnorm(s)):norm(s);
+  const hit=kws.filter(k=>{const kk=S.lang==="ja"?(/[a-z]/i.test(s)?romN(k.split("|")[1]||k):jnorm(k.split("|")[0])):norm(k);return kk&&ni.includes(kk)}).length;
+  const r=hit/kws.length;return{v:r>=.67?2:r>=.34?1:0,sc:r}}
+ let best=0;
+ if(S.lang==="ja"){if(/[a-z]/i.test(s)){const x=romN(s);(task.ar||[]).forEach(a=>best=Math.max(best,sim(x,romN(a))))}
+  else{const x=jnorm(s);[...(task.a||[]),...(task.ak||[])].forEach(a=>best=Math.max(best,sim(x,jnorm(a))))}
+  return{v:best>=.85?2:best>=.62?1:0,sc:best}}
+ const x=norm(s);(task.a||[]).forEach(a=>best=Math.max(best,sim(x,norm(a))));
+ return{v:best>=.92?2:best>=.75?1:0,sc:best}}
+const VERD=["falsch","fast richtig","richtig"],VCLS=["bad","mid","ok"];
+
+const TS={busy:false,err:"",answers:[],result:null,rec:null,recIdx:-1,showDe:false,lang:null,reveal:{},copied:false};
+
+// --- Spracheingabe für die Antwortfelder ---
+function tutRec(i){if(!SR){TS.err="Spracheingabe gibt es in diesem Browser nicht – bitte tippen.";renderTutor();return}
+ if(TS.rec){const same=TS.recIdx===i;stopTRec();if(same)return}
+ try{const r=new SR();r.lang=LG().rec;r.interimResults=true;r.continuous=true;const base=TS.answers[i]?TS.answers[i]+" ":"";let fin="";
+  r.onresult=e=>{let inter="";for(let k=e.resultIndex;k<e.results.length;k++){const x=e.results[k][0].transcript;if(e.results[k].isFinal)fin+=x+" ";else inter+=x}
+   TS.answers[i]=(base+fin+inter).trim();const ta=document.getElementById("ta"+i);if(ta)ta.value=TS.answers[i];keepDraft();updSubmit()};
+  r.onend=()=>{TS.rec=null;TS.recIdx=-1;markMics()};r.onerror=()=>{TS.rec=null;TS.recIdx=-1;markMics()};
+  r.start();TS.rec=r;TS.recIdx=i;markMics()}catch(e){TS.rec=null}}
+function stopTRec(){try{TS.rec&&TS.rec.stop()}catch(e){}TS.rec=null;TS.recIdx=-1;markMics()}
+function markMics(){document.querySelectorAll("#v-tutor .micb").forEach(b=>{const on=+b.dataset.i===TS.recIdx;b.classList.toggle("on",on);b.lastChild.textContent=on?" Stopp":" Sprechen"})}
+function updSubmit(){const b=document.getElementById("tutSubmit");if(b)b.disabled=TS.busy||!TS.answers.some(a=>a&&a.trim())}
+function keepDraft(){if(S.T.mode==="ai"){const c=TU().cur;if(c){c.answers=TS.answers.slice();save()}}else{const o=TO();o.draft={n:o.n+1,answers:TS.answers.slice()};save()}}
+
+const hl=s=>esc(s).replace(/\[\[(.+?)\]\]/g,'<mark>$1</mark>').replace(/\{\{(.+?)\}\}/g,'<mark class="rv">$1</mark>');
+const plain=s=>String(s||"").replace(/\[\[|\]\]|\{\{|\}\}/g,"");
+const jaRead=s=>S.lang==="ja"?String(s||"").replace(/\s+/g,""):s;
+
+function vocabCard(v,isRev){const ja=S.lang==="ja";
+ return `<div class="vcard"><div class="term"><button class="spk" data-say="${esc(v.t)}" aria-label="Anhören">${SPK}</button><span>${esc(v.t)}</span>${v.y?`<span class="tag">${esc(v.y)}</span>`:""}${isRev?'<span class="tag rev">Wiederholung</span>':""}</div>
+  ${ja&&(v.k||v.r)?`<div class="kana">${esc(v.k||"")}${v.r?" · "+esc(v.r):""}</div>`:""}
+  <div class="mean">${esc(v.m||"")}</div>
+  ${v.e?`<div class="ex"><button class="spk" style="float:right;margin-left:8px" data-say="${esc(v.e)}" aria-label="Beispiel anhören">${SPK}</button>${esc(v.e)}${ja&&v.er?`<i>${esc(v.ek||"")}${v.ek?" · ":""}${esc(v.er)}</i>`:""}<i>${esc(v.d||"")}</i></div>`:""}</div>`}
+
+// --- Offline-Kurs ---
+function reviewFor(pack,N){const o=TO();
+ const vocab=[];REVIEW_GAPS.forEach(g=>{const L=pack[N-g-1];if(L)L.v.slice(0,3).forEach(v=>vocab.push(Object.assign({from:N-g},v)))});
+ const wrong=o.wrong.filter(w=>REVIEW_GAPS.includes(N-w.l)).slice(0,3).map(w=>Object.assign({from:w.l,rev:1},pack[w.l-1].tasks[w.i]));
+ return{vocab,wrong}}
+
+async function renderOffline(b){const lg=LG(),o=TO();let pack;
+ try{pack=await loadPack(S.lang)}catch(e){b.innerHTML=`<div class="terr">${esc(e.message)} Bist du offline? Einmal mit Internet öffnen.</div>`;return}
+ if(TS.lang!==S.lang||TS.packN!==o.n){TS.lang=S.lang;TS.packN=o.n;TS.answers=o.draft&&o.draft.n===o.n+1?o.draft.answers.slice():[];TS.reveal={};TS.showDe=false;TS.copied=false;if(!TS.keepResult)TS.result=null}
+ TS.keepResult=false;
+ if(!pack.length){$("tutTxt").textContent=lg.name+": Die Lektionen sind gerade in Arbeit.";b.innerHTML=`<div class="card"><h3>Kommt bald</h3><p class="note">Claude schreibt die ${lg.name}-Lektionen gerade. Bis dahin: Englisch.</p></div>`;return}
+ const N=o.n+1,L=pack[N-1];
+ let h="";
+ if(TS.err)h+=`<div class="terr">${esc(TS.err)}</div>`;
+ if(TS.result)h+=offResult(TS.result,pack);
+ if(!L){$("tutTxt").textContent=`${lg.name}: Alle ${pack.length} Lektionen geschafft! 🎉`;
+  h+=`<div class="card"><h3>Du hast den Kurs durch</h3><p class="note">Sag Claude im Chat „Nachschub für ${lg.name}“, dann kommen die nächsten Lektionen. Oder schalte unten den KI-Modus ein.</p></div>`+courseInfo(pack);b.innerHTML=h;bindCommon(b);return}
+ $("tutTxt").textContent=TS.result?`Stark! Lektion ${N} ist bereit, wenn du es bist.`:`${lg.name} · Lektion ${N} von ${pack.length}: ${L.title}`;
+ if(TS.result){h+=`<button class="bar3d" id="tutNext" style="margin:8px 0 4px">Weiter mit Lektion ${N}</button><div class="chips" style="justify-content:center">${Object.entries(LANGS).filter(([k])=>k!==S.lang).map(([k,X])=>`<button data-lang="${k}">Zu ${X.name} (Lektion ${S.L[k].tutor.o.n+1})</button>`).join("")}</div>`+courseInfo(pack);b.innerHTML=h;bindCommon(b);$("tutNext").onclick=()=>{TS.result=null;renderTutor();scrollTo(0,0)};return}
+ const rv=reviewFor(pack,N);
+ const tasks=[...L.tasks.map((t,i)=>Object.assign({idx:i},t)),...rv.wrong.map((t,i)=>Object.assign({idx:L.tasks.length+i},t))];
+ TS.tasks=tasks;
+ if(rv.vocab.length)h+=`<div class="tt-sec">Aufwärmen · Weißt du's noch?</div><div class="card" style="margin-top:6px">${rv.vocab.map((v,i)=>`<div class="vi" style="display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:2px solid var(--line)"><span>${esc(v.m)} <span class="tsmall">(L${v.from})</span></span>${TS.reveal[i]?`<span style="display:flex;gap:6px;align-items:center"><b>${esc(v.t)}</b>${v.r?`<span class="tsmall">${esc(v.r)}</span>`:""}<button class="spk" data-say="${esc(v.t)}">${SPK}</button></span>`:`<button class="micb" data-rev="${i}" style="padding:6px 12px">Zeigen</button>`}</div>`).join("")}<p class="tsmall" style="margin-top:8px">Erst selbst überlegen, dann aufdecken.</p></div>`;
+ h+=`<div class="tt-sec">Teil 1 · Vokabel-Upgrade</div>`+L.v.map(v=>vocabCard(v,false)).join("");
+ const isDia=/^[^\n:]{1,24}:/m.test(L.text);
+ h+=`<div class="tt-sec">Teil 2 · ${isDia?"Dialog":"Text"}</div><div class="card" style="margin-top:6px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px"><b>${esc(L.title)}</b><span style="display:flex;gap:6px"><button class="spk" id="tutRead" aria-label="Vorlesen">${SPK}</button><button class="spk" id="tutReadSlow" aria-label="Langsam vorlesen" style="font-weight:900;font-size:13px">½×</button></span></div>
+  <div class="ttext">${hl(L.text)}</div>${S.lang==="ja"&&L.tk?`<p class="tsmall" style="-webkit-user-select:text;user-select:text;white-space:pre-wrap">${esc(L.tk)}</p>`:""}${S.lang==="ja"&&L.tr?`<p class="tsmall" style="-webkit-user-select:text;user-select:text;white-space:pre-wrap">${esc(L.tr)}</p>`:""}
+  <p class="tsmall">Blau = neu, gelb = Wiederholung aus früheren Lektionen.</p>
+  <button id="tutDe" style="margin-top:6px;color:var(--blue);font-weight:800;font-size:15px">${TS.showDe?"Übersetzung ausblenden":"Deutsche Übersetzung zeigen"}</button>${TS.showDe?`<p class="note" style="-webkit-user-select:text;user-select:text;white-space:pre-wrap">${esc(L.de)}</p>`:""}</div>`;
+ const allQ=L.tasks.every(t=>t.q);
+ h+=`<div class="tt-sec">Teil 3 · ${allQ?"Beantworte auf "+lg.name:"Übersetze ins "+lg.name}</div>`;
+ h+=tasks.map((x,i)=>`<div class="task">${x.rev?`<span class="tag rev" style="margin-bottom:6px">Wiederholung aus Lektion ${x.from}</span>`:""}<div class="q">${i+1}. ${esc(x.p)}</div>${x.h?`<div class="tsmall">Tipp: ${esc(x.h)}</div>`:""}
+  <textarea id="ta${i}" data-i="${i}" placeholder="${x.q?"Deine Antwort in ganzen Sätzen …":"Deine Übersetzung …"}" autocomplete="off" spellcheck="false">${esc(TS.answers[i]||"")}</textarea>
+  <div class="row"><button class="micb" data-i="${i}">${MIC}<span> Sprechen</span></button>${S.lang==="ja"?'<span class="tsmall">Kana, Kanji oder Romaji – alles geht.</span>':""}</div></div>`).join("");
+ h+=`<p class="tsmall">Erst nach dem Abgeben löse ich auf.</p><button class="bar3d" id="tutSubmit" style="--c:var(--blue);--d:var(--blueD)">Abgeben & auflösen</button>`;
+ h+=courseInfo(pack);
+ b.innerHTML=h;bindCommon(b);
+ $("tutRead").onclick=()=>speak(jaRead(plain(L.text)));$("tutReadSlow").onclick=()=>speak(jaRead(plain(L.text)),true);
+ $("tutDe").onclick=()=>{TS.showDe=!TS.showDe;TS.keepResult=true;renderTutor()};
+ b.querySelectorAll("[data-rev]").forEach(x=>x.onclick=()=>{TS.reveal[+x.dataset.rev]=1;const v=rv.vocab[+x.dataset.rev];speak(v.t);renderTutor()});
+ b.querySelectorAll("textarea").forEach(ta=>ta.oninput=()=>{TS.answers[+ta.dataset.i]=ta.value;keepDraft();updSubmit()});
+ b.querySelectorAll(".micb[data-i]").forEach(m=>m.onclick=()=>tutRec(+m.dataset.i));
+ $("tutSubmit").onclick=()=>submitOffline(L,N,tasks);updSubmit()}
+
+function submitOffline(L,N,tasks){stopTRec();const o=TO();
+ const res=tasks.map((t,i)=>{const r=checkTask(t,TS.answers[i]);return{v:r.v,auto:r.v,sc:r.sc}});
+ const ok=res.filter(r=>r.v===2).length;
+ // Fehler merken (für Wiederholung nach 3/7/14 Lektionen); wiederholte Aufgaben, die jetzt sitzen, werden entfernt
+ tasks.forEach((t,i)=>{const from=t.rev?t.from:N,ti=t.rev?L_index(t,from):i;
+  if(res[i].v<2&&!t.rev&&!t.q)o.wrong.push({l:N,i});if(t.rev&&res[i].v===2)o.wrong=o.wrong.filter(w=>!(w.l===from&&w.i===ti))});
+ if(o.wrong.length>200)o.wrong=o.wrong.slice(-200);
+ o.last={n:N,title:L.title,answers:TS.answers.slice(),tasks:tasks.map(t=>({p:t.p,q:!!t.q,a:t.a,ar:t.ar,n:t.n,x:t.x,kw:t.kw,rev:!!t.rev,from:t.from})),res};
+ o.n=N;o.draft=null;addXP(30+ok*10);save();sfxWin();confetti();
+ TS.result=o.last;TS.keepResult=true;TS.copied=false;renderTutor();setTimeout(()=>document.getElementById("tutResult")?.scrollIntoView({behavior:"smooth",block:"start"}),50)}
+function L_index(t,from){const pk=PACK[S.lang][from-1];return pk?pk.tasks.findIndex(x=>x.p===t.p):-1}
+
+function offResult(r){const ok=r.res.filter(x=>x.v===2).length;
+ return `<div id="tutResult"><div class="tt-sec">Teil 4 · Auflösung – Lektion ${r.n}</div>
+ <div class="card" style="margin-top:6px;text-align:center"><div style="font-size:28px;font-weight:900">${ok}/${r.res.length} richtig</div><div class="xp">+${30+ok*10} XP</div><p class="tsmall">Automatisch geprüft. Hattest du es anders, aber auch richtig? Dann unten umstellen – oder schick die Antworten an Claude.</p></div>
+ ${r.tasks.map((t,i)=>{const x=r.res[i];return `<div class="task"><span class="verd ${VCLS[x.v]}">${t.q?["ausbaufähig","teilweise","gut"][x.v]:VERD[x.v]}</span>${t.rev?` <span class="tag rev">Wiederholung L${t.from}</span>`:""}<div class="q">${i+1}. ${esc(t.p)}</div>
+  <div class="fix"><b>Deine Antwort</b>${esc(r.answers[i]||"–")}<b>${t.q?"Musterantwort":"Wie ein Muttersprachler"}</b><span style="display:flex;gap:8px;align-items:flex-start"><span style="flex:1">${esc(t.n||"")}</span><button class="spk" data-say="${esc(t.n||"")}" aria-label="Anhören">${SPK}</button></span>${!t.q&&(t.a||[]).length>1?`<b>Auch richtig</b>${t.a.slice(0,3).map(esc).join("<br>")}`:""}${S.lang==="ja"&&t.ar&&t.ar[0]?`<b>Romaji</b>${esc(t.ar[0])}`:""}${t.x?`<b>Warum</b>${esc(t.x)}`:""}</div>
+  <div class="row" style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="micb" data-self="${i}:2" style="padding:6px 12px">${x.v===2?"✓ ":""}Hatte ich richtig</button><button class="micb" data-self="${i}:0" style="padding:6px 12px">${x.v===0?"✓ ":""}War falsch</button></div></div>`}).join("")}
+ <div class="card"><h3>Strenge Korrektur von Claude</h3><p class="note">Kopiert deine Antworten mit Aufgaben. Danach im Claude-Chat einfügen – ich korrigiere wie ein Lehrer.</p>${TS.copyText?`<textarea readonly style="width:100%;min-height:140px;margin-top:8px;font:inherit;font-size:14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:10px;-webkit-user-select:text;user-select:text">${esc(TS.copyText)}</textarea><p class="tsmall">Text lange drücken → Alles auswählen → Kopieren.</p>`:""}<div class="chips"><button id="tutCopy">${TS.copied?"✓ Kopiert":"Antworten kopieren"}</button><a href="https://claude.ai/new" target="_blank" rel="noopener" style="padding:10px 14px;border-radius:14px;border:2px solid var(--line);box-shadow:0 3px 0 var(--line);font-weight:800;font-size:15px;color:var(--blue);text-decoration:none">Claude öffnen</a></div></div></div>`}
+
+function claudeText(r){const lg=LG();
+ return `Lehrer-Modus bitte: Korrigiere meine ${lg.name}-Antworten streng, aber freundlich. Sag mir bei jedem Satz, was falsch war, warum, und wie ein Muttersprachler es eleganter sagen würde. Merk dir meine typischen Fehler.\n\nApfel Sprachen · ${lg.name} · Lektion ${r.n}: ${r.title}\n\n`+r.tasks.map((t,i)=>`${i+1}. ${t.q?"Frage":"Übersetze"}: ${t.p}\nMeine Antwort: ${r.answers[i]||"(leer)"}`).join("\n\n")}
+
+function courseInfo(pack){const o=TO(),N=o.n+1;
+ const learned=pack.slice(0,o.n).reduce((a,L)=>a+L.v.length,0);
+ return `<details class="card"><summary style="font-weight:900;cursor:pointer">Mein Kurs ${LG().name} · ${o.n}/${pack.length} Lektionen · ${learned} Vokabeln</summary>
+  <p class="note">Niveau jetzt: ${esc(lvl(Math.min(N,pack.length)))}. Alle 10 Lektionen wird es anspruchsvoller. Offene Fehler zum Wiederholen: ${o.wrong.length}.</p>
+  ${o.n?`<h3 style="margin-top:12px">Wortschatz</h3><div class="vlist">${pack.slice(0,o.n).slice().reverse().flatMap((L,ri)=>L.v.map(v=>`<div class="vi"><span><b>${esc(v.t)}</b>${v.r?` <span class="tsmall">${esc(v.r)}</span>`:""} – ${esc(v.m)}</span><span>L${o.n-ri}</span></div>`)).join("")}</div>`:""}
+  <h3 style="margin-top:12px">Lektion wählen</h3><p class="tsmall">Zurückspringen zum Wiederholen. Dein Fortschritt zählt ab der gewählten Lektion neu.</p>
+  <div class="chips">${pack.slice(0,Math.max(o.n,1)).map((L,i)=>`<button data-goto="${i}">${i+1}</button>`).join("")}</div>
+  <h3 style="margin-top:12px">KI-Modus (optional)</h3><p class="note">Mit eigenem Claude-API-Schlüssel: endlose neue Lektionen und freie Korrektur in der App (ca. 2–4 Cent pro Lektion).</p>
+  <div class="chips"><button id="tutAi">${S.T.key?"KI-Modus einschalten":"API-Schlüssel eintragen"}</button></div>
+ </details>`}
+
+function bindCommon(b){b.querySelectorAll("[data-say]").forEach(x=>x.onclick=()=>speak(jaRead(plain(x.dataset.say))));
+ b.querySelectorAll("[data-lang]").forEach(x=>x.onclick=()=>{S.lang=x.dataset.lang;TS.result=null;save();renderAll();scrollTo(0,0)});
+ b.querySelectorAll("[data-goto]").forEach(x=>x.onclick=()=>{const o=TO();o.n=+x.dataset.goto;o.draft=null;TS.result=null;save();renderTutor();scrollTo(0,0)});
+ b.querySelectorAll("[data-self]").forEach(x=>x.onclick=()=>{const [i,v]=x.dataset.self.split(":").map(Number),o=TO(),r=o.last;if(!r)return;const before=r.res[i].v;r.res[i].v=v;
+  const t=r.tasks[i];if(!t.rev&&!t.q){if(v===2)o.wrong=o.wrong.filter(w=>!(w.l===r.n&&w.i===i));else if(!o.wrong.some(w=>w.l===r.n&&w.i===i))o.wrong.push({l:r.n,i})}
+  if(before!==2&&v===2)addXP(10);save();TS.result=r;TS.keepResult=true;renderTutor()});
+ const cp=b.querySelector("#tutCopy");if(cp)cp.onclick=async()=>{const t=claudeText(TO().last);try{await navigator.clipboard.writeText(t);TS.copied=true}catch(e){TS.copyText=t}TS.keepResult=true;renderTutor()};
+ const ai=b.querySelector("#tutAi");if(ai)ai.onclick=()=>{S.T.mode="ai";save();renderTutor();scrollTo(0,0)};
+ const back=b.querySelector("#tutOff");if(back)back.onclick=()=>{S.T.mode="offline";save();renderTutor();scrollTo(0,0)};
+ const tg=b.querySelector("#tutTopics");if(tg)tg.querySelectorAll("button").forEach(x=>x.onclick=()=>{const k=x.dataset.t,i=S.T.topics.indexOf(k);i>=0?S.T.topics.splice(i,1):S.T.topics.push(k);save();renderTutor()});
+ b.querySelectorAll("[data-del]").forEach(x=>x.onclick=()=>{if(confirmDel===x.dataset.del){S.T.key="";S.T.mode="offline";save();renderTutor()}else{confirmDel=x.dataset.del;x.textContent="Wirklich entfernen?"}})}
+let confirmDel="";
+
+function renderTutor(){mini("tutPip",TS.busy?"talk":"happy");const b=$("tutBody");
+ if(S.T.mode!=="ai"){renderOffline(b);return}
+ renderAiMode(b)}
+
+// ---------- KI-Modus (optional) ----------
 const tier=n=>Math.min(5,Math.floor((n-1)/10));
+const AI_LEVELS={en:["B1+ (fortgeschrittene Grundlagen)","B2 (selbstständig)","B2+ (sicher, idiomatisch)","C1 (fließend, nuanciert)","C1+ (sehr gewandt)","C2 (nahezu muttersprachlich)"],es:["B1+ (fortgeschrittene Grundlagen)","B2 (selbstständig)","B2+ (sicher, idiomatisch)","C1 (fließend, nuanciert)","C1+ (sehr gewandt)","C2 (nahezu muttersprachlich)"],ja:["JLPT N4–N3 (fortgeschrittene Grundlagen)","JLPT N3","JLPT N3+ (Alltag sicher)","JLPT N2","JLPT N2+","JLPT N1"]};
 
 async function askClaude(prompt,maxTokens){
  const r=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"content-type":"application/json","x-api-key":S.T.key.trim(),"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"},
@@ -575,12 +718,12 @@ function dueItems(N){const t=TU();
  const errors=t.errors.filter(e=>REVIEW_GAPS.includes(N-e.l)||N-e.l===1).slice(0,5);
  return{vocab,errors}}
 
-function lessonPrompt(N){const lang=LG().name,t=TU(),lv=LEVELS[S.lang][tier(N)],due=dueItems(N);
+function lessonPrompt(N){const lang=LG().name,t=TU(),lv=AI_LEVELS[S.lang][tier(N+100)],due=dueItems(N);
  const topic=S.T.topics.length?S.T.topics[(N-1)%S.T.topics.length]:pick(TOPICS);
  const type=N%2?"translate":"questions";
  const jaRule=S.lang==="ja"?`Für Japanisch: "term" in Kanji (mit Kana-Wörtern wie üblich), "kana" = Lesung in Hiragana, "romaji" = Hepburn. Beispielsatz in natürlicher Schrift (Kanji+Kana), "example_kana" = Lesung, "example_romaji". Der Text in Kanji+Kana, dazu "text_kana" (komplette Lesung in Hiragana, Wörter mit Leerzeichen getrennt). Text ca. 250–350 Zeichen.`:`Text 100–150 Wörter.`;
  return `Du bist ein erfahrener, motivierender Privatlehrer für ${lang}. Dein Schüler ist deutscher Muttersprachler und hat die Grundlagen-App abgeschlossen. Er lernt über Monate mit einem endlosen, aufeinander aufbauenden Kurs.
-Lektion Nr. ${N}. Niveau dieser Lektion: ${lv}. Steigere die Komplexität unmerklich passend zu diesem Niveau (Satzbau, Nebensätze, Tempus, Register).
+Lektion Nr. ${N+100} (der Schüler hat 100 Lektionen eines festen Kurses hinter sich). Niveau dieser Lektion: ${lv}. Steigere die Komplexität unmerklich passend zu diesem Niveau (Satzbau, Nebensätze, Tempus, Register).
 Thema-Bereich: ${topic}. Wähle ein konkretes, spannendes Unterthema (realistisch, aktuell oder historisch interessant). Nicht wiederholen: ${t.titles.slice(-12).join("; ")||"–"}.
 Wiederholung – diese Vokabeln aus früheren Lektionen unauffällig im Text verwenden: ${due.vocab.map(v=>v.term+" ("+v.meaning+")").join("; ")||"keine"}.
 Typische Fehler des Schülers, die du in den Übungen gezielt herausfordern sollst: ${due.errors.map(e=>e.note).join("; ")||"noch keine"}.
@@ -593,7 +736,7 @@ Regeln:
 - ${type==="translate"?"3 deutsche Sätze (in \"prompt\"), die der Schüler mit den neuen Vokabeln übersetzen muss. Mittel bis anspruchsvoll, nicht wörtlich aus dem Text.":"3 offene Fragen in der Zielsprache zum Text (in \"prompt\"), die eine Antwort in 1–3 ganzen Sätzen verlangen und zum Benutzen der neuen Vokabeln einladen."} "hint" = kurzer deutscher Tipp, welche Vokabel/Struktur passt.
 - Für Englisch und Spanisch "kana", "romaji", "example_kana", "example_romaji", "text_kana" leer lassen.`}
 
-function correctionPrompt(c,answers){const lang=LG().name,lv=LEVELS[S.lang][tier(c.n)];
+function correctionPrompt(c,answers){const lang=LG().name,lv=AI_LEVELS[S.lang][tier(c.n+100)];
  return `Du bist ein strenger, aber freundlicher ${lang}-Lehrer (Niveau des Schülers: ${lv}). Korrigiere die Antworten deines deutschen Schülers.
 Neue Vokabeln der Lektion: ${c.vocab.map(v=>v.term+" = "+v.meaning).join("; ")}.
 Text der Lektion: ${c.text.replace(/\[\[|\]\]|\{\{|\}\}/g,"")}
@@ -603,8 +746,6 @@ ${c.tasks.map((t,i)=>`Aufgabe ${i+1}: ${t.prompt}\nAntwort des Schülers: ${answ
 Gib NUR JSON zurück:
 {"results":[{"verdict":"richtig|fast richtig|falsch","corrected":"seine Antwort mit minimalen Korrekturen","native":"wie ein Muttersprachler es eleganter/natürlicher sagen würde","explanation":"auf Deutsch: was falsch war und warum, plus der elegantere Weg – konkret, 1–3 Sätze"}],"errors":[{"note":"kurze Fehlerregel auf Deutsch zum Merken, z. B. 'since + Present Perfect statt Simple Present'","example":"kurzes korrektes Beispiel"}],"used_vocab":["neue Vokabeln, die der Schüler richtig benutzt hat"],"praise":"ein ehrlicher, motivierender Satz auf Deutsch","tip":"ein Tipp für die nächste Lektion"}
 Regeln: Bewerte inhaltlich und sprachlich. Kleine Tippfehler = "fast richtig". Leere Antwort = "falsch". ${S.lang==="ja"?"Bei Japanisch: Antworten in Romaji oder Kana sind erlaubt; gib \"corrected\" und \"native\" in Kanji+Kana und dahinter in Klammern Romaji an.":""} Höchstens 4 Fehlerregeln, nur echte, wiederkehrende Muster.`}
-
-const TS={busy:false,err:"",answers:[],result:null,rec:null,recIdx:-1,showDe:false};
 
 async function newLesson(){if(TS.busy)return;const t=TU(),N=t.n+1;TS.busy=true;TS.err="";TS.answers=[];TS.result=null;TS.showDe=false;renderTutor();
  try{const j=await askClaude(lessonPrompt(N),3500);
@@ -627,66 +768,42 @@ async function submitLesson(){const t=TU(),c=t.cur;if(!c||TS.busy)return;stopTRe
   const ok=j.results.filter(r=>/^richtig/i.test(r.verdict)).length;addXP(30+ok*10);save();sfxWin();confetti()}catch(e){TS.err=e.message||"Fehler bei der Korrektur."}
  TS.busy=false;renderTutor();document.getElementById("tutResult")?.scrollIntoView({behavior:"smooth",block:"start"})}
 
-function hl(s){return esc(s).replace(/\[\[(.+?)\]\]/g,'<mark>$1</mark>').replace(/\{\{(.+?)\}\}/g,'<mark class="rv">$1</mark>')}
-const plain=s=>String(s||"").replace(/\[\[|\]\]|\{\{|\}\}/g,"");
-function say(btn,text){btn.onclick=()=>speak(plain(text))}
-
-function tutRec(i){if(!SR){TS.err="Spracheingabe gibt es in diesem Browser nicht – bitte tippen.";renderTutor();return}
- if(TS.rec){stopTRec();if(TS.recIdx===i)return}
- try{const r=new SR();r.lang=LG().rec;r.interimResults=true;r.continuous=true;const base=TS.answers[i]?TS.answers[i]+" ":"";let fin="";
-  r.onresult=e=>{let inter="";for(let k=e.resultIndex;k<e.results.length;k++){const x=e.results[k][0].transcript;if(e.results[k].isFinal)fin+=x+" ";else inter+=x}
-   TS.answers[i]=(base+fin+inter).trim();const cc=TU().cur;if(cc){cc.answers=TS.answers.slice();save()}const ta=document.getElementById("ta"+i);if(ta)ta.value=TS.answers[i];updSubmit()};
-  r.onend=()=>{TS.rec=null;TS.recIdx=-1;markMics()};r.onerror=()=>{TS.rec=null;TS.recIdx=-1;markMics()};
-  r.start();TS.rec=r;TS.recIdx=i;markMics()}catch(e){TS.rec=null}}
-function stopTRec(){try{TS.rec&&TS.rec.stop()}catch(e){}TS.rec=null;TS.recIdx=-1;markMics()}
-function markMics(){document.querySelectorAll("#v-tutor .micb").forEach(b=>{const on=+b.dataset.i===TS.recIdx;b.classList.toggle("on",on);b.lastChild.textContent=on?" Stopp":" Sprechen"})}
-function updSubmit(){const b=document.getElementById("tutSubmit");if(b)b.disabled=TS.busy||!TS.answers.some(a=>a&&a.trim())}
-
-function vocabCard(v,isRev){const ja=S.lang==="ja";
- return `<div class="vcard"><div class="term"><button class="spk" data-say="${esc(v.term)}" aria-label="Anhören">${SPK}</button><span>${esc(v.term)}</span>${v.type?`<span class="tag">${esc(v.type)}</span>`:""}${isRev?'<span class="tag rev">Wiederholung</span>':""}</div>
-  ${ja&&(v.kana||v.romaji)?`<div class="kana">${esc(v.kana||"")}${v.romaji?" · "+esc(v.romaji):""}</div>`:""}
-  <div class="mean">${esc(v.meaning||"")}</div>
-  ${v.example?`<div class="ex"><button class="spk" style="float:right;margin-left:8px" data-say="${esc(v.example)}" aria-label="Beispiel anhören">${SPK}</button>${esc(v.example)}${ja&&v.example_romaji?`<i>${esc(v.example_kana||"")} · ${esc(v.example_romaji)}</i>`:""}<i>${esc(v.example_de||"")}</i></div>`:""}</div>`}
-
-function renderTutor(){mini("tutPip",TS.busy?"talk":"happy");const t=TU(),c=t.cur,b=$("tutBody"),lg=LG();
- if(TS.lang!==S.lang){TS.lang=S.lang;TS.answers=c&&c.answers?c.answers.slice():[];TS.result=null;TS.err=""}
+function renderAiMode(b){const t=TU(),c=t.cur,lg=LG();
  const N=c?c.n:t.n+1;
- $("tutTxt").textContent=!S.T.key?"Ich bin ab jetzt dein Langzeit-Lehrer. Dafür brauche ich einen KI-Schlüssel.":TS.busy?(c?"Ich korrigiere deine Antworten …":"Ich bereite Lektion "+N+" vor …"):c?`${lg.name} · Lektion ${c.n}: ${c.title}`:`${lg.name} · Lektion ${N} wartet auf dich.`;
- if(!S.T.key){b.innerHTML=setupCard();bindSetup();return}
+ $("tutTxt").textContent=!S.T.key?"Ich bin ab jetzt dein Langzeit-Lehrer. Dafür brauche ich einen KI-Schlüssel.":TS.busy?(c?"Ich korrigiere deine Antworten …":"Ich bereite Lektion "+(N+100)+" vor …"):c?`${lg.name} · Lektion ${c.n+100}: ${c.title}`:`${lg.name} · KI-Lektion ${N+100} wartet auf dich.`;
+ if(!S.T.key){b.innerHTML=setupCard()+`<button class="bar3d" id="tutOff" style="--c:var(--blue);--d:var(--blueD)">Zurück zum Kurs ohne API</button>`;bindSetup();bindCommon(b);return}
  let h="";
  if(TS.err)h+=`<div class="terr">${esc(TS.err)}</div>`;
  if(TS.busy){h+=`<div class="tspin"><i></i>${c?"Korrektur läuft …":"Lektion wird erstellt … (ca. 20–40 Sekunden)"}</div>`}
  if(t.last&&!c&&TS.result){h+=resultBlock(t.last)}
  if(!c&&!TS.busy){
-  h+=`<button class="bar3d" id="tutNew" style="margin-top:8px">${t.n?"Nächste Lektion ("+(t.n+1)+")":"Erste Lektion starten"}</button>`;
-  h+=`<div class="chips" style="justify-content:center">${Object.entries(LANGS).filter(([k])=>k!==S.lang).map(([k,L])=>`<button data-lang="${k}">Zu ${L.name} wechseln (Lektion ${S.L[k].tutor.n+1})</button>`).join("")}</div>`;
+  h+=`<button class="bar3d" id="tutNew" style="margin-top:8px">${"Nächste KI-Lektion ("+(t.n+101)+")"}</button>`;
+  h+=`<div class="chips" style="justify-content:center">${Object.entries(LANGS).filter(([k])=>k!==S.lang).map(([k,L])=>`<button data-lang="${k}">Zu ${L.name} wechseln (Lektion ${S.L[k].tutor.n+101})</button>`).join("")}</div>`;
  }
  if(c&&!TS.busy){
-  h+=`<div class="tt-sec">Teil 1 · Vokabel-Upgrade</div>`+c.vocab.map(v=>vocabCard(v,false)).join("");
+  h+=`<div class="tt-sec">Teil 1 · Vokabel-Upgrade</div>`+c.vocab.map(v=>vocabCard({t:v.term,k:v.kana,r:v.romaji,m:v.meaning,y:v.type,e:v.example,ek:v.example_kana,er:v.example_romaji,d:v.example_de},false)).join("");
   h+=`<div class="tt-sec">Teil 2 · ${/dialog/i.test(c.text)||/^[A-ZÁÉÍÓÚ][^:\n]{0,20}:/m.test(c.text)?"Dialog":"Text"}</div><div class="card" style="margin-top:6px"><div class="row" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><b>${esc(c.title)}</b><span style="display:flex;gap:6px"><button class="spk" id="tutRead" aria-label="Vorlesen">${SPK}</button><button class="spk" id="tutReadSlow" aria-label="Langsam vorlesen" style="font-weight:900;font-size:13px">½×</button></span></div>
    <div class="ttext">${hl(c.text)}</div>${S.lang==="ja"&&c.text_kana?`<p class="tsmall" style="-webkit-user-select:text;user-select:text">${esc(c.text_kana)}</p>`:""}
    ${c.review.length?`<p class="tsmall">Gelb markiert = Wiederholung aus früheren Lektionen.</p>`:""}
-   <button id="tutDe" style="margin-top:10px;color:var(--blue);font-weight:800;font-size:15px">${TS.showDe?"Übersetzung ausblenden":"Deutsche Übersetzung zeigen"}</button>${TS.showDe?`<p class="note" style="-webkit-user-select:text;user-select:text">${esc(c.text_de)}</p>`:""}</div>`;
+   <button class="chips" id="tutDe" style="margin-top:6px;color:var(--blue);font-weight:800">${TS.showDe?"Übersetzung ausblenden":"Deutsche Übersetzung zeigen"}</button>${TS.showDe?`<p class="note" style="-webkit-user-select:text;user-select:text">${esc(c.text_de)}</p>`:""}</div>`;
   h+=`<div class="tt-sec">Teil 3 · ${c.task_type==="translate"?"Übersetze ins "+lg.name:"Beantworte auf "+lg.name}</div>`;
   h+=c.tasks.map((x,i)=>`<div class="task"><div class="q">${i+1}. ${esc(x.prompt)}</div>${x.hint?`<div class="tsmall">Tipp: ${esc(x.hint)}</div>`:""}
    <textarea id="ta${i}" data-i="${i}" placeholder="${c.task_type==="translate"?"Deine Übersetzung …":"Deine Antwort …"}" autocomplete="off" autocapitalize="sentences" spellcheck="false">${esc(TS.answers[i]||"")}</textarea>
    <div class="row"><button class="micb" data-i="${i}">${MIC}<span> Sprechen</span></button></div></div>`).join("");
   h+=`<p class="tsmall">Erst nach dem Abgeben löse ich auf. Teil 4 ist die Korrektur.</p><button class="bar3d" id="tutSubmit" style="--c:var(--blue);--d:var(--blueD)">Abgeben & korrigieren</button>`;
  }
- h+=statsBlock();
- b.innerHTML=h;
- b.querySelectorAll("[data-say]").forEach(x=>say(x,x.dataset.say));
+ h+=statsBlock()+`<button class="bar3d" id="tutOff" style="margin-top:12px;--c:var(--blue);--d:var(--blueD)">Zurück zum Kurs ohne API</button>`;
+ b.innerHTML=h;bindCommon(b);
+ 
  const go=$("tutNew");if(go)go.onclick=newLesson;
- b.querySelectorAll("[data-lang]").forEach(x=>x.onclick=()=>{S.lang=x.dataset.lang;TS.result=null;save();renderAll();scrollTo(0,0)});
+ 
  if(c&&!TS.busy){$("tutRead").onclick=()=>speak(plain(c.text));$("tutReadSlow").onclick=()=>speak(plain(c.text),true);
   $("tutDe").onclick=()=>{TS.showDe=!TS.showDe;renderTutor()};
-  b.querySelectorAll("textarea").forEach(ta=>ta.oninput=()=>{TS.answers[+ta.dataset.i]=ta.value;c.answers=TS.answers.slice();save();updSubmit()});
+  b.querySelectorAll("textarea").forEach(ta=>ta.oninput=()=>{TS.answers[+ta.dataset.i]=ta.value;updSubmit()});
   b.querySelectorAll(".micb").forEach(m=>m.onclick=()=>tutRec(+m.dataset.i));
   $("tutSubmit").onclick=submitLesson;updSubmit()}
- b.querySelectorAll("[data-del]").forEach(x=>x.onclick=()=>{if(confirmDel===x.dataset.del){S.T.key="";save();renderTutor()}else{confirmDel=x.dataset.del;x.textContent="Wirklich entfernen?"}});
- const tg=b.querySelector("#tutTopics");if(tg)tg.querySelectorAll("button").forEach(x=>x.onclick=()=>{const k=x.dataset.t,i=S.T.topics.indexOf(k);i>=0?S.T.topics.splice(i,1):S.T.topics.push(k);save();renderTutor()});
+ 
 }
-let confirmDel="";
 
 function resultBlock(last){const j=TS.result;const ok=j.results.filter(r=>/^richtig/i.test(r.verdict)).length;
  return `<div id="tutResult"><div class="tt-sec">Teil 4 · Korrektur – Lektion ${last.n}</div>
@@ -699,7 +816,7 @@ function resultBlock(last){const j=TS.result;const ok=j.results.filter(r=>/^rich
 function statsBlock(){const t=TU(),N=t.n+1,due=dueItems(N);
  const next=[...new Set(t.vocab.flatMap(v=>REVIEW_GAPS.map(g=>v.l+g)).filter(x=>x>=N))].sort((a,b)=>a-b)[0];
  return `<details class="card"><summary style="font-weight:900;cursor:pointer">Mein Kurs ${LG().name} · ${t.n} Lektionen · ${t.vocab.length} Vokabeln</summary>
-  <p class="note">Aktuelles Niveau: ${esc(LEVELS[S.lang][tier(N)])}. Alle 10 Lektionen wird es etwas anspruchsvoller.<br>In der nächsten Lektion wiederholt: ${due.vocab.length?due.vocab.map(v=>esc(v.term)).join(", "):"nichts"}${next&&!due.vocab.length?` (nächste Wiederholung in Lektion ${next})`:""}.</p>
+  <p class="note">Aktuelles Niveau: ${esc(AI_LEVELS[S.lang][tier(N+100)])}. Alle 10 Lektionen wird es etwas anspruchsvoller.<br>In der nächsten Lektion wiederholt: ${due.vocab.length?due.vocab.map(v=>esc(v.term)).join(", "):"nichts"}${next&&!due.vocab.length?` (nächste Wiederholung in Lektion ${next})`:""}.</p>
   ${t.errors.length?`<h3 style="margin-top:12px">Deine Fehler-Muster</h3>${t.errors.slice(-8).reverse().map(e=>`<p class="note" style="margin:6px 0 0">• ${esc(e.note)} <span class="tsmall">(L${e.l})</span></p>`).join("")}`:""}
   ${t.vocab.length?`<h3 style="margin-top:12px">Wortschatz</h3><div class="vlist">${t.vocab.slice().reverse().map(v=>`<div class="vi"><span><b>${esc(v.term)}</b>${v.romaji?` <span class="tsmall">${esc(v.romaji)}</span>`:""} – ${esc(v.meaning)}</span><span>L${v.l}${v.miss?" ⟳":""}</span></div>`).join("")}</div>`:""}
   <h3 style="margin-top:12px">Themen</h3><div class="chips" id="tutTopics">${TOPICS.map(k=>`<button class="${S.T.topics.includes(k)?"sel":""}" data-t="${k}">${k}</button>`).join("")}</div>
@@ -715,7 +832,7 @@ function setupCard(){return `<div class="card"><h3>Langzeit-Kurs einrichten</h3>
  <button class="bar3d" id="tutSave" style="margin-top:12px">Speichern</button><p class="note" id="tutMsg"></p></div>`}
 async function fitnessKey(){try{if(!indexedDB.databases)return null;const dbs=await indexedDB.databases();if(!dbs.some(d=>d.name==="fitnessjourney"))return null;
  return await new Promise(res=>{const rq=indexedDB.open("fitnessjourney");rq.onerror=()=>res(null);rq.onsuccess=()=>{try{const d=rq.result,tx=d.transaction("settings","readonly"),g=tx.objectStore("settings").get("ai");g.onsuccess=()=>{const v=g.result&&g.result.value;d.close();res(v&&v.provider==="anthropic"&&v.apiKey?v.apiKey:null)};g.onerror=()=>{d.close();res(null)}}catch(e){res(null)}}})}catch(e){return null}}
-function bindSetup(){$("tutSave").onclick=()=>{const k=$("tutKey").value.trim();if(!/^sk-/.test(k)){$("tutMsg").textContent="Das sieht nicht nach einem Schlüssel aus (beginnt mit sk-).";return}S.T.key=k;S.T.model=$("tutModel").value.trim()||"claude-sonnet-5-5";save();renderTutor()};
+function bindSetup(){$("tutSave").onclick=()=>{const k=$("tutKey").value.trim();if(!/^sk-/.test(k)){$("tutMsg").textContent="Das sieht nicht nach einem Schlüssel aus (beginnt mit sk-).";return}S.T.key=k;S.T.model=$("tutModel").value.trim()||"claude-sonnet-5-5";S.T.mode="ai";save();renderTutor()};
  fitnessKey().then(k=>{const w=$("tutFromFit");if(k&&w){w.hidden=false;w.querySelector("button").onclick=()=>{S.T.key=k;save();renderTutor()}}})}
 
 $("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("tabs").querySelectorAll("button").forEach(x=>x.setAttribute("aria-current",x===b));["learn","endless","sounds","tutor","stats"].forEach(v=>$("v-"+v).hidden=v!==b.dataset.v);scrollTo(0,0)});
