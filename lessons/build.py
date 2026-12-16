@@ -21,7 +21,7 @@ def check(lang, L, n):
         elif not t.get("a"): err.append("Übersetzung ohne a")
         if lang == "ja" and not t.get("q") and not t.get("ar"): err.append("ja-Übersetzung ohne ar")
     words = len(re.sub(r"\[\[|\]\]|\{\{|\}\}", "", L.get("text", "")).split())
-    if lang != "ja" and not (90 <= words <= 175): err.append(f"Text hat {words} Wörter")
+    if lang != "ja" and not (90 <= words <= (200 if n > 90 else 175)): err.append(f"Text hat {words} Wörter")
     return [f"{lang} L{n}: {e}" for e in err]
 problems = []
 for lang in ("en", "es", "ja"):

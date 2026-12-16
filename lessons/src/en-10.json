@@ -1,0 +1,865 @@
+[
+{
+"topic": "Geschichte",
+"title": "Das Ende der Sowjetunion",
+"v": [
+{
+"t": "to implode",
+"m": "in sich zusammenbrechen",
+"y": "gehoben",
+"e": "The Soviet Union imploded in 1991.",
+"d": "Die Sowjetunion brach 1991 in sich zusammen."
+},
+{
+"t": "to cling to power",
+"m": "sich an die Macht klammern",
+"y": "gehoben",
+"e": "The old guard clung to power.",
+"d": "Die alte Garde klammerte sich an die Macht."
+},
+{
+"t": "an abortive coup",
+"m": "ein gescheiterter Putschversuch",
+"y": "Fachbegriff",
+"e": "The abortive coup lasted three days.",
+"d": "Der gescheiterte Putsch dauerte drei Tage."
+},
+{
+"t": "to sound the death knell for",
+"m": "das Ende einläuten von",
+"y": "gehoben",
+"e": "The coup sounded the death knell for the USSR.",
+"d": "Der Putsch läutete das Ende der UdSSR ein."
+},
+{
+"t": "a foregone conclusion",
+"m": "eine ausgemachte Sache",
+"y": "Redewendung",
+"e": "Collapse was not a foregone conclusion.",
+"d": "Der Zusammenbruch war keine ausgemachte Sache."
+},
+{
+"t": "to unleash",
+"m": "entfesseln, freisetzen",
+"y": "gehoben",
+"e": "Reforms unleashed forces he couldn't control.",
+"d": "Reformen setzten Kräfte frei, die er nicht kontrollieren konnte."
+}
+],
+"text": "When Mikhail Gorbachev came to power in 1985, few observers believed that the Soviet Union would [[implode]] within six years. Its collapse was by no means [[a foregone conclusion]]. Gorbachev wanted to save the system, not abolish it. His policies of openness and reform, however, [[unleashed]] forces he could not control: suppressed nationalism in the Baltic states and the Caucasus, public anger about shortages and growing criticism of the Communist Party. Little did he know that loosening control would accelerate the very decline he hoped to stop. In August 1991, hardliners who were desperate to [[cling to power]] placed Gorbachev under house arrest. The [[abortive coup]] collapsed after three days, when crowds in Moscow rallied behind Boris Yeltsin on top of a tank. Paradoxically, it was the hardliners who [[sounded the death knell for]] the Union: by December, fifteen independent states had emerged. Historians still debate whether the end was inevitable – either way, it {{reverberated}} across the world.",
+"de": "Als Michail Gorbatschow 1985 an die Macht kam, glaubten nur wenige Beobachter, dass die Sowjetunion innerhalb von sechs Jahren in sich zusammenbrechen würde. Ihr Zusammenbruch war keineswegs eine ausgemachte Sache. Gorbatschow wollte das System retten, nicht abschaffen. Seine Politik der Offenheit und Reform setzte jedoch Kräfte frei, die er nicht kontrollieren konnte: unterdrückten Nationalismus im Baltikum und im Kaukasus, öffentliche Wut über Versorgungsengpässe und wachsende Kritik an der Kommunistischen Partei. Er ahnte nicht, dass die Lockerung der Kontrolle genau den Niedergang beschleunigen würde, den er aufhalten wollte. Im August 1991 stellten Hardliner, die sich verzweifelt an die Macht klammern wollten, Gorbatschow unter Hausarrest. Der gescheiterte Putsch brach nach drei Tagen zusammen, als sich Menschenmengen in Moskau hinter Boris Jelzin auf einem Panzer stellten. Paradoxerweise waren es die Hardliner, die das Ende der Union einläuteten: Bis Dezember waren fünfzehn unabhängige Staaten entstanden. Historiker streiten bis heute, ob das Ende unvermeidlich war – so oder so hallte es weltweit nach.",
+"tasks": [
+{
+"p": "Er ahnte nicht, dass seine Reformen den Niedergang beschleunigen würden.",
+"h": "Inversion: Little did he know …",
+"a": [
+"Little did he know that his reforms would accelerate the decline.",
+"Little did he know his reforms would accelerate the decline.",
+"Little did he know that his reforms would speed up the decline."
+],
+"n": "Little did he know that his reforms would accelerate the decline.",
+"x": "C2-Inversion: „Little did he know …“ = Er ahnte nicht im Geringsten … Nach „Little“ folgt „did + Subjekt + Grundform“."
+},
+{
+"p": "Der Zusammenbruch war keineswegs eine ausgemachte Sache.",
+"h": "a foregone conclusion – by no means",
+"a": [
+"The collapse was by no means a foregone conclusion.",
+"The collapse was in no way a foregone conclusion.",
+"The collapse was not a foregone conclusion at all."
+],
+"n": "The collapse was by no means a foregone conclusion.",
+"x": "„by no means“ = keineswegs – gehobener als „not at all“."
+},
+{
+"p": "Paradoxerweise waren es die Hardliner, die das Ende einläuteten.",
+"h": "Cleft: It was … who …; to sound the death knell",
+"a": [
+"Paradoxically, it was the hardliners who sounded the death knell.",
+"Paradoxically, it was the hardliners who sounded its death knell.",
+"Paradoxically it was the hardliners who sounded the death knell."
+],
+"n": "Paradoxically, it was the hardliners who sounded the death knell.",
+"x": "Spaltsatz in der Vergangenheit: „it was … who …“. „knell“ = Totenglocke."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Nudging: Wie wir gelenkt werden",
+"v": [
+{
+"t": "to nudge",
+"m": "sanft in eine Richtung lenken",
+"y": "Fachbegriff",
+"e": "Small changes can nudge people towards healthier choices.",
+"d": "Kleine Änderungen können Menschen zu gesünderen Entscheidungen lenken."
+},
+{
+"t": "the default option",
+"m": "die Voreinstellung, Standardoption",
+"y": "Fachbegriff",
+"e": "Most people stick with the default option.",
+"d": "Die meisten bleiben bei der Voreinstellung."
+},
+{
+"t": "inertia",
+"m": "Trägheit",
+"y": "gehoben",
+"e": "Inertia keeps people in bad contracts.",
+"d": "Trägheit hält Menschen in schlechten Verträgen."
+},
+{
+"t": "to opt out",
+"m": "sich abmelden, aussteigen",
+"y": "Fachbegriff",
+"e": "Employees can opt out of the pension scheme.",
+"d": "Mitarbeiter können aus dem Rentenplan aussteigen."
+},
+{
+"t": "loss aversion",
+"m": "Verlustaversion",
+"y": "Fachbegriff",
+"e": "Loss aversion makes us fear losses more than we value gains.",
+"d": "Verlustaversion lässt uns Verluste mehr fürchten, als wir Gewinne schätzen."
+},
+{
+"t": "to exploit a bias",
+"m": "eine Denkverzerrung ausnutzen",
+"y": "Fachbegriff",
+"e": "Marketers exploit our biases.",
+"d": "Marketingleute nutzen unsere Denkverzerrungen aus."
+}
+],
+"text": "Classical economics assumed that people make rational decisions. Behavioural economists such as Daniel Kahneman and Richard Thaler showed that this is often not the case. We fear losing 100 euros far more than we enjoy winning the same amount, a phenomenon known as [[loss aversion]], and we tend to accept whatever is pre-selected out of sheer [[inertia]]. Thaler argued that governments and companies could use these insights to [[nudge]] people towards better choices without banning anything. The most famous example concerns pensions. When employees had to sign up actively, many never did. Once joining became [[the default option]] and staff had to [[opt out]] instead, participation rose to over ninety percent. Nudges are cheap and often effective, but they raise ethical questions. The same techniques can be used to [[exploit our biases]]: think of subscriptions that renew automatically or 'only two rooms left' on booking sites. Should you notice such tricks, it's worth pausing before you click. As with {{greenwashing}}, awareness is the best defence, and a little {{inertia}} can occasionally work in your favour.",
+"de": "Die klassische Ökonomie ging davon aus, dass Menschen rationale Entscheidungen treffen. Verhaltensökonomen wie Daniel Kahneman und Richard Thaler zeigten, dass das oft nicht stimmt. Wir fürchten, 100 Euro zu verlieren, weit mehr, als wir uns über einen Gewinn derselben Summe freuen – ein Phänomen namens Verlustaversion –, und wir neigen dazu, aus purer Trägheit zu akzeptieren, was voreingestellt ist. Thaler argumentierte, dass Regierungen und Unternehmen diese Erkenntnisse nutzen könnten, um Menschen sanft zu besseren Entscheidungen zu lenken, ohne etwas zu verbieten. Das berühmteste Beispiel betrifft Renten. Als Beschäftigte sich aktiv anmelden mussten, taten es viele nie. Sobald die Teilnahme zur Voreinstellung wurde und Mitarbeiter sich stattdessen abmelden mussten, stieg die Beteiligung auf über neunzig Prozent. Nudges sind billig und oft wirksam, werfen aber ethische Fragen auf. Dieselben Techniken können genutzt werden, um unsere Denkverzerrungen auszunutzen: Man denke an Abos, die sich automatisch verlängern, oder „nur noch zwei Zimmer frei“ auf Buchungsseiten. Solltest du solche Tricks bemerken, lohnt es sich, vor dem Klicken innezuhalten. Wie beim Greenwashing ist Bewusstsein die beste Verteidigung, und ein wenig Trägheit kann gelegentlich zu deinem Vorteil wirken.",
+"tasks": [
+{
+"q": 1,
+"p": "Explain loss aversion with an example from your own life.",
+"h": "loss aversion",
+"kw": [
+"lose",
+"loss",
+"more"
+],
+"n": "Loss aversion means losses hurt more than equal gains feel good. For example, I kept an old phone contract for years because switching felt like losing something, even though a new one was cheaper.",
+"x": "„even though“ = obwohl (betont den Widerspruch). „switching felt like …“ – Gerundium als Subjekt."
+},
+{
+"q": 1,
+"p": "Why did pension participation rise when joining became the default option?",
+"h": "the default option, to opt out, inertia",
+"kw": [
+"default",
+"opt out",
+"inertia"
+],
+"n": "Because of inertia: most people simply stick with whatever is pre-selected. When they had to opt out instead of signing up, most stayed in the scheme.",
+"x": "„stick with“ = bei etwas bleiben. „scheme“ (brit.) = Programm, Plan – nicht negativ gemeint."
+},
+{
+"q": 1,
+"p": "Where is the line between helpful nudging and manipulation? Give your opinion.",
+"h": "to nudge, to exploit a bias",
+"kw": [
+"interest",
+"manipulat"
+],
+"n": "For me, a nudge is acceptable if it helps people do what they themselves want, like saving for retirement, and if they can easily opt out. Once it exploits our biases for someone else's profit, it becomes manipulation.",
+"x": "„Once …“ = sobald. „for someone else's profit“ = zum Vorteil eines anderen."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Slow Travel",
+"v": [
+{
+"t": "a whirlwind tour",
+"m": "eine Blitzreise",
+"y": "Redewendung",
+"e": "We did a whirlwind tour of five capitals in a week.",
+"d": "Wir machten eine Blitzreise durch fünf Hauptstädte in einer Woche."
+},
+{
+"t": "to tick off",
+"m": "abhaken",
+"y": "Umgangssprache",
+"e": "Tourists tick off sights like a shopping list.",
+"d": "Touristen haken Sehenswürdigkeiten ab wie eine Einkaufsliste."
+},
+{
+"t": "to soak up",
+"m": "aufsaugen, genießen (Atmosphäre)",
+"y": "Umgangssprache",
+"e": "Sit in a café and soak up the atmosphere.",
+"d": "Setz dich in ein Café und genieß die Atmosphäre."
+},
+{
+"t": "to linger",
+"m": "verweilen",
+"y": "gehoben",
+"e": "We lingered over breakfast for two hours.",
+"d": "Wir verweilten zwei Stunden beim Frühstück."
+},
+{
+"t": "unhurried",
+"m": "gemächlich, ohne Eile",
+"y": "gehoben",
+"e": "Life in the village is pleasantly unhurried.",
+"d": "Das Leben im Dorf ist angenehm gemächlich."
+},
+{
+"t": "to get under the skin of a place",
+"m": "einen Ort wirklich kennenlernen",
+"y": "Redewendung",
+"e": "Stay a month to get under the skin of a place.",
+"d": "Bleib einen Monat, um einen Ort wirklich kennenzulernen."
+}
+],
+"text": "Many of us travel the way we work: efficiently, with a full schedule. A [[whirlwind tour]] of Rome, Florence and Venice in five days allows us to [[tick off]] the famous sights, but we often come home more exhausted than when we left. Slow travel is a deliberate counter-movement. Rather than seeing as much as possible, its fans stay in one place for a week or longer, rent a flat instead of a hotel and travel by train rather than plane. The aim is to [[get under the skin of a place]]: to shop at the same market every morning, [[linger]] over lunch and [[soak up]] everyday life instead of only the highlights. Supporters say the [[unhurried]] pace reduces stress and creates deeper memories; it is also kinder to the climate and to overcrowded cities. The obvious drawback is time, a luxury not everyone has. Yet even a long weekend can be slow if you plan less. Were it not for our fear of missing out, many of us would enjoy our holidays far more. Like a VR headset, the rushed trip promises everything and often delivers little; slow travel, by contrast, can {{live up to the hype}}.",
+"de": "Viele von uns reisen so, wie wir arbeiten: effizient, mit vollem Zeitplan. Eine Blitzreise durch Rom, Florenz und Venedig in fünf Tagen ermöglicht es uns, die berühmten Sehenswürdigkeiten abzuhaken, aber oft kommen wir erschöpfter nach Hause, als wir losgefahren sind. Slow Travel ist eine bewusste Gegenbewegung. Statt so viel wie möglich zu sehen, bleiben ihre Anhänger eine Woche oder länger an einem Ort, mieten eine Wohnung statt eines Hotels und reisen mit dem Zug statt mit dem Flugzeug. Das Ziel ist, einen Ort wirklich kennenzulernen: jeden Morgen auf demselben Markt einkaufen, beim Mittagessen verweilen und den Alltag aufsaugen statt nur die Höhepunkte. Befürworter sagen, das gemächliche Tempo reduziere Stress und schaffe tiefere Erinnerungen; es sei außerdem schonender fürs Klima und für überfüllte Städte. Der offensichtliche Nachteil ist Zeit, ein Luxus, den nicht jeder hat. Doch selbst ein langes Wochenende kann langsam sein, wenn man weniger plant. Wäre da nicht unsere Angst, etwas zu verpassen, würden viele von uns ihren Urlaub viel mehr genießen. Wie eine VR-Brille verspricht die gehetzte Reise alles und liefert oft wenig; Slow Travel dagegen kann den Erwartungen gerecht werden.",
+"tasks": [
+{
+"p": "Wäre da nicht unsere Angst, etwas zu verpassen, würden wir mehr genießen.",
+"h": "Were it not for …",
+"a": [
+"Were it not for our fear of missing out, we would enjoy more.",
+"Were it not for our fear of missing out, we would enjoy things more.",
+"If it weren't for our fear of missing out, we would enjoy more.",
+"Were it not for our fear of missing out, we'd enjoy more."
+],
+"n": "Were it not for our fear of missing out, we would enjoy things more.",
+"x": "„Were it not for + Nomen“ = Wenn … nicht wäre (C2, sehr formell). „fear of missing out“ = FOMO."
+},
+{
+"p": "Wir haben zwei Stunden beim Frühstück verweilt.",
+"h": "to linger over",
+"a": [
+"We lingered over breakfast for two hours.",
+"We lingered over breakfast for 2 hours.",
+"We lingered at breakfast for two hours."
+],
+"n": "We lingered over breakfast for two hours.",
+"x": "„linger over a meal/coffee“ – mit „over“. Mahlzeiten ohne Artikel: „over breakfast“."
+},
+{
+"p": "Statt Sehenswürdigkeiten abzuhaken, genießen wir die Atmosphäre.",
+"h": "Rather than + -ing; to tick off; to soak up",
+"a": [
+"Rather than ticking off sights, we soak up the atmosphere.",
+"Instead of ticking off sights, we soak up the atmosphere.",
+"Rather than ticking off the sights, we soak up the atmosphere."
+],
+"n": "Rather than ticking off sights, we soak up the atmosphere.",
+"x": "„tick off“ (brit.) = abhaken; amerikanisch „check off“. Vorsicht: „tick someone off“ = jemanden verärgern (US)."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Sportswashing",
+"v": [
+{
+"t": "sportswashing",
+"m": "Sportswashing (Image-Aufpolieren durch Sport)",
+"y": "Fachbegriff",
+"e": "Critics called the World Cup sportswashing.",
+"d": "Kritiker nannten die WM Sportswashing."
+},
+{
+"t": "to lend legitimacy to",
+"m": "Legitimität verleihen",
+"y": "gehoben",
+"e": "Big events lend legitimacy to authoritarian regimes.",
+"d": "Große Events verleihen autoritären Regimen Legitimität."
+},
+{
+"t": "to be complicit in",
+"m": "mitschuldig sein an",
+"y": "gehoben",
+"e": "Are fans complicit in human rights abuses?",
+"d": "Sind Fans an Menschenrechtsverletzungen mitschuldig?"
+},
+{
+"t": "a PR exercise",
+"m": "eine PR-Aktion",
+"y": "Umgangssprache",
+"e": "The reforms were largely a PR exercise.",
+"d": "Die Reformen waren größtenteils eine PR-Aktion."
+},
+{
+"t": "to boycott",
+"m": "boykottieren",
+"y": "Fachbegriff",
+"e": "Some fans boycotted the tournament.",
+"d": "Manche Fans boykottierten das Turnier."
+},
+{
+"t": "to whitewash",
+"m": "beschönigen, reinwaschen",
+"y": "gehoben",
+"e": "Money cannot whitewash a regime's record.",
+"d": "Geld kann die Bilanz eines Regimes nicht reinwaschen."
+}
+],
+"text": "When Qatar hosted the 2022 World Cup, the tournament was accompanied by fierce criticism. Human rights groups reported that thousands of migrant workers had died while building stadiums, and homosexuality remains illegal in the country. Critics accused Qatar of [[sportswashing]]: using major sporting events to polish its image and [[whitewash]] its human rights record. The same accusation has been made against Saudi Arabia, which has bought Newcastle United, launched a golf tour and will host the 2034 World Cup. Supporters of these investments argue that sport opens societies and that reforms, such as new labour laws in Qatar, would not have happened otherwise. Sceptics reply that such reforms are often [[a PR exercise]] and poorly enforced. For fans, the dilemma is real. Some chose to [[boycott]] the tournament; others argued that watching does not make you [[complicit in]] abuses. What is clear is that by awarding such events, sport's governing bodies [[lend legitimacy to]] the hosts. Rarely has a tournament divided fans so deeply – and, as with {{match-fixing}}, those who {{turn on}} the TV face uncomfortable questions.",
+"de": "Als Katar 2022 die Weltmeisterschaft ausrichtete, wurde das Turnier von heftiger Kritik begleitet. Menschenrechtsgruppen berichteten, dass Tausende Arbeitsmigranten beim Bau von Stadien gestorben seien, und Homosexualität ist im Land weiterhin illegal. Kritiker warfen Katar Sportswashing vor: große Sportereignisse zu nutzen, um sein Image aufzupolieren und seine Menschenrechtsbilanz reinzuwaschen. Derselbe Vorwurf wurde gegen Saudi-Arabien erhoben, das Newcastle United gekauft, eine Golftour gestartet hat und die WM 2034 ausrichten wird. Befürworter dieser Investitionen argumentieren, dass Sport Gesellschaften öffnet und Reformen wie neue Arbeitsgesetze in Katar sonst nicht stattgefunden hätten. Skeptiker entgegnen, solche Reformen seien oft eine PR-Aktion und würden kaum durchgesetzt. Für Fans ist das Dilemma real. Manche entschieden sich, das Turnier zu boykottieren; andere argumentierten, dass Zuschauen einen nicht mitschuldig an Missständen mache. Klar ist, dass die Sportverbände mit der Vergabe solcher Events den Gastgebern Legitimität verleihen. Selten hat ein Turnier die Fans so tief gespalten – und wie bei Spielmanipulation stehen diejenigen, die den Fernseher einschalten, vor unbequemen Fragen.",
+"tasks": [
+{
+"q": 1,
+"p": "What is sportswashing? Explain it in your own words.",
+"h": "sportswashing, to whitewash",
+"kw": [
+"image",
+"event",
+"human rights"
+],
+"n": "Sportswashing is when a country uses big sporting events or clubs to improve its image and distract from problems such as human rights abuses.",
+"x": "„distract from“ = ablenken von. Definitionen beginnen oft mit „It's when …“ (umgangssprachlich)."
+},
+{
+"q": 1,
+"p": "What arguments do supporters and critics make about events like the Qatar World Cup?",
+"h": "to lend legitimacy to, a PR exercise",
+"kw": [
+"reform",
+"PR",
+"legitimacy"
+],
+"n": "Supporters say sport opens societies and leads to reforms, like Qatar's new labour laws. Critics reply that the reforms are mostly a PR exercise and that hosting such events lends legitimacy to the regimes.",
+"x": "„reply that“ = entgegnen. Gegenüberstellung mit „Supporters say … Critics reply …“."
+},
+{
+"q": 1,
+"p": "Did you watch the 2022 World Cup? Do you think fans are complicit? Explain your view.",
+"h": "to be complicit in, to boycott",
+"kw": [
+"watch",
+"complicit"
+],
+"n": "I watched a few matches, but with mixed feelings. I don't think individual fans are complicit in the abuses, but the governing bodies who awarded the tournament certainly carry responsibility.",
+"x": "„with mixed feelings“ = mit gemischten Gefühlen. „carry responsibility“ = Verantwortung tragen."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Notlügen",
+"v": [
+{
+"t": "a white lie",
+"m": "eine Notlüge",
+"y": "Redewendung",
+"e": "I told a white lie to spare her feelings.",
+"d": "Ich habe eine Notlüge erzählt, um ihre Gefühle zu schonen."
+},
+{
+"t": "to be economical with the truth",
+"m": "es mit der Wahrheit nicht so genau nehmen",
+"y": "Redewendung",
+"e": "The salesman was economical with the truth.",
+"d": "Der Verkäufer nahm es mit der Wahrheit nicht so genau."
+},
+{
+"t": "to put one's foot in it",
+"m": "ins Fettnäpfchen treten",
+"y": "Redewendung",
+"e": "I really put my foot in it at dinner.",
+"d": "Ich bin beim Abendessen richtig ins Fettnäpfchen getreten."
+},
+{
+"t": "to tiptoe around",
+"m": "um etwas herumdrucksen, vorsichtig umgehen",
+"y": "Umgangssprache",
+"e": "Stop tiptoeing around the issue.",
+"d": "Hör auf, um das Thema herumzudrucksen."
+},
+{
+"t": "to call a spade a spade",
+"m": "das Kind beim Namen nennen",
+"y": "Redewendung",
+"e": "She always calls a spade a spade.",
+"d": "Sie nennt das Kind immer beim Namen."
+},
+{
+"t": "tactful",
+"m": "taktvoll",
+"y": "gehoben",
+"e": "Be honest, but tactful.",
+"d": "Sei ehrlich, aber taktvoll."
+}
+],
+"text": "'I love the jumper, thank you!' Most of us tell several [[white lies]] a week, often to protect someone's feelings or to avoid an awkward conversation. Researchers have found that people generally see such small lies as kind rather than dishonest – as long as they benefit the other person. Problems arise when white lies become a habit. Friends who always [[tiptoe around]] difficult topics may end up with relationships that feel polite but shallow, and colleagues who are [[economical with the truth]] about project risks can cause real damage. On the other hand, people who pride themselves on brutal honesty sometimes [[put their foot in it]] and hurt others unnecessarily. The art lies in being honest and [[tactful]] at the same time. Instead of 'Your presentation was boring', you might say 'The middle part lost me a bit – could you shorten it?' Some situations, however, demand that we [[call a spade a spade]]: health, money and safety are too important for comfortable fictions. Had more people {{nudged}} their friends with gentle honesty, fewer would have been caught off guard. As feedback experts say, don't {{sugar-coat}} what matters.",
+"de": "„Ich liebe den Pullover, danke!“ Die meisten von uns erzählen mehrere Notlügen pro Woche, oft um jemandes Gefühle zu schützen oder ein unangenehmes Gespräch zu vermeiden. Forscher haben herausgefunden, dass Menschen solche kleinen Lügen im Allgemeinen eher als freundlich denn als unehrlich ansehen – solange sie der anderen Person nützen. Probleme entstehen, wenn Notlügen zur Gewohnheit werden. Freunde, die immer um schwierige Themen herumdrucksen, landen womöglich in Beziehungen, die höflich, aber oberflächlich wirken, und Kollegen, die es bei Projektrisiken mit der Wahrheit nicht so genau nehmen, können echten Schaden anrichten. Andererseits treten Menschen, die stolz auf ihre brutale Ehrlichkeit sind, manchmal ins Fettnäpfchen und verletzen andere unnötig. Die Kunst liegt darin, gleichzeitig ehrlich und taktvoll zu sein. Statt „Deine Präsentation war langweilig“ könnte man sagen: „Im Mittelteil hast du mich ein bisschen verloren – könntest du ihn kürzen?“ Manche Situationen verlangen jedoch, dass wir das Kind beim Namen nennen: Gesundheit, Geld und Sicherheit sind zu wichtig für bequeme Fiktionen. Hätten mehr Menschen ihre Freunde mit sanfter Ehrlichkeit angestupst, wären weniger überrumpelt worden. Wie Feedback-Experten sagen: Beschönige nicht, was wichtig ist.",
+"tasks": [
+{
+"p": "Manche Situationen verlangen, dass wir das Kind beim Namen nennen.",
+"h": "Subjunctive: demand that we + Grundform",
+"a": [
+"Some situations demand that we call a spade a spade.",
+"Certain situations demand that we call a spade a spade.",
+"Some situations require that we call a spade a spade."
+],
+"n": "Some situations demand that we call a spade a spade.",
+"x": "Nach „demand/insist/require that“ steht die Grundform (Subjunctive): „that he call“, nicht „calls“."
+},
+{
+"p": "Ich bin beim Abendessen mit seinen Eltern richtig ins Fettnäpfchen getreten.",
+"h": "to put one's foot in it",
+"a": [
+"I really put my foot in it at dinner with his parents.",
+"I really put my foot in it during dinner with his parents.",
+"I put my foot in it at dinner with his parents."
+],
+"n": "I really put my foot in it at dinner with his parents.",
+"x": "„put – put – put“. „at dinner“ = beim Abendessen, ohne Artikel."
+},
+{
+"p": "Sei ehrlich, aber taktvoll.",
+"h": "tactful",
+"a": [
+"Be honest, but tactful.",
+"Be honest but tactful.",
+"Be honest, but be tactful."
+],
+"n": "Be honest, but tactful.",
+"x": "„tactful“ – „tactless“ ist das Gegenteil. Nicht verwechseln mit „tactical“ (taktisch)."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "KI in Spielen",
+"v": [
+{
+"t": "procedurally generated",
+"m": "prozedural (automatisch) erzeugt",
+"y": "Fachbegriff",
+"e": "No Man's Sky has procedurally generated planets.",
+"d": "No Man's Sky hat prozedural erzeugte Planeten."
+},
+{
+"t": "to breathe life into",
+"m": "Leben einhauchen",
+"y": "gehoben",
+"e": "AI could breathe life into background characters.",
+"d": "KI könnte Nebenfiguren Leben einhauchen."
+},
+{
+"t": "the uncanny valley",
+"m": "das unheimliche Tal (Akzeptanzlücke bei fast echten Figuren)",
+"y": "Fachbegriff",
+"e": "The faces fall into the uncanny valley.",
+"d": "Die Gesichter fallen ins unheimliche Tal."
+},
+{
+"t": "hit-and-miss",
+"m": "durchwachsen, mal gut, mal schlecht",
+"y": "Umgangssprache",
+"e": "The AI dialogue is hit-and-miss.",
+"d": "Die KI-Dialoge sind durchwachsen."
+},
+{
+"t": "soulless",
+"m": "seelenlos",
+"y": "gehoben",
+"e": "Critics call the generated content soulless.",
+"d": "Kritiker nennen die generierten Inhalte seelenlos."
+},
+{
+"t": "to fall flat",
+"m": "nicht ankommen, verpuffen",
+"y": "Umgangssprache",
+"e": "The jokes fell flat.",
+"d": "Die Witze kamen nicht an."
+}
+],
+"text": "Games have used artificial intelligence for decades, but mostly in a simple sense: enemies that follow patterns, or worlds that are [[procedurally generated]] from mathematical rules, like the eighteen quintillion planets of No Man's Sky. Generative AI promises something more ambitious. Developers are experimenting with characters who answer freely instead of reading pre-written lines, which could [[breathe life into]] the shopkeepers and guards that usually repeat the same sentence. Early demos are impressive but [[hit-and-miss]]: conversations can be surprisingly natural one moment and absurd the next. Faces animated by AI sometimes fall into [[the uncanny valley]], looking almost human, yet disturbingly wrong. Many players and artists are sceptical. They worry that studios will use AI to cut costs and replace writers, voice actors and illustrators, producing content that feels [[soulless]]. Indeed, some AI-generated assets have already [[fallen flat]] with fans, leading to public apologies. The most convincing approach may be AI as a tool that supports creators rather than replaces them. As in other industries, the technology can {{augment}} human work – or {{render it obsolete}}.",
+"de": "Spiele nutzen künstliche Intelligenz seit Jahrzehnten, aber meist in einem einfachen Sinn: Gegner, die Mustern folgen, oder Welten, die prozedural nach mathematischen Regeln erzeugt werden, wie die achtzehn Trillionen Planeten von No Man's Sky. Generative KI verspricht etwas Ehrgeizigeres. Entwickler experimentieren mit Figuren, die frei antworten, statt vorgeschriebene Sätze vorzulesen, was Händlern und Wachen Leben einhauchen könnte, die sonst immer denselben Satz wiederholen. Frühe Demos sind beeindruckend, aber durchwachsen: Gespräche können in einem Moment überraschend natürlich und im nächsten absurd sein. Von KI animierte Gesichter fallen manchmal ins unheimliche Tal – fast menschlich, aber verstörend falsch. Viele Spieler und Künstler sind skeptisch. Sie befürchten, dass Studios KI nutzen, um Kosten zu senken und Autoren, Synchronsprecher und Illustratoren zu ersetzen, und dabei Inhalte produzieren, die seelenlos wirken. Tatsächlich sind einige KI-generierte Inhalte bei Fans schon durchgefallen, was zu öffentlichen Entschuldigungen führte. Der überzeugendste Ansatz könnte KI als Werkzeug sein, das Kreative unterstützt statt ersetzt. Wie in anderen Branchen kann die Technologie menschliche Arbeit ergänzen – oder überflüssig machen.",
+"tasks": [
+{
+"q": 1,
+"p": "How could generative AI change non-player characters?",
+"h": "to breathe life into, pre-written lines",
+"kw": [
+"answer",
+"breathe life",
+"lines"
+],
+"n": "Instead of repeating pre-written lines, characters could answer freely, which would breathe life into shopkeepers and guards who normally say the same thing over and over.",
+"x": "„over and over“ = immer wieder. Konditional „could/would“ für Möglichkeiten."
+},
+{
+"q": 1,
+"p": "What is the 'uncanny valley'?",
+"h": "almost human, disturbing",
+"kw": [
+"almost human",
+"wrong",
+"disturb"
+],
+"n": "It's the effect when an artificial face looks almost human but something is slightly wrong, so it feels disturbing rather than realistic.",
+"x": "„slightly“ = ein wenig. „rather than“ für den Kontrast."
+},
+{
+"q": 1,
+"p": "Should studios use AI to create game content? Where would you draw the line?",
+"h": "soulless, hit-and-miss, to augment",
+"kw": [
+"tool",
+"replace"
+],
+"n": "I think AI is fine as a tool, for example to generate variations of landscapes or test dialogue. But I'd draw the line at replacing writers and voice actors, because the result often feels soulless.",
+"x": "„draw the line at“ = die Grenze ziehen bei. „be fine as a tool“ = als Werkzeug in Ordnung sein."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Der Kampf ums Frauenwahlrecht",
+"v": [
+{
+"t": "to campaign for",
+"m": "sich einsetzen für, kämpfen für",
+"y": "gehoben",
+"e": "Women campaigned for the vote for decades.",
+"d": "Frauen kämpften jahrzehntelang für das Wahlrecht."
+},
+{
+"t": "to be met with",
+"m": "auf etwas stoßen (Reaktion)",
+"y": "gehoben",
+"e": "Their demands were met with ridicule.",
+"d": "Ihre Forderungen stießen auf Spott."
+},
+{
+"t": "civil disobedience",
+"m": "ziviler Ungehorsam",
+"y": "Fachbegriff",
+"e": "The suffragettes turned to civil disobedience.",
+"d": "Die Suffragetten griffen zu zivilem Ungehorsam."
+},
+{
+"t": "to gain ground",
+"m": "an Boden gewinnen",
+"y": "Redewendung",
+"e": "The movement slowly gained ground.",
+"d": "Die Bewegung gewann langsam an Boden."
+},
+{
+"t": "to enfranchise",
+"m": "das Wahlrecht verleihen",
+"y": "Fachbegriff",
+"e": "Women were enfranchised in 1918.",
+"d": "Frauen erhielten 1918 das Wahlrecht."
+},
+{
+"t": "hard-won",
+"m": "hart erkämpft",
+"y": "gehoben",
+"e": "The vote is a hard-won right.",
+"d": "Das Wahlrecht ist ein hart erkämpftes Recht."
+}
+],
+"text": "Today it seems self-evident that women can vote, yet in most countries this right is barely a hundred years old. In Britain, women had [[campaigned for]] the vote peacefully since the 1860s, but their petitions [[were met with]] ridicule. In 1903, Emmeline Pankhurst founded a more radical group whose members became known as suffragettes. They turned to [[civil disobedience]]: chaining themselves to railings, smashing windows and going on hunger strike in prison, where many were brutally force-fed. Their tactics divided public opinion, but the cause [[gained ground]]. The First World War proved decisive. With men at the front, women ran factories, hospitals and public transport, making it hard to argue that they were unfit to vote. In 1918, Britain [[enfranchised]] women over thirty, and Germany introduced equal suffrage for women the same year. Switzerland, by contrast, only did so at federal level in 1971. Such [[hard-won]] rights should never be taken for granted. As with the Soviet collapse, change was no {{foregone conclusion}} – it took people who refused to {{tiptoe around}} injustice.",
+"de": "Heute scheint es selbstverständlich, dass Frauen wählen dürfen, doch in den meisten Ländern ist dieses Recht kaum hundert Jahre alt. In Großbritannien hatten Frauen seit den 1860er-Jahren friedlich für das Wahlrecht gekämpft, aber ihre Petitionen stießen auf Spott. 1903 gründete Emmeline Pankhurst eine radikalere Gruppe, deren Mitglieder als Suffragetten bekannt wurden. Sie griffen zu zivilem Ungehorsam: Sie ketteten sich an Geländer, schlugen Fenster ein und traten im Gefängnis in den Hungerstreik, wo viele brutal zwangsernährt wurden. Ihre Taktik spaltete die öffentliche Meinung, aber die Sache gewann an Boden. Der Erste Weltkrieg erwies sich als entscheidend. Während die Männer an der Front waren, führten Frauen Fabriken, Krankenhäuser und den Nahverkehr, was es schwer machte zu behaupten, sie seien zum Wählen ungeeignet. 1918 verlieh Großbritannien Frauen über dreißig das Wahlrecht, und Deutschland führte im selben Jahr das gleiche Wahlrecht für Frauen ein. Die Schweiz dagegen tat dies auf Bundesebene erst 1971. Solche hart erkämpften Rechte sollten nie als selbstverständlich gelten. Wie beim Ende der Sowjetunion war der Wandel keine ausgemachte Sache – es brauchte Menschen, die sich weigerten, um Ungerechtigkeit herumzudrucksen.",
+"tasks": [
+{
+"p": "Ihre Forderungen stießen jahrzehntelang auf Spott.",
+"h": "to be met with – for decades",
+"a": [
+"Their demands were met with ridicule for decades.",
+"For decades, their demands were met with ridicule.",
+"For decades their demands were met with mockery."
+],
+"n": "For decades, their demands were met with ridicule.",
+"x": "„be met with“ + Reaktion (ridicule, resistance, applause). „for decades“ = jahrzehntelang."
+},
+{
+"p": "Nicht nur schlugen sie Fenster ein, sie traten auch in den Hungerstreik.",
+"h": "Inversion: Not only did they …, but they also …",
+"a": [
+"Not only did they smash windows, but they also went on hunger strike.",
+"Not only did they smash windows, they also went on hunger strike.",
+"Not only did they break windows, but they also went on hunger strike."
+],
+"n": "Not only did they smash windows, but they also went on hunger strike.",
+"x": "„Not only“ am Satzanfang → Inversion mit „did“. „go on hunger strike“ – ohne Artikel."
+},
+{
+"p": "Solche hart erkämpften Rechte sollten nie als selbstverständlich gelten.",
+"h": "hard-won; to take for granted – Passiv",
+"a": [
+"Such hard-won rights should never be taken for granted.",
+"These hard-won rights should never be taken for granted."
+],
+"n": "Such hard-won rights should never be taken for granted.",
+"x": "Passiv mit Modalverb: „should + be + Partizip“. „take – took – taken“."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Die Vier-Tage-Woche",
+"v": [
+{
+"t": "a pilot scheme",
+"m": "ein Pilotprojekt",
+"y": "Fachbegriff",
+"e": "Forty companies joined the pilot scheme.",
+"d": "Vierzig Firmen nahmen am Pilotprojekt teil."
+},
+{
+"t": "to boost morale",
+"m": "die Moral stärken",
+"y": "gehoben",
+"e": "The shorter week boosted morale.",
+"d": "Die kürzere Woche stärkte die Moral."
+},
+{
+"t": "presenteeism",
+"m": "Präsentismus (Anwesenheit ohne Leistung)",
+"y": "Fachbegriff",
+"e": "Presenteeism wastes time and energy.",
+"d": "Präsentismus verschwendet Zeit und Energie."
+},
+{
+"t": "to cram into",
+"m": "hineinquetschen",
+"y": "Umgangssprache",
+"e": "You can't cram five days of work into four.",
+"d": "Man kann nicht fünf Tage Arbeit in vier quetschen."
+},
+{
+"t": "to pay dividends",
+"m": "sich auszahlen",
+"y": "Redewendung",
+"e": "Investing in staff pays dividends.",
+"d": "In Mitarbeiter zu investieren zahlt sich aus."
+},
+{
+"t": "to buck the trend",
+"m": "sich dem Trend widersetzen",
+"y": "Redewendung",
+"e": "Some firms are bucking the trend.",
+"d": "Manche Firmen widersetzen sich dem Trend."
+}
+],
+"text": "Could we work less and achieve the same? That is the question behind the four-day week, which has been tested in several countries. In Germany, around forty companies took part in [[a pilot scheme]] in 2024: employees worked four days for the same salary, while companies tried to keep output stable. The results were encouraging. Most firms reported similar productivity, fewer sick days and staff who felt more rested; the extra day off clearly [[boosted morale]]. Many decided to continue the model. Supporters argue that much office time is lost to unnecessary meetings and [[presenteeism]], where people are present but not productive. Cutting that waste, they say, will [[pay dividends]] in motivation and recruitment. Critics point out that the model doesn't suit every sector: nurses, bus drivers and service technicians can't simply [[cram]] five days of work [[into]] four. Some economists also warn that, given the shortage of skilled workers, Germany can hardly afford to work less. A few employers are even [[bucking the trend]] by asking for longer hours. The debate is far from over – but like {{nudging}}, small changes in the {{default option}} may matter more than grand reforms.",
+"de": "Könnten wir weniger arbeiten und dasselbe erreichen? Das ist die Frage hinter der Vier-Tage-Woche, die in mehreren Ländern getestet wurde. In Deutschland nahmen 2024 rund vierzig Unternehmen an einem Pilotprojekt teil: Beschäftigte arbeiteten vier Tage bei gleichem Gehalt, während die Firmen versuchten, die Leistung stabil zu halten. Die Ergebnisse waren ermutigend. Die meisten Firmen berichteten von ähnlicher Produktivität, weniger Krankheitstagen und erholteren Mitarbeitern; der zusätzliche freie Tag stärkte eindeutig die Moral. Viele beschlossen, das Modell fortzusetzen. Befürworter argumentieren, dass viel Bürozeit durch unnötige Meetings und Präsentismus verloren geht, bei dem Menschen anwesend, aber nicht produktiv sind. Diese Verschwendung zu reduzieren, werde sich in Motivation und Personalgewinnung auszahlen. Kritiker weisen darauf hin, dass das Modell nicht zu jeder Branche passt: Pflegekräfte, Busfahrer und Servicetechniker können nicht einfach fünf Tage Arbeit in vier quetschen. Manche Ökonomen warnen zudem, dass Deutschland es sich angesichts des Fachkräftemangels kaum leisten könne, weniger zu arbeiten. Einige Arbeitgeber widersetzen sich sogar dem Trend und verlangen längere Arbeitszeiten. Die Debatte ist noch lange nicht vorbei – aber wie beim Nudging könnten kleine Änderungen an der Voreinstellung wichtiger sein als große Reformen.",
+"tasks": [
+{
+"q": 1,
+"p": "What were the results of the German pilot scheme?",
+"h": "a pilot scheme, to boost morale",
+"kw": [
+"productivity",
+"sick",
+"morale"
+],
+"n": "Most companies reported similar productivity, fewer sick days and more rested staff. The extra day off boosted morale, and many companies continued the model.",
+"x": "„report“ + Nomen = von etwas berichten. „rested“ = erholt."
+},
+{
+"q": 1,
+"p": "Why might the four-day week be difficult in some sectors?",
+"h": "to cram into, shortage of skilled workers",
+"kw": [
+"cram",
+"nurses",
+"shortage"
+],
+"n": "Because jobs like nursing or field service depend on being available. You can't cram five days of work into four, especially with a shortage of skilled workers.",
+"x": "„field service“ = Außendienst. „depend on being available“ – Gerundium nach Präposition."
+},
+{
+"q": 1,
+"p": "Would a four-day week work in your job as a service manager? Explain.",
+"h": "presenteeism, to pay dividends",
+"kw": [
+"customers",
+"meetings",
+"team"
+],
+"n": "Only partly. Our customers need service five days a week, so we'd need staggered shifts. But cutting unnecessary meetings and presenteeism would definitely pay dividends for the team.",
+"x": "„staggered shifts“ = versetzte Schichten. „Only partly“ = nur teilweise – ehrliche, nuancierte Antwort."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Warum wir reisen",
+"v": [
+{
+"t": "to broaden one's horizons",
+"m": "seinen Horizont erweitern",
+"y": "Redewendung",
+"e": "Travel broadens your horizons.",
+"d": "Reisen erweitert den Horizont."
+},
+{
+"t": "wanderlust",
+"m": "Fernweh, Reiselust",
+"y": "gehoben",
+"e": "I've had wanderlust since I was a child.",
+"d": "Ich habe Fernweh, seit ich ein Kind war."
+},
+{
+"t": "to see something through fresh eyes",
+"m": "etwas mit neuen Augen sehen",
+"y": "Redewendung",
+"e": "After the trip I saw my hometown through fresh eyes.",
+"d": "Nach der Reise sah ich meine Heimatstadt mit neuen Augen."
+},
+{
+"t": "a sense of perspective",
+"m": "ein Gespür für Verhältnismäßigkeit, Abstand",
+"y": "gehoben",
+"e": "Travel gives you a sense of perspective.",
+"d": "Reisen gibt einem Abstand zu den Dingen."
+},
+{
+"t": "to step back",
+"m": "einen Schritt zurücktreten, Abstand nehmen",
+"y": "Umgangssprache",
+"e": "Sometimes you need to step back from daily life.",
+"d": "Manchmal muss man vom Alltag Abstand nehmen."
+},
+{
+"t": "to bring something home to someone",
+"m": "jemandem etwas deutlich machen",
+"y": "Redewendung",
+"e": "The trip brought home to me how lucky I am.",
+"d": "Die Reise machte mir deutlich, wie viel Glück ich habe."
+}
+],
+"text": "Why do we travel? The answer seems obvious – to relax, to see beautiful places – yet philosophers have long suggested that the most valuable effects are less visible. Travel [[broadens our horizons]] by confronting us with other ways of living. Eating dinner at ten at night in Spain or taking off your shoes in a Japanese home reminds us that our own habits are not the only normal ones. Being away also allows us to [[step back]] from routines and gain [[a sense of perspective]]: problems that seemed enormous at the office often shrink on a mountain in Iceland. Strangely, one of the greatest rewards comes after returning, when we [[see]] our own surroundings [[through fresh eyes]]. Meeting people who live on far less can [[bring home to us]] how privileged we are. Of course, [[wanderlust]] has its downsides, from carbon emissions to overcrowded cities, which is why slow travel and staying closer to home are gaining popularity. Ultimately, travel is less about distance than about attention. As the slow travellers say: {{linger}}, {{soak up}} the everyday – and you will {{come face to face with}} yourself.",
+"de": "Warum reisen wir? Die Antwort scheint offensichtlich – um zu entspannen, um schöne Orte zu sehen –, doch Philosophen haben schon lange angedeutet, dass die wertvollsten Wirkungen weniger sichtbar sind. Reisen erweitert unseren Horizont, indem es uns mit anderen Lebensweisen konfrontiert. In Spanien um zehn Uhr abends zu essen oder in einem japanischen Zuhause die Schuhe auszuziehen, erinnert uns daran, dass unsere eigenen Gewohnheiten nicht die einzig normalen sind. Unterwegs zu sein, erlaubt uns auch, von Routinen Abstand zu nehmen und die Dinge ins Verhältnis zu setzen: Probleme, die im Büro riesig wirkten, schrumpfen auf einem Berg in Island oft zusammen. Seltsamerweise kommt eine der größten Belohnungen nach der Rückkehr, wenn wir unsere eigene Umgebung mit neuen Augen sehen. Menschen zu begegnen, die mit viel weniger leben, kann uns deutlich machen, wie privilegiert wir sind. Natürlich hat Fernweh seine Schattenseiten, von CO₂-Emissionen bis zu überfüllten Städten, weshalb Slow Travel und Urlaub in der Nähe beliebter werden. Letztlich geht es beim Reisen weniger um Entfernung als um Aufmerksamkeit. Wie die Slow Traveller sagen: Verweile, saug den Alltag auf – und du wirst dir selbst begegnen.",
+"tasks": [
+{
+"p": "Die Reise hat mir deutlich gemacht, wie viel Glück ich habe.",
+"h": "to bring something home to someone",
+"a": [
+"The trip brought home to me how lucky I am.",
+"The journey brought home to me how lucky I am.",
+"The trip really brought home to me how lucky I am."
+],
+"n": "The trip brought home to me how lucky I am.",
+"x": "Wenn das Objekt ein langer Nebensatz ist, steht „to me“ davor: „bring home to me how …“."
+},
+{
+"p": "Nach der Reise sah ich meine Heimatstadt mit neuen Augen.",
+"h": "to see something through fresh eyes",
+"a": [
+"After the trip, I saw my hometown through fresh eyes.",
+"After the trip I saw my home town through fresh eyes.",
+"After the journey, I saw my hometown through fresh eyes.",
+"After the trip, I saw my hometown with fresh eyes."
+],
+"n": "After the trip, I saw my hometown through fresh eyes.",
+"x": "Die Wendung lautet meist „through fresh eyes“ oder „with fresh eyes“ – beides üblich."
+},
+{
+"p": "Beim Reisen geht es weniger um Entfernung als um Aufmerksamkeit.",
+"h": "less about … than about …",
+"a": [
+"Travel is less about distance than about attention.",
+"Travelling is less about distance than about attention.",
+"Traveling is less about distance than attention.",
+"Travel is less about distance than attention."
+],
+"n": "Travel is less about distance than about attention.",
+"x": "„less … than …“ = weniger … als … „be about“ = sich um etwas drehen."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Was der Sport uns lehrt",
+"v": [
+{
+"t": "sportsmanship",
+"m": "Sportsgeist, Fairness",
+"y": "gehoben",
+"e": "His sportsmanship impressed everyone.",
+"d": "Sein Sportsgeist beeindruckte alle."
+},
+{
+"t": "a sore loser",
+"m": "ein schlechter Verlierer",
+"y": "Umgangssprache",
+"e": "Nobody likes a sore loser.",
+"d": "Niemand mag schlechte Verlierer."
+},
+{
+"t": "to take the rough with the smooth",
+"m": "das Gute mit dem Schlechten nehmen",
+"y": "Redewendung",
+"e": "As a fan you take the rough with the smooth.",
+"d": "Als Fan nimmt man das Gute mit dem Schlechten."
+},
+{
+"t": "resilience",
+"m": "Widerstandskraft, Resilienz",
+"y": "gehoben",
+"e": "Sport teaches children resilience.",
+"d": "Sport lehrt Kinder Widerstandskraft."
+},
+{
+"t": "to rise above",
+"m": "über etwas stehen",
+"y": "gehoben",
+"e": "Try to rise above the insults.",
+"d": "Versuch, über den Beleidigungen zu stehen."
+},
+{
+"t": "to come full circle",
+"m": "sich schließen (Kreis)",
+"y": "Redewendung",
+"e": "Our journey has come full circle.",
+"d": "Unsere Reise schließt sich."
+}
+],
+"text": "After a hundred lessons about records, scandals and comebacks, it's worth asking what sport actually teaches us. The first lesson is [[resilience]]. Every athlete loses far more often than they win; even Roger Federer won only about 54 percent of all points he played. What separates champions from others is how they respond to defeat. The second lesson is [[sportsmanship]]: shaking hands after a bitter loss, admitting a ball was out when the referee missed it. Nobody admires [[a sore loser]], and the respect earned by fair play often outlasts trophies. Third, sport teaches us to [[take the rough with the smooth]]. As every Gladbach fan knows, golden eras are followed by relegation battles, and loyalty means staying through both. Finally, sport shows us how to [[rise above]] provocation, prejudice and setbacks – qualities that matter just as much at work and at home. And so our journey has [[come full circle]]: from fluke wins and underdogs to the lessons behind them. Keep learning, keep {{gaining ground}} – and remember that progress, like freedom, is {{hard-won}}. You've {{gone the distance}}. Congratulations!",
+"de": "Nach hundert Lektionen über Rekorde, Skandale und Comebacks lohnt sich die Frage, was Sport uns eigentlich lehrt. Die erste Lektion ist Widerstandskraft. Jeder Sportler verliert weit öfter, als er gewinnt; selbst Roger Federer gewann nur etwa 54 Prozent aller Punkte, die er spielte. Was Champions von anderen unterscheidet, ist, wie sie auf Niederlagen reagieren. Die zweite Lektion ist Sportsgeist: nach einer bitteren Niederlage die Hand geben, zugeben, dass ein Ball im Aus war, wenn der Schiedsrichter es übersehen hat. Niemand bewundert schlechte Verlierer, und der Respekt, den man durch Fairness gewinnt, überdauert oft Pokale. Drittens lehrt uns Sport, das Gute mit dem Schlechten zu nehmen. Wie jeder Gladbach-Fan weiß, folgen auf goldene Ären Abstiegskämpfe, und Treue heißt, durch beides zu gehen. Und schließlich zeigt uns Sport, wie man über Provokationen, Vorurteilen und Rückschlägen steht – Eigenschaften, die bei der Arbeit und zu Hause genauso wichtig sind. Und so schließt sich unser Kreis: von Zufallssiegen und Außenseitern zu den Lektionen dahinter. Lern weiter, gewinn weiter an Boden – und denk daran, dass Fortschritt, wie Freiheit, hart erkämpft ist. Du hast durchgehalten. Herzlichen Glückwunsch!",
+"tasks": [
+{
+"q": 1,
+"p": "According to the text, what separates champions from other athletes?",
+"h": "resilience, defeat",
+"kw": [
+"defeat",
+"respond",
+"resilience"
+],
+"n": "It's how they respond to defeat. Even the best lose often, but champions show resilience and learn from every loss.",
+"x": "„It's how …“ – Spaltsatz für Betonung. „learn from“ = aus etwas lernen."
+},
+{
+"q": 1,
+"p": "Which of the four lessons matters most to you, and why?",
+"h": "resilience, sportsmanship, to take the rough with the smooth, to rise above",
+"kw": [
+"because",
+"lesson"
+],
+"n": "Resilience matters most to me. Whether it's losing weight, a new job or learning English, progress is never a straight line, and the setbacks are what make you stronger.",
+"x": "„Whether it's … or …“ = ob … oder … „a straight line“ = eine gerade Linie."
+},
+{
+"q": 1,
+"p": "Looking back on 100 lessons: what have you learnt, and what is your next goal in English?",
+"h": "to come full circle, hard-won, to go the distance",
+"kw": [
+"learnt",
+"goal",
+"next"
+],
+"n": "I've learnt hundreds of idioms and I feel much more confident reading and writing. My next goal is to speak more fluently, so I'll practise conversations regularly and maybe watch football in English.",
+"x": "„I've learnt“ – Present Perfect für Ergebnisse bis jetzt. „learnt“ (brit.) / „learned“ (US)."
+}
+]
+}
+]
