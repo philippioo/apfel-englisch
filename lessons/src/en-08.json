@@ -1,0 +1,865 @@
+[
+{
+"topic": "Alltag",
+"title": "Ehrliches Feedback geben",
+"v": [
+{
+"t": "to sugar-coat",
+"m": "beschönigen",
+"y": "Umgangssprache",
+"e": "Don't sugar-coat the problem.",
+"d": "Beschönige das Problem nicht."
+},
+{
+"t": "to take something on board",
+"m": "etwas annehmen, beherzigen",
+"y": "Redewendung",
+"e": "I'll take your feedback on board.",
+"d": "Ich werde dein Feedback beherzigen."
+},
+{
+"t": "to get defensive",
+"m": "in die Defensive gehen, sich rechtfertigen",
+"y": "Umgangssprache",
+"e": "He gets defensive whenever someone criticises him.",
+"d": "Er geht in die Defensive, sobald ihn jemand kritisiert."
+},
+{
+"t": "to pull one's punches",
+"m": "sich zurückhalten, Kritik abschwächen",
+"y": "Redewendung",
+"e": "She didn't pull her punches.",
+"d": "Sie nahm kein Blatt vor den Mund."
+},
+{
+"t": "to read between the lines",
+"m": "zwischen den Zeilen lesen",
+"y": "Redewendung",
+"e": "You have to read between the lines.",
+"d": "Man muss zwischen den Zeilen lesen."
+},
+{
+"t": "actionable",
+"m": "umsetzbar, konkret",
+"y": "Fachbegriff",
+"e": "Good feedback is specific and actionable.",
+"d": "Gutes Feedback ist konkret und umsetzbar."
+}
+],
+"text": "Giving honest feedback is one of the hardest skills at work. Many managers [[sugar-coat]] criticism so heavily that the message gets lost; employees are left to [[read between the lines]] and often guess wrong. Others don't [[pull their punches]] at all, which can feel brutal and make people [[get defensive]]. Research on effective feedback points to a middle way. First, describe a specific situation rather than someone's character: 'In Tuesday's meeting, you interrupted Sara twice' instead of 'You're rude.' Second, explain the impact, and third, make the feedback [[actionable]] by suggesting what could be done differently. Just as important is how feedback is received. Listening without interrupting, asking questions and saying 'Thanks, I'll [[take that on board]]' builds trust, even if you disagree. Teams that practise this rarely need a {{mediator}}, because small issues are dealt with before they become {{a sore point}}. Honesty, delivered with respect, is far kinder than polite silence that lets problems {{take a toll on}} everyone.",
+"de": "Ehrliches Feedback zu geben, ist eine der schwierigsten Fähigkeiten im Job. Viele Führungskräfte beschönigen Kritik so stark, dass die Botschaft verloren geht; Mitarbeiter müssen zwischen den Zeilen lesen und liegen oft falsch. Andere nehmen überhaupt kein Blatt vor den Mund, was brutal wirken und Menschen in die Defensive treiben kann. Forschung zu wirksamem Feedback zeigt einen Mittelweg. Erstens: Beschreibe eine konkrete Situation statt den Charakter einer Person: „Im Meeting am Dienstag hast du Sara zweimal unterbrochen“ statt „Du bist unhöflich.“ Zweitens: Erkläre die Wirkung, und drittens: Mach das Feedback umsetzbar, indem du vorschlägst, was man anders machen könnte. Genauso wichtig ist, wie Feedback angenommen wird. Zuhören, ohne zu unterbrechen, Fragen stellen und „Danke, ich nehme das mit“ sagen, schafft Vertrauen, selbst wenn man anderer Meinung ist. Teams, die das üben, brauchen selten einen Mediator, weil kleine Probleme geklärt werden, bevor sie zum wunden Punkt werden. Ehrlichkeit mit Respekt ist viel freundlicher als höfliches Schweigen, das Probleme allen zusetzen lässt.",
+"tasks": [
+{
+"p": "Beschönige das Problem nicht – sag mir, was los ist.",
+"h": "to sugar-coat",
+"a": [
+"Don't sugar-coat the problem – tell me what's going on.",
+"Don't sugarcoat the problem, tell me what's going on.",
+"Don't sugar-coat the problem – tell me what's wrong.",
+"Don't sugar-coat the problem; tell me what's happening."
+],
+"n": "Don't sugar-coat the problem – tell me what's going on.",
+"x": "„what's going on“ = was los ist. Im Englischen oft Gedankenstrich oder Semikolon statt Komma zwischen zwei Hauptsätzen."
+},
+{
+"p": "Danke, ich werde dein Feedback beherzigen.",
+"h": "to take something on board – will",
+"a": [
+"Thanks, I'll take your feedback on board.",
+"Thank you, I will take your feedback on board.",
+"Thanks, I'll take your feedback on board!"
+],
+"n": "Thanks, I'll take your feedback on board.",
+"x": "Spontane Zusage → „I'll“. „feedback“ ist unzählbar – nie „a feedback“ oder „feedbacks“."
+},
+{
+"p": "Er geht sofort in die Defensive, wenn man ihn kritisiert.",
+"h": "to get defensive – you criticise",
+"a": [
+"He gets defensive as soon as you criticise him.",
+"He immediately gets defensive when you criticise him.",
+"He gets defensive as soon as you criticize him.",
+"He immediately gets defensive whenever you criticise him."
+],
+"n": "He gets defensive as soon as you criticise him.",
+"x": "„man“ → „you“. „as soon as“ = sobald. Britisch -ise, amerikanisch -ize."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Gehört mir mein Spiel wirklich?",
+"v": [
+{
+"t": "to pull the plug on",
+"m": "den Stecker ziehen, einstellen",
+"y": "Redewendung",
+"e": "Ubisoft pulled the plug on The Crew.",
+"d": "Ubisoft hat The Crew eingestellt."
+},
+{
+"t": "to be at the whim of",
+"m": "der Willkür ausgeliefert sein",
+"y": "gehoben",
+"e": "Players are at the whim of publishers.",
+"d": "Spieler sind der Willkür der Publisher ausgeliefert."
+},
+{
+"t": "a licence",
+"m": "eine Lizenz, Nutzungsrecht",
+"y": "Fachbegriff",
+"e": "You only buy a licence, not the game.",
+"d": "Man kauft nur eine Lizenz, nicht das Spiel."
+},
+{
+"t": "a grey area",
+"m": "eine Grauzone",
+"y": "Redewendung",
+"e": "Legally, it's a grey area.",
+"d": "Rechtlich ist es eine Grauzone."
+},
+{
+"t": "to delist",
+"m": "aus dem Angebot nehmen",
+"y": "Fachbegriff",
+"e": "The game was delisted from all stores.",
+"d": "Das Spiel wurde aus allen Stores genommen."
+},
+{
+"t": "to be up for grabs",
+"m": "zu haben sein, offen sein",
+"y": "Umgangssprache",
+"e": "The future of digital ownership is up for grabs.",
+"d": "Die Zukunft digitalen Eigentums ist offen."
+}
+],
+"text": "When you buy a digital game, do you actually own it? Legally, the answer is usually no: you purchase [[a licence]] to play it, which can be withdrawn. Many players realised this in 2024, when Ubisoft [[pulled the plug on]] the racing game The Crew. The servers were shut down, the game was [[delisted]], and millions of copies people had paid for became unplayable overnight. Critics argue that consumers are [[at the whim of]] publishers, who can remove content at any time. A European citizens' initiative called 'Stop Killing Games' collected over a million signatures, demanding that companies leave games in a playable state when support ends. Publishers counter that keeping old servers running is expensive. For now, much remains [[a grey area]], and the rules for digital ownership are [[up for grabs]]. Collectors who {{hang on to}} physical copies may have the last laugh – although even many discs today are little more than a download key. Some fear this will be {{the tipping point}} for the industry.",
+"de": "Wenn du ein digitales Spiel kaufst – gehört es dir dann wirklich? Rechtlich lautet die Antwort meist Nein: Man erwirbt eine Lizenz zum Spielen, die widerrufen werden kann. Viele Spieler merkten das 2024, als Ubisoft das Rennspiel The Crew einstellte. Die Server wurden abgeschaltet, das Spiel aus dem Angebot genommen, und Millionen Exemplare, für die Leute bezahlt hatten, wurden über Nacht unspielbar. Kritiker argumentieren, dass Verbraucher der Willkür der Publisher ausgeliefert sind, die Inhalte jederzeit entfernen können. Eine europäische Bürgerinitiative namens „Stop Killing Games“ sammelte über eine Million Unterschriften und forderte, dass Firmen Spiele in spielbarem Zustand hinterlassen, wenn der Support endet. Publisher halten dagegen, dass es teuer sei, alte Server weiterzubetreiben. Vorerst bleibt vieles eine Grauzone, und die Regeln für digitales Eigentum sind offen. Sammler, die an physischen Exemplaren festhalten, lachen vielleicht zuletzt – auch wenn heute selbst viele Discs kaum mehr als ein Download-Schlüssel sind. Manche befürchten, dass dies der Kipppunkt für die Branche wird.",
+"tasks": [
+{
+"q": 1,
+"p": "What actually happens legally when you buy a digital game?",
+"h": "a licence, withdrawn",
+"kw": [
+"licence",
+"own"
+],
+"n": "You don't really own the game; you buy a licence to play it, and the publisher can withdraw it.",
+"x": "Britisch: Nomen „licence“, Verb „license“. Amerikanisch beides „license“."
+},
+{
+"q": 1,
+"p": "What does the 'Stop Killing Games' initiative demand?",
+"h": "playable state, support ends",
+"kw": [
+"playable",
+"support"
+],
+"n": "It demands that publishers leave games in a playable state when they stop supporting them, instead of making them unplayable.",
+"x": "„demand that + Subjekt + Grundform“ (Subjunctive): „demand that companies leave …“."
+},
+{
+"q": 1,
+"p": "Do you prefer physical or digital games? Explain with reference to the text.",
+"h": "to be at the whim of, to delist",
+"kw": [
+"physical",
+"digital"
+],
+"n": "I mostly buy digital because it's convenient, but the text makes me rethink that. If a game is delisted or the servers shut down, I'm at the whim of the publisher.",
+"x": "„makes me rethink“ – make + Objekt + Grundform. „convenient“ = praktisch."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Die Französische Revolution",
+"v": [
+{
+"t": "to topple",
+"m": "stürzen (Regierung)",
+"y": "gehoben",
+"e": "The people toppled the monarchy.",
+"d": "Das Volk stürzte die Monarchie."
+},
+{
+"t": "to be out of touch",
+"m": "realitätsfern sein, den Bezug verloren haben",
+"y": "Redewendung",
+"e": "The king was completely out of touch.",
+"d": "Der König war völlig realitätsfern."
+},
+{
+"t": "to come to a head",
+"m": "sich zuspitzen",
+"y": "Redewendung",
+"e": "Tensions came to a head in 1789.",
+"d": "Die Spannungen spitzten sich 1789 zu."
+},
+{
+"t": "to seize power",
+"m": "die Macht ergreifen",
+"y": "Fachbegriff",
+"e": "Napoleon seized power in 1799.",
+"d": "Napoleon ergriff 1799 die Macht."
+},
+{
+"t": "a reign of terror",
+"m": "eine Schreckensherrschaft",
+"y": "Fachbegriff",
+"e": "Thousands died during the Reign of Terror.",
+"d": "Tausende starben während der Schreckensherrschaft."
+},
+{
+"t": "to turn on someone",
+"m": "sich gegen jemanden wenden",
+"y": "Umgangssprache",
+"e": "The revolution turned on its own leaders.",
+"d": "Die Revolution wandte sich gegen ihre eigenen Anführer."
+}
+],
+"text": "By 1789, France was bankrupt, bread prices had doubled, and ordinary people were starving. King Louis XVI and his court at Versailles seemed hopelessly [[out of touch]]. When the king called a meeting of the Estates-General to raise taxes, tensions [[came to a head]]: the representatives of the common people declared themselves a National Assembly, and on 14 July, a crowd stormed the Bastille. Within three years, the revolutionaries had [[toppled]] the monarchy, and in 1793 the king was executed. Yet the ideals of liberty and equality soon gave way to fear. During [[the Reign of Terror]], around 17,000 people were officially executed, often on the flimsiest evidence. Eventually, the revolution [[turned on]] its own leaders; Robespierre himself ended up on the guillotine. In the chaos that followed, a young general called Napoleon [[seized power]]. The revolution had {{ushered in}} modern ideas of human rights, but it also proved that idealism can quickly {{spiral out of control}}.",
+"de": "1789 war Frankreich bankrott, die Brotpreise hatten sich verdoppelt, und einfache Menschen hungerten. König Ludwig XVI. und sein Hof in Versailles wirkten hoffnungslos realitätsfern. Als der König eine Versammlung der Generalstände einberief, um Steuern zu erhöhen, spitzten sich die Spannungen zu: Die Vertreter des einfachen Volkes erklärten sich zur Nationalversammlung, und am 14. Juli stürmte eine Menge die Bastille. Innerhalb von drei Jahren hatten die Revolutionäre die Monarchie gestürzt, und 1793 wurde der König hingerichtet. Doch die Ideale von Freiheit und Gleichheit wichen bald der Angst. Während der Schreckensherrschaft wurden offiziell rund 17.000 Menschen hingerichtet, oft auf dürftigster Beweislage. Schließlich wandte sich die Revolution gegen ihre eigenen Anführer; Robespierre selbst landete unter der Guillotine. Im anschließenden Chaos ergriff ein junger General namens Napoleon die Macht. Die Revolution hatte moderne Vorstellungen von Menschenrechten eingeläutet, aber sie bewies auch, dass Idealismus schnell außer Kontrolle geraten kann.",
+"tasks": [
+{
+"p": "Der König war völlig realitätsfern.",
+"h": "to be out of touch",
+"a": [
+"The king was completely out of touch.",
+"The King was completely out of touch.",
+"The king was totally out of touch."
+],
+"n": "The king was completely out of touch.",
+"x": "Oft mit „with“: „out of touch with reality / with ordinary people“."
+},
+{
+"p": "Die Spannungen spitzten sich zu, als der König die Steuern erhöhen wollte.",
+"h": "to come to a head",
+"a": [
+"Tensions came to a head when the king wanted to raise taxes.",
+"The tensions came to a head when the king wanted to raise taxes.",
+"Tensions came to a head when the king tried to raise taxes."
+],
+"n": "Tensions came to a head when the king tried to raise taxes.",
+"x": "„raise taxes“ = Steuern erhöhen (nicht „rise“, das ist intransitiv)."
+},
+{
+"p": "Die Revolution wandte sich schließlich gegen ihre eigenen Anführer.",
+"h": "to turn on someone – eventually",
+"a": [
+"The revolution eventually turned on its own leaders.",
+"Eventually, the revolution turned on its own leaders.",
+"In the end, the revolution turned on its own leaders."
+],
+"n": "Eventually, the revolution turned on its own leaders.",
+"x": "Achtung: „eventually“ = schließlich, NICHT „eventuell“ (= possibly). Klassischer False Friend!"
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Big Tech und Monopole",
+"v": [
+{
+"t": "to stifle",
+"m": "ersticken, unterdrücken",
+"y": "gehoben",
+"e": "Monopolies stifle innovation.",
+"d": "Monopole ersticken Innovation."
+},
+{
+"t": "a stranglehold on",
+"m": "ein Würgegriff, eine erdrückende Kontrolle über",
+"y": "gehoben",
+"e": "Google has a stranglehold on online search.",
+"d": "Google hat die Onlinesuche fest im Würgegriff."
+},
+{
+"t": "a gatekeeper",
+"m": "ein Torwächter",
+"y": "Fachbegriff",
+"e": "The EU names Apple as a gatekeeper.",
+"d": "Die EU stuft Apple als Torwächter ein."
+},
+{
+"t": "a walled garden",
+"m": "ein geschlossenes System",
+"y": "Fachbegriff",
+"e": "Apple's ecosystem is a walled garden.",
+"d": "Apples Ökosystem ist ein geschlossenes System."
+},
+{
+"t": "to lock in customers",
+"m": "Kunden an sich binden (Lock-in)",
+"y": "Fachbegriff",
+"e": "Proprietary chargers lock in customers.",
+"d": "Eigene Ladegeräte binden Kunden an sich."
+},
+{
+"t": "to break up a company",
+"m": "ein Unternehmen zerschlagen",
+"y": "Fachbegriff",
+"e": "A US court considered breaking up Google.",
+"d": "Ein US-Gericht erwog, Google zu zerschlagen."
+}
+],
+"text": "A handful of technology companies now dominate large parts of our lives. Google handles around ninety percent of online searches, and together with Apple it has [[a stranglehold on]] the smartphone market. Critics argue that such dominance [[stifles]] competition: start-ups with better ideas struggle because the big platforms copy their features or simply buy them. Apple's ecosystem is often called [[a walled garden]]; it is convenient, but it [[locks in customers]], since switching means losing apps, files and accessories. The EU has responded with the Digital Markets Act, which classifies the largest platforms as [[gatekeepers]] and forces them, for instance, to allow alternative app stores. In the US, a judge ruled in 2024 that Google had acted illegally to protect its monopoly, and regulators even discussed [[breaking up the company]]. Supporters of Big Tech counter that their products are free or cheap and genuinely good. The debate {{comes to a head}} every time a new law is proposed – and without courage, regulators risk being {{out of touch}} with how markets really work.",
+"de": "Eine Handvoll Technologiekonzerne dominiert inzwischen große Teile unseres Lebens. Google wickelt rund neunzig Prozent der Onlinesuchen ab, und zusammen mit Apple hat es den Smartphone-Markt fest im Würgegriff. Kritiker argumentieren, dass eine solche Dominanz den Wettbewerb erstickt: Startups mit besseren Ideen haben es schwer, weil die großen Plattformen ihre Funktionen kopieren oder sie einfach kaufen. Apples Ökosystem wird oft als geschlossenes System bezeichnet; es ist bequem, aber es bindet Kunden, denn ein Wechsel bedeutet, Apps, Dateien und Zubehör zu verlieren. Die EU hat mit dem Digital Markets Act reagiert, der die größten Plattformen als Torwächter einstuft und sie zum Beispiel zwingt, alternative App-Stores zuzulassen. In den USA entschied ein Richter 2024, dass Google illegal gehandelt hatte, um sein Monopol zu schützen, und Behörden diskutierten sogar, das Unternehmen zu zerschlagen. Befürworter von Big Tech halten dagegen, ihre Produkte seien kostenlos oder günstig und wirklich gut. Die Debatte spitzt sich bei jedem neuen Gesetzentwurf zu – und ohne Mut laufen Regulierer Gefahr, den Bezug dazu zu verlieren, wie Märkte wirklich funktionieren.",
+"tasks": [
+{
+"q": 1,
+"p": "How can dominant platforms stifle competition?",
+"h": "to stifle, copy, buy",
+"kw": [
+"copy",
+"buy",
+"start-up"
+],
+"n": "They can copy the features of smaller competitors or simply buy them, so start-ups with better ideas never get a real chance.",
+"x": "„never get a real chance“ – kurze, wirkungsvolle Schlussformulierung."
+},
+{
+"q": 1,
+"p": "Why is Apple's ecosystem called a 'walled garden'?",
+"h": "a walled garden, to lock in customers",
+"kw": [
+"closed",
+"switch",
+"lock"
+],
+"n": "Because it's a closed system: everything works smoothly inside it, but it locks in customers, since switching to Android means losing apps and accessories.",
+"x": "„since“ = da (Begründung), nicht nur „seit“."
+},
+{
+"q": 1,
+"p": "Should governments break up big tech companies? Give arguments for both sides.",
+"h": "to break up a company, gatekeeper",
+"kw": [
+"competition",
+"products"
+],
+"n": "On the one hand, breaking them up could restore competition and lower prices. On the other hand, their products are often free and work well together, so users might lose out. I'd prefer strict rules for gatekeepers.",
+"x": "„On the one hand … On the other hand …“ strukturiert Pro und Contra. „lose out“ = den Kürzeren ziehen."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Der Jakobsweg",
+"v": [
+{
+"t": "to clear one's head",
+"m": "den Kopf frei bekommen",
+"y": "Redewendung",
+"e": "I walked to clear my head.",
+"d": "Ich bin gewandert, um den Kopf frei zu bekommen."
+},
+{
+"t": "a blister",
+"m": "eine Blase (an der Haut)",
+"y": "Umgangssprache",
+"e": "By day three I had blisters on both feet.",
+"d": "Am dritten Tag hatte ich Blasen an beiden Füßen."
+},
+{
+"t": "to push through",
+"m": "sich durchkämpfen",
+"y": "Umgangssprache",
+"e": "Despite the pain, she pushed through.",
+"d": "Trotz der Schmerzen kämpfte sie sich durch."
+},
+{
+"t": "a fellow traveller",
+"m": "ein Mitreisender, Weggefährte",
+"y": "gehoben",
+"e": "I met fellow travellers from twenty countries.",
+"d": "Ich traf Weggefährten aus zwanzig Ländern."
+},
+{
+"t": "to be humbled",
+"m": "demütig werden",
+"y": "gehoben",
+"e": "I was humbled by their kindness.",
+"d": "Ihre Freundlichkeit hat mich demütig gemacht."
+},
+{
+"t": "to shed",
+"m": "ablegen, loswerden",
+"y": "gehoben",
+"e": "On the Camino you shed old habits.",
+"d": "Auf dem Jakobsweg legt man alte Gewohnheiten ab."
+}
+],
+"text": "Every year, more than 400,000 people walk the Camino de Santiago, the ancient pilgrimage route to Santiago de Compostela in northern Spain. Only a minority go for religious reasons; most want to [[clear their heads]], cope with a loss or think about the next chapter of their lives. The classic route from the French border covers almost 800 kilometres and takes about five weeks. The first days are tough: by the end of the first week, nearly everyone is nursing [[blisters]], and some give up. Those who [[push through]] describe a turning point when walking becomes a rhythm rather than a struggle. Evenings are spent in simple hostels, sharing meals with [[fellow travellers]] from all over the world. Many pilgrims say they were [[humbled]] by the generosity of strangers. Along the way, they [[shed]] not only kilograms but also worries and routines. For people stuck in a {{monotonous}} office life, the Camino becomes a journey {{in search of}} a different self – and some actually find it.",
+"de": "Jedes Jahr gehen mehr als 400.000 Menschen den Jakobsweg, die uralte Pilgerroute nach Santiago de Compostela in Nordspanien. Nur eine Minderheit geht aus religiösen Gründen; die meisten wollen den Kopf frei bekommen, einen Verlust verarbeiten oder über das nächste Kapitel ihres Lebens nachdenken. Die klassische Route ab der französischen Grenze umfasst fast 800 Kilometer und dauert etwa fünf Wochen. Die ersten Tage sind hart: Am Ende der ersten Woche pflegt fast jeder Blasen, und manche geben auf. Wer sich durchkämpft, beschreibt einen Wendepunkt, an dem das Gehen zu einem Rhythmus statt zu einem Kampf wird. Die Abende verbringt man in einfachen Herbergen und teilt Mahlzeiten mit Weggefährten aus aller Welt. Viele Pilger sagen, die Großzügigkeit Fremder habe sie demütig gemacht. Unterwegs legen sie nicht nur Kilos ab, sondern auch Sorgen und Routinen. Für Menschen, die in einem eintönigen Büroleben feststecken, wird der Jakobsweg zu einer Reise auf der Suche nach einem anderen Ich – und manche finden es tatsächlich.",
+"tasks": [
+{
+"p": "Ich bin den Weg gegangen, um den Kopf frei zu bekommen.",
+"h": "to clear one's head – Zweck: to + Infinitiv",
+"a": [
+"I walked the route to clear my head.",
+"I walked the Camino to clear my head.",
+"I walked the path to clear my head.",
+"I walked the way to clear my head."
+],
+"n": "I walked the Camino to clear my head.",
+"x": "Zweck mit „to + Infinitiv“ – nie „for to“ oder „for clearing“."
+},
+{
+"p": "Trotz der Blasen hat sie sich durchgekämpft.",
+"h": "to push through; despite",
+"a": [
+"Despite the blisters, she pushed through.",
+"In spite of the blisters, she pushed through.",
+"She pushed through despite the blisters.",
+"Despite her blisters, she pushed through."
+],
+"n": "Despite her blisters, she pushed through.",
+"x": "„despite“ ohne „of“; „in spite of“ mit „of“."
+},
+{
+"p": "Die Freundlichkeit der Fremden machte mich demütig.",
+"h": "to be humbled by – Passiv",
+"a": [
+"I was humbled by the kindness of strangers.",
+"I was humbled by the strangers' kindness.",
+"The kindness of strangers humbled me."
+],
+"n": "I was humbled by the kindness of strangers.",
+"x": "Englisch bevorzugt hier das Passiv mit „by“. „strangers“ = Fremde (Menschen), nicht „foreigners“ (Ausländer)."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Die Fohlenelf",
+"v": [
+{
+"t": "a golden era",
+"m": "eine goldene Ära",
+"y": "gehoben",
+"e": "The seventies were Gladbach's golden era.",
+"d": "Die Siebziger waren Gladbachs goldene Ära."
+},
+{
+"t": "to hold one's own",
+"m": "sich behaupten",
+"y": "Redewendung",
+"e": "The small club held its own against Bayern.",
+"d": "Der kleine Verein behauptete sich gegen Bayern."
+},
+{
+"t": "a fierce rivalry",
+"m": "eine erbitterte Rivalität",
+"y": "gehoben",
+"e": "There was a fierce rivalry with Bayern.",
+"d": "Es gab eine erbitterte Rivalität mit Bayern."
+},
+{
+"t": "to fall from grace",
+"m": "in Ungnade fallen, tief fallen",
+"y": "Redewendung",
+"e": "The club fell from grace in the nineties.",
+"d": "Der Verein stürzte in den Neunzigern tief."
+},
+{
+"t": "to nurture talent",
+"m": "Talente fördern",
+"y": "gehoben",
+"e": "The club was famous for nurturing young talent.",
+"d": "Der Verein war berühmt dafür, junge Talente zu fördern."
+},
+{
+"t": "swashbuckling",
+"m": "verwegen, mitreißend (Spielstil)",
+"y": "gehoben",
+"e": "They played swashbuckling attacking football.",
+"d": "Sie spielten mitreißenden Angriffsfußball."
+}
+],
+"text": "In the 1970s, Borussia Mönchengladbach enjoyed [[a golden era]] that still defines the club today. Under coach Hennes Weisweiler, a team of young, mostly local players – nicknamed the 'Fohlenelf', or 'team of foals' – played [[swashbuckling]] attacking football that thrilled fans across Europe. Gladbach won five German championships and two UEFA Cups between 1970 and 1979, and [[held their own]] against much richer clubs. The decade was shaped by [[a fierce rivalry]] with Bayern Munich: Gladbach stood for youthful, offensive football, Bayern for efficiency and power. The club was famous for [[nurturing talent]] such as Günter Netzer and Jupp Heynckes. Later, however, Gladbach [[fell from grace]]: lacking money, it lost its stars, and in 1999 it was even relegated. It took years to rebuild. Today, the club has {{won over}} a new generation of fans, but every supporter in the Nordkurve can still {{tell the whole story}} of the foals. Those who {{pushed through}} the bad years appreciate the good ones even more.",
+"de": "In den 1970er-Jahren erlebte Borussia Mönchengladbach eine goldene Ära, die den Verein bis heute prägt. Unter Trainer Hennes Weisweiler spielte eine Mannschaft junger, meist einheimischer Spieler – die „Fohlenelf“ – mitreißenden Angriffsfußball, der Fans in ganz Europa begeisterte. Gladbach gewann zwischen 1970 und 1979 fünf deutsche Meisterschaften und zwei UEFA-Pokale und behauptete sich gegen viel reichere Vereine. Das Jahrzehnt war geprägt von einer erbitterten Rivalität mit Bayern München: Gladbach stand für jugendlichen, offensiven Fußball, Bayern für Effizienz und Kraft. Der Verein war berühmt dafür, Talente wie Günter Netzer und Jupp Heynckes zu fördern. Später jedoch stürzte Gladbach tief: Ohne Geld verlor es seine Stars und stieg 1999 sogar ab. Es dauerte Jahre, wieder aufzubauen. Heute hat der Verein eine neue Fan-Generation für sich gewonnen, aber jeder Anhänger in der Nordkurve kann noch die ganze Geschichte der Fohlen erzählen. Wer sich durch die schlechten Jahre gekämpft hat, schätzt die guten umso mehr.",
+"tasks": [
+{
+"q": 1,
+"p": "Why is the 1970s called Gladbach's golden era?",
+"h": "a golden era, swashbuckling, titles",
+"kw": [
+"champion",
+"UEFA",
+"attacking"
+],
+"n": "Because the young Fohlenelf played swashbuckling attacking football and won five German championships and two UEFA Cups in that decade.",
+"x": "Titel: „won the championship / the cup“. „in that decade“ = in jenem Jahrzehnt."
+},
+{
+"q": 1,
+"p": "Describe the rivalry with Bayern Munich in the 1970s.",
+"h": "a fierce rivalry, stood for",
+"kw": [
+"Bayern",
+"rivalry",
+"stood for"
+],
+"n": "It was a fierce rivalry between two styles: Gladbach stood for young, offensive football, while Bayern stood for efficiency and power.",
+"x": "„stand for“ = für etwas stehen. „while“ kontrastiert."
+},
+{
+"q": 1,
+"p": "What would it take for Gladbach to return to the top? Give your opinion.",
+"h": "to nurture talent, to hold one's own",
+"kw": [
+"young",
+"talent",
+"money"
+],
+"n": "Gladbach can't compete with Bayern's money, so the club has to nurture young talent and sell smartly. With a clear style and a bit of luck, they could hold their own at the top again.",
+"x": "„compete with“ = mithalten mit. „with a bit of luck“ = mit etwas Glück."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Besser schlafen",
+"v": [
+{
+"t": "to toss and turn",
+"m": "sich hin und her wälzen",
+"y": "Redewendung",
+"e": "I tossed and turned all night.",
+"d": "Ich habe mich die ganze Nacht hin und her gewälzt."
+},
+{
+"t": "sleep deprivation",
+"m": "Schlafmangel",
+"y": "Fachbegriff",
+"e": "Sleep deprivation affects concentration.",
+"d": "Schlafmangel beeinträchtigt die Konzentration."
+},
+{
+"t": "to catch up on sleep",
+"m": "Schlaf nachholen",
+"y": "Umgangssprache",
+"e": "You can't fully catch up on sleep at weekends.",
+"d": "Am Wochenende kann man Schlaf nicht vollständig nachholen."
+},
+{
+"t": "to wind down",
+"m": "runterkommen, abschalten",
+"y": "Umgangssprache",
+"e": "I need an hour to wind down.",
+"d": "Ich brauche eine Stunde, um runterzukommen."
+},
+{
+"t": "a night owl",
+"m": "eine Nachteule",
+"y": "Redewendung",
+"e": "I've always been a night owl.",
+"d": "Ich war schon immer eine Nachteule."
+},
+{
+"t": "to nod off",
+"m": "einnicken",
+"y": "Umgangssprache",
+"e": "I nodded off in front of the TV.",
+"d": "Ich bin vor dem Fernseher eingenickt."
+}
+],
+"text": "About a third of adults in Germany regularly sleep badly, and many [[toss and turn]] for hours before finally falling asleep. Chronic [[sleep deprivation]] is more than an inconvenience: it weakens the immune system, increases the risk of weight gain and makes concentration much harder. Some people try to [[catch up on sleep]] at the weekend, but research suggests this only partly works and can disrupt your rhythm further. Experts recommend a few simple habits. Go to bed and get up at roughly the same time, even on Sundays. Give yourself an hour to [[wind down]] without screens, because blue light and exciting content keep the brain alert. Avoid caffeine after early afternoon and heavy meals late in the evening. If you [[nod off]] on the sofa at nine, go to bed rather than fighting it. Of course, genes play a role: [[night owls]] will never become early birds, and shift workers face extra challenges. But small changes add up – and the benefits {{outweigh}} the effort.",
+"de": "Etwa ein Drittel der Erwachsenen in Deutschland schläft regelmäßig schlecht, und viele wälzen sich stundenlang hin und her, bevor sie endlich einschlafen. Chronischer Schlafmangel ist mehr als ein Ärgernis: Er schwächt das Immunsystem, erhöht das Risiko der Gewichtszunahme und erschwert die Konzentration erheblich. Manche versuchen, am Wochenende Schlaf nachzuholen, aber Forschung deutet darauf hin, dass das nur teilweise funktioniert und den Rhythmus weiter stören kann. Experten empfehlen ein paar einfache Gewohnheiten. Geh ungefähr zur gleichen Zeit ins Bett und steh zur gleichen Zeit auf, auch sonntags. Gönn dir eine Stunde zum Runterkommen ohne Bildschirme, weil blaues Licht und spannende Inhalte das Gehirn wach halten. Vermeide Koffein ab dem frühen Nachmittag und schwere Mahlzeiten spät am Abend. Wenn du um neun auf dem Sofa einnickst, geh ins Bett, statt dagegen anzukämpfen. Natürlich spielen Gene eine Rolle: Nachteulen werden nie zu Frühaufstehern, und Schichtarbeiter haben zusätzliche Herausforderungen. Aber kleine Änderungen summieren sich – und der Nutzen überwiegt den Aufwand.",
+"tasks": [
+{
+"p": "Ich habe mich die ganze Nacht hin und her gewälzt.",
+"h": "to toss and turn – all night",
+"a": [
+"I tossed and turned all night.",
+"I tossed and turned all night long.",
+"I was tossing and turning all night."
+],
+"n": "I tossed and turned all night.",
+"x": "„all night“ ohne „the“. Feste Reihenfolge: „toss and turn“, nicht „turn and toss“."
+},
+{
+"p": "Ich brauche abends eine Stunde, um runterzukommen.",
+"h": "to wind down (wind = [waɪnd])",
+"a": [
+"I need an hour to wind down in the evening.",
+"In the evening I need an hour to wind down.",
+"I need an hour in the evening to wind down."
+],
+"n": "I need an hour to wind down in the evening.",
+"x": "„wind down“ spricht man [waɪnd] wie „find“ – anders als „the wind“ [wɪnd]."
+},
+{
+"p": "Wenn ich auf dem Sofa einnicke, sollte ich ins Bett gehen.",
+"h": "to nod off – if-Satz",
+"a": [
+"If I nod off on the sofa, I should go to bed.",
+"If I nod off on the couch, I should go to bed.",
+"When I nod off on the sofa, I should go to bed."
+],
+"n": "If I nod off on the sofa, I should go to bed.",
+"x": "„go to bed“ ohne Artikel – feste Wendung (wie „go to work/school“)."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Geschichten in Spielen",
+"v": [
+{
+"t": "a plot twist",
+"m": "eine überraschende Wendung",
+"y": "Fachbegriff",
+"e": "The plot twist left me speechless.",
+"d": "Die Wendung hat mich sprachlos gemacht."
+},
+{
+"t": "to tug at the heartstrings",
+"m": "ans Herz gehen",
+"y": "Redewendung",
+"e": "The ending really tugs at the heartstrings.",
+"d": "Das Ende geht einem wirklich ans Herz."
+},
+{
+"t": "player agency",
+"m": "Handlungsfreiheit des Spielers",
+"y": "Fachbegriff",
+"e": "Good RPGs give players real agency.",
+"d": "Gute Rollenspiele geben Spielern echte Handlungsfreiheit."
+},
+{
+"t": "immersive",
+"m": "fesselnd, eintauchend",
+"y": "Fachbegriff",
+"e": "The world is incredibly immersive.",
+"d": "Die Welt ist unglaublich fesselnd."
+},
+{
+"t": "to be spoilt for choice",
+"m": "die Qual der Wahl haben",
+"y": "Redewendung",
+"e": "Today players are spoilt for choice.",
+"d": "Heute haben Spieler die Qual der Wahl."
+},
+{
+"t": "to leave a lasting impression",
+"m": "einen bleibenden Eindruck hinterlassen",
+"y": "gehoben",
+"e": "The story left a lasting impression on me.",
+"d": "Die Geschichte hat einen bleibenden Eindruck bei mir hinterlassen."
+}
+],
+"text": "For a long time, video games were seen as entertainment for teenagers, with stories that were little more than an excuse for action. That view has changed dramatically. Games such as The Last of Us, Red Dead Redemption 2 and Baldur's Gate 3 tell stories that rival films and novels. What makes them special is [[player agency]]: instead of watching a hero, you make decisions that shape the outcome. A well-written character you have spent fifty hours with can [[tug at the heartstrings]] far more than a two-hour film. [[Immersive]] worlds, a memorable soundtrack and the occasional [[plot twist]] combine to [[leave a lasting impression]]. Some players say they still think about choices they made years ago. Today, with so many excellent narrative games, players [[are spoilt for choice]]. The challenge for developers is to offer real freedom without the story {{falling apart}}. Few manage it; those that do often become {{household names}} – and a reason to {{nod off}} far too late.",
+"de": "Lange galten Videospiele als Unterhaltung für Teenager, mit Geschichten, die kaum mehr als ein Vorwand für Action waren. Diese Sicht hat sich drastisch geändert. Spiele wie The Last of Us, Red Dead Redemption 2 und Baldur's Gate 3 erzählen Geschichten, die mit Filmen und Romanen mithalten. Was sie besonders macht, ist die Handlungsfreiheit des Spielers: Statt einem Helden zuzusehen, triffst du Entscheidungen, die das Ergebnis prägen. Eine gut geschriebene Figur, mit der man fünfzig Stunden verbracht hat, kann einem viel mehr ans Herz gehen als ein zweistündiger Film. Fesselnde Welten, ein einprägsamer Soundtrack und gelegentliche überraschende Wendungen hinterlassen zusammen einen bleibenden Eindruck. Manche Spieler sagen, sie denken noch heute an Entscheidungen, die sie vor Jahren getroffen haben. Heute, bei so vielen hervorragenden Story-Spielen, haben Spieler die Qual der Wahl. Die Herausforderung für Entwickler ist, echte Freiheit zu bieten, ohne dass die Geschichte auseinanderfällt. Nur wenigen gelingt das; diejenigen, die es schaffen, werden oft zu bekannten Namen – und zu einem Grund, viel zu spät einzunicken.",
+"tasks": [
+{
+"q": 1,
+"p": "What is 'player agency', and why does it make game stories special?",
+"h": "player agency, decisions",
+"kw": [
+"decision",
+"outcome",
+"agency"
+],
+"n": "Player agency means you make decisions that shape the story's outcome. Because you're responsible for what happens, the story feels more personal than a film.",
+"x": "„feel more personal“ – „feel“ + Adjektiv (kein Adverb)."
+},
+{
+"q": 1,
+"p": "Why can a game character affect players more than a film character?",
+"h": "to tug at the heartstrings, fifty hours",
+"kw": [
+"hours",
+"heartstrings"
+],
+"n": "Because you spend fifty hours or more with them and make choices together, so their fate tugs at the heartstrings far more than in a two-hour film.",
+"x": "„far more“ verstärkt den Komparativ. „fate“ = Schicksal."
+},
+{
+"q": 1,
+"p": "Which game story has left a lasting impression on you, and why?",
+"h": "to leave a lasting impression, a plot twist",
+"kw": [
+"story",
+"impression"
+],
+"n": "Red Dead Redemption 2 left a lasting impression on me. Arthur's story is slow at first, but the ending really tugs at the heartstrings, and I still think about some of my choices.",
+"x": "Present Perfect „has left“ – Wirkung bis heute. „at first“ = anfangs."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Die Hanse",
+"v": [
+{
+"t": "to band together",
+"m": "sich zusammenschließen",
+"y": "Umgangssprache",
+"e": "Merchants banded together for protection.",
+"d": "Kaufleute schlossen sich zum Schutz zusammen."
+},
+{
+"t": "to hold sway",
+"m": "herrschen, großen Einfluss haben",
+"y": "gehoben",
+"e": "The Hanseatic League held sway over the Baltic.",
+"d": "Die Hanse beherrschte die Ostsee."
+},
+{
+"t": "a stronghold",
+"m": "eine Hochburg",
+"y": "gehoben",
+"e": "Lübeck was the stronghold of the League.",
+"d": "Lübeck war die Hochburg der Hanse."
+},
+{
+"t": "to dwindle",
+"m": "schwinden, abnehmen",
+"y": "gehoben",
+"e": "Its power slowly dwindled.",
+"d": "Ihre Macht schwand langsam."
+},
+{
+"t": "to be eclipsed by",
+"m": "in den Schatten gestellt werden von",
+"y": "gehoben",
+"e": "The League was eclipsed by new powers.",
+"d": "Die Hanse wurde von neuen Mächten in den Schatten gestellt."
+},
+{
+"t": "a trading post",
+"m": "ein Handelskontor, Handelsposten",
+"y": "Fachbegriff",
+"e": "Bergen had a famous trading post.",
+"d": "Bergen hatte ein berühmtes Handelskontor."
+}
+],
+"text": "Long before the European Union, merchants from northern German towns had created one of history's most successful trading networks. From the thirteenth century, traders from Lübeck, Hamburg, Bremen and dozens of other cities [[banded together]] in the Hanseatic League to protect their ships from pirates and to negotiate better conditions with foreign rulers. With Lübeck as its [[stronghold]], the League [[held sway]] over trade in the North Sea and the Baltic for almost three hundred years. It ran [[trading posts]] in London, Bruges, Bergen and Novgorod, exchanging fish, timber and furs for cloth, wine and salt. Remarkably, it had no army and no king; its power was economic. From the sixteenth century, however, its influence [[dwindled]]. New trade routes to the Americas shifted business westwards, and the League [[was eclipsed by]] strong national states such as England and Sweden. Its legacy survives in names like 'Hansestadt Hamburg' – and it proves that cooperation can {{level the playing field}} against much bigger players, rather like a {{trade union}} of merchants.",
+"de": "Lange vor der Europäischen Union hatten Kaufleute aus norddeutschen Städten eines der erfolgreichsten Handelsnetzwerke der Geschichte geschaffen. Ab dem dreizehnten Jahrhundert schlossen sich Händler aus Lübeck, Hamburg, Bremen und Dutzenden anderen Städten in der Hanse zusammen, um ihre Schiffe vor Piraten zu schützen und mit ausländischen Herrschern bessere Bedingungen auszuhandeln. Mit Lübeck als Hochburg beherrschte die Hanse fast dreihundert Jahre lang den Handel in Nord- und Ostsee. Sie betrieb Kontore in London, Brügge, Bergen und Nowgorod und tauschte Fisch, Holz und Pelze gegen Tuch, Wein und Salz. Bemerkenswerterweise hatte sie weder Armee noch König; ihre Macht war wirtschaftlich. Ab dem sechzehnten Jahrhundert schwand jedoch ihr Einfluss. Neue Handelswege nach Amerika verlagerten das Geschäft nach Westen, und die Hanse wurde von starken Nationalstaaten wie England und Schweden in den Schatten gestellt. Ihr Erbe lebt in Namen wie „Hansestadt Hamburg“ weiter – und sie beweist, dass Zusammenarbeit gegen viel größere Akteure für faire Bedingungen sorgen kann, ähnlich wie eine Gewerkschaft der Kaufleute.",
+"tasks": [
+{
+"p": "Die Kaufleute schlossen sich zusammen, um ihre Schiffe zu schützen.",
+"h": "to band together – Zweck mit to",
+"a": [
+"The merchants banded together to protect their ships.",
+"Merchants banded together to protect their ships.",
+"The traders banded together to protect their ships."
+],
+"n": "The merchants banded together to protect their ships.",
+"x": "„merchant“ = Kaufmann (Fernhandel), „shopkeeper“ = Ladenbesitzer."
+},
+{
+"p": "Ihre Macht schwand allmählich.",
+"h": "to dwindle – gradually",
+"a": [
+"Its power gradually dwindled.",
+"Their power gradually dwindled.",
+"Its power dwindled gradually.",
+"Its power slowly dwindled."
+],
+"n": "Its power gradually dwindled.",
+"x": "Die Hanse = „it“ (Organisation), daher „its power“. Adverb meist vor dem Vollverb."
+},
+{
+"p": "Sie hatte weder eine Armee noch einen König.",
+"h": "neither … nor / no … and no",
+"a": [
+"It had neither an army nor a king.",
+"It had no army and no king.",
+"It had neither army nor king."
+],
+"n": "It had neither an army nor a king.",
+"x": "„neither … nor“ = weder … noch. Verb bleibt bejaht („had“)."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "KI und die Zukunft der Arbeit",
+"v": [
+{
+"t": "to render obsolete",
+"m": "überflüssig machen",
+"y": "gehoben",
+"e": "AI could render some jobs obsolete.",
+"d": "KI könnte manche Jobs überflüssig machen."
+},
+{
+"t": "to upskill",
+"m": "weiterqualifizieren",
+"y": "Fachbegriff",
+"e": "Companies need to upskill their staff.",
+"d": "Firmen müssen ihre Mitarbeiter weiterqualifizieren."
+},
+{
+"t": "to augment",
+"m": "ergänzen, verstärken",
+"y": "gehoben",
+"e": "AI will augment rather than replace most workers.",
+"d": "KI wird die meisten Beschäftigten eher ergänzen als ersetzen."
+},
+{
+"t": "to future-proof",
+"m": "zukunftssicher machen",
+"y": "Fachbegriff",
+"e": "How can I future-proof my career?",
+"d": "Wie kann ich meine Karriere zukunftssicher machen?"
+},
+{
+"t": "to be displaced",
+"m": "verdrängt werden",
+"y": "gehoben",
+"e": "Millions of workers may be displaced.",
+"d": "Millionen Beschäftigte könnten verdrängt werden."
+},
+{
+"t": "to stay ahead of the curve",
+"m": "der Entwicklung voraus sein",
+"y": "Redewendung",
+"e": "Learn new tools to stay ahead of the curve.",
+"d": "Lerne neue Werkzeuge, um der Entwicklung voraus zu sein."
+}
+],
+"text": "Every major technology has triggered fears about jobs. Artificial intelligence is no exception, but this time the anxiety reaches office workers, too. Studies suggest that AI could automate large parts of tasks in translation, customer service, accounting and programming. Some roles may indeed be [[rendered obsolete]], and many workers could [[be displaced]] in the short term. Yet history shows that new technology also creates jobs that nobody could imagine before. Most economists expect AI to [[augment]] rather than replace the majority of workers: a service manager who uses AI to analyse data or draft reports can focus on decisions and people. The key question is how quickly people can adapt. Companies that [[upskill]] their staff early are likely to benefit; those that don't may {{fall by the wayside}}. For individuals, the best way to [[future-proof]] a career is to combine expertise with curiosity and to [[stay ahead of the curve]] by learning new tools. As with the printing press, the revolution will {{herald}} winners and losers – and adapting is not optional.",
+"de": "Jede große Technologie hat Ängste um Arbeitsplätze ausgelöst. Künstliche Intelligenz ist keine Ausnahme, aber diesmal erreicht die Sorge auch Büroangestellte. Studien deuten darauf hin, dass KI große Teile von Aufgaben in Übersetzung, Kundenservice, Buchhaltung und Programmierung automatisieren könnte. Manche Rollen könnten tatsächlich überflüssig werden, und viele Beschäftigte könnten kurzfristig verdrängt werden. Doch die Geschichte zeigt, dass neue Technologie auch Jobs schafft, die sich vorher niemand vorstellen konnte. Die meisten Ökonomen erwarten, dass KI die Mehrheit der Beschäftigten eher ergänzen als ersetzen wird: Ein Service-Manager, der KI nutzt, um Daten zu analysieren oder Berichte zu entwerfen, kann sich auf Entscheidungen und Menschen konzentrieren. Die entscheidende Frage ist, wie schnell Menschen sich anpassen können. Firmen, die ihre Mitarbeiter früh weiterqualifizieren, werden wahrscheinlich profitieren; die anderen bleiben womöglich auf der Strecke. Für den Einzelnen ist der beste Weg, die Karriere zukunftssicher zu machen, Fachwissen mit Neugier zu verbinden und der Entwicklung voraus zu bleiben, indem man neue Werkzeuge lernt. Wie beim Buchdruck wird die Revolution Gewinner und Verlierer hervorbringen – und Anpassung ist keine Option, sondern Pflicht.",
+"tasks": [
+{
+"q": 1,
+"p": "Why do most economists expect AI to augment rather than replace workers?",
+"h": "to augment, focus on decisions",
+"kw": [
+"tasks",
+"focus",
+"augment"
+],
+"n": "Because AI is good at automating individual tasks, not whole jobs. Workers who use it can hand over routine work and focus on decisions and people.",
+"x": "„hand over“ = abgeben. Unterscheidung „tasks“ (Aufgaben) vs. „jobs“ (Stellen)."
+},
+{
+"q": 1,
+"p": "What does history tell us about new technology and jobs?",
+"h": "creates jobs, printing press, loom",
+"kw": [
+"create",
+"new jobs"
+],
+"n": "History shows that new technology destroys some jobs but also creates new ones that nobody could have imagined before.",
+"x": "„could have imagined“ – Modalverb + have + Partizip für die Vergangenheit."
+},
+{
+"q": 1,
+"p": "How are you future-proofing your own career? Use at least two new expressions.",
+"h": "to upskill, to stay ahead of the curve, to future-proof",
+"kw": [
+"AI",
+"learn",
+"curve"
+],
+"n": "I'm using AI tools every day to automate reports and analyse data, so I stay ahead of the curve. I'm also upskilling in project management, which will help me in a leadership role.",
+"x": "Present Progressive für laufende Aktivitäten: „I'm using … I'm upskilling …“."
+}
+]
+}
+]
