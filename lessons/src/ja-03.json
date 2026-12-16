@@ -1,0 +1,1264 @@
+[
+{
+"topic": "Reisen",
+"title": "Die Hirsche von Nara",
+"v": [
+{
+"t": "鹿",
+"m": "Hirsch, Reh",
+"y": "neutral",
+"e": "奈良公園には鹿がたくさんいます。",
+"d": "Im Nara-Park gibt es viele Hirsche.",
+"k": "しか",
+"r": "shika",
+"ek": "ならこうえんには しかが たくさんいます。",
+"er": "Nara kouen ni wa shika ga takusan imasu."
+},
+{
+"t": "お辞儀",
+"m": "Verbeugung",
+"y": "neutral",
+"e": "鹿がお辞儀をしました。",
+"d": "Der Hirsch hat sich verbeugt.",
+"k": "おじぎ",
+"r": "ojigi",
+"ek": "しかが おじぎを しました。",
+"er": "Shika ga ojigi o shimashita."
+},
+{
+"t": "えさ",
+"m": "Futter",
+"y": "neutral",
+"e": "鹿にえさをあげました。",
+"d": "Ich habe die Hirsche gefüttert.",
+"k": "えさ",
+"r": "e sa",
+"ek": "しかに えさを あげました。",
+"er": "Shika ni esa o agemashita."
+},
+{
+"t": "触る",
+"m": "berühren, anfassen",
+"y": "neutral",
+"e": "鹿の頭を触ってもいいですか。",
+"d": "Darf ich den Kopf des Hirsches berühren?",
+"k": "さわる",
+"r": "sawaru",
+"ek": "しかの あたまを さわっても いいですか。",
+"er": "Shika no atama o sawatte mo ii desu ka."
+},
+{
+"t": "噛む",
+"m": "beißen",
+"y": "neutral",
+"e": "鹿に手を噛まれました。",
+"d": "Ein Hirsch hat mich in die Hand gebissen.",
+"k": "かむ",
+"r": "kamu",
+"ek": "しかに てを かまれました。",
+"er": "Shika ni te o kamaremashita."
+},
+{
+"t": "気をつける",
+"m": "aufpassen, vorsichtig sein",
+"y": "neutral",
+"e": "車に気をつけてください。",
+"d": "Pass auf die Autos auf.",
+"k": "きをつける",
+"r": "ki o tsukeru",
+"ek": "くるまに きを つけて ください。",
+"er": "Kuruma ni ki o tsukete kudasai."
+}
+],
+"text": "奈良は京都から電車で約四十五分の古い町です。奈良公園には千頭以上の[[鹿]]が自由に歩いています。鹿は神様の使いと考えられていて、大切にされています。公園では「鹿せんべい」という[[えさ]]を買うことができます。鹿の前で[[お辞儀]]をすると、鹿も頭を下げることがあって、観光客に人気です。でも、[[気をつけて]]ください。せんべいを持っていると、たくさんの鹿が集まってきて、服を[[噛んだり]]押したりします。また、鹿は野生の動物なので、むやみに[[触らない]]ほうがいいです。{{お寺}}の東大寺も近くにあります。",
+"de": "Nara ist eine alte Stadt, etwa 45 Minuten mit dem Zug von Kyoto entfernt. Im Nara-Park laufen über tausend Hirsche frei herum. Sie gelten als Boten der Götter und werden geschätzt. Im Park kann man Futter namens „Shika-Senbei“ kaufen. Wenn man sich vor einem Hirsch verbeugt, senkt er manchmal ebenfalls den Kopf, was bei Touristen beliebt ist. Aber passt auf: Wenn man Senbei in der Hand hat, kommen viele Hirsche zusammen, beißen in die Kleidung oder schubsen. Außerdem sind Hirsche Wildtiere, deshalb sollte man sie besser nicht unbedacht anfassen. Der Tempel Todaiji ist auch in der Nähe.",
+"tasks": [
+{
+"p": "Man sollte die Hirsche besser nicht anfassen.",
+"h": "〜ないほうがいい = besser nicht",
+"a": [
+"鹿を触らないほうがいいです。",
+"鹿に触らないほうがいいです。",
+"鹿は触らないほうがいい。"
+],
+"n": "鹿に触らないほうがいいです。",
+"x": "Verneinte Form + ほうがいい = es ist besser, nicht … 触る geht mit を oder に.",
+"ak": [
+"しかをさわらないほうがいいです。",
+"しかにさわらないほうがいいです。",
+"しかはさわらないほうがいい。"
+],
+"ar": [
+"Shika o sawaranai hou ga ii desu.",
+"Shika ni sawaranai hou ga ii desu.",
+"Shika wa sawaranai hou ga ii."
+]
+},
+{
+"p": "Wenn man sich verbeugt, senkt der Hirsch auch den Kopf.",
+"h": "〜と = wenn (natürliche Folge); お辞儀をする",
+"a": [
+"お辞儀をすると、鹿も頭を下げます。",
+"お辞儀をすると鹿も頭を下げます。",
+"お辞儀すると、鹿も頭を下げる。"
+],
+"n": "お辞儀をすると、鹿も頭を下げます。",
+"x": "頭を下げる = den Kopf senken (auch: sich entschuldigen/bedanken).",
+"ak": [
+"おじぎをすると、しかもあたまをさげます。",
+"おじぎをするとしかもあたまをさげます。",
+"おじぎすると、しかもあたまをさげる。"
+],
+"ar": [
+"Ojigi o suruto, shika mo atama o sagemasu.",
+"Ojigi o suru to shika mo atama o sagemasu.",
+"Ojigi suruto, shika mo atama o sageru."
+]
+},
+{
+"p": "Ein Hirsch hat mich in die Hand gebissen.",
+"h": "Passiv: 噛まれる",
+"a": [
+"鹿に手を噛まれました。",
+"鹿に手をかまれました。",
+"鹿に手を噛まれた。"
+],
+"n": "鹿に手を噛まれました。",
+"x": "Japanisches Passiv für unangenehme Erlebnisse: Täter mit に, Betroffener ist das Subjekt.",
+"ak": [
+"しかにてをかまれました。",
+"しかにてをかまれました。",
+"しかにてをかまれた。"
+],
+"ar": [
+"Shika ni te o kamaremashita.",
+"Shika ni te o kamaremashita.",
+"Shika ni te o kamareta."
+]
+}
+],
+"tk": "ならは きょうとから でんしゃで やくよんじゅうごぶんの ふるいまちです。 ならこうえんには せんとういじょうの しかが じゆうにあるいて います。 しかは かみさまの つかいと かんがえられて いて、 たいせつにされて います。 こうえんでは「しかせんべい」と いうえさを かうことが できます。 しかの まえで おじぎを すると、 しかも あたまを さげることが あって、 かんこうきゃくに にんきです。 でも、 きを つけて ください。 せんべいを もって いると、 たくさんの しかが あつまって きて、 ふくを かんだり おしたり します。 また、 しかは やせいの どうぶつなので、 むやみにさわらないほうが いいです。 おてらの とうだいじ も ちかくに あります。",
+"tr": "Nara wa Kyoto kara densha de yakuyonjuu gobun no furui machi desu. Nara kouen ni wa sentou ijou no shika ga jiyuu ni aruite imasu. Shika wa kamisama no tsukai to kangaerarete ite, taisetsu ni sarete imasu. Kouen de wa \"shika senbei\" to iu esa o kau koto ga dekimasu. Shika no mae de ojigi o suruto, shika mo atama o sageru koto ga atte, kankou kyaku ni ninki desu. De mo, ki o tsukete kudasai. Senbei o motte iruto, takusan no shika ga atsumatte kite, fuku o kan dari oshitari shimasu. Mata, shika wa yasei no doubutsu na node, muyami ni sawaranai hou ga ii desu. Otera no Toudaiji mo chikaku ni arimasu."
+},
+{
+"topic": "Sport",
+"title": "Japan schlägt Deutschland",
+"v": [
+{
+"t": "代表",
+"m": "Nationalmannschaft; Vertreter",
+"y": "neutral",
+"e": "日本代表は強くなりました。",
+"d": "Die japanische Nationalmannschaft ist stark geworden.",
+"k": "だいひょう",
+"r": "daihyou",
+"ek": "にほん だいひょうは つよくなりました。",
+"er": "Nihon daihyou wa tsuyoku narimashita."
+},
+{
+"t": "試合",
+"m": "Spiel, Match",
+"y": "neutral",
+"e": "昨日の試合を見ましたか。",
+"d": "Hast du das Spiel gestern gesehen?",
+"k": "しあい",
+"r": "shiai",
+"ek": "きのうの しあいを みましたか。",
+"er": "Kinou no shiai o mimashita ka."
+},
+{
+"t": "逆転",
+"m": "Wende, Spiel drehen",
+"y": "neutral",
+"e": "後半に逆転しました。",
+"d": "In der zweiten Halbzeit drehten sie das Spiel.",
+"k": "ぎゃくてん",
+"r": "gyakuten",
+"ek": "こうはんに ぎゃくてんしました。",
+"er": "Kouhan ni gyakuten shimashita."
+},
+{
+"t": "驚かせる",
+"m": "überraschen",
+"y": "neutral",
+"e": "日本は世界を驚かせました。",
+"d": "Japan überraschte die Welt.",
+"k": "おどろかせる",
+"r": "odorokaseru",
+"ek": "にほん は せかいを おどろかせました。",
+"er": "Nihon wa sekai o odorokasemashita."
+},
+{
+"t": "歴史的",
+"m": "historisch",
+"y": "neutral",
+"e": "歴史的な勝利でした。",
+"d": "Es war ein historischer Sieg.",
+"k": "れきしてき",
+"r": "rekishiteki",
+"ek": "れきしてきなしょうりでした。",
+"er": "Rekishiteki na shouri deshita."
+},
+{
+"t": "実力",
+"m": "echtes Können, Leistungsstärke",
+"y": "neutral",
+"e": "実力があるチームです。",
+"d": "Es ist ein Team mit echtem Können.",
+"k": "じつりょく",
+"r": "jitsuryoku",
+"ek": "じつりょくが あるチームです。",
+"er": "Jitsuryoku ga aru chiimu desu."
+}
+],
+"text": "二〇二二年のワールドカップで、日本[[代表]]は世界を[[驚かせました]]。最初の[[試合]]の相手はドイツでした。前半はドイツが一対〇でリードしていて、多くの人はドイツが勝つと思っていました。しかし、後半に日本は選手を代えて攻撃的になり、堂安と浅野がゴールを決めて、二対一で[[逆転]]しました。日本ではこの勝利は「[[歴史的]]」と言われ、街は大騒ぎになりました。さらに日本はスペインにも勝ちました。今では多くの日本人選手がヨーロッパのクラブで活躍していて、日本の[[実力]]は認められています。ドイツのファンには{{恥ずかしい}}試合でした。",
+"de": "Bei der WM 2022 überraschte die japanische Nationalmannschaft die Welt. Der erste Gegner war Deutschland. In der ersten Halbzeit führte Deutschland 1:0, und viele dachten, Deutschland würde gewinnen. Doch in der zweiten Halbzeit wechselte Japan Spieler ein, spielte offensiver, Doan und Asano trafen, und Japan drehte das Spiel zum 2:1. In Japan wurde dieser Sieg „historisch“ genannt, und auf den Straßen herrschte großer Trubel. Außerdem gewann Japan auch gegen Spanien. Heute spielen viele japanische Spieler erfolgreich in europäischen Vereinen, und Japans Leistungsstärke ist anerkannt. Für deutsche Fans war es ein peinliches Spiel.",
+"tasks": [
+{
+"q": 1,
+"p": "日本対ドイツの試合はどうなりましたか？",
+"h": "Wie ging das Spiel aus? (逆転, 二対一)",
+"kw": [
+"逆転/ぎゃくてん|gyakuten",
+"二対一/２対１/にたいいち|ni tai ichi"
+],
+"n": "前半はドイツがリードしていましたが、後半に日本が逆転して、二対一で勝ちました。",
+"x": "Romaji: Zenhan wa Doitsu ga riido shite imashita ga, kouhan ni Nihon ga gyakuten shite, ni tai ichi de kachimashita. · 〜対〜 = … zu … (Spielstand). 後半 = zweite Halbzeit."
+},
+{
+"q": 1,
+"p": "どうして日本の実力は認められていますか？",
+"h": "Warum ist Japans Stärke anerkannt? (ヨーロッパ, 活躍)",
+"kw": [
+"ヨーロッパ/よーろっぱ|yooroppa/yoroppa",
+"活躍/かつやく|katsuyaku"
+],
+"n": "多くの日本人選手がヨーロッパのクラブで活躍しているからです。",
+"x": "Romaji: Ooku no Nihon hito senshu ga Yooroppa no kurabu de katsuyaku shite irukara desu. · 活躍する = erfolgreich sein, eine wichtige Rolle spielen."
+},
+{
+"q": 1,
+"p": "その試合を見ましたか？どう思いましたか？",
+"h": "Hast du das Spiel gesehen? (〜と思いました)",
+"kw": [
+"見/み|mi",
+"思/おも|omo"
+],
+"n": "はい、見ました。ドイツ人として少し悔しかったですが、日本は本当に強かったと思いました。",
+"x": "Romaji: Hai, mimashita. Doitsunin to shite sukoshi kuyashikatta desu ga, Nihon wa hontou ni tsuyokatta to omoimashita. · 〜として = als (in der Rolle von). 悔しい = ärgerlich (über eine Niederlage)."
+}
+],
+"tk": "に〇ににねんの ワールドカップで、 にほん だいひょうは せかいを おどろかせました。 さいしょの しあいの あいては ドイツでした。 ぜんはんは ドイツが いちたい〇で リードして いて、 おおくの ひとは ドイツが かつと おもって いました。 しかし、 こうはんに にほん は せんしゅを かえて こうげきてきになり、 どうあん と あさのが ゴールを きめて、 にたいいちで ぎゃくてんしました。 にほん では このしょうりは「れきしてき」と いわれ、 まちは おおさわぎに なりました。 さらににほん は スペインにも かちました。 いまでは おおくの にほん ひとせんしゅが ヨーロッパの クラブで かつやくして いて、 にほん の じつりょくは みとめられて います。 ドイツの ファンには はずかしいしあいでした。",
+"tr": "Ni rei ni ni nen no waarudo kappu de, Nihon daihyou wa sekai o odorokasemashita. Saisho no shiai no aite wa Doitsu deshita. Zenhan wa Doitsu ga ichi tai rei de riido shite ite, ooku no hito wa Doitsu ga katsu to omotte imashita. Shikashi, kouhan ni Nihon wa senshu o kaete kougekiteki ni nari, Doan to Asano ga gooru o kimete, ni tai ichi de gyakuten shimashita. Nihon de wa kono shouri wa \"rekishiteki\" to iware, machi wa oosawagi ni narimashita. Sarani Nihon wa Supein ni mo kachimashita. Ima de wa ooku no Nihon hito senshu ga Yooroppa no kurabu de katsuyaku shite ite, Nihon no jitsuryoku wa mitomerarete imasu. Doitsu no fan ni wa hazukashii shiai deshita."
+},
+{
+"topic": "Alltag",
+"title": "Krank in Japan – Arzt und Apotheke",
+"v": [
+{
+"t": "風邪をひく",
+"m": "sich erkälten",
+"y": "neutral",
+"e": "風邪をひいてしまいました。",
+"d": "Ich habe mich erkältet.",
+"k": "かぜをひく",
+"r": "kaze o hiku",
+"ek": "かぜを ひいて しまいました。",
+"er": "Kaze o hiite shimaimashita."
+},
+{
+"t": "熱",
+"m": "Fieber; Hitze",
+"y": "neutral",
+"e": "昨日から熱があります。",
+"d": "Seit gestern habe ich Fieber.",
+"k": "ねつ",
+"r": "netsu",
+"ek": "きのうから ねつが あります。",
+"er": "Kinou kara netsu ga arimasu."
+},
+{
+"t": "薬",
+"m": "Medikament",
+"y": "neutral",
+"e": "一日三回薬を飲みます。",
+"d": "Ich nehme dreimal täglich das Medikament.",
+"k": "くすり",
+"r": "kusuri",
+"ek": "いちにちさんかい くすり を のみます。",
+"er": "Ichi nichi sankai kusuri o nomimasu."
+},
+{
+"t": "保険証",
+"m": "Versichertenkarte",
+"y": "Fachbegriff",
+"e": "保険証を忘れないでください。",
+"d": "Vergiss die Versichertenkarte nicht.",
+"k": "ほけんしょう",
+"r": "hokenshou",
+"ek": "ほけんしょうを わすれないで ください。",
+"er": "Hokenshou o wasurenaide kudasai."
+},
+{
+"t": "診てもらう",
+"m": "sich untersuchen lassen",
+"y": "neutral",
+"e": "病院で診てもらいました。",
+"d": "Ich habe mich im Krankenhaus untersuchen lassen.",
+"k": "みてもらう",
+"r": "mite morau",
+"ek": "びょういんで みて もらいました。",
+"er": "Byouin de mite moraimashita."
+},
+{
+"t": "治る",
+"m": "heilen, gesund werden",
+"y": "neutral",
+"e": "三日で治りました。",
+"d": "Nach drei Tagen war ich wieder gesund.",
+"k": "なおる",
+"r": "naoru",
+"ek": "みっかで なおりました。",
+"er": "Mikka de naorimashita."
+}
+],
+"text": "日本で[[風邪をひいた]]ら、まず近くのクリニックに行きます。ドイツと違って、予約なしで行ける所も多いです。受付で[[保険証]]を出して、問診票に症状を書きます。例えば「昨日から[[熱]]があって、のどが痛いです」などです。医者に[[診てもらった]]後、処方せんをもらって、薬局で[[薬]]を受け取ります。日本では、患者は医療費の三割を払います。また、熱がなくても、咳が出る時はマスクをするのがマナーです。ゆっくり休めば、たいてい数日で[[治ります]]。{{我慢}}しすぎないで、早めに病院に行きましょう。",
+"de": "Wenn man sich in Japan erkältet, geht man zuerst in eine Klinik in der Nähe. Anders als in Deutschland kann man vielerorts ohne Termin hingehen. An der Anmeldung gibt man die Versichertenkarte ab und schreibt die Symptome in einen Fragebogen, zum Beispiel: „Seit gestern habe ich Fieber und Halsschmerzen.“ Nachdem man sich vom Arzt hat untersuchen lassen, bekommt man ein Rezept und holt das Medikament in der Apotheke ab. In Japan zahlen Patienten 30 Prozent der Behandlungskosten. Außerdem gehört es sich, eine Maske zu tragen, wenn man hustet, auch ohne Fieber. Wenn man sich gut ausruht, wird man meist in wenigen Tagen gesund. Halte nicht zu lange durch, sondern geh frühzeitig zum Arzt.",
+"tasks": [
+{
+"p": "Seit gestern habe ich Fieber und Halsschmerzen.",
+"h": "〜から = seit; 熱がある; のどが痛い",
+"a": [
+"昨日から熱があって、のどが痛いです。",
+"昨日から熱があり、のどが痛いです。",
+"昨日から熱があって喉が痛いです。"
+],
+"n": "昨日から熱があって、のどが痛いです。",
+"x": "〜があって verbindet zwei Aussagen. Schmerzen: Körperteil + が痛い.",
+"ak": [
+"きのうからねつがあって、のどがいたいです。",
+"きのうからねつがあり、のどがいたいです。",
+"きのうからねつがあってのどがいたいです。"
+],
+"ar": [
+"Kinou kara netsu ga atte, nodo ga itai desu.",
+"Kinou kara netsu ga ari, nodo ga itai desu.",
+"Kinou kara netsu ga atte nodo ga itai desu."
+]
+},
+{
+"p": "Ich habe mich im Krankenhaus untersuchen lassen.",
+"h": "〜てもらう = etwas für sich tun lassen",
+"a": [
+"病院で診てもらいました。",
+"病院でみてもらいました。",
+"病院で診てもらった。"
+],
+"n": "病院で診てもらいました。",
+"x": "て-Form + もらう = jemand tut etwas für mich. 診る = (ärztlich) untersuchen.",
+"ak": [
+"びょういんでみてもらいました。",
+"びょういんでみてもらいました。",
+"びょういんでみてもらった。"
+],
+"ar": [
+"Byouin de mite moraimashita.",
+"Byouin de mite moraimashita.",
+"Byouin de mite moratta."
+]
+},
+{
+"p": "Wenn man sich ausruht, wird man in ein paar Tagen gesund.",
+"h": "〜ば = wenn; 治る",
+"a": [
+"休めば、数日で治ります。",
+"ゆっくり休めば数日で治ります。",
+"休めば、二、三日で治ります。"
+],
+"n": "ゆっくり休めば、数日で治ります。",
+"x": "ば-Form: 休む → 休めば. Bedingung, die zu einem Ergebnis führt.",
+"ak": [
+"やすめば、すうじつでなおります。",
+"ゆっくりやすめばすうじつでなおります。",
+"やすめば、に、みっかでなおります。"
+],
+"ar": [
+"Yasumeba, suujitsu de naorimasu.",
+"Yukkuri yasumeba suujitsu de naorimasu.",
+"Yasumeba, ni, mikka de naorimasu."
+]
+}
+],
+"tk": "にほん でかぜを ひいたら、 まずちかくの クリニックに いきます。 ドイツと ちがって、 よやくなしで いけるところも おおいです。 うけつけで ほけんしょうを だして、 もんしんひょうに しょうじょうを かきます。 たとえば「きのうから ねつが あって、 のどが いたいです」などです。 いしゃに みて もらったあと、 しょほうせんを もらって、 やっきょくで くすりを うけとります。 にほん では、 かんじゃは いりょうひの さんわりを はらいます。 また、 ねつが なくても、 せきが でるときは マスクを するのが マナーです。 ゆっくりやすめば、 たいていすうじつで なおります。 がまんしすぎないで、 はやめにびょういんに いきましょう。",
+"tr": "Nihon de kaze o hiitara, mazu chikaku no kurinikku ni ikimasu. Doitsu to chigatte, yoyaku nashi de ikeru tokoro mo ooi desu. Uketsuke de hokenshou o dashite, monshin hyou ni shoujou o kakimasu. Tatoeba \"kinou kara netsu ga atte, nodo ga itai desu\" nado desu. Isha ni mite moratta ato, shohou sen o moratte, yakkyoku de kusuri o uketorimasu. Nihon de wa, kanja wa iryouhi no san wari o haraimasu. Mata, netsu ga nakute mo, seki ga deru toki wa masuku o suru no ga manaa desu. Yukkuri yasumeba, taitei suujitsu de naorimasu. Gaman shi suginaide, hayame ni byouin ni ikimashou."
+},
+{
+"topic": "Gaming",
+"title": "Zelda – Freiheit und Abenteuer",
+"v": [
+{
+"t": "冒険",
+"m": "Abenteuer",
+"y": "neutral",
+"e": "冒険の旅に出ます。",
+"d": "Man bricht zu einer Abenteuerreise auf.",
+"k": "ぼうけん",
+"r": "bouken",
+"ek": "ぼうけんの たびに でます。",
+"er": "Bouken no tabi ni demasu."
+},
+{
+"t": "自由",
+"m": "Freiheit; frei",
+"y": "neutral",
+"e": "どこへでも自由に行けます。",
+"d": "Man kann frei überall hingehen.",
+"k": "じゆう",
+"r": "jiyuu",
+"ek": "どこへでも じゆうに いけます。",
+"er": "Doko e de mo jiyuu ni ikemasu."
+},
+{
+"t": "謎を解く",
+"m": "ein Rätsel lösen",
+"y": "neutral",
+"e": "謎を解くのが楽しいです。",
+"d": "Es macht Spaß, Rätsel zu lösen.",
+"k": "なぞをとく",
+"r": "nazo o toku",
+"ek": "なぞを とくのが たのしいです。",
+"er": "Nazo o toku no ga tanoshii desu."
+},
+{
+"t": "探す",
+"m": "suchen",
+"y": "neutral",
+"e": "宝物を探しています。",
+"d": "Ich suche einen Schatz.",
+"k": "さがす",
+"r": "sagasu",
+"ek": "たからもの を さがして います。",
+"er": "takaramono o sagashite imasu."
+},
+{
+"t": "迷う",
+"m": "sich verirren; zögern",
+"y": "neutral",
+"e": "森の中で迷いました。",
+"d": "Ich habe mich im Wald verirrt.",
+"k": "まよう",
+"r": "mayou",
+"ek": "もりの なかで まよいました。",
+"er": "Mori no naka de mayoimashita."
+},
+{
+"t": "夢中になる",
+"m": "sich in etwas verlieren, begeistert sein",
+"y": "neutral",
+"e": "ゲームに夢中になりました。",
+"d": "Ich war völlig vertieft in das Spiel.",
+"k": "むちゅうになる",
+"r": "muchuu ni naru",
+"ek": "ゲームに むちゅうになりました。",
+"er": "Geemu ni muchuu ni narimashita."
+}
+],
+"text": "『ゼルダの伝説』は任天堂の有名な[[冒険]]ゲームです。主人公のリンクは、ハイラルという国を旅して、ゼルダ姫を助けます。特に『ブレス オブ ザ ワイルド』は、とても[[自由]]なゲームとして世界中で高く評価されました。プレイヤーは最初から好きな場所へ行くことができ、山に登ったり、料理をしたり、ほこらの[[謎を解いたり]]します。道を[[探し]]ながら森の中で[[迷う]]こともありますが、それも楽しみの一つです。多くの人が何百時間も[[夢中になって]]遊びました。{{子どもの頃}}に初代をした大人にも人気があり、ゲームは{{世界中}}で売れています。",
+"de": "„The Legend of Zelda“ ist ein berühmtes Abenteuerspiel von Nintendo. Der Held Link reist durch ein Land namens Hyrule und rettet Prinzessin Zelda. Besonders „Breath of the Wild“ wurde weltweit als sehr freies Spiel hoch gelobt. Die Spieler können von Anfang an überall hingehen, Berge besteigen, kochen oder die Rätsel der Schreine lösen. Manchmal verirrt man sich im Wald, während man den Weg sucht, aber auch das gehört zum Spaß. Viele haben sich Hunderte Stunden lang darin verloren. Auch bei Erwachsenen, die als Kind den ersten Teil gespielt haben, ist es beliebt, und das Spiel verkauft sich auf der ganzen Welt.",
+"tasks": [
+{
+"q": 1,
+"p": "『ブレス オブ ザ ワイルド』はどんなところが評価されましたか？",
+"h": "Wofür wurde es gelobt? (自由)",
+"kw": [
+"自由/じゆう|jiyuu/jiyu",
+"好きな場所/すきなばしょ|suki na basho"
+],
+"n": "とても自由で、最初から好きな場所へ行けるところが評価されました。",
+"x": "Romaji: Totemo jiyuu de, saisho kara suki na basho e ikeru tokoro ga hyouka saremashita. · 〜ところ = Aspekt. 評価される = geschätzt/bewertet werden."
+},
+{
+"q": 1,
+"p": "ゲームの中でプレイヤーは何ができますか？",
+"h": "Was kann man im Spiel tun? (〜たり〜たり)",
+"kw": [
+"登/のぼ|nobo",
+"料理/りょうり|ryouri/ryori",
+"謎/なぞ|nazo"
+],
+"n": "山に登ったり、料理をしたり、ほこらの謎を解いたりできます。",
+"x": "Romaji: Yama ni nobottari, ryouri o shitari, hokora no nazo o toitari dekimasu. · 〜たり〜たりできる = man kann u. a. … und … tun."
+},
+{
+"q": 1,
+"p": "あなたが夢中になったゲームや趣味は何ですか？",
+"h": "Was hat dich völlig gepackt? (〜に夢中になりました)",
+"kw": [
+"夢中/むちゅう|muchuu/muchu"
+],
+"n": "最近は動画を作ることに夢中になっています。毎晩遅くまで作業してしまいます。",
+"x": "Romaji: Saikin wa douga o tsukuru koto ni muchuu ni natte imasu. Maiban osoku made sagyou shite shimaimasu. · 〜に夢中になる = sich in etwas verlieren. 〜てしまう = (ungewollt) passieren."
+}
+],
+"tk": "『ゼルダの でんせつ』は にんてんどうの ゆうめいなぼうけんゲームです。 しゅじんこうの リンクは、 ハイラルと いうくにを たびして、 ゼルダひめを たすけます。 とくに『ブレスオブザワイルド』は、 とてもじゆうなゲームと して せかいちゅうで たかくひょうかされました。 プレイヤーは さいしょから すきなばしょへ いくことが でき、 やまに のぼったり、 りょうりを したり、 ほこらの なぞを といたり します。 みちを さがしながら もりの なかで まようことも ありますが、 それも たのしみの ひとつです。 おおくの ひとが なんびゃくじかんも むちゅうになって あそびました。 こどもの ころに しょだいを したおとなにも にんきが あり、 ゲームは せかいちゅうで うれて います。",
+"tr": "\"Zeruda no densetsu\" wa nintendou no yuumei na bouken geemu desu. Shujinkou no rinku wa, Hairaru to iu kuni o tabi shite, Zeruda hime o tasukemasu. Tokuni \"buresu obu za wairudo\" wa, totemo jiyuu na geemu to shite sekaichuu de takaku hyouka saremashita. Pureiyaa wa saisho kara suki na basho e iku koto ga deki, yama ni nobottari, ryouri o shitari, hokora no nazo o toitari shimasu. Michi o sagashinagara mori no naka de mayou koto mo arimasu ga, sore mo tanoshimi no hitotsu desu. Ooku no hito ga nanbyaku jikan mo muchuu ni natte asobimashita. Kodomo no koro ni shodai o shita otona ni mo ninki ga ari, geemu wa sekaichuu de urete imasu."
+},
+{
+"topic": "Geschichte",
+"title": "Oda Nobunaga und die Zeit der streitenden Reiche",
+"v": [
+{
+"t": "戦国時代",
+"m": "Zeit der streitenden Reiche (Sengoku)",
+"y": "Fachbegriff",
+"e": "戦国時代は百年以上続きました。",
+"d": "Die Sengoku-Zeit dauerte über hundert Jahre.",
+"k": "せんごくじだい",
+"r": "sengoku jidai",
+"ek": "せんごくじだいは ひゃくねんいじょうつづきました。",
+"er": "Sengoku jidai wa hyaku nen ijou tsuzukimashita."
+},
+{
+"t": "武将",
+"m": "Kriegsherr, Feldherr",
+"y": "Fachbegriff",
+"e": "信長は有名な武将です。",
+"d": "Nobunaga ist ein berühmter Feldherr.",
+"k": "ぶしょう",
+"r": "bushou",
+"ek": "のぶながは ゆうめいなぶしょうです。",
+"er": "Nobunaga wa yuumei na bushou desu."
+},
+{
+"t": "統一",
+"m": "Einigung, Vereinigung",
+"y": "gehoben",
+"e": "日本の統一を目指しました。",
+"d": "Er strebte die Einigung Japans an.",
+"k": "とういつ",
+"r": "touitsu",
+"ek": "にほん の とういつを めざしました。",
+"er": "Nihon no touitsu o mezashimashita."
+},
+{
+"t": "天下",
+"m": "das ganze Reich, die Herrschaft über das Land",
+"y": "gehoben",
+"e": "天下を取りたいと思っていました。",
+"d": "Er wollte die Herrschaft über das Land erringen.",
+"k": "てんか",
+"r": "tenka",
+"ek": "てんかを とりたいと おもって いました。",
+"er": "Tenka o toritai to omotte imashita."
+},
+{
+"t": "裏切る",
+"m": "verraten",
+"y": "neutral",
+"e": "家来に裏切られました。",
+"d": "Er wurde von seinem Gefolgsmann verraten.",
+"k": "うらぎる",
+"r": "uragiru",
+"ek": "けらいに うらぎられました。",
+"er": "Kerai ni uragiraremashita."
+},
+{
+"t": "鉄砲",
+"m": "Gewehr, Feuerwaffe (historisch)",
+"y": "Fachbegriff",
+"e": "鉄砲を戦いに使いました。",
+"d": "Er setzte Gewehre im Kampf ein.",
+"k": "てっぽう",
+"r": "teppou",
+"ek": "てっぽうを たたかいに つかいました。",
+"er": "Teppou o tatakai ni tsukaimashita."
+}
+],
+"text": "十五世紀の終わりから約百年、日本は[[戦国時代]]でした。各地の[[武将]]たちが土地と力を求めて戦い、国はばらばらでした。その中で、[[天下]][[統一]]を目指したのが織田信長です。信長はポルトガル人が伝えた[[鉄砲]]をいち早く取り入れ、千五百七十五年の長篠の戦いで強い騎馬隊に勝ちました。また、商売を自由にして、経済を発展させました。しかし、天下統一の直前、千五百八十二年に、家来の明智光秀に[[裏切られ]]、京都の本能寺で亡くなりました。その後、豊臣秀吉と徳川家康が統一を完成させ、長い{{平和}}な江戸{{時代}}が始まりました。",
+"de": "Vom Ende des 15. Jahrhunderts an befand sich Japan etwa hundert Jahre lang in der Zeit der streitenden Reiche. Feldherren aus allen Gegenden kämpften um Land und Macht, und das Land war zersplittert. In dieser Zeit strebte Oda Nobunaga die Einigung des ganzen Reiches an. Nobunaga übernahm als einer der Ersten die von den Portugiesen eingeführten Gewehre und besiegte 1575 in der Schlacht von Nagashino eine starke Reiterei. Außerdem machte er den Handel frei und förderte die Wirtschaft. Doch kurz vor der Einigung, 1582, wurde er von seinem Gefolgsmann Akechi Mitsuhide verraten und starb im Tempel Honnoji in Kyoto. Danach vollendeten Toyotomi Hideyoshi und Tokugawa Ieyasu die Einigung, und die lange, friedliche Edo-Zeit begann.",
+"tasks": [
+{
+"p": "Nobunaga strebte die Einigung Japans an.",
+"h": "目指す; 統一",
+"a": [
+"信長は日本の統一を目指しました。",
+"信長は天下統一を目指しました。",
+"信長は日本の統一を目指した。"
+],
+"n": "信長は天下統一を目指しました。",
+"x": "目指す = anstreben (Ziel mit を).",
+"ak": [
+"のぶながはにほんのとういつをめざしました。",
+"のぶながはてんかとういつをめざしました。",
+"のぶながはにほんのとういつをめざした。"
+],
+"ar": [
+"Nobunaga wa Nihon no touitsu o mezashimashita.",
+"Nobunaga wa tenka touitsu o mezashimashita.",
+"Nobunaga wa Nihon no touitsu o mezashita."
+]
+},
+{
+"p": "Er wurde von seinem Gefolgsmann verraten.",
+"h": "Passiv: 裏切られる; Täter mit に",
+"a": [
+"家来に裏切られました。",
+"彼は家来に裏切られました。",
+"家来に裏切られた。"
+],
+"n": "家来に裏切られました。",
+"x": "Passiv: 裏切る → 裏切られる. Der Handelnde steht mit に.",
+"ak": [
+"けらいにうらぎられました。",
+"かれはけらいにうらぎられました。",
+"けらいにうらぎられた。"
+],
+"ar": [
+"Kerai ni uragiraremashita.",
+"Kare wa kerai ni uragiraremashita.",
+"Kerai ni uragirareta."
+]
+},
+{
+"p": "Er übernahm als einer der Ersten die Gewehre.",
+"h": "いち早く = als einer der Ersten; 取り入れる",
+"a": [
+"いち早く鉄砲を取り入れました。",
+"鉄砲をいち早く取り入れました。",
+"彼はいち早く鉄砲を取り入れた。"
+],
+"n": "鉄砲をいち早く取り入れました。",
+"x": "取り入れる (L13) = übernehmen. いち早く = schneller als andere.",
+"ak": [
+"いちはやくてっぽうをとりいれました。",
+"てっぽうをいちはやくとりいれました。",
+"かれはいちはやくてっぽうをとりいれた。"
+],
+"ar": [
+"Ichihayaku teppou o toriiremashita.",
+"Teppou o ichihayaku toriiremashita.",
+"Kare wa ichihayaku teppou o toriireta."
+]
+}
+],
+"tk": "じゅうごせいきの おわりから やくひゃくねん、 にほん は せんごくじだいでした。 かくちの ぶしょうたちが とちと ちからを もとめて たたかい、 くには ばらばらでした。 そのなかで、 てんかとういつを めざしたのが おだのぶながです。 のぶながは ポルトガルにんが つたえたてっぽうを いちはやくとりいれ、 せんごひゃくななじゅうごねんの ながしのの たたかいで つよいきばたいに かちました。 また、 しょうばいを じゆうにして、 けいざいを はってんさせました。 しかし、 てんかとういつの ちょくぜん、 せんごひゃくはちじゅうにねんに、 けらいの あけちみつひでに うらぎられ、 きょうとの ほんのうじで なくなりました。 そのご、 とよとみひでよしと とくがわいえやすが とういつを かんせいさせ、 ながいへいわなえどじだいが はじまりました。",
+"tr": "Juu go seiki no owari kara yakuhyaku nen, Nihon wa sengoku jidai deshita. Kakuchi no bushoutachi ga tochi to chikara o motomete tatakai, kuni wa barabara deshita. Sono naka de, tenka touitsu o mezashita no ga Oda Nobunaga desu. Nobunaga wa Porutogarunin ga tsutaeta teppou o ichihayaku toriire, sen gohyaku nanajuu go nen no Nagashino no tatakai de tsuyoi kibatai ni kachimashita. Mata, shoubai o jiyuu ni shite, keizai o hatten sasemashita. Shikashi, tenka touitsu no chokuzen, sen gohyaku hachijuu ni nen ni, kerai no Akechi Mitsuhide ni uragirare, Kyoto no honnouji de nakunarimashita. Sono go, Toyotomi Hideyoshi to Tokugawa Ieyasu ga touitsu o kansei sase, nagai heiwa na Edo jidai ga hajimarimashita."
+},
+{
+"topic": "Wirtschaft",
+"title": "Wenige Kinder, viele Alte",
+"v": [
+{
+"t": "少子化",
+"m": "Geburtenrückgang",
+"y": "Fachbegriff",
+"e": "少子化が大きな問題です。",
+"d": "Der Geburtenrückgang ist ein großes Problem.",
+"k": "しょうしか",
+"r": "shoushika",
+"ek": "しょうしかが おおきなもんだいです。",
+"er": "Shoushika ga ookina mondai desu."
+},
+{
+"t": "高齢化",
+"m": "Überalterung",
+"y": "Fachbegriff",
+"e": "日本は高齢化が進んでいます。",
+"d": "In Japan schreitet die Überalterung voran.",
+"k": "こうれいか",
+"r": "koureika",
+"ek": "にほん は こうれいかが すすんで います。",
+"er": "Nihon wa koureika ga susunde imasu."
+},
+{
+"t": "労働力",
+"m": "Arbeitskräfte",
+"y": "Fachbegriff",
+"e": "労働力が不足しています。",
+"d": "Es fehlen Arbeitskräfte.",
+"k": "ろうどうりょく",
+"r": "roudouryoku",
+"ek": "ろうどうりょくが ふそくして います。",
+"er": "Roudouryoku ga fusoku shite imasu."
+},
+{
+"t": "年金",
+"m": "Rente",
+"y": "neutral",
+"e": "年金だけでは生活できません。",
+"d": "Von der Rente allein kann man nicht leben.",
+"k": "ねんきん",
+"r": "nenkin",
+"ek": "ねんきんだけでは せいかつできません。",
+"er": "Nenkin dake de wa seikatsu dekimasen."
+},
+{
+"t": "支える",
+"m": "stützen, unterstützen",
+"y": "neutral",
+"e": "若い人が高齢者を支えます。",
+"d": "Die Jungen unterstützen die Alten.",
+"k": "ささえる",
+"r": "sasaeru",
+"ek": "わかいひとが こうれいしゃを ささえます。",
+"er": "Wakai hito ga koureisha o sasaemasu."
+},
+{
+"t": "減少",
+"m": "Rückgang, Abnahme",
+"y": "gehoben",
+"e": "人口の減少が続いています。",
+"d": "Der Bevölkerungsrückgang hält an.",
+"k": "げんしょう",
+"r": "genshou",
+"ek": "じんこうの げんしょうが つづいて います。",
+"er": "Jinkou no genshou ga tsuzuite imasu."
+}
+],
+"text": "日本は今、[[少子化]]と[[高齢化]]という二つの大きな問題を抱えています。一人の女性が産む子どもの数は平均一・二人ほどで、人口は毎年数十万人ずつ[[減少]]しています。一方で、六十五歳以上の人は全体の約三割です。働く人が減るため、多くの業界で[[労働力]]が{{足りません}}。また、少ない若い世代が多くの高齢者の[[年金]]を[[支える]]のは大変です。政府は子育ての支援を増やしたり、外国人労働者を受け入れたりしていますが、まだ十分な効果は出ていません。ロボットや人工知能に期待する声もあります。",
+"de": "Japan hat derzeit zwei große Probleme: Geburtenrückgang und Überalterung. Eine Frau bekommt im Durchschnitt nur etwa 1,2 Kinder, und die Bevölkerung nimmt jedes Jahr um mehrere Hunderttausend ab. Andererseits sind etwa 30 Prozent der Menschen 65 Jahre oder älter. Weil die Zahl der Erwerbstätigen sinkt, fehlen in vielen Branchen Arbeitskräfte. Außerdem ist es schwer für die kleine junge Generation, die Renten der vielen Älteren zu tragen. Die Regierung erhöht die Unterstützung für Familien mit Kindern und nimmt ausländische Arbeitskräfte auf, aber eine ausreichende Wirkung zeigt sich noch nicht. Manche setzen ihre Hoffnungen auf Roboter und künstliche Intelligenz.",
+"tasks": [
+{
+"q": 1,
+"p": "日本はどんな問題を抱えていますか？",
+"h": "Welche Probleme hat Japan? (少子化, 高齢化)",
+"kw": [
+"少子化/しょうしか|shoushika/shoshika",
+"高齢化/こうれいか|koureika/koreika"
+],
+"n": "少子化と高齢化という二つの大きな問題を抱えています。",
+"x": "Romaji: Shoushika to koureika to iu futatsu no ookina mondai o kakaete imasu. · 問題を抱える = ein Problem haben (wörtl. umarmen/tragen)."
+},
+{
+"q": 1,
+"p": "政府はどんな対策をしていますか？",
+"h": "Welche Maßnahmen ergreift die Regierung? (子育て, 外国人)",
+"kw": [
+"子育て/こそだて|kosodate",
+"外国人/がいこくじん|gaikokujin"
+],
+"n": "子育ての支援を増やしたり、外国人労働者を受け入れたりしています。",
+"x": "Romaji: Kosodate no shien o fuyashitari, gaikokunin roudousha o ukeiretari shite imasu. · 対策 = Gegenmaßnahme. 受け入れる = aufnehmen."
+},
+{
+"q": 1,
+"p": "ドイツにも同じような問題がありますか？",
+"h": "Gibt es in Deutschland ähnliche Probleme? (同じような)",
+"kw": [
+"ドイツ/どいつ|doitsu",
+"年金/ねんきん|nenkin",
+"労働力/ろうどうりょく|roudouryoku/rodoryoku/人手/ひとで|hitode"
+],
+"n": "はい、ドイツでも高齢化が進んでいて、年金や労働力不足が問題になっています。",
+"x": "Romaji: Hai, Doitsu de mo koureika ga susunde ite, nenkin ya roudouryoku fusoku ga mondai ni natte imasu. · 同じような = ähnlich. 〜が問題になっている = … ist zum Problem geworden."
+}
+],
+"tk": "にほん は いま、 しょうしかと こうれいかと いうふたつの おおきなもんだいを かかえて います。 ひとりの じょせいが うむこどもの かずは へいきんいち・ふたりほどで、 じんこうは まいとしすうじゅうまんにんずつ げんしょうして います。 いっぽうで、 ろくじゅうごさいいじょうの ひとは ぜんたいの やくさんわりです。 はたらくひとが へるため、 おおくの ぎょうかいで ろうどうりょくが たりません。 また、 すくないわかいせだいが おおくの こうれいしゃの ねんきんを ささえるのは たいへんです。 せいふは こそだての しえんを ふやしたり、 がいこくにんろうどうしゃを うけいれたり して いますが、 まだじゅうぶんなこうかは でて いません。 ロボットや じんこうちのうに きたいするこえも あります。",
+"tr": "Nihon wa ima, shoushika to koureika to iu futatsu no ookina mondai o kakaete imasu. Hitori no josei ga umu kodomo no kazu wa heikin ichi/futari hodo de, jinkou wa maitoshi suujuu mannin zutsu genshou shite imasu. Ippou de, rokujuu gosai ijou no hito wa zentai no yakusan wari desu. Hataraku hito ga heru tame, ooku no gyoukai de roudouryoku ga tarimasen. Mata, sukunai wakai sedai ga ooku no koureisha no nenkin o sasaeru no wa taihen desu. Seifu wa kosodate no shien o fuyashitari, gaikokunin roudousha o ukeiretari shite imasu ga, mada juubun na kouka wa dete imasen. Robotto ya jinkou chinou ni kitai suru koe mo arimasu."
+},
+{
+"topic": "Reisen",
+"title": "Hokkaido im Winter",
+"v": [
+{
+"t": "雪まつり",
+"m": "Schneefestival",
+"y": "neutral",
+"e": "二月に雪まつりがあります。",
+"d": "Im Februar gibt es das Schneefestival.",
+"k": "ゆきまつり",
+"r": "yukimatsuri",
+"ek": "にがつに ゆきまつりが あります。",
+"er": "Ni gatsu ni yukimatsuri ga arimasu."
+},
+{
+"t": "積もる",
+"m": "sich anhäufen (Schnee)",
+"y": "neutral",
+"e": "雪が一メートル積もりました。",
+"d": "Es lag ein Meter Schnee.",
+"k": "つもる",
+"r": "tsumoru",
+"ek": "ゆきが いちメートルつもりました。",
+"er": "Yuki ga ichi meetoru tsumorimashita."
+},
+{
+"t": "凍る",
+"m": "gefrieren",
+"y": "neutral",
+"e": "道が凍っていて危ないです。",
+"d": "Die Straße ist vereist und gefährlich.",
+"k": "こおる",
+"r": "kooru",
+"ek": "みちが こおって いて あぶないです。",
+"er": "Michi ga kootte ite abunai desu."
+},
+{
+"t": "新鮮",
+"m": "frisch",
+"y": "neutral",
+"e": "魚がとても新鮮です。",
+"d": "Der Fisch ist sehr frisch.",
+"k": "しんせん",
+"r": "shinsen",
+"ek": "さかなが とてもしんせんです。",
+"er": "Sakana ga totemo shinsen desu."
+},
+{
+"t": "海産物",
+"m": "Meeresfrüchte",
+"y": "neutral",
+"e": "北海道の海産物は有名です。",
+"d": "Die Meeresfrüchte aus Hokkaido sind berühmt.",
+"k": "かいさんぶつ",
+"r": "kaisanbutsu",
+"ek": "ほっかいどうの かいさんものは ゆうめいです。",
+"er": "Hokkaidou no kaisan mono wa yuumei desu."
+},
+{
+"t": "広い",
+"m": "weit, groß (Fläche)",
+"y": "neutral",
+"e": "北海道はとても広いです。",
+"d": "Hokkaido ist sehr weitläufig.",
+"k": "ひろい",
+"r": "hiroi",
+"ek": "ほっかいどうは とてもひろいです。",
+"er": "Hokkaidou wa totemo hiroi desu."
+}
+],
+"text": "北海道は日本の一番北にある島で、日本の面積の約五分の一を占める[[広い]]場所です。冬はとても寒く、札幌でも雪がたくさん[[積もります]]。毎年二月には、さっぽろ[[雪まつり]]が開かれ、雪や氷で作られた大きな像を見に、世界中から二百万人以上が訪れます。道が[[凍って]]いて滑りやすいので、歩く時は{{気をつけて}}ください。北海道は食べ物もおいしいことで有名です。カニやウニなどの[[海産物]]はとても[[新鮮]]で、ラーメンやジンギスカンも人気です。スキーが好きな人には、ニセコのパウダースノーがおすすめです。",
+"de": "Hokkaido ist die nördlichste Insel Japans und ein weitläufiges Gebiet, das etwa ein Fünftel der Fläche Japans einnimmt. Im Winter ist es sehr kalt, und auch in Sapporo fällt viel Schnee. Jedes Jahr im Februar findet das Schneefestival von Sapporo statt, und über zwei Millionen Menschen aus aller Welt kommen, um die großen Figuren aus Schnee und Eis zu sehen. Die Straßen sind vereist und rutschig, also passt beim Gehen auf. Hokkaido ist auch für sein gutes Essen berühmt. Meeresfrüchte wie Krabben und Seeigel sind sehr frisch, und auch Ramen und Jingisukan (Lammgrill) sind beliebt. Wer Ski fährt, dem ist der Pulverschnee von Niseko zu empfehlen.",
+"tasks": [
+{
+"p": "Im Winter liegt viel Schnee.",
+"h": "雪が積もる",
+"a": [
+"冬は雪がたくさん積もります。",
+"冬には雪がたくさん積もります。",
+"冬、雪がたくさん積もる。"
+],
+"n": "冬は雪がたくさん積もります。",
+"x": "積もる = sich anhäufen (Schnee, Staub).",
+"ak": [
+"ふゆはゆきがたくさんつもります。",
+"ふゆにはゆきがたくさんつもります。",
+"ふゆ、ゆきがたくさんつもる。"
+],
+"ar": [
+"Fuyu wa yuki ga takusan tsumorimasu.",
+"Fuyu ni wa yuki ga takusan tsumorimasu.",
+"Fuyu, yuki ga takusan tsumoru."
+]
+},
+{
+"p": "Die Straßen sind vereist und rutschig.",
+"h": "凍っている; 〜やすい = leicht …",
+"a": [
+"道が凍っていて滑りやすいです。",
+"道が凍っていて、滑りやすいです。",
+"道は凍っていて滑りやすい。"
+],
+"n": "道が凍っていて滑りやすいです。",
+"x": "Verbstamm + やすい = leicht zu …: 滑る → 滑りやすい (rutschig).",
+"ak": [
+"みちがこおっていてすべりやすいです。",
+"みちがこおっていて、すべりやすいです。",
+"みちはこおっていてすべりやすい。"
+],
+"ar": [
+"Michi ga kootte ite suberiyasui desu.",
+"Michi ga kootte ite, suberiyasui desu.",
+"Michi wa kootte ite suberiyasui."
+]
+},
+{
+"p": "Hokkaido ist berühmt dafür, dass das Essen lecker ist.",
+"h": "〜ことで有名です",
+"a": [
+"北海道は食べ物がおいしいことで有名です。",
+"北海道は食べ物もおいしいことで有名です。"
+],
+"n": "北海道は食べ物がおいしいことで有名です。",
+"x": "〜ことで有名 = berühmt dafür, dass …",
+"ak": [
+"ほっかいどうはたべものがおいしいことでゆうめいです。",
+"ほっかいどうはたべものもおいしいことでゆうめいです。"
+],
+"ar": [
+"Hokkaidou wa tabemono ga oishii koto de yuumei desu.",
+"Hokkaidou wa tabemono mo oishii koto de yuumei desu."
+]
+}
+],
+"tk": "ほっかいどうは にほん の いちばんきたに あるしまで、 にほん の めんせきの やくごぶんの いちを しめるひろいばしょです。 ふゆは とてもさむく、 さっぽろでも ゆきが たくさんつもります。 まいとしにがつには、 さっぽろゆきまつりが ひらかれ、 ゆきや こおりで つくられたおおきなぞうを みに、 せかいちゅうから にひゃくまんにんいじょうが おとずれます。 みちが こおって いて すべりやすいので、 あるくときは きを つけて ください。 ほっかいどうは たべものも おいしいことで ゆうめいです。 カニや ウニなどの かいさんものは とてもしんせんで、 ラーメンや ジンギスカンも にんきです。 スキーが すきなひとには、 ニセコの パウダースノーが おすすめです。",
+"tr": "Hokkaidou wa Nihon no ichiban kita ni aru shima de, Nihon no menseki no yakugobun no ichi o shimeru hiroi basho desu. Fuyu wa totemo samuku, Sapporo de mo yuki ga takusan tsumorimasu. Maitoshi ni gatsu ni wa, Sapporo yukimatsuri ga hirakare, yuki ya koori de tsukurareta ookina zou o mi ni, sekaichuu kara nihyaku mannin ijou ga otozuremasu. Michi ga kootte ite suberiyasui node, aruku toki wa ki o tsukete kudasai. Hokkaidou wa tabemono mo oishii koto de yuumei desu. Kani ya uni nado no kaisan mono wa totemo shinsen de, raamen ya Jingisu kan mo ninki desu. Sukii ga suki na hito ni wa, Niseko no paudaa sunoo ga osusume desu."
+},
+{
+"topic": "Sport",
+"title": "Judo – der sanfte Weg",
+"v": [
+{
+"t": "柔道",
+"m": "Judo",
+"y": "neutral",
+"e": "子どもの頃、柔道を習っていました。",
+"d": "Als Kind habe ich Judo gelernt.",
+"k": "じゅうどう",
+"r": "judo",
+"ek": "こどもの ころ、 じゅうどうを ならって いました。",
+"er": "Kodomo no koro, judo o naratte imashita."
+},
+{
+"t": "礼儀",
+"m": "Höflichkeit, Etikette",
+"y": "neutral",
+"e": "柔道は礼儀を大切にします。",
+"d": "Im Judo legt man großen Wert auf Etikette.",
+"k": "れいぎ",
+"r": "reigi",
+"ek": "じゅうどうは れいぎを たいせつにします。",
+"er": "Judo wa reigi o taisetsu ni shimasu."
+},
+{
+"t": "相手",
+"m": "Gegner, Gegenüber",
+"y": "neutral",
+"e": "相手を尊敬しなさい。",
+"d": "Respektiere deinen Gegner.",
+"k": "あいて",
+"r": "aite",
+"ek": "あいてを そんけいしなさい。",
+"er": "Aite o sonkei shi nasai."
+},
+{
+"t": "技",
+"m": "Technik, Wurf (Kampfsport)",
+"y": "Fachbegriff",
+"e": "きれいな技で勝ちました。",
+"d": "Er gewann mit einer sauberen Technik.",
+"k": "わざ",
+"r": "waza",
+"ek": "きれいなわざで かちました。",
+"er": "Kirei na waza de kachimashita."
+},
+{
+"t": "倒す",
+"m": "zu Boden bringen, besiegen",
+"y": "neutral",
+"e": "大きな相手を倒しました。",
+"d": "Er brachte einen großen Gegner zu Fall.",
+"k": "たおす",
+"r": "taosu",
+"ek": "おおきなあいてを たおしました。",
+"er": "Ookina aite o taoshimashita."
+},
+{
+"t": "尊敬する",
+"m": "respektieren, verehren",
+"y": "neutral",
+"e": "先生をとても尊敬しています。",
+"d": "Ich respektiere meinen Lehrer sehr.",
+"k": "そんけいする",
+"r": "sonkei suru",
+"ek": "せんせいを とてもそんけいして います。",
+"er": "Sensei o totemo sonkei shite imasu."
+}
+],
+"text": "[[柔道]]は千八百八十二年に嘉納治五郎が作った武道で、「柔よく剛を制す」という考えが基本です。つまり、小さい人でも力をうまく使えば、大きい[[相手]]を[[倒す]]ことができるという意味です。柔道で一番大切にされているのは[[礼儀]]です。試合の前と後には必ずお辞儀をして、相手を[[尊敬する]]気持ちを表します。勝っても、喜びすぎるのはよくないとされています。千九百六十四年の東京オリンピックで正式種目になり、今では世界中で練習されています。きれいな[[技]]で一本を取る瞬間は、とても美しいです。{{代表}}選手は国の誇りです。",
+"de": "Judo ist eine Kampfkunst, die 1882 von Kano Jigoro geschaffen wurde, und ihr Grundgedanke lautet „Das Weiche besiegt das Harte“. Das heißt: Auch ein kleiner Mensch kann einen großen Gegner zu Fall bringen, wenn er die Kraft geschickt einsetzt. Am wichtigsten ist im Judo die Etikette. Vor und nach dem Kampf verbeugt man sich immer und zeigt so Respekt vor dem Gegner. Auch nach einem Sieg gilt es als unschicklich, sich zu sehr zu freuen. Bei den Olympischen Spielen in Tokio 1964 wurde Judo offizielle Disziplin und wird heute weltweit trainiert. Der Moment, in dem man mit einer sauberen Technik einen Ippon erzielt, ist sehr schön. Die Nationalkämpfer sind der Stolz des Landes.",
+"tasks": [
+{
+"q": 1,
+"p": "「柔よく剛を制す」とはどういう意味ですか？",
+"h": "Was bedeutet der Grundsatz? (小さい人, 大きい相手)",
+"kw": [
+"小さい/ちいさい|chiisai/chisai",
+"大きい/おおきい|ookii/okii",
+"倒/たお|tao"
+],
+"n": "小さい人でも力をうまく使えば、大きい相手を倒すことができるという意味です。",
+"x": "Romaji: Chiisai hito de mo chikara o umaku tsukaeba, ookii aite o taosu koto ga dekiru to iu imi desu. · 〜という意味です = das bedeutet, dass …"
+},
+{
+"q": 1,
+"p": "柔道では礼儀をどうやって表しますか？",
+"h": "Wie zeigt man Etikette? (お辞儀)",
+"kw": [
+"お辞儀/おじぎ|ojigi",
+"前/まえ|mae",
+"後/あと|ato"
+],
+"n": "試合の前と後に必ずお辞儀をして、相手を尊敬する気持ちを表します。",
+"x": "Romaji: Shiai no mae to ato ni kanarazu ojigi o shite, aite o sonkei suru kimochi o arawashimasu. · 表す = ausdrücken, zeigen."
+},
+{
+"q": 1,
+"p": "あなたが尊敬している人は誰ですか？どうしてですか？",
+"h": "Wen respektierst du und warum? (〜を尊敬しています)",
+"kw": [
+"尊敬/そんけい|sonkei",
+"から|kara"
+],
+"n": "私は母を尊敬しています。一人で私を育てて、一度も文句を言わなかったからです。",
+"x": "Romaji: watashi wa haha o sonkei shite imasu. Hitori de watashi o sodatete, ichi do mo monku o iwanakatta kara desu. · 文句を言う = sich beschweren. 一度も〜ない = kein einziges Mal."
+}
+],
+"tk": "じゅうどうは せんはっぴゃくはちじゅうにねんに かのうじごろうが つくったぶどうで、 「やわらよくごうを せいす」と いうかんがえが きほんです。 つまり、 ちいさいひとでも ちからを うまくつかえば、 おおきいあいてを たおすことが できると いういみです。 じゅうどうで いちばんたいせつにされて いるのは れいぎです。 しあいの まえと あとには かならずおじぎを して、 あいてを そんけいするきもちを あらわします。 かっても、 よろこびすぎるのは よくないと されて います。 せんきゅうひゃくろくじゅうよんねんの とうきょうオリンピックで せいしきしゅもくに なり、 いまでは せかいちゅうで れんしゅうされて います。 きれいなわざでいっぽん を とるしゅんかんは、 とてもうつくしいです。 だいひょうせんしゅは くにの ほこりです。",
+"tr": "Judo wa sen happyaku hachijuu ni nen ni Kanou Jigorou ga tsukutta budou de, \"yawara yoku gou o seisu\" to iu kangae ga kihon desu. Tsumari, chiisai hito de mo chikara o umaku tsukaeba, ookii aite o taosu koto ga dekiru to iu imi desu. Judo de ichiban taisetsu ni sarete iru no wa reigi desu. Shiai no mae to ato ni wa kanarazu ojigi o shite, aite o sonkei suru kimochi o arawashimasu. Katte mo, yorokobi sugiru no wa yoku nai to sarete imasu. Sen kyuuhyaku rokujuu yon nen no Tokyo orinpikku de seishiki shumoku ni nari, ima de wa sekaichuu de renshuu sarete imasu. Kirei na waza de ippon o toru shunkan wa, totemo utsukushii desu. Daihyou senshu wa kuni no hokori desu."
+},
+{
+"topic": "Alltag",
+"title": "Keigo und Geschäftsetikette",
+"v": [
+{
+"t": "敬語",
+"m": "Höflichkeitssprache (Keigo)",
+"y": "Fachbegriff",
+"e": "敬語は難しいです。",
+"d": "Keigo ist schwierig.",
+"k": "けいご",
+"r": "keigo",
+"ek": "けいごは むずかしいです。",
+"er": "Keigo wa muzukashii desu."
+},
+{
+"t": "名刺",
+"m": "Visitenkarte",
+"y": "neutral",
+"e": "名刺を両手で渡します。",
+"d": "Man überreicht die Visitenkarte mit beiden Händen.",
+"k": "めいし",
+"r": "meishi",
+"ek": "めいしを りょうてで わたします。",
+"er": "Meishi o ryoute de watashimasu."
+},
+{
+"t": "上司",
+"m": "Vorgesetzte(r)",
+"y": "neutral",
+"e": "上司に報告しました。",
+"d": "Ich habe meinem Vorgesetzten Bericht erstattet.",
+"k": "じょうし",
+"r": "joushi",
+"ek": "じょうしに ほうこくしました。",
+"er": "Joushi ni houkoku shimashita."
+},
+{
+"t": "失礼",
+"m": "unhöflich; Verzeihung",
+"y": "neutral",
+"e": "それは失礼ですよ。",
+"d": "Das ist unhöflich.",
+"k": "しつれい",
+"r": "shitsurei",
+"ek": "それは しつれいですよ。",
+"er": "Sore wa shitsurei desu yo."
+},
+{
+"t": "丁寧",
+"m": "höflich, sorgfältig",
+"y": "neutral",
+"e": "丁寧に説明してくれました。",
+"d": "Er hat es höflich und sorgfältig erklärt.",
+"k": "ていねい",
+"r": "teinei",
+"ek": "ていねいにせつめいして くれました。",
+"er": "Teinei ni setsumei shite kuremashita."
+},
+{
+"t": "遠慮する",
+"m": "zurückhaltend sein, verzichten",
+"y": "neutral",
+"e": "遠慮しないでください。",
+"d": "Sei nicht so zurückhaltend.",
+"k": "えんりょする",
+"r": "enryo suru",
+"ek": "えんりょしないで ください。",
+"er": "Enryo shinaide kudasai."
+}
+],
+"text": "日本の会社で働くと、[[敬語]]とビジネスマナーがとても大切です。お客さんや[[上司]]と話す時は、「行きます」ではなく「参ります」、「見ます」ではなく「拝見します」のように、特別な言葉を使います。初めて会う人とは[[名刺]]を交換しますが、両手で渡して、もらった名刺はすぐにしまわずに机の上に置くのがマナーです。相手の名刺に書いたり、ポケットに入れたりするのは[[失礼]]だと思われます。また、日本人はよく[[遠慮]]して、はっきり「いいえ」と言わないことがあります。[[丁寧]]な言い方の裏にある本当の気持ちを読むことも大事です。{{転職}}して外資系に行くと、少しカジュアルになります。",
+"de": "Wenn man in einer japanischen Firma arbeitet, sind Keigo und Geschäftsetikette sehr wichtig. Wenn man mit Kunden oder Vorgesetzten spricht, verwendet man besondere Wörter, zum Beispiel „mairimasu“ statt „ikimasu“ (gehen) oder „haiken shimasu“ statt „mimasu“ (sehen). Mit Menschen, die man zum ersten Mal trifft, tauscht man Visitenkarten; man überreicht sie mit beiden Händen und legt erhaltene Karten nicht sofort weg, sondern auf den Tisch. Auf die Karte des anderen zu schreiben oder sie in die Tasche zu stecken, gilt als unhöflich. Außerdem halten sich Japaner oft zurück und sagen nicht deutlich „Nein“. Es ist auch wichtig, die wahren Gefühle hinter der höflichen Ausdrucksweise zu lesen. Wer den Job wechselt und zu einer ausländischen Firma geht, erlebt es etwas lockerer.",
+"tasks": [
+{
+"p": "Man überreicht die Visitenkarte mit beiden Händen.",
+"h": "名刺を渡す; 両手で",
+"a": [
+"名刺は両手で渡します。",
+"名刺を両手で渡します。",
+"名刺は両手で渡す。"
+],
+"n": "名刺は両手で渡します。",
+"x": "で = Mittel/Werkzeug (mit beiden Händen).",
+"ak": [
+"めいしはりょうてでわたします。",
+"めいしをりょうてでわたします。",
+"めいしはりょうてでわたす。"
+],
+"ar": [
+"Meishi wa ryoute de watashimasu.",
+"Meishi o ryoute de watashimasu.",
+"Meishi wa ryoute de watasu."
+]
+},
+{
+"p": "Das gilt als unhöflich.",
+"h": "〜と思われる = gilt als (Passiv von 思う)",
+"a": [
+"それは失礼だと思われます。",
+"それは失礼だとされています。",
+"それは失礼だと思われる。"
+],
+"n": "それは失礼だと思われます。",
+"x": "思われる/とされる = wird als … angesehen. Vor と steht bei な-Adjektiven だ.",
+"ak": [
+"それはしつれいだとおもわれます。",
+"それはしつれいだとされています。",
+"それはしつれいだとおもわれる。"
+],
+"ar": [
+"Sore wa shitsurei da to omowaremasu.",
+"Sore wa shitsurei da to sarete imasu.",
+"Sore wa shitsurei da to omowareru."
+]
+},
+{
+"p": "Bitte sei nicht so zurückhaltend.",
+"h": "遠慮しないでください",
+"a": [
+"遠慮しないでください。",
+"どうぞ遠慮しないでください。",
+"遠慮しないで。"
+],
+"n": "遠慮しないでください。",
+"x": "Typischer Satz, wenn man jemandem etwas anbietet: „Greif ruhig zu!“",
+"ak": [
+"えんりょしないでください。",
+"どうぞえんりょしないでください。",
+"えんりょしないで。"
+],
+"ar": [
+"Enryo shinaide kudasai.",
+"Douzo enryo shinaide kudasai.",
+"Enryo shinaide."
+]
+}
+],
+"tk": "にほん の かいしゃで はたらくと、 けいごと ビジネスマナーが とてもたいせつです。 おきゃくさんや じょうしと はなすときは、 「いきます」では なく「まいります」、 「みます」では なく「はいけんします」の ように、 とくべつなことばを つかいます。 はじめてあうひととは めいしを こうかんしますが、 りょうてで わたして、 もらっためいしは すぐに しまわずに つくえの うえに おくのが マナーです。 あいての めいしに かいたり、 ポケットに いれたり するのは しつれいだと おもわれます。 また、 にほん ひとは よくえんりょして、 はっきり「いいえ」と いわないことが あります。 ていねいないいかたの うらに あるほんとうの きもちを よむことも だいじです。 てんしょくして がいしけいに いくと、 すこしカジュアルになります。",
+"tr": "Nihon no kaisha de hatarakuto, keigo to bijinesu manaa ga totemo taisetsu desu. Okyakusan ya joushi to hanasu toki wa, \"ikimasu\" de wa naku \"mairimasu\", \"mimasu\" de wa naku \"haiken shimasu\" no you ni, tokubetsu na kotoba o tsukaimasu. Hajimete au hito to wa meishi o koukan shimasu ga, ryoute de watashite, moratta meishi wa sugu ni shimawazu ni tsukue no ue ni oku no ga manaa desu. Aite no meishi ni kaitari, poketto ni iretari suru no wa shitsurei da to omowaremasu. Mata, Nihon hito wa yoku enryo shite, hakkiri \"iie\" to iwanai koto ga arimasu. Teinei na iikata no ura ni aru hontou no kimochi o yomu koto mo daiji desu. Tenshoku shite gaishikei ni ikuto, sukoshi kajuaru ni narimasu."
+},
+{
+"topic": "Gaming",
+"title": "Japanische Rollenspiele",
+"v": [
+{
+"t": "物語",
+"m": "Geschichte, Erzählung",
+"y": "neutral",
+"e": "このゲームの物語は感動的です。",
+"d": "Die Geschichte dieses Spiels ist bewegend.",
+"k": "ものがたり",
+"r": "monogatari",
+"ek": "このゲームの ものがたりは かんどうてきです。",
+"er": "Kono geemu no monogatari wa kandouteki desu."
+},
+{
+"t": "主人公",
+"m": "Hauptfigur, Held",
+"y": "neutral",
+"e": "主人公の名前を自分で決められます。",
+"d": "Den Namen der Hauptfigur kann man selbst festlegen.",
+"k": "しゅじんこう",
+"r": "shujinkou",
+"ek": "しゅじんこうの なまえを じぶんで きめられます。",
+"er": "Shujinkou no namae o jibun de kimeraremasu."
+},
+{
+"t": "仲間",
+"m": "Gefährte, Kamerad",
+"y": "neutral",
+"e": "旅の途中で仲間が増えます。",
+"d": "Unterwegs kommen Gefährten hinzu.",
+"k": "なかま",
+"r": "nakama",
+"ek": "たびの とちゅうで なかまが ふえます。",
+"er": "Tabi no tochuu de nakama ga fuemasu."
+},
+{
+"t": "経験値",
+"m": "Erfahrungspunkte",
+"y": "Fachbegriff",
+"e": "敵を倒すと経験値がもらえます。",
+"d": "Wenn man Gegner besiegt, bekommt man Erfahrungspunkte.",
+"k": "けいけんち",
+"r": "keikenchi",
+"ek": "てきを たおすと けいけんちが もらえます。",
+"er": "Teki o taosu to keikenchi ga moraemasu."
+},
+{
+"t": "レベルを上げる",
+"m": "im Level aufsteigen, leveln",
+"y": "Umgangssprache",
+"e": "ボスの前にレベルを上げます。",
+"d": "Vor dem Boss levelt man auf.",
+"k": "レベルをあげる",
+"r": "reberu o ageru",
+"ek": "ボスの まえに レベルを あげます。",
+"er": "Bosu no mae ni reberu o agemasu."
+},
+{
+"t": "感情移入",
+"m": "sich einfühlen, mitfühlen",
+"y": "gehoben",
+"e": "キャラクターに感情移入しました。",
+"d": "Ich habe mit den Figuren mitgefühlt.",
+"k": "かんじょういにゅう",
+"r": "kanjou inyuu",
+"ek": "キャラクターに かんじょういにゅうしました。",
+"er": "Kyarakutaa ni kanjou inyuu shimashita."
+}
+],
+"text": "日本は「JRPG」と呼ばれるロールプレイングゲームで有名です。千九百八十六年の『ドラゴンクエスト』と、翌年の『ファイナルファンタジー』が、このジャンルを大きく育てました。プレイヤーは[[主人公]]になって、世界を救う長い[[物語]]を体験します。旅の途中で[[仲間]]と出会い、敵を倒して[[経験値]]をためて、[[レベルを上げて]]いきます。日本では、ドラクエの新作が発売される日に学校や会社を休む人が出て、社会問題になったこともあります。音楽や物語が美しいので、キャラクターに[[感情移入]]して泣いてしまうプレイヤーも少なくありません。{{冒険}}の楽しさは今も変わりません。",
+"de": "Japan ist berühmt für Rollenspiele, die „JRPG“ genannt werden. „Dragon Quest“ von 1986 und „Final Fantasy“ aus dem folgenden Jahr haben dieses Genre stark geprägt. Die Spieler werden zur Hauptfigur und erleben eine lange Geschichte, in der sie die Welt retten. Unterwegs treffen sie Gefährten, besiegen Gegner, sammeln Erfahrungspunkte und steigen im Level auf. In Japan gab es sogar Leute, die am Erscheinungstag eines neuen Dragon Quest die Schule oder Arbeit schwänzten, was zum gesellschaftlichen Problem wurde. Weil Musik und Geschichte so schön sind, fühlen nicht wenige Spieler mit den Figuren mit und müssen weinen. Die Freude am Abenteuer ist bis heute unverändert.",
+"tasks": [
+{
+"q": 1,
+"p": "JRPGでプレイヤーは何をしますか？",
+"h": "Was macht man in einem JRPG? (主人公, 仲間, レベル)",
+"kw": [
+"主人公/しゅじんこう|shujinkou/shujinko",
+"仲間/なかま|nakama",
+"レベル/れべる|reberu"
+],
+"n": "主人公になって、仲間と出会い、敵を倒してレベルを上げながら、世界を救う物語を体験します。",
+"x": "Romaji: Shujinkou ni natte, nakama to deai, teki o taoshite reberu o agenagara, sekai o sukuu monogatari o taiken shimasu. · 〜ながら = während (gleichzeitig)."
+},
+{
+"q": 1,
+"p": "ドラクエの発売日にどんな問題がありましたか？",
+"h": "Welches Problem gab es? (休む)",
+"kw": [
+"休/やす|yasu",
+"学校/がっこう|gakkou/gakko",
+"会社/かいしゃ|kaisha"
+],
+"n": "新作が発売される日に学校や会社を休む人が出て、社会問題になりました。",
+"x": "Romaji: Shinsaku ga hatsubai sareru hi ni gakkou ya kaisha o yasumu hito ga dete, shakai mondai ni narimashita. · 社会問題 = gesellschaftliches Problem."
+},
+{
+"q": 1,
+"p": "ゲームや映画のキャラクターに感情移入したことがありますか？",
+"h": "Hast du mal mit einer Figur mitgefühlt? (〜たことがあります)",
+"kw": [
+"感情移入/かんじょういにゅう|kanjou inyuu/kanjo inyu",
+"泣/な|na"
+],
+"n": "はい、『ファイナルファンタジー10』の最後で、主人公に感情移入して泣いてしまいました。",
+"x": "Romaji: Hai, \"fainaru fantajii 10\" no saigo de, shujinkou ni kanjou inyuu shite naite shimaimashita. · 〜てしまう = (ungewollt) passieren, hier: musste weinen."
+}
+],
+"tk": "にほん は「JRPG」と よばれるロールプレイングゲームで ゆうめいです。 せんきゅうひゃくはちじゅうろくねんの『ドラゴンクエスト』と、 よくねんの『ファイナルファンタジー』が、 このジャンルを おおきくそだてました。 プレイヤーは しゅじんこうに なって、 せかいを すくうながいものがたりを たいけんします。 たびの とちゅうで なかまと であい、 てきを たおして けいけんちを ためて、 レベルを あげて いきます。 にほん では、 ドラクエの しんさくが はつばいされるひに がっこうや かいしゃを やすむひとが でて、 しゃかいもんだいに なったことも あります。 おんがくや ものがたりが うつくしいので、 キャラクターに かんじょういにゅうして ないて しまうプレイヤーも すくなくありません。 ぼうけんの たのしさは いまも かわりません。",
+"tr": "Nihon wa \"JRPG\" to yobareru rooru pureingu geemu de yuumei desu. Sen kyuuhyaku hachijuu roku nen no \"doragon kuesuto\" to, yokunen no \"fainaru fantajii\" ga, kono janru o ookiku sodatemashita. Pureiyaa wa shujinkou ni natte, sekai o sukuu nagai monogatari o taiken shimasu. Tabi no tochuu de nakama to deai, teki o taoshite keikenchi o tamete, reberu o agete ikimasu. Nihon de wa, dorakue no shinsaku ga hatsubai sareru hi ni gakkou ya kaisha o yasumu hito ga dete, shakai mondai ni natta koto mo arimasu. Ongaku ya monogatari ga utsukushii node, kyarakutaa ni kanjou inyuu shite naite shimau pureiyaa mo sukunaku arimasen. Bouken no tanoshisa wa ima mo kawarimasen."
+}
+]
