@@ -1,0 +1,861 @@
+[
+{
+"topic": "Alltag",
+"title": "Ärger mit dem Vermieter",
+"v": [
+{
+"t": "a security deposit",
+"m": "eine Mietkaution",
+"y": "Fachbegriff",
+"e": "He still hasn't returned my security deposit.",
+"d": "Er hat mir die Kaution immer noch nicht zurückgezahlt."
+},
+{
+"t": "wear and tear",
+"m": "normale Abnutzung",
+"y": "Fachbegriff",
+"e": "Small scratches count as normal wear and tear.",
+"d": "Kleine Kratzer gelten als normale Abnutzung."
+},
+{
+"t": "to stand one's ground",
+"m": "standhaft bleiben, sich behaupten",
+"y": "Redewendung",
+"e": "Stay polite, but stand your ground.",
+"d": "Bleib höflich, aber bleib standhaft."
+},
+{
+"t": "to keep a paper trail",
+"m": "alles schriftlich dokumentieren",
+"y": "Umgangssprache",
+"e": "Always keep a paper trail.",
+"d": "Dokumentiere immer alles schriftlich."
+},
+{
+"t": "to be in breach of",
+"m": "verstoßen gegen",
+"y": "Fachbegriff",
+"e": "The landlord is in breach of the contract.",
+"d": "Der Vermieter verstößt gegen den Vertrag."
+},
+{
+"t": "to drag one's feet",
+"m": "sich Zeit lassen, etwas verschleppen",
+"y": "Redewendung",
+"e": "He's been dragging his feet for months.",
+"d": "Er verschleppt das seit Monaten."
+}
+],
+"text": "When Jana moved out of her flat, she cleaned it thoroughly and handed over the keys. Three months later, her landlord was still [[dragging his feet]] over her [[security deposit]] of 2,100 euros. He claimed the walls had to be repainted, although the marks were clearly normal [[wear and tear]]. Instead of losing her temper, Jana decided to [[stand her ground]]. She had [[kept a paper trail]] from day one: photos of every room, the handover protocol and all their emails. She wrote him a formal letter pointing out that he was [[in breach of]] the rental agreement and set a two-week deadline. She also mentioned her {{fallback option}}: the tenants' association and, if necessary, court. Not wanting to {{drive a hard bargain}} against a well-prepared tenant, he paid within ten days. Sometimes being {{spontaneous}} is great, but with landlords, preparation wins.",
+"de": "Als Jana aus ihrer Wohnung auszog, putzte sie gründlich und gab die Schlüssel ab. Drei Monate später verschleppte ihr Vermieter immer noch die Rückzahlung ihrer Kaution von 2.100 Euro. Er behauptete, die Wände müssten neu gestrichen werden, obwohl die Spuren eindeutig normale Abnutzung waren. Statt die Beherrschung zu verlieren, beschloss Jana, standhaft zu bleiben. Sie hatte vom ersten Tag an alles dokumentiert: Fotos von jedem Raum, das Übergabeprotokoll und alle E-Mails. Sie schrieb ihm einen förmlichen Brief, in dem sie darauf hinwies, dass er gegen den Mietvertrag verstieß, und setzte eine Frist von zwei Wochen. Sie erwähnte auch ihre Rückfalloption: den Mieterverein und notfalls das Gericht. Da er gegen eine gut vorbereitete Mieterin nicht hart verhandeln wollte, zahlte er innerhalb von zehn Tagen. Manchmal ist Spontaneität toll, aber bei Vermietern gewinnt Vorbereitung.",
+"tasks": [
+{
+"p": "Er hat mir die Kaution immer noch nicht zurückgezahlt.",
+"h": "a security deposit – Present Perfect mit still … not",
+"a": [
+"He still hasn't returned my security deposit.",
+"He still hasn't paid back my security deposit.",
+"He still has not returned my security deposit.",
+"He still hasn't given me back my security deposit."
+],
+"n": "He still hasn't returned my security deposit.",
+"x": "„still“ steht bei Verneinung VOR dem Hilfsverb: „He still hasn't …“."
+},
+{
+"p": "Kleine Kratzer gelten als normale Abnutzung.",
+"h": "wear and tear; gelten als = count as",
+"a": [
+"Small scratches count as normal wear and tear.",
+"Small scratches are considered normal wear and tear.",
+"Minor scratches count as normal wear and tear."
+],
+"n": "Small scratches count as normal wear and tear.",
+"x": "„gelten als“ = „count as“ oder „be considered (as)“. Nicht „are valid as“."
+},
+{
+"p": "Bleib höflich, aber bleib standhaft.",
+"h": "to stand one's ground – Imperativ",
+"a": [
+"Stay polite, but stand your ground.",
+"Be polite, but stand your ground.",
+"Remain polite but stand your ground."
+],
+"n": "Stay polite, but stand your ground.",
+"x": "Imperativ = Grundform. Das Possessivpronomen passt sich an: your ground."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Mikrotransaktionen und Lootboxen",
+"v": [
+{
+"t": "a loot box",
+"m": "eine Lootbox (Zufallsbelohnung gegen Geld)",
+"y": "Fachbegriff",
+"e": "Belgium banned paid loot boxes.",
+"d": "Belgien hat bezahlte Lootboxen verboten."
+},
+{
+"t": "to prey on",
+"m": "ausnutzen, Jagd machen auf",
+"y": "gehoben",
+"e": "These mechanics prey on young players.",
+"d": "Diese Mechaniken nutzen junge Spieler aus."
+},
+{
+"t": "a slippery slope",
+"m": "ein gefährlicher Weg, eine schiefe Bahn",
+"y": "Redewendung",
+"e": "Small purchases can be a slippery slope.",
+"d": "Kleine Käufe können eine schiefe Bahn sein."
+},
+{
+"t": "to rack up",
+"m": "anhäufen (Kosten, Punkte)",
+"y": "Umgangssprache",
+"e": "He racked up 800 euros in a month.",
+"d": "Er hat in einem Monat 800 Euro angehäuft."
+},
+{
+"t": "a cash cow",
+"m": "eine Melkkuh, ein Goldesel",
+"y": "Umgangssprache",
+"e": "Ultimate Team is EA's cash cow.",
+"d": "Ultimate Team ist der Goldesel von EA."
+},
+{
+"t": "to outlaw",
+"m": "verbieten, für illegal erklären",
+"y": "gehoben",
+"e": "Belgium has outlawed paid loot boxes.",
+"d": "Belgien hat bezahlte Lootboxen verboten."
+}
+],
+"text": "Many modern games are free to download but earn billions through microtransactions. The most controversial form is [[the loot box]]: you pay real money for a random reward without knowing what's inside. Critics argue that this is gambling in disguise and that it [[preys on]] teenagers, who are especially vulnerable to the thrill of the next pack. Football games are a prime example: their card-collecting modes have become a [[cash cow]] for publishers. Small purchases feel harmless, but they can be [[a slippery slope]]; some players [[rack up]] hundreds of euros without noticing. Belgium and the Netherlands have already [[outlawed]] paid loot boxes, while other countries only require publishers to show the odds. The industry has {{made a comeback}} in public opinion with cosmetic-only purchases, but trust is fragile. Developers who give real {{bang for your buck}} rarely need such tricks.",
+"de": "Viele moderne Spiele sind kostenlos herunterzuladen, verdienen aber Milliarden durch Mikrotransaktionen. Die umstrittenste Form ist die Lootbox: Man zahlt echtes Geld für eine zufällige Belohnung, ohne zu wissen, was drin ist. Kritiker argumentieren, dass das verstecktes Glücksspiel ist und Jugendliche ausnutzt, die für den Kick des nächsten Packs besonders anfällig sind. Fußballspiele sind ein Paradebeispiel: Ihre Kartensammel-Modi sind zum Goldesel für die Publisher geworden. Kleine Käufe wirken harmlos, können aber eine schiefe Bahn sein; manche Spieler häufen Hunderte Euro an, ohne es zu merken. Belgien und die Niederlande haben bezahlte Lootboxen bereits verboten, während andere Länder nur verlangen, dass Publisher die Wahrscheinlichkeiten anzeigen. Mit rein kosmetischen Käufen hat die Branche in der öffentlichen Meinung ein Comeback gefeiert, aber das Vertrauen ist fragil. Entwickler, die echtes Preis-Leistungs-Verhältnis bieten, brauchen solche Tricks selten.",
+"tasks": [
+{
+"q": 1,
+"p": "Why do critics compare loot boxes to gambling?",
+"h": "to prey on, random reward",
+"kw": [
+"random",
+"money",
+"gambling"
+],
+"n": "Because you pay real money for a random reward without knowing what you'll get, just like at a slot machine. Critics say it preys on teenagers.",
+"x": "„just like“ = genau wie. „without knowing“ – nach Präposition steht -ing."
+},
+{
+"q": 1,
+"p": "How have different countries reacted to loot boxes?",
+"h": "to outlaw, odds",
+"kw": [
+"Belgium",
+"odds"
+],
+"n": "Belgium and the Netherlands have outlawed paid loot boxes, while other countries only make publishers show the odds.",
+"x": "„make someone do“ ohne „to“. „while“ für Kontraste."
+},
+{
+"q": 1,
+"p": "Have you ever spent money in a game? Was it worth it?",
+"h": "to rack up, a slippery slope, well worth it (L39)",
+"kw": [
+"spent",
+"worth"
+],
+"n": "I once bought a few packs in FIFA. At first it was only five euros, but it was a slippery slope – I racked up about fifty euros and it definitely wasn't worth it.",
+"x": "„at first … but“ beschreibt eine Entwicklung. „definitely“ steht vor „wasn't“."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Die Pest im Mittelalter",
+"v": [
+{
+"t": "to wipe out",
+"m": "auslöschen, dahinraffen",
+"y": "Umgangssprache",
+"e": "The plague wiped out a third of Europe.",
+"d": "Die Pest raffte ein Drittel Europas dahin."
+},
+{
+"t": "a scapegoat",
+"m": "ein Sündenbock",
+"y": "gehoben",
+"e": "Minorities were made scapegoats.",
+"d": "Minderheiten wurden zu Sündenböcken gemacht."
+},
+{
+"t": "to be at a loss",
+"m": "ratlos sein",
+"y": "Redewendung",
+"e": "Doctors were completely at a loss.",
+"d": "Die Ärzte waren völlig ratlos."
+},
+{
+"t": "a labour shortage",
+"m": "ein Arbeitskräftemangel",
+"y": "Fachbegriff",
+"e": "The plague caused a severe labour shortage.",
+"d": "Die Pest verursachte einen schweren Arbeitskräftemangel."
+},
+{
+"t": "to tip the balance",
+"m": "den Ausschlag geben",
+"y": "Redewendung",
+"e": "This tipped the balance in favour of the workers.",
+"d": "Das gab den Ausschlag zugunsten der Arbeiter."
+},
+{
+"t": "a silver lining",
+"m": "ein Silberstreif, etwas Gutes im Schlechten",
+"y": "Redewendung",
+"e": "If there was a silver lining, it was higher wages.",
+"d": "Wenn es etwas Gutes gab, dann höhere Löhne."
+}
+],
+"text": "Between 1347 and 1351, the Black Death [[wiped out]] around a third of Europe's population. Carried by fleas on rats and spread along trade routes, the disease killed most victims within days. Doctors [[were at a loss]]: some blamed bad air, others the position of the planets. Frightened people looked for [[scapegoats]], and Jewish communities in many cities were brutally attacked. Yet the catastrophe also changed society in unexpected ways. With so many dead, there was a dramatic [[labour shortage]]; suddenly peasants could demand higher wages or move to another landlord. This [[tipped the balance]] of power away from the nobility, and historians see it as one reason why feudalism slowly ended. Calling this [[a silver lining]] feels cynical, but survivors often lived better than their parents. Like many crises, the plague was {{neck and neck}} with war as the great force of change.",
+"de": "Zwischen 1347 und 1351 raffte der Schwarze Tod rund ein Drittel der Bevölkerung Europas dahin. Übertragen von Flöhen auf Ratten und entlang der Handelswege verbreitet, tötete die Krankheit die meisten Opfer innerhalb von Tagen. Die Ärzte waren ratlos: Manche machten schlechte Luft verantwortlich, andere die Stellung der Planeten. Verängstigte Menschen suchten Sündenböcke, und jüdische Gemeinden wurden in vielen Städten brutal angegriffen. Doch die Katastrophe veränderte die Gesellschaft auch auf unerwartete Weise. Bei so vielen Toten gab es einen dramatischen Arbeitskräftemangel; plötzlich konnten Bauern höhere Löhne verlangen oder zu einem anderen Grundherrn ziehen. Das verschob das Machtgleichgewicht weg vom Adel, und Historiker sehen darin einen Grund, warum der Feudalismus langsam endete. Das als Silberstreif zu bezeichnen, wirkt zynisch, aber Überlebende lebten oft besser als ihre Eltern. Wie viele Krisen lag die Pest Kopf an Kopf mit dem Krieg als große Kraft des Wandels.",
+"tasks": [
+{
+"p": "Die Ärzte waren völlig ratlos.",
+"h": "to be at a loss",
+"a": [
+"The doctors were completely at a loss.",
+"Doctors were completely at a loss.",
+"The doctors were totally at a loss."
+],
+"n": "Doctors were completely at a loss.",
+"x": "„at a loss“ – mit Artikel „a“. Ohne „the“ klingt es allgemeiner (Ärzte allgemein)."
+},
+{
+"p": "Die Pest raffte ein Drittel der Bevölkerung dahin.",
+"h": "to wipe out",
+"a": [
+"The plague wiped out a third of the population.",
+"The plague wiped out one third of the population.",
+"The Plague wiped out a third of the population."
+],
+"n": "The plague wiped out a third of the population.",
+"x": "Brüche: „a third“, „two thirds“, „a quarter“. „wipe out“ ist trennbar: „wiped it out“."
+},
+{
+"p": "Wenn es etwas Gutes daran gab, dann höhere Löhne.",
+"h": "a silver lining",
+"a": [
+"If there was a silver lining, it was higher wages.",
+"If there was any silver lining, it was higher wages.",
+"The only silver lining was higher wages."
+],
+"n": "If there was a silver lining, it was higher wages.",
+"x": "Die Wendung kommt vom Sprichwort „Every cloud has a silver lining“."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Die Inflation verstehen",
+"v": [
+{
+"t": "to eat into",
+"m": "auffressen, schmälern",
+"y": "Umgangssprache",
+"e": "Inflation eats into your savings.",
+"d": "Die Inflation frisst deine Ersparnisse auf."
+},
+{
+"t": "a wage-price spiral",
+"m": "eine Lohn-Preis-Spirale",
+"y": "Fachbegriff",
+"e": "Central banks fear a wage-price spiral.",
+"d": "Zentralbanken fürchten eine Lohn-Preis-Spirale."
+},
+{
+"t": "to rein in",
+"m": "zügeln, in den Griff bekommen",
+"y": "gehoben",
+"e": "The ECB raised rates to rein in inflation.",
+"d": "Die EZB erhöhte die Zinsen, um die Inflation zu zügeln."
+},
+{
+"t": "to pass on costs",
+"m": "Kosten weitergeben",
+"y": "Fachbegriff",
+"e": "Supermarkets passed on the costs to customers.",
+"d": "Supermärkte gaben die Kosten an die Kunden weiter."
+},
+{
+"t": "to bite",
+"m": "sich bemerkbar machen, wehtun",
+"y": "Umgangssprache",
+"e": "Higher rates are starting to bite.",
+"d": "Die höheren Zinsen machen sich langsam bemerkbar."
+},
+{
+"t": "in real terms",
+"m": "real, inflationsbereinigt",
+"y": "Fachbegriff",
+"e": "In real terms, wages fell.",
+"d": "Inflationsbereinigt sanken die Löhne."
+}
+],
+"text": "In 2022, inflation in Germany climbed to almost nine percent, the highest level in decades. The causes were a mix of energy prices after the war in Ukraine and supply problems after the pandemic. Companies [[passed on]] their higher [[costs]] to customers, so a trolley of groceries suddenly cost far more. For ordinary people, inflation [[eats into]] savings and salaries: even with a three percent pay rise, many workers earned less [[in real terms]]. Economists then worried about [[a wage-price spiral]], in which higher wages push up prices, which in turn leads to demands for even higher wages. To [[rein in]] inflation, the European Central Bank raised interest rates ten times in a row. The higher rates took a while to [[bite]], but by 2024 inflation was back near two percent. Anyone hoping to {{make ends meet}} learnt a lesson: keeping all your money in a current account is not a {{fallback option}}.",
+"de": "2022 stieg die Inflation in Deutschland auf fast neun Prozent, den höchsten Stand seit Jahrzehnten. Die Ursachen waren eine Mischung aus Energiepreisen nach dem Krieg in der Ukraine und Lieferproblemen nach der Pandemie. Unternehmen gaben ihre höheren Kosten an die Kunden weiter, sodass ein Einkaufswagen voller Lebensmittel plötzlich viel mehr kostete. Für normale Menschen frisst Inflation Ersparnisse und Gehälter auf: Selbst mit drei Prozent Gehaltserhöhung verdienten viele Beschäftigte inflationsbereinigt weniger. Ökonomen sorgten sich dann um eine Lohn-Preis-Spirale, in der höhere Löhne die Preise nach oben treiben, was wiederum zu Forderungen nach noch höheren Löhnen führt. Um die Inflation zu zügeln, erhöhte die Europäische Zentralbank die Zinsen zehnmal in Folge. Die höheren Zinsen brauchten eine Weile, bis sie wirkten, aber 2024 lag die Inflation wieder nahe zwei Prozent. Wer über die Runden kommen wollte, lernte eine Lektion: Sein ganzes Geld auf dem Girokonto zu lassen, ist keine Rückfalloption.",
+"tasks": [
+{
+"q": 1,
+"p": "Why did many workers earn less in 2022, even with a pay rise?",
+"h": "in real terms, to eat into",
+"kw": [
+"real terms",
+"inflation",
+"prices"
+],
+"n": "Because prices rose faster than their salaries. With inflation at almost nine percent, a three percent pay rise meant they earned less in real terms.",
+"x": "„faster than“ – Komparativ mit „than“. „meant“ = bedeutete."
+},
+{
+"q": 1,
+"p": "Explain a wage-price spiral in your own words.",
+"h": "push up, in turn",
+"kw": [
+"wages",
+"prices",
+"higher"
+],
+"n": "Workers demand higher wages because prices are rising. Companies then raise prices to pay those wages, and the cycle starts again.",
+"x": "„in turn“ und „then“ helfen, Ursache-Wirkungs-Ketten zu erklären."
+},
+{
+"q": 1,
+"p": "How did inflation affect your household budget, and what did you change?",
+"h": "to make ends meet (L14), to eat into",
+"kw": [
+"prices",
+"budget"
+],
+"n": "Food and energy prices ate into my budget, so I started cooking more at home and compared prices before shopping. I also moved my savings into an account with better interest.",
+"x": "„I started + -ing“ für neue Gewohnheiten. „before + -ing“ ist sehr natürlich."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Island mit dem Camper",
+"v": [
+{
+"t": "otherworldly",
+"m": "überirdisch, wie von einem anderen Stern",
+"y": "gehoben",
+"e": "The lava fields looked otherworldly.",
+"d": "Die Lavafelder sahen aus wie von einem anderen Stern."
+},
+{
+"t": "to be at the mercy of",
+"m": "ausgeliefert sein",
+"y": "Redewendung",
+"e": "In Iceland you are at the mercy of the weather.",
+"d": "In Island ist man dem Wetter ausgeliefert."
+},
+{
+"t": "to set off",
+"m": "aufbrechen, losfahren",
+"y": "Umgangssprache",
+"e": "We set off at five in the morning.",
+"d": "Wir brachen um fünf Uhr morgens auf."
+},
+{
+"t": "in the middle of nowhere",
+"m": "mitten im Nirgendwo",
+"y": "Umgangssprache",
+"e": "We camped in the middle of nowhere.",
+"d": "Wir campten mitten im Nirgendwo."
+},
+{
+"t": "to fork out",
+"m": "blechen, (viel) bezahlen",
+"y": "Umgangssprache",
+"e": "We had to fork out 15 euros for a sandwich.",
+"d": "Wir mussten 15 Euro für ein Sandwich blechen."
+},
+{
+"t": "to be a feast for the eyes",
+"m": "eine Augenweide sein",
+"y": "Redewendung",
+"e": "The northern lights were a feast for the eyes.",
+"d": "Die Nordlichter waren eine Augenweide."
+}
+],
+"text": "Renting a camper van is probably the best way to explore Iceland. Every morning we [[set off]] without a fixed plan, driving past waterfalls, glaciers and black beaches that looked completely [[otherworldly]]. Some nights we parked [[in the middle of nowhere]], with no other light for miles. On the fourth night, the sky turned green: the northern lights were [[a feast for the eyes]], and we stood outside in the cold for two hours. However, Iceland is not a cheap destination. We had to [[fork out]] fifteen euros for a simple sandwich and almost two euros per litre of petrol. You are also [[at the mercy of]] the weather. One storm closed the main road, so we lost a day and had to rearrange everything. Still, the trip was {{well worth it}}. Tip: book the van early and avoid {{cramped}} models if you're tall.",
+"de": "Einen Camper zu mieten ist wahrscheinlich die beste Art, Island zu erkunden. Jeden Morgen brachen wir ohne festen Plan auf und fuhren an Wasserfällen, Gletschern und schwarzen Stränden vorbei, die völlig überirdisch aussahen. Manche Nächte parkten wir mitten im Nirgendwo, kilometerweit ohne anderes Licht. In der vierten Nacht färbte sich der Himmel grün: Die Nordlichter waren eine Augenweide, und wir standen zwei Stunden draußen in der Kälte. Island ist allerdings kein günstiges Reiseziel. Wir mussten fünfzehn Euro für ein einfaches Sandwich und fast zwei Euro pro Liter Benzin blechen. Außerdem ist man dem Wetter ausgeliefert. Ein Sturm sperrte die Hauptstraße, sodass wir einen Tag verloren und alles umplanen mussten. Trotzdem hat sich die Reise absolut gelohnt. Tipp: Bucht den Camper früh und meidet enge Modelle, wenn ihr groß seid.",
+"tasks": [
+{
+"p": "Wir sind um fünf Uhr morgens losgefahren.",
+"h": "to set off – unregelmäßig: set – set – set",
+"a": [
+"We set off at five in the morning.",
+"We set off at 5 in the morning.",
+"We set off at five o'clock in the morning.",
+"We set off at 5 am."
+],
+"n": "We set off at five in the morning.",
+"x": "Deutsches Perfekt bei abgeschlossener Vergangenheit = Simple Past im Englischen."
+},
+{
+"p": "In Island ist man dem Wetter ausgeliefert.",
+"h": "to be at the mercy of – „man“ = you",
+"a": [
+"In Iceland you are at the mercy of the weather.",
+"In Iceland, you're at the mercy of the weather.",
+"You are at the mercy of the weather in Iceland."
+],
+"n": "In Iceland, you're at the mercy of the weather.",
+"x": "Das deutsche „man“ wird meist mit „you“ übersetzt, nicht mit „one“ (zu förmlich)."
+},
+{
+"p": "Wir mussten 15 Euro für ein Sandwich blechen.",
+"h": "to fork out – for",
+"a": [
+"We had to fork out 15 euros for a sandwich.",
+"We had to fork out fifteen euros for a sandwich.",
+"We had to fork out €15 for a sandwich."
+],
+"n": "We had to fork out fifteen euros for a sandwich.",
+"x": "„must“ hat keine Vergangenheit → „had to“. Währungen: „15 euros“ (Plural mit s)."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Daten im Fußball",
+"v": [
+{
+"t": "expected goals (xG)",
+"m": "erwartete Tore (Chancenqualität)",
+"y": "Fachbegriff",
+"e": "We won despite a lower xG.",
+"d": "Wir haben trotz niedrigerer erwarteter Tore gewonnen."
+},
+{
+"t": "to crunch numbers",
+"m": "Zahlen auswerten",
+"y": "Umgangssprache",
+"e": "Analysts crunch numbers all week.",
+"d": "Analysten werten die ganze Woche Zahlen aus."
+},
+{
+"t": "to fly under the radar",
+"m": "unter dem Radar fliegen, unbeachtet bleiben",
+"y": "Redewendung",
+"e": "He flew under the radar in the second division.",
+"d": "Er blieb in der zweiten Liga unbeachtet."
+},
+{
+"t": "to tell the whole story",
+"m": "die ganze Wahrheit zeigen",
+"y": "Redewendung",
+"e": "Statistics don't tell the whole story.",
+"d": "Statistiken zeigen nicht die ganze Wahrheit."
+},
+{
+"t": "to unearth",
+"m": "ausgraben, entdecken",
+"y": "gehoben",
+"e": "Brentford unearthed several cheap talents.",
+"d": "Brentford entdeckte mehrere günstige Talente."
+},
+{
+"t": "a gut instinct",
+"m": "ein Bauchgefühl, Instinkt",
+"y": "Umgangssprache",
+"e": "Scouts used to rely on gut instinct.",
+"d": "Scouts verließen sich früher auf ihr Bauchgefühl."
+}
+],
+"text": "For decades, football scouts relied on [[gut instinct]]: they watched a player twice and decided whether he was good enough. Today, clubs employ analysts who [[crunch numbers]] on every pass, sprint and shot. One popular statistic is [[expected goals]], which measures the quality of chances rather than the score. A team that creates big chances but loses is often just unlucky; a team that wins with a low xG may be heading for trouble. Clubs with small budgets use data to [[unearth]] talents who [[fly under the radar]] in smaller leagues. Brentford, owned by a professional gambler, climbed from the third division to the Premier League this way. Still, numbers don't [[tell the whole story]]. Leadership, attitude and how a player handles pressure are hard to measure. The best clubs combine both, so that data and scouts are {{on the same page}} – and fans still {{bask in reflected glory}} when it works.",
+"de": "Jahrzehntelang verließen sich Fußballscouts auf ihr Bauchgefühl: Sie sahen einen Spieler zweimal und entschieden, ob er gut genug war. Heute beschäftigen Vereine Analysten, die jeden Pass, Sprint und Schuss auswerten. Eine beliebte Statistik sind die erwarteten Tore (xG), die die Qualität der Chancen statt des Ergebnisses messen. Ein Team, das große Chancen herausspielt, aber verliert, hat oft nur Pech; ein Team, das mit niedrigem xG gewinnt, steuert womöglich auf Probleme zu. Vereine mit kleinem Budget nutzen Daten, um Talente zu entdecken, die in kleineren Ligen unbeachtet bleiben. Brentford, im Besitz eines professionellen Spielers, stieg so von der dritten Liga in die Premier League auf. Trotzdem zeigen Zahlen nicht die ganze Wahrheit. Führungsqualität, Einstellung und der Umgang mit Druck sind schwer zu messen. Die besten Vereine kombinieren beides, damit Daten und Scouts sich einig sind – und die Fans sonnen sich trotzdem im Glanz, wenn es klappt.",
+"tasks": [
+{
+"q": 1,
+"p": "What does 'expected goals' measure, and why is it useful?",
+"h": "quality of chances, unlucky",
+"kw": [
+"quality",
+"chances"
+],
+"n": "It measures the quality of the chances a team creates. It's useful because it shows whether a result was deserved or just lucky.",
+"x": "Relativsatz „the chances a team creates“ – „that/which“ darf wegfallen, wenn es Objekt ist."
+},
+{
+"q": 1,
+"p": "How do small clubs like Brentford use data?",
+"h": "to unearth, to fly under the radar",
+"kw": [
+"unearth",
+"radar",
+"cheap"
+],
+"n": "They use data to unearth cheap talents who fly under the radar in smaller leagues, then sell them on for a profit.",
+"x": "„sell on“ = weiterverkaufen. „for a profit“ = mit Gewinn."
+},
+{
+"q": 1,
+"p": "Should Gladbach trust data or scouts more? Give your opinion.",
+"h": "to tell the whole story, gut instinct",
+"kw": [
+"data",
+"scouts",
+"whole story"
+],
+"n": "I think they need both. Data helps them find players nobody else is watching, but it doesn't tell the whole story – a scout's gut instinct about a player's character still matters.",
+"x": "„I think they need both“ – klarer Einstieg. „still matters“ = ist trotzdem wichtig."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Ein Arzttermin in England",
+"v": [
+{
+"t": "to come down with",
+"m": "krank werden, sich etwas einfangen",
+"y": "Umgangssprache",
+"e": "I think I'm coming down with the flu.",
+"d": "Ich glaube, ich bekomme die Grippe."
+},
+{
+"t": "to be run-down",
+"m": "abgeschlagen, ausgelaugt sein",
+"y": "Umgangssprache",
+"e": "I've been feeling run-down for weeks.",
+"d": "Ich fühle mich seit Wochen ausgelaugt."
+},
+{
+"t": "to prescribe",
+"m": "verschreiben",
+"y": "Fachbegriff",
+"e": "The doctor prescribed antibiotics.",
+"d": "Der Arzt verschrieb Antibiotika."
+},
+{
+"t": "to flare up",
+"m": "aufflammen, wieder auftreten",
+"y": "Fachbegriff",
+"e": "My back pain has flared up again.",
+"d": "Meine Rückenschmerzen sind wieder aufgeflammt."
+},
+{
+"t": "to be on the mend",
+"m": "auf dem Weg der Besserung sein",
+"y": "Redewendung",
+"e": "Don't worry, I'm on the mend.",
+"d": "Keine Sorge, ich bin auf dem Weg der Besserung."
+},
+{
+"t": "to shake off",
+"m": "loswerden, abschütteln",
+"y": "Umgangssprache",
+"e": "I can't shake off this cough.",
+"d": "Ich werde diesen Husten nicht los."
+}
+],
+"text": "During a work trip to Manchester, Tom [[came down with]] a nasty cough. He had already [[been run-down]] for a while, and after three days he still couldn't [[shake it off]]. In the UK, you don't simply go to a specialist; you first book an appointment with a GP, a general practitioner. Tom called the surgery at eight in the morning and got a slot the same afternoon. The doctor listened to his chest, asked whether he had any allergies and whether old problems like asthma had [[flared up]]. She didn't [[prescribe]] antibiotics, because it was a virus, but recommended rest, plenty of fluids and paracetamol. Tom was surprised that the visit was free under the NHS, although his European health card was {{well worth}} bringing. A week later, he messaged his team: 'I'm [[on the mend]]. Sorry for the {{last-minute hitch}}.' His colleagues had already stepped in.",
+"de": "Während einer Dienstreise nach Manchester fing sich Tom einen fiesen Husten ein. Er war schon eine Weile ausgelaugt gewesen, und nach drei Tagen wurde er ihn immer noch nicht los. In Großbritannien geht man nicht einfach zum Facharzt; man bucht zuerst einen Termin beim GP, dem Hausarzt. Tom rief um acht Uhr morgens in der Praxis an und bekam noch am selben Nachmittag einen Termin. Die Ärztin hörte seine Brust ab, fragte, ob er Allergien habe und ob alte Probleme wie Asthma wieder aufgeflammt seien. Sie verschrieb keine Antibiotika, weil es ein Virus war, sondern empfahl Ruhe, viel Flüssigkeit und Paracetamol. Tom war überrascht, dass der Besuch über den NHS kostenlos war, auch wenn es sich absolut gelohnt hatte, seine europäische Krankenversicherungskarte mitzunehmen. Eine Woche später schrieb er seinem Team: „Ich bin auf dem Weg der Besserung. Entschuldigt das Problem in letzter Minute.“ Seine Kollegen waren bereits eingesprungen.",
+"tasks": [
+{
+"p": "Ich glaube, ich bekomme eine Erkältung.",
+"h": "to come down with – Verlaufsform",
+"a": [
+"I think I'm coming down with a cold.",
+"I think I am coming down with a cold.",
+"I think I'm getting a cold."
+],
+"n": "I think I'm coming down with a cold.",
+"x": "Verlaufsform, weil es gerade beginnt. „a cold“ = Erkältung, „the flu“ = Grippe (mit the)."
+},
+{
+"p": "Ich werde diesen Husten einfach nicht los.",
+"h": "to shake off – can't",
+"a": [
+"I just can't shake off this cough.",
+"I simply can't shake off this cough.",
+"I just can't shake this cough off.",
+"I can't seem to shake off this cough."
+],
+"n": "I just can't seem to shake off this cough.",
+"x": "„can't seem to“ = es gelingt mir einfach nicht – sehr idiomatisch."
+},
+{
+"p": "Keine Sorge, ich bin auf dem Weg der Besserung.",
+"h": "to be on the mend",
+"a": [
+"Don't worry, I'm on the mend.",
+"Don't worry, I am on the mend.",
+"No worries, I'm on the mend."
+],
+"n": "Don't worry, I'm on the mend.",
+"x": "„Don't worry“ ist die Standardformel für „Keine Sorge“."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Speedrunning",
+"v": [
+{
+"t": "to slash",
+"m": "drastisch kürzen, senken",
+"y": "Umgangssprache",
+"e": "They slashed the record by two minutes.",
+"d": "Sie senkten den Rekord um zwei Minuten."
+},
+{
+"t": "a world record",
+"m": "ein Weltrekord",
+"y": "Fachbegriff",
+"e": "The world record stood for six years.",
+"d": "Der Weltrekord hielt sechs Jahre."
+},
+{
+"t": "to stumble upon",
+"m": "zufällig auf etwas stoßen",
+"y": "Umgangssprache",
+"e": "A player stumbled upon a new shortcut.",
+"d": "Ein Spieler stieß zufällig auf eine neue Abkürzung."
+},
+{
+"t": "painstaking",
+"m": "mühsam, akribisch",
+"y": "gehoben",
+"e": "It took painstaking practice.",
+"d": "Es erforderte akribisches Üben."
+},
+{
+"t": "to push the limits",
+"m": "die Grenzen ausreizen",
+"y": "Redewendung",
+"e": "Speedrunners push the limits of every game.",
+"d": "Speedrunner reizen die Grenzen jedes Spiels aus."
+},
+{
+"t": "a frame-perfect input",
+"m": "eine bildgenaue Eingabe",
+"y": "Fachbegriff",
+"e": "The trick needs a frame-perfect input.",
+"d": "Der Trick braucht eine bildgenaue Eingabe."
+}
+],
+"text": "Speedrunners try to finish a game as fast as humanly possible. What sounds like a niche hobby has become a global community with live events that raise millions for charity. To set [[a world record]], players spend thousands of hours on [[painstaking]] practice, repeating the same few seconds again and again. Some tricks require [[a frame-perfect input]], meaning a button has to be pressed within one sixtieth of a second. Every so often, someone [[stumbles upon]] a glitch that changes everything. In Super Mario 64, for example, players found ways to skip entire levels and [[slashed]] whole minutes off the record. Others analyse the game's code to understand exactly why a trick works. The result is fascinating: decades after release, old games are still being [[pushed to their limits]]. Like {{die-hard fans}} of a club, speedrunners stick with their game {{through thick and thin}}.",
+"de": "Speedrunner versuchen, ein Spiel so schnell wie menschenmöglich durchzuspielen. Was nach einem Nischenhobby klingt, ist zu einer weltweiten Community mit Live-Events geworden, die Millionen für wohltätige Zwecke sammeln. Um einen Weltrekord aufzustellen, verbringen Spieler Tausende Stunden mit akribischem Üben und wiederholen dieselben paar Sekunden immer und immer wieder. Manche Tricks erfordern eine bildgenaue Eingabe, das heißt, ein Knopf muss innerhalb einer Sechzigstelsekunde gedrückt werden. Ab und zu stößt jemand zufällig auf einen Glitch, der alles verändert. In Super Mario 64 zum Beispiel fanden Spieler Wege, ganze Level zu überspringen, und senkten den Rekord um ganze Minuten. Andere analysieren den Code des Spiels, um genau zu verstehen, warum ein Trick funktioniert. Das Ergebnis ist faszinierend: Jahrzehnte nach Erscheinen werden alte Spiele immer noch an ihre Grenzen gebracht. Wie eingefleischte Fans eines Vereins halten Speedrunner durch dick und dünn zu ihrem Spiel.",
+"tasks": [
+{
+"q": 1,
+"p": "What is a frame-perfect input?",
+"h": "one sixtieth of a second",
+"kw": [
+"button",
+"sixtieth",
+"second"
+],
+"n": "It's a button press that has to happen within one sixtieth of a second, so a single frame of the game.",
+"x": "Brüche als Ordinalzahl: „one sixtieth“, „one third“."
+},
+{
+"q": 1,
+"p": "How do glitches change speedrunning?",
+"h": "to stumble upon, to slash",
+"kw": [
+"glitch",
+"skip"
+],
+"n": "When someone stumbles upon a new glitch, runners can skip parts of the game and slash the world record by minutes.",
+"x": "„suddenly“ betont den Wendepunkt. „drop“ = fallen (Rekordzeit)."
+},
+{
+"q": 1,
+"p": "Would you have the patience for speedrunning? Why (not)?",
+"h": "painstaking, to push the limits",
+"kw": [
+"patience",
+"practice"
+],
+"n": "Probably not. I admire people who push the limits, but repeating the same ten seconds for hours sounds too painstaking for me.",
+"x": "„sounds too … for me“ = klingt mir zu … „admire“ = bewundern."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Der Mauerfall",
+"v": [
+{
+"t": "to slip out",
+"m": "herausrutschen",
+"y": "Umgangssprache",
+"e": "The announcement slipped out by mistake.",
+"d": "Die Ankündigung rutschte versehentlich heraus."
+},
+{
+"t": "to be caught off guard",
+"m": "überrumpelt werden",
+"y": "Redewendung",
+"e": "The guards were caught off guard.",
+"d": "Die Grenzsoldaten wurden überrumpelt."
+},
+{
+"t": "to give way",
+"m": "nachgeben",
+"y": "gehoben",
+"e": "Finally the border guards gave way.",
+"d": "Schließlich gaben die Grenzsoldaten nach."
+},
+{
+"t": "to pour into",
+"m": "hineinströmen",
+"y": "Umgangssprache",
+"e": "Thousands poured into West Berlin.",
+"d": "Tausende strömten nach West-Berlin."
+},
+{
+"t": "a watershed moment",
+"m": "ein Wendepunkt, eine Zäsur",
+"y": "gehoben",
+"e": "1989 was a watershed moment for Europe.",
+"d": "1989 war eine Zäsur für Europa."
+},
+{
+"t": "to hold one's breath",
+"m": "den Atem anhalten",
+"y": "Redewendung",
+"e": "The whole world held its breath.",
+"d": "Die ganze Welt hielt den Atem an."
+}
+],
+"text": "On the evening of 9 November 1989, East German spokesman Günter Schabowski gave a press conference about new travel rules. Badly prepared, he was asked when they would take effect. He looked at his notes and said: 'Immediately, without delay.' It was a mistake; the rules were meant to start the next day, but the words had [[slipped out]]. Within hours, thousands of East Berliners gathered at the border crossings. The guards [[were caught off guard]]: they had no orders, and the crowd kept growing. At Bornholmer Straße, the officer in charge finally [[gave way]] and opened the gate. People [[poured into]] West Berlin, hugging strangers and dancing on the Wall. The world [[held its breath]], fearing violence, but not a single shot was fired. It was [[a watershed moment]]: less than a year later, Germany was reunited. Rarely has {{a slip of the tongue}} {{captured the imagination}} of so many people.",
+"de": "Am Abend des 9. November 1989 hielt DDR-Sprecher Günter Schabowski eine Pressekonferenz über neue Reiseregeln. Schlecht vorbereitet, wurde er gefragt, wann sie in Kraft treten würden. Er sah auf seine Notizen und sagte: „Sofort, unverzüglich.“ Es war ein Fehler; die Regeln sollten erst am nächsten Tag gelten, aber die Worte waren ihm herausgerutscht. Innerhalb von Stunden versammelten sich Tausende Ost-Berliner an den Grenzübergängen. Die Grenzsoldaten wurden überrumpelt: Sie hatten keine Befehle, und die Menge wuchs immer weiter. An der Bornholmer Straße gab der zuständige Offizier schließlich nach und öffnete das Tor. Die Menschen strömten nach West-Berlin, umarmten Fremde und tanzten auf der Mauer. Die Welt hielt den Atem an und fürchtete Gewalt, aber kein einziger Schuss fiel. Es war eine Zäsur: Weniger als ein Jahr später war Deutschland wiedervereinigt. Selten hat ein Versprecher die Fantasie so vieler Menschen beflügelt.",
+"tasks": [
+{
+"p": "Die Grenzsoldaten wurden völlig überrumpelt.",
+"h": "to be caught off guard – Passiv",
+"a": [
+"The border guards were completely caught off guard.",
+"The guards were completely caught off guard.",
+"The border guards were caught completely off guard."
+],
+"n": "The border guards were caught completely off guard.",
+"x": "Das Adverb kann vor „caught“ oder vor „off guard“ stehen. Beides ist korrekt."
+},
+{
+"p": "Tausende strömten nach West-Berlin.",
+"h": "to pour into",
+"a": [
+"Thousands poured into West Berlin.",
+"Thousands of people poured into West Berlin."
+],
+"n": "Thousands of people poured into West Berlin.",
+"x": "„pour into“ = wie Wasser hineinströmen. „thousands of people“ – mit „of“."
+},
+{
+"p": "Kein einziger Schuss wurde abgefeuert.",
+"h": "Passiv + „not a single“",
+"a": [
+"Not a single shot was fired.",
+"Not one single shot was fired.",
+"Not a single shot got fired."
+],
+"n": "Not a single shot was fired.",
+"x": "„not a single …“ betont stark (= kein einziger). Ein Schuss wird „fired“, nicht „shot“."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Die Gig Economy",
+"v": [
+{
+"t": "a gig",
+"m": "ein Auftrag, Job auf Abruf",
+"y": "Umgangssprache",
+"e": "He does gigs for three delivery apps.",
+"d": "Er macht Aufträge für drei Liefer-Apps."
+},
+{
+"t": "to rule (that)",
+"m": "(gerichtlich) entscheiden",
+"y": "Fachbegriff",
+"e": "The court ruled that riders are employees.",
+"d": "Das Gericht entschied, dass Fahrer Angestellte sind."
+},
+{
+"t": "bogus self-employment",
+"m": "Scheinselbstständigkeit",
+"y": "Fachbegriff",
+"e": "Courts called it bogus self-employment.",
+"d": "Gerichte nannten es Scheinselbstständigkeit."
+},
+{
+"t": "to be at someone's beck and call",
+"m": "jemandem ständig zur Verfügung stehen",
+"y": "Redewendung",
+"e": "Drivers are at the app's beck and call.",
+"d": "Fahrer stehen der App ständig zur Verfügung."
+},
+{
+"t": "a safety net",
+"m": "ein Sicherheitsnetz",
+"y": "Redewendung",
+"e": "Gig workers have no safety net.",
+"d": "Gig-Arbeiter haben kein Sicherheitsnetz."
+},
+{
+"t": "to cut both ways",
+"m": "zwei Seiten haben, ein zweischneidiges Schwert sein",
+"y": "Redewendung",
+"e": "Flexibility cuts both ways.",
+"d": "Flexibilität hat zwei Seiten."
+}
+],
+"text": "Food delivery riders, taxi drivers on apps and freelance designers all belong to the gig economy: instead of a permanent job, they take on individual [[gigs]]. Platforms advertise freedom – work when you want, as much as you want. For students who want some extra money, that can be ideal. But flexibility [[cuts both ways]]. Many riders depend on the work to {{make ends meet}}, yet they have no sick pay, no paid holidays and no pension: in short, no [[safety net]]. Algorithms decide who gets orders, so workers feel they are [[at the app's beck and call]]. Several European courts have [[ruled]] that this is [[bogus self-employment]] and that riders should be treated as employees. In 2024 the EU passed new rules to {{level the playing field}}. Platforms warned that prices would rise – a familiar way to {{call someone's bluff}}, or perhaps just to {{pass on costs}}.",
+"de": "Essenslieferanten, Fahrer bei Taxi-Apps und freiberufliche Designer gehören alle zur Gig Economy: Statt einer festen Stelle übernehmen sie einzelne Aufträge. Plattformen werben mit Freiheit – arbeite, wann du willst, so viel du willst. Für Studenten, die etwas dazuverdienen wollen, kann das ideal sein. Aber Flexibilität hat zwei Seiten. Viele Fahrer sind auf die Arbeit angewiesen, um über die Runden zu kommen, haben aber keine Lohnfortzahlung, keinen bezahlten Urlaub und keine Rente: kurz gesagt, kein Sicherheitsnetz. Algorithmen entscheiden, wer Aufträge bekommt, sodass Beschäftigte das Gefühl haben, der App ständig zur Verfügung stehen zu müssen. Mehrere europäische Gerichte haben entschieden, dass das Scheinselbstständigkeit ist und Fahrer als Angestellte behandelt werden sollten. 2024 verabschiedete die EU neue Regeln, um faire Bedingungen zu schaffen. Die Plattformen warnten, die Preise würden steigen – ein bekannter Versuch, die Gegenseite herauszufordern, oder vielleicht einfach, um Kosten weiterzugeben.",
+"tasks": [
+{
+"q": 1,
+"p": "Why does flexibility 'cut both ways' for gig workers?",
+"h": "to cut both ways, a safety net",
+"kw": [
+"flexib",
+"safety net",
+"sick"
+],
+"n": "Because they can choose when to work, but they also have no safety net – no sick pay, no paid holidays and no pension.",
+"x": "„but they also …“ zeigt die Kehrseite. Aufzählungen mit „no … no … and no …“."
+},
+{
+"q": 1,
+"p": "What did European courts decide about delivery riders?",
+"h": "bogus self-employment",
+"kw": [
+"bogus",
+"employees"
+],
+"n": "Several courts ruled that it was bogus self-employment and that riders should be treated as employees.",
+"x": "„rule“ = (gerichtlich) entscheiden. Nach „ruled that“ Backshift: „was“."
+},
+{
+"q": 1,
+"p": "Would you work in the gig economy? Under which conditions?",
+"h": "to make ends meet, to be at someone's beck and call",
+"kw": [
+"extra money",
+"pension"
+],
+"n": "Only as a side job for extra money. I wouldn't want to depend on it to make ends meet, because I'd be at the app's beck and call and wouldn't build up a pension.",
+"x": "Konditional: „I wouldn't want to …“. „build up a pension“ = Rentenansprüche aufbauen."
+}
+]
+}
+]

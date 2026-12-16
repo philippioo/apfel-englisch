@@ -1,131 +1,850 @@
 [
-{"topic":"Geschichte","title":"Der Untergang des Römischen Reiches",
-"v":[{"t":"to crumble","m":"zerbröckeln, zerfallen","y":"gehoben","e":"The empire crumbled from within.","d":"Das Reich zerfiel von innen heraus."},
-{"t":"to bite off more than one can chew","m":"sich übernehmen","y":"Redewendung","e":"Rome had bitten off more than it could chew.","d":"Rom hatte sich übernommen."},
-{"t":"a power vacuum","m":"ein Machtvakuum","y":"Fachbegriff","e":"His death left a dangerous power vacuum.","d":"Sein Tod hinterließ ein gefährliches Machtvakuum."},
-{"t":"to be riddled with","m":"durchsetzt sein von","y":"gehoben","e":"The administration was riddled with corruption.","d":"Die Verwaltung war von Korruption durchsetzt."},
-{"t":"to take something for granted","m":"etwas als selbstverständlich ansehen","y":"Redewendung","e":"Romans took their safety for granted.","d":"Die Römer hielten ihre Sicherheit für selbstverständlich."},
-{"t":"a slow burn","m":"ein schleichender Prozess","y":"Umgangssprache","e":"The decline was a slow burn, not a sudden crash.","d":"Der Niedergang war ein schleichender Prozess, kein plötzlicher Absturz."}],
-"text":"Ask people when Rome fell and many will say 476, the year the last Western emperor was deposed. Historians, however, see the decline as [[a slow burn]] that lasted centuries rather than a single dramatic event. Having expanded from Scotland to Syria, the empire had arguably [[bitten off more than it could chew]]: defending such long borders required huge armies, which in turn required ever higher taxes. At the same time, the government was [[riddled with]] corruption, and emperors were murdered so often that every death created [[a power vacuum]]. Citizens who had [[taken]] peace [[for granted]] for generations suddenly faced raids and rising prices. Rome did not collapse overnight; it [[crumbled]] piece by piece. Interestingly, the Eastern half survived for another thousand years, which suggests that the West's {{setback}}s were partly self-inflicted.",
-"de":"Fragt man Leute, wann Rom gefallen ist, sagen viele 476, das Jahr, in dem der letzte weströmische Kaiser abgesetzt wurde. Historiker sehen den Niedergang jedoch eher als schleichenden Prozess, der Jahrhunderte dauerte, und nicht als einzelnes dramatisches Ereignis. Nachdem es sich von Schottland bis Syrien ausgedehnt hatte, hatte sich das Reich wohl übernommen: Die Verteidigung so langer Grenzen erforderte riesige Armeen, was wiederum immer höhere Steuern erforderte. Gleichzeitig war die Regierung von Korruption durchsetzt, und Kaiser wurden so oft ermordet, dass jeder Tod ein Machtvakuum schuf. Bürger, die Frieden seit Generationen für selbstverständlich gehalten hatten, sahen sich plötzlich Überfällen und steigenden Preisen gegenüber. Rom brach nicht über Nacht zusammen; es zerbröckelte Stück für Stück. Interessanterweise überlebte die östliche Hälfte noch tausend Jahre, was darauf hindeutet, dass die Rückschläge des Westens teilweise selbst verschuldet waren.",
-"tasks":[{"p":"Das Reich hatte sich übernommen.","h":"to bite off more than one can chew – Plusquamperfekt","a":["The empire had bitten off more than it could chew.","The Empire had bitten off more than it could chew."],"n":"The empire had bitten off more than it could chew.","x":"„bite – bit – bitten“. Das Pronomen „it“ muss zum Subjekt passen (the empire → it)."},
-{"p":"Wir halten unsere Sicherheit oft für selbstverständlich.","h":"to take something for granted","a":["We often take our safety for granted.","We often take our security for granted.","We tend to take our safety for granted."],"n":"We often take our safety for granted.","x":"Satzbau: „take + Objekt + for granted“. Häufigkeitsadverb „often“ vor dem Vollverb."},
-{"p":"Nachdem er so viel erreicht hatte, wurde er unvorsichtig.","h":"Partizipialsatz: Having + Partizip","a":["Having achieved so much, he became careless.","After he had achieved so much, he became careless.","Having achieved so much, he grew careless."],"n":"Having achieved so much, he became careless.","x":"„Having + Partizip II“ ersetzt elegant einen „after he had …“-Nebensatz – typisch für gehobenes Englisch (B2+)."}]},
-
-{"topic":"Wirtschaft","title":"Warum Startups scheitern",
-"v":[{"t":"to burn through cash","m":"Geld verbrennen","y":"Umgangssprache","e":"The start-up burned through ten million in a year.","d":"Das Startup verbrannte in einem Jahr zehn Millionen."},
-{"t":"product-market fit","m":"Passung zwischen Produkt und Markt","y":"Fachbegriff","e":"They never found product-market fit.","d":"Sie fanden nie die Passung zwischen Produkt und Markt."},
-{"t":"to pivot","m":"das Geschäftsmodell grundlegend ändern","y":"Fachbegriff","e":"After six months the company pivoted to B2B.","d":"Nach sechs Monaten schwenkte die Firma auf B2B um."},
-{"t":"to run out of steam","m":"die Puste ausgehen","y":"Redewendung","e":"The project ran out of steam in the second year.","d":"Dem Projekt ging im zweiten Jahr die Puste aus."},
-{"t":"a gut feeling","m":"ein Bauchgefühl","y":"Umgangssprache","e":"Don't rely only on your gut feeling.","d":"Verlass dich nicht nur auf dein Bauchgefühl."},
-{"t":"to bootstrap","m":"ohne Investoren aus eigener Kraft aufbauen","y":"Fachbegriff","e":"We bootstrapped the company with our savings.","d":"Wir haben die Firma mit unseren Ersparnissen ohne Investoren aufgebaut."}],
-"text":"Around nine out of ten start-ups fail, and the reasons are surprisingly similar. The most common one is not a lack of money but the lack of [[product-market fit]]: founders build something they love, based on [[a gut feeling]], without checking whether enough people would actually pay for it. Funded by investors, many young companies then [[burn through cash]] on marketing and new staff before their product is ready. When growth doesn't come, they have two options: [[pivot]] to a new idea or quietly [[run out of steam]]. Some of the most famous companies, including Slack and Instagram, started as something completely different. Founders who [[bootstrap]] their business tend to grow more slowly but are forced to listen to customers from day one. Either way, the lesson is the same: test cheaply, learn fast, and don't {{make a living}} out of wishful thinking.",
-"de":"Rund neun von zehn Startups scheitern, und die Gründe sind überraschend ähnlich. Der häufigste ist nicht Geldmangel, sondern die fehlende Passung zwischen Produkt und Markt: Gründer bauen etwas, das sie lieben, basierend auf einem Bauchgefühl, ohne zu prüfen, ob genug Menschen tatsächlich dafür zahlen würden. Von Investoren finanziert, verbrennen viele junge Firmen dann Geld für Marketing und neue Mitarbeiter, bevor ihr Produkt fertig ist. Wenn das Wachstum ausbleibt, haben sie zwei Möglichkeiten: auf eine neue Idee umschwenken oder dass ihnen leise die Puste ausgeht. Einige der bekanntesten Firmen, darunter Slack und Instagram, haben als etwas völlig anderes angefangen. Gründer, die ihr Unternehmen ohne Investoren aufbauen, wachsen tendenziell langsamer, sind aber gezwungen, ihren Kunden vom ersten Tag an zuzuhören. So oder so ist die Lehre dieselbe: günstig testen, schnell lernen und nicht von Wunschdenken leben.",
-"tasks":[{"q":1,"p":"What is the most common reason why start-ups fail?","h":"product-market fit, gut feeling","kw":["product-market fit","pay"],"n":"The most common reason is a lack of product-market fit: founders follow a gut feeling and never check whether enough people would pay for their product.","x":"„a lack of“ + Nomen = ein Mangel an. Sehr nützlich in Business-Englisch."},
-{"q":1,"p":"What does it mean when a company pivots? Give an example from the text.","h":"to pivot","kw":["pivot","Slack","Instagram"],"n":"When a company pivots, it changes its business idea completely. Slack and Instagram, for example, started as something totally different.","x":"„for example“ kann mitten im Satz zwischen Kommas stehen."},
-{"q":1,"p":"Would you rather bootstrap a business or take money from investors? Why?","h":"to bootstrap, to burn through cash","kw":["bootstrap","investors"],"n":"I'd rather bootstrap it. It would grow more slowly, but I'd keep control and wouldn't be tempted to burn through cash before the product was ready.","x":"„would rather + Infinitiv ohne to“ = lieber wollen. „before the product was ready“ – Backshift im hypothetischen Satz."}]},
-
-{"topic":"Reisen","title":"Allein reisen",
-"v":[{"t":"to step out of one's comfort zone","m":"die Komfortzone verlassen","y":"Redewendung","e":"Travelling alone made me step out of my comfort zone.","d":"Allein zu reisen hat mich aus meiner Komfortzone geholt."},
-{"t":"self-reliant","m":"selbstständig, auf sich selbst gestellt","y":"gehoben","e":"You become far more self-reliant.","d":"Man wird viel selbstständiger."},
-{"t":"to strike up a friendship","m":"Freundschaft schließen","y":"gehoben","e":"I struck up a friendship with two Canadians.","d":"Ich habe mich mit zwei Kanadiern angefreundet."},
-{"t":"to feel out of place","m":"sich fehl am Platz fühlen","y":"Umgangssprache","e":"At first I felt out of place in the hostel.","d":"Anfangs fühlte ich mich im Hostel fehl am Platz."},
-{"t":"to be at one's own pace","m":"im eigenen Tempo","y":"Redewendung","e":"I explored the city at my own pace.","d":"Ich habe die Stadt in meinem eigenen Tempo erkundet."},
-{"t":"to keep one's wits about one","m":"wachsam bleiben, einen klaren Kopf behalten","y":"Redewendung","e":"In big stations, keep your wits about you.","d":"Bleib in großen Bahnhöfen wachsam."}],
-"text":"Travelling alone for the first time forces you to [[step out of your comfort zone]]. There is nobody to read the map, order food or decide what to do next, so you quickly become more [[self-reliant]]. On my first solo trip to Lisbon, I [[felt out of place]] for a day or two, eating dinner alone while groups laughed around me. Then I joined a free walking tour and [[struck up a friendship]] with a nurse from Brazil and two students from Canada. The biggest advantage is freedom: you see everything [[at your own pace]], and if you love a place, you simply stay longer. Of course, you need to [[keep your wits about you]], especially at night and in crowded trams. But the confidence you gain is worth it. As I learnt, {{trial and error}} works for travel, too.",
-"de":"Wer zum ersten Mal allein reist, muss seine Komfortzone verlassen. Niemand liest die Karte, bestellt das Essen oder entscheidet, was als Nächstes passiert, also wird man schnell selbstständiger. Auf meiner ersten Solo-Reise nach Lissabon fühlte ich mich ein, zwei Tage fehl am Platz, als ich allein zu Abend aß, während um mich herum Gruppen lachten. Dann machte ich eine kostenlose Stadtführung mit und freundete mich mit einer Krankenschwester aus Brasilien und zwei Studenten aus Kanada an. Der größte Vorteil ist die Freiheit: Man sieht alles im eigenen Tempo, und wenn man einen Ort liebt, bleibt man einfach länger. Natürlich muss man wachsam bleiben, besonders nachts und in vollen Straßenbahnen. Aber das Selbstvertrauen, das man gewinnt, lohnt sich. Wie ich gelernt habe, funktioniert Ausprobieren auch beim Reisen.",
-"tasks":[{"p":"Allein zu reisen hat mich aus meiner Komfortzone geholt.","h":"to step out of one's comfort zone – Gerundium als Subjekt","a":["Travelling alone made me step out of my comfort zone.","Traveling alone made me step out of my comfort zone.","Travelling alone forced me to step out of my comfort zone."],"n":"Travelling alone pushed me out of my comfort zone.","x":"Gerundium als Subjekt („Travelling alone …“). „make someone do“ ohne „to“, aber „force someone TO do“."},
-{"p":"Anfangs fühlte ich mich völlig fehl am Platz.","h":"to feel out of place","a":["At first I felt completely out of place.","At first, I felt completely out of place.","In the beginning I felt completely out of place."],"n":"At first, I felt completely out of place.","x":"„at first“ = anfangs (Gegensatz zu später). „feel – felt – felt“."},
-{"p":"Bleib in großen Bahnhöfen wachsam.","h":"to keep one's wits about one","a":["Keep your wits about you in big stations.","In big stations, keep your wits about you.","Keep your wits about you in large stations."],"n":"Keep your wits about you in big stations.","x":"Die Wendung endet mit „about you“ – das Pronomen passt sich an (about me, about us …)."}]},
-
-{"topic":"Sport","title":"Doping im Radsport",
-"v":[{"t":"performance-enhancing drugs","m":"leistungssteigernde Mittel","y":"Fachbegriff","e":"He admitted taking performance-enhancing drugs.","d":"Er gab zu, leistungssteigernde Mittel genommen zu haben."},
-{"t":"to be stripped of something","m":"etwas aberkannt bekommen","y":"gehoben","e":"He was stripped of all seven titles.","d":"Ihm wurden alle sieben Titel aberkannt."},
-{"t":"to come clean","m":"auspacken, die Wahrheit sagen","y":"Umgangssprache","e":"After years of lies he finally came clean.","d":"Nach Jahren voller Lügen packte er endlich aus."},
-{"t":"a level playing field","m":"Chancengleichheit, faire Bedingungen","y":"Redewendung","e":"Strict testing creates a level playing field.","d":"Strenge Kontrollen schaffen faire Bedingungen."},
-{"t":"to tarnish someone's reputation","m":"jemandes Ruf beschädigen","y":"gehoben","e":"The scandal tarnished the sport's reputation.","d":"Der Skandal beschädigte den Ruf des Sports."},
-{"t":"to get away with something","m":"mit etwas durchkommen","y":"Umgangssprache","e":"For years he got away with it.","d":"Jahrelang kam er damit durch."}],
-"text":"For seven years, Lance Armstrong was the face of cycling: a cancer survivor who won the Tour de France from 1999 to 2005. For most of that time, he [[got away with]] doping, passing hundreds of tests and attacking anyone who accused him. In 2012, however, a detailed investigation proved that his team had run one of the most sophisticated doping programmes in sport, using [[performance-enhancing drugs]] and blood transfusions. Armstrong [[was stripped of]] all seven titles and, a few months later, [[came clean]] in a famous television interview. The scandal [[tarnished the reputation]] of the whole sport, partly because many of his rivals had also doped. Today, athletes must report their location every day so that testers can turn up unannounced. The aim is [[a level playing field]], although few experts believe doping has {{vanished into thin air}}.",
-"de":"Sieben Jahre lang war Lance Armstrong das Gesicht des Radsports: ein Krebsüberlebender, der die Tour de France von 1999 bis 2005 gewann. Den Großteil dieser Zeit kam er mit Doping durch, bestand Hunderte Tests und griff jeden an, der ihn beschuldigte. 2012 bewies jedoch eine ausführliche Untersuchung, dass sein Team eines der ausgeklügeltsten Dopingprogramme im Sport betrieben hatte, mit leistungssteigernden Mitteln und Bluttransfusionen. Armstrong wurden alle sieben Titel aberkannt, und ein paar Monate später packte er in einem berühmten Fernsehinterview aus. Der Skandal beschädigte den Ruf des ganzen Sports, auch weil viele seiner Konkurrenten ebenfalls gedopt hatten. Heute müssen Athleten täglich ihren Aufenthaltsort melden, damit Kontrolleure unangekündigt auftauchen können. Das Ziel sind faire Bedingungen, auch wenn nur wenige Experten glauben, dass Doping sich in Luft aufgelöst hat.",
-"tasks":[{"q":1,"p":"How did Armstrong get away with doping for so long?","h":"to get away with, tests","kw":["tests","attack"],"n":"He passed hundreds of tests thanks to a sophisticated programme, and he attacked anyone who accused him, so people were afraid to speak out.","x":"„thanks to“ = dank. „speak out“ = sich öffentlich äußern."},
-{"q":1,"p":"What happened after the investigation in 2012?","h":"to be stripped of, to come clean","kw":["stripped","came clean"],"n":"He was stripped of all seven Tour de France titles, and a few months later he came clean in a TV interview.","x":"Passiv „was stripped of“ – der Titel kommt mit „of“."},
-{"q":1,"p":"Do you think doping will ever disappear from professional sport? Why (not)?","h":"a level playing field","kw":["level playing field","money"],"n":"I doubt it. As long as there's so much money involved, some athletes will try to cheat, but strict testing can at least create a more level playing field.","x":"„I doubt it“ ist eine elegante Kurzantwort. „as long as“ = solange."}]},
-
-{"topic":"Alltag","title":"Die Hochzeitsplanung",
-"v":[{"t":"to be on the same page","m":"auf einer Wellenlänge sein, sich einig sein","y":"Redewendung","e":"Make sure you're on the same page about the budget.","d":"Stellt sicher, dass ihr euch beim Budget einig seid."},
-{"t":"to go over budget","m":"das Budget überschreiten","y":"Fachbegriff","e":"Most couples go over budget.","d":"Die meisten Paare überschreiten ihr Budget."},
-{"t":"to delegate","m":"delegieren, abgeben","y":"gehoben","e":"Delegate small tasks to your friends.","d":"Gib kleine Aufgaben an deine Freunde ab."},
-{"t":"to get cold feet","m":"kalte Füße bekommen","y":"Redewendung","e":"He's not getting cold feet, he's just nervous.","d":"Er bekommt keine kalten Füße, er ist nur nervös."},
-{"t":"a last-minute hitch","m":"ein Problem in letzter Minute","y":"Umgangssprache","e":"Despite a last-minute hitch, the day was perfect.","d":"Trotz eines Problems in letzter Minute war der Tag perfekt."},
-{"t":"to be over the moon","m":"überglücklich sein","y":"Redewendung","e":"We were over the moon when she said yes.","d":"Wir waren überglücklich, als sie Ja sagte."}],
-"text":"Planning a wedding is like running a small project, and the first rule is to make sure both partners [[are on the same page]]. Before booking anything, agree on three things: the number of guests, the overall budget and what matters most to you. Couples who skip this step almost always [[go over budget]], because every supplier has an 'optional extra'. The second rule: [[delegate]]. Friends and family usually want to help, whether that means building a playlist or collecting the cake. Expect at least one [[last-minute hitch]] – a missing suit, rain on an outdoor ceremony or a supplier who cancels – and decide in advance not to let it spoil the day. Being nervous is normal and doesn't mean you're [[getting cold feet]]. On the day itself, put your phone away. Most couples say afterwards that they were [[over the moon]], and that the small problems didn't matter at all. {{Break the ice}} between the two families early.",
-"de":"Eine Hochzeit zu planen ist wie ein kleines Projekt zu leiten, und die erste Regel ist, sicherzustellen, dass beide Partner sich einig sind. Bevor ihr irgendetwas bucht, einigt euch auf drei Dinge: die Gästezahl, das Gesamtbudget und was euch am wichtigsten ist. Paare, die diesen Schritt überspringen, überschreiten fast immer ihr Budget, weil jeder Dienstleister ein „optionales Extra“ hat. Die zweite Regel: Delegieren. Freunde und Familie wollen meist helfen, ob das bedeutet, eine Playlist zu erstellen oder die Torte abzuholen. Rechnet mit mindestens einem Problem in letzter Minute – ein fehlender Anzug, Regen bei der Trauung im Freien oder ein Dienstleister, der absagt – und beschließt vorher, euch den Tag davon nicht verderben zu lassen. Nervös zu sein ist normal und heißt nicht, dass man kalte Füße bekommt. Am Tag selbst: Handy weg. Die meisten Paare sagen hinterher, dass sie überglücklich waren und die kleinen Probleme gar keine Rolle spielten. Brecht früh das Eis zwischen den beiden Familien.",
-"tasks":[{"p":"Bevor wir etwas buchen, sollten wir uns einig sein.","h":"to be on the same page","a":["Before we book anything, we should be on the same page.","We should be on the same page before we book anything.","Before booking anything, we should be on the same page."],"n":"We should make sure we're on the same page before we book anything.","x":"Nach „before“ steht kein „will“. „make sure“ macht den Satz natürlicher."},
-{"p":"Die meisten Paare überschreiten ihr Budget.","h":"to go over budget","a":["Most couples go over budget.","Most couples go over their budget.","Most of the couples go over budget."],"n":"Most couples end up going over budget.","x":"„most couples“ ohne „of the“, wenn allgemein gemeint. „end up + -ing“ = am Ende etwas tun."},
-{"p":"Wir waren überglücklich, als sie Ja gesagt hat.","h":"to be over the moon","a":["We were over the moon when she said yes.","We were over the moon when she said 'yes'.","We were over the moon when she said yes!"],"n":"We were over the moon when she said yes.","x":"Im Englischen Simple Past für ein abgeschlossenes Ereignis („said“), kein Present Perfect."}]},
-
-{"topic":"Gaming","title":"Die Geschichte von Minecraft",
-"v":[{"t":"a side project","m":"ein Nebenprojekt","y":"Fachbegriff","e":"Minecraft started as a side project.","d":"Minecraft begann als Nebenprojekt."},
-{"t":"to take off","m":"durchstarten, abheben (Erfolg)","y":"Umgangssprache","e":"The game took off thanks to YouTube.","d":"Das Spiel startete dank YouTube durch."},
-{"t":"word of mouth","m":"Mundpropaganda","y":"Fachbegriff","e":"It spread purely by word of mouth.","d":"Es verbreitete sich nur durch Mundpropaganda."},
-{"t":"to sell out","m":"sich verkaufen, verkaufen (Firma)","y":"Umgangssprache","e":"Fans accused him of selling out.","d":"Fans warfen ihm vor, sich verkauft zu haben."},
-{"t":"open-ended","m":"offen, ohne festes Ende","y":"gehoben","e":"The game is completely open-ended.","d":"Das Spiel ist völlig offen."},
-{"t":"to strike gold","m":"einen Volltreffer landen, auf eine Goldader stoßen","y":"Redewendung","e":"With his first game he struck gold.","d":"Mit seinem ersten Spiel landete er einen Volltreffer."}],
-"text":"In 2009, the Swedish programmer Markus Persson released an early version of a game he had built as [[a side project]] in his spare time. It had no story, no goal and simple blocky graphics. Yet Minecraft's [[open-ended]] world, where players could build anything they imagined, turned out to be irresistible. With no marketing budget at all, the game spread through [[word of mouth]] and countless YouTube videos, and it [[took off]] in a way nobody had predicted. Persson had [[struck gold]]. In 2014, he sold his company to Microsoft for 2.5 billion dollars; some fans accused him of [[selling out]], while he admitted that the fame had become too much for him. Today Minecraft is the best-selling video game of all time, used in schools to teach coding and teamwork. Not bad for something that started as {{a hidden gem}} for a few hundred players.",
-"de":"2009 veröffentlichte der schwedische Programmierer Markus Persson eine frühe Version eines Spiels, das er in seiner Freizeit als Nebenprojekt gebaut hatte. Es hatte keine Geschichte, kein Ziel und simple klotzige Grafik. Doch die offene Welt von Minecraft, in der Spieler alles bauen konnten, was sie sich vorstellten, erwies sich als unwiderstehlich. Ganz ohne Marketingbudget verbreitete sich das Spiel durch Mundpropaganda und unzählige YouTube-Videos, und es startete auf eine Weise durch, die niemand vorhergesagt hatte. Persson hatte einen Volltreffer gelandet. 2014 verkaufte er seine Firma für 2,5 Milliarden Dollar an Microsoft; einige Fans warfen ihm vor, sich verkauft zu haben, während er zugab, dass ihm der Ruhm zu viel geworden war. Heute ist Minecraft das meistverkaufte Videospiel aller Zeiten und wird in Schulen genutzt, um Programmieren und Teamarbeit zu lehren. Nicht schlecht für etwas, das als Geheimtipp für ein paar Hundert Spieler begann.",
-"tasks":[{"p":"Das Spiel verbreitete sich nur durch Mundpropaganda.","h":"word of mouth","a":["The game spread purely by word of mouth.","The game spread only by word of mouth.","The game spread only through word of mouth.","The game spread purely through word of mouth."],"n":"The game spread purely by word of mouth.","x":"„by word of mouth“ ist die feste Wendung. „purely“ klingt eleganter als „only“."},
-{"p":"Mit seinem ersten Spiel landete er einen Volltreffer.","h":"to strike gold – strike ist unregelmäßig","a":["With his first game he struck gold.","He struck gold with his first game.","With his very first game he struck gold."],"n":"He struck gold with his very first game.","x":"„strike – struck – struck“. „very first“ betont: gleich das allererste."},
-{"p":"Einige Fans warfen ihm vor, sich verkauft zu haben.","h":"to accuse someone of + -ing","a":["Some fans accused him of selling out.","Some fans accused him of having sold out."],"n":"Some fans accused him of selling out.","x":"„accuse someone OF + -ing“. Das deutsche „vorwerfen“ hat eine andere Struktur – Achtung!"}]},
-
-{"topic":"Geschichte","title":"Die Mondlandung und der Kalte Krieg",
-"v":[{"t":"to be neck and neck","m":"Kopf an Kopf liegen","y":"Redewendung","e":"The two superpowers were neck and neck.","d":"Die beiden Supermächte lagen Kopf an Kopf."},
-{"t":"to raise the stakes","m":"den Einsatz erhöhen","y":"Redewendung","e":"Sputnik raised the stakes dramatically.","d":"Sputnik erhöhte den Einsatz dramatisch."},
-{"t":"to pull out all the stops","m":"alle Register ziehen","y":"Redewendung","e":"NASA pulled out all the stops.","d":"Die NASA zog alle Register."},
-{"t":"a propaganda coup","m":"ein Propagandaerfolg","y":"Fachbegriff","e":"The first satellite was a huge propaganda coup.","d":"Der erste Satellit war ein riesiger Propagandaerfolg."},
-{"t":"to fall behind","m":"ins Hintertreffen geraten","y":"Umgangssprache","e":"The Soviets fell behind in the late sixties.","d":"Die Sowjets gerieten Ende der Sechziger ins Hintertreffen."},
-{"t":"to capture the imagination","m":"die Fantasie beflügeln","y":"gehoben","e":"The landing captured the imagination of millions.","d":"Die Landung beflügelte die Fantasie von Millionen."}],
-"text":"When the Soviet Union launched Sputnik in 1957, Americans were shocked. The tiny satellite was [[a propaganda coup]] that suggested communist science was ahead. Four years later, Yuri Gagarin became the first human in space, and the United States seemed to [[fall behind]] again. President Kennedy responded by [[raising the stakes]]: America would land a man on the Moon before the end of the decade. For a few years the two rivals were [[neck and neck]], but NASA [[pulled out all the stops]], employing 400,000 people at its peak. On 20 July 1969, Neil Armstrong stepped onto the Moon while around 600 million people watched live. The landing [[captured the imagination]] of the world and, in Cold War terms, settled the space race. {{Having}} spent around 25 billion dollars, the US also proved that a huge budget can achieve the impossible.",
-"de":"Als die Sowjetunion 1957 Sputnik startete, waren die Amerikaner geschockt. Der winzige Satellit war ein Propagandaerfolg, der nahelegte, dass die kommunistische Wissenschaft vorn lag. Vier Jahre später wurde Juri Gagarin der erste Mensch im All, und die Vereinigten Staaten schienen erneut ins Hintertreffen zu geraten. Präsident Kennedy reagierte, indem er den Einsatz erhöhte: Amerika würde vor Ende des Jahrzehnts einen Menschen auf dem Mond landen. Ein paar Jahre lang lagen die beiden Rivalen Kopf an Kopf, aber die NASA zog alle Register und beschäftigte in der Spitze 400.000 Menschen. Am 20. Juli 1969 betrat Neil Armstrong den Mond, während rund 600 Millionen Menschen live zusahen. Die Landung beflügelte die Fantasie der Welt und entschied, in der Logik des Kalten Krieges, den Wettlauf ins All. Nachdem sie rund 25 Milliarden Dollar ausgegeben hatten, bewiesen die USA auch, dass ein riesiges Budget das Unmögliche schaffen kann.",
-"tasks":[{"p":"Die NASA zog alle Register.","h":"to pull out all the stops","a":["NASA pulled out all the stops.","The NASA pulled out all the stops."],"n":"NASA pulled out all the stops.","x":"Abkürzungen, die man als Wort spricht (NASA, NATO), stehen ohne Artikel."},
-{"p":"Die beiden Länder lagen jahrelang Kopf an Kopf.","h":"to be neck and neck","a":["The two countries were neck and neck for years.","For years the two countries were neck and neck.","The two countries were neck and neck for years on end."],"n":"For years, the two countries were neck and neck.","x":"„for years“ = jahrelang. Ohne Artikel vor „years“."},
-{"p":"Nachdem er die Rede gehört hatte, wollte er Astronaut werden.","h":"Partizipialsatz (Wiederholung L31): Having + Partizip","a":["Having heard the speech, he wanted to become an astronaut.","After he had heard the speech, he wanted to become an astronaut.","After hearing the speech, he wanted to become an astronaut."],"n":"Having heard the speech, he wanted to become an astronaut.","x":"„become“ = werden (nicht „get“). „become an astronaut“ mit Artikel vor Berufen!"}]},
-
-{"topic":"Wirtschaft","title":"Verhandeln wie ein Profi",
-"v":[{"t":"to drive a hard bargain","m":"hart verhandeln","y":"Redewendung","e":"Our supplier drives a hard bargain.","d":"Unser Lieferant verhandelt hart."},
-{"t":"common ground","m":"eine gemeinsame Basis","y":"gehoben","e":"Look for common ground first.","d":"Such zuerst nach einer gemeinsamen Basis."},
-{"t":"to meet someone halfway","m":"jemandem entgegenkommen","y":"Redewendung","e":"Can you meet me halfway on the price?","d":"Können Sie mir beim Preis entgegenkommen?"},
-{"t":"to anchor","m":"einen Ankerwert setzen","y":"Fachbegriff","e":"The first number anchors the whole negotiation.","d":"Die erste Zahl setzt den Anker für die ganze Verhandlung."},
-{"t":"a fallback option","m":"eine Rückfalloption","y":"Fachbegriff","e":"Always have a fallback option.","d":"Hab immer eine Rückfalloption."},
-{"t":"to call someone's bluff","m":"jemanden beim Wort nehmen, jemandes Bluff aufdecken","y":"Redewendung","e":"She called his bluff and he backed down.","d":"Sie nahm ihn beim Wort, und er gab nach."}],
-"text":"Whether you are discussing a salary or buying a car, a few principles make negotiations easier. First, know your [[fallback option]]: what will you do if there is no deal? The better your alternative, the more confidently you can negotiate. Second, think about who says the first number. Research shows that the opening offer tends to [[anchor]] the whole discussion, so if you know the market well, it can pay to go first. Third, don't treat the other side as an enemy. Even people who [[drive a hard bargain]] want a solution, and finding [[common ground]] early creates trust. If you get stuck, propose a trade instead of simply asking: 'If you can deliver faster, I can [[meet you halfway]] on the price.' Finally, stay calm when someone threatens to walk away; sometimes the best response is to [[call their bluff]]. Above all, don't {{turn a blind eye to}} the details in the contract.",
-"de":"Ob man über ein Gehalt spricht oder ein Auto kauft – ein paar Grundsätze machen Verhandlungen leichter. Erstens: Kenne deine Rückfalloption. Was tust du, wenn es keine Einigung gibt? Je besser deine Alternative, desto selbstbewusster kannst du verhandeln. Zweitens: Denk darüber nach, wer die erste Zahl nennt. Forschung zeigt, dass das Eröffnungsangebot tendenziell den Anker für die ganze Diskussion setzt; wenn du den Markt gut kennst, kann es sich also lohnen, anzufangen. Drittens: Behandle die Gegenseite nicht als Feind. Selbst Leute, die hart verhandeln, wollen eine Lösung, und früh eine gemeinsame Basis zu finden, schafft Vertrauen. Wenn du feststeckst, schlag einen Tausch vor, statt einfach zu fordern: „Wenn Sie schneller liefern können, komme ich Ihnen beim Preis entgegen.“ Und schließlich: Bleib ruhig, wenn jemand droht, das Gespräch abzubrechen; manchmal ist die beste Antwort, ihn beim Wort zu nehmen. Vor allem: Sieh bei den Details im Vertrag nicht weg.",
-"tasks":[{"q":1,"p":"Why is it important to know your fallback option?","h":"a fallback option","kw":["fallback","alternative","confident"],"n":"Because the better your alternative is, the more confidently you can negotiate – you don't need the deal at any price.","x":"„the + Komparativ …, the + Komparativ“ = je … desto. Sehr elegante Struktur."},
-{"q":1,"p":"Should you say the first number in a negotiation? Explain.","h":"to anchor","kw":["anchor","market"],"n":"It depends. The first offer tends to anchor the discussion, so if you know the market well, it can pay to go first.","x":"„It depends“ ist eine typische, natürliche Einleitung. „it can pay to …“ = es kann sich lohnen."},
-{"q":1,"p":"How would you negotiate the allowance for your temporary role? Use at least two new expressions.","h":"common ground, meet halfway","kw":["common ground","halfway"],"n":"I'd start by finding common ground: we both want the project to succeed. Then I'd mention the collective agreement and suggest a trade – if they can't pay the full difference, maybe they could meet me halfway with a car allowance.","x":"Konditional „I'd start by + -ing“. „collective agreement“ = Tarifvertrag."}]},
-
-{"topic":"Reisen","title":"Nachtzüge sind zurück",
-"v":[{"t":"to make a comeback","m":"ein Comeback feiern","y":"Redewendung","e":"Night trains are making a comeback.","d":"Nachtzüge feiern ein Comeback."},
-{"t":"carbon footprint","m":"CO₂-Fußabdruck","y":"Fachbegriff","e":"A train has a much smaller carbon footprint.","d":"Ein Zug hat einen viel kleineren CO₂-Fußabdruck."},
-{"t":"to doze off","m":"eindösen","y":"Umgangssprache","e":"I dozed off somewhere near Salzburg.","d":"Irgendwo bei Salzburg bin ich eingedöst."},
-{"t":"to be well worth it","m":"sich absolut lohnen","y":"Redewendung","e":"The upgrade to a sleeper was well worth it.","d":"Das Upgrade auf ein Schlafabteil hat sich absolut gelohnt."},
-{"t":"cramped","m":"beengt, eng","y":"gehoben","e":"The couchettes are a bit cramped.","d":"Die Liegewagen sind etwas beengt."},
-{"t":"to phase out","m":"auslaufen lassen, schrittweise abschaffen","y":"Fachbegriff","e":"Many routes were phased out in the 2000s.","d":"Viele Strecken wurden in den 2000ern abgeschafft."}],
-"text":"Twenty years ago, European railways [[phased out]] most of their night trains, arguing that cheap flights had made them unprofitable. Today, they are [[making a comeback]]. Austria's Nightjet network now connects cities such as Vienna, Hamburg, Paris and Rome, and new private operators have entered the market. The main reason is climate change: a night train has a far smaller [[carbon footprint]] than a plane, and you save a hotel night as well. The experience is mixed. Six-person couchettes can feel [[cramped]], and delays are common. But there is something magical about falling asleep in Germany and waking up in Italy. On my trip from Düsseldorf to Vienna, I [[dozed off]] after a glass of wine and woke up to snowy mountains. The private compartment cost extra, but it was [[well worth it]]. Sometimes travelling {{at your own pace}} means travelling while you sleep.",
-"de":"Vor zwanzig Jahren schafften Europas Bahnen die meisten Nachtzüge ab, mit dem Argument, Billigflüge hätten sie unrentabel gemacht. Heute feiern sie ein Comeback. Österreichs Nightjet-Netz verbindet inzwischen Städte wie Wien, Hamburg, Paris und Rom, und neue private Anbieter sind in den Markt eingestiegen. Der Hauptgrund ist der Klimawandel: Ein Nachtzug hat einen viel kleineren CO₂-Fußabdruck als ein Flugzeug, und man spart zusätzlich eine Hotelnacht. Das Erlebnis ist gemischt. Sechser-Liegewagen können sich beengt anfühlen, und Verspätungen sind häufig. Aber es hat etwas Magisches, in Deutschland einzuschlafen und in Italien aufzuwachen. Auf meiner Fahrt von Düsseldorf nach Wien dämmerte ich nach einem Glas Wein ein und wachte vor verschneiten Bergen auf. Das Privatabteil kostete extra, aber es hat sich absolut gelohnt. Manchmal heißt Reisen im eigenen Tempo, im Schlaf zu reisen.",
-"tasks":[{"p":"Nachtzüge feiern ein Comeback.","h":"to make a comeback – Verlaufsform","a":["Night trains are making a comeback.","Sleeper trains are making a comeback."],"n":"Night trains are making a comeback.","x":"Verlaufsform, weil es eine aktuelle Entwicklung ist („are making“)."},
-{"p":"Ich bin irgendwo bei Salzburg eingedöst.","h":"to doze off","a":["I dozed off somewhere near Salzburg.","I dozed off somewhere around Salzburg."],"n":"I dozed off somewhere near Salzburg.","x":"„near“ = in der Nähe von. „bei“ nie mit „by“ übersetzen, wenn ein Ort gemeint ist."},
-{"p":"Das Privatabteil war teurer, aber es hat sich absolut gelohnt.","h":"to be well worth it","a":["The private compartment was more expensive, but it was well worth it.","The private compartment cost more, but it was well worth it.","The private compartment was more expensive but well worth it."],"n":"The private compartment cost extra, but it was well worth it.","x":"„it was worth it“ – nie „it has paid off“ in diesem Sinne. „well“ verstärkt."}]},
-
-{"topic":"Sport","title":"Die Psychologie der Fans",
-"v":[{"t":"to be a die-hard fan","m":"ein eingefleischter Fan sein","y":"Umgangssprache","e":"My dad is a die-hard Gladbach fan.","d":"Mein Vater ist eingefleischter Gladbach-Fan."},
-{"t":"to bask in reflected glory","m":"sich im Glanz anderer sonnen","y":"Redewendung","e":"After a win, fans bask in reflected glory.","d":"Nach einem Sieg sonnen sich Fans im Glanz ihres Teams."},
-{"t":"a sense of belonging","m":"ein Zugehörigkeitsgefühl","y":"gehoben","e":"The stadium gives people a sense of belonging.","d":"Das Stadion gibt den Menschen ein Zugehörigkeitsgefühl."},
-{"t":"to distance oneself from","m":"sich distanzieren von","y":"gehoben","e":"After a defeat, some fans distance themselves from the team.","d":"Nach einer Niederlage distanzieren sich manche Fans vom Team."},
-{"t":"through thick and thin","m":"durch dick und dünn","y":"Redewendung","e":"Real fans stick with their club through thick and thin.","d":"Echte Fans halten durch dick und dünn zu ihrem Verein."},
-{"t":"to be part and parcel of","m":"fester Bestandteil sein von","y":"Redewendung","e":"Disappointment is part and parcel of being a fan.","d":"Enttäuschung gehört zum Fansein einfach dazu."}],
-"text":"Why do millions of people suffer every weekend for a team they don't play for? Psychologists have studied this for decades. One finding is that fans [[bask in reflected glory]]: after a win, students in a famous American study were more likely to wear their university's shirt and to say 'we won' rather than 'they won'. After a defeat, many [[distanced themselves from]] the team and said 'they lost'. [[Die-hard fans]] are different. For them, the club is part of their identity, and supporting it [[through thick and thin]] gives them [[a sense of belonging]] that is hard to find elsewhere: the same seats, the same songs, the same friends for twenty years. Losing [[is part and parcel of]] that experience; it even makes rare victories feel more special. Anyone who has stood in the Nordkurve after a late winner knows the feeling. {{Through}} the years, the club becomes a kind of family.",
-"de":"Warum leiden Millionen Menschen jedes Wochenende für eine Mannschaft, in der sie nicht spielen? Psychologen untersuchen das seit Jahrzehnten. Ein Befund ist, dass sich Fans im Glanz anderer sonnen: Nach einem Sieg trugen Studenten in einer berühmten amerikanischen Studie häufiger das Shirt ihrer Uni und sagten eher „wir haben gewonnen“ als „sie haben gewonnen“. Nach einer Niederlage distanzierten sich viele vom Team und sagten „sie haben verloren“. Eingefleischte Fans sind anders. Für sie ist der Verein Teil ihrer Identität, und ihn durch dick und dünn zu unterstützen, gibt ihnen ein Zugehörigkeitsgefühl, das anderswo schwer zu finden ist: dieselben Plätze, dieselben Lieder, dieselben Freunde seit zwanzig Jahren. Verlieren gehört zu diesem Erlebnis einfach dazu; es macht seltene Siege sogar besonders. Wer schon mal nach einem späten Siegtor in der Nordkurve stand, kennt das Gefühl. Mit den Jahren wird der Verein zu einer Art Familie.",
-"tasks":[{"q":1,"p":"What does 'basking in reflected glory' mean? Use the study as an example.","h":"to bask in reflected glory","kw":["reflected glory","we won"],"n":"It means feeling proud of someone else's success. In the study, students wore their university shirts and said 'we won' after a victory.","x":"„someone else's“ – das Genitiv-s hängt an „else“."},
-{"q":1,"p":"How are die-hard fans different from other fans?","h":"through thick and thin, identity","kw":["thick and thin","identity"],"n":"Die-hard fans don't distance themselves after defeats. The club is part of their identity, so they support it through thick and thin.","x":"Kontraste: „Unlike other fans, die-hard fans …“ wäre eine elegante Alternative."},
-{"q":1,"p":"Describe your best moment as a Gladbach fan.","h":"a sense of belonging, over the moon (L35)","kw":["stadium","felt"],"n":"My best moment was a late winner in the Nordkurve. Everyone around me was hugging strangers, and I felt a real sense of belonging – I was over the moon.","x":"„a late winner“ = ein spätes Siegtor. Gefühle in der Vergangenheit mit „felt“."}]}
+{
+"topic": "Geschichte",
+"title": "Der Untergang des Römischen Reiches",
+"v": [
+{
+"t": "to crumble",
+"m": "zerbröckeln, zerfallen",
+"y": "gehoben",
+"e": "The empire crumbled from within.",
+"d": "Das Reich zerfiel von innen heraus."
+},
+{
+"t": "to bite off more than one can chew",
+"m": "sich übernehmen",
+"y": "Redewendung",
+"e": "Rome had bitten off more than it could chew.",
+"d": "Rom hatte sich übernommen."
+},
+{
+"t": "a power vacuum",
+"m": "ein Machtvakuum",
+"y": "Fachbegriff",
+"e": "His death left a dangerous power vacuum.",
+"d": "Sein Tod hinterließ ein gefährliches Machtvakuum."
+},
+{
+"t": "to be riddled with",
+"m": "durchsetzt sein von",
+"y": "gehoben",
+"e": "The administration was riddled with corruption.",
+"d": "Die Verwaltung war von Korruption durchsetzt."
+},
+{
+"t": "to take something for granted",
+"m": "etwas als selbstverständlich ansehen",
+"y": "Redewendung",
+"e": "Romans took their safety for granted.",
+"d": "Die Römer hielten ihre Sicherheit für selbstverständlich."
+},
+{
+"t": "a slow burn",
+"m": "ein schleichender Prozess",
+"y": "Umgangssprache",
+"e": "The decline was a slow burn, not a sudden crash.",
+"d": "Der Niedergang war ein schleichender Prozess, kein plötzlicher Absturz."
+}
+],
+"text": "Ask people when Rome fell and many will say 476, the year the last Western emperor was deposed. Historians, however, see the decline as [[a slow burn]] that lasted centuries rather than a single dramatic event. Having expanded from Scotland to Syria, the empire had arguably [[bitten off more than it could chew]]: defending such long borders required huge armies, which in turn required ever higher taxes. At the same time, the government was [[riddled with]] corruption, and emperors were murdered so often that every death created [[a power vacuum]]. Citizens who had [[taken]] peace [[for granted]] for generations suddenly faced raids and rising prices. Rome did not collapse overnight; it [[crumbled]] piece by piece. Interestingly, the Eastern half survived for another thousand years, which suggests that the West's {{setback}}s were partly self-inflicted.",
+"de": "Fragt man Leute, wann Rom gefallen ist, sagen viele 476, das Jahr, in dem der letzte weströmische Kaiser abgesetzt wurde. Historiker sehen den Niedergang jedoch eher als schleichenden Prozess, der Jahrhunderte dauerte, und nicht als einzelnes dramatisches Ereignis. Nachdem es sich von Schottland bis Syrien ausgedehnt hatte, hatte sich das Reich wohl übernommen: Die Verteidigung so langer Grenzen erforderte riesige Armeen, was wiederum immer höhere Steuern erforderte. Gleichzeitig war die Regierung von Korruption durchsetzt, und Kaiser wurden so oft ermordet, dass jeder Tod ein Machtvakuum schuf. Bürger, die Frieden seit Generationen für selbstverständlich gehalten hatten, sahen sich plötzlich Überfällen und steigenden Preisen gegenüber. Rom brach nicht über Nacht zusammen; es zerbröckelte Stück für Stück. Interessanterweise überlebte die östliche Hälfte noch tausend Jahre, was darauf hindeutet, dass die Rückschläge des Westens teilweise selbst verschuldet waren.",
+"tasks": [
+{
+"p": "Das Reich hatte sich übernommen.",
+"h": "to bite off more than one can chew – Plusquamperfekt",
+"a": [
+"The empire had bitten off more than it could chew.",
+"The Empire had bitten off more than it could chew."
+],
+"n": "The empire had bitten off more than it could chew.",
+"x": "„bite – bit – bitten“. Das Pronomen „it“ muss zum Subjekt passen (the empire → it)."
+},
+{
+"p": "Wir halten unsere Sicherheit oft für selbstverständlich.",
+"h": "to take something for granted",
+"a": [
+"We often take our safety for granted.",
+"We often take our security for granted.",
+"We tend to take our safety for granted."
+],
+"n": "We often take our safety for granted.",
+"x": "Satzbau: „take + Objekt + for granted“. Häufigkeitsadverb „often“ vor dem Vollverb."
+},
+{
+"p": "Nachdem er so viel erreicht hatte, wurde er unvorsichtig.",
+"h": "Partizipialsatz: Having + Partizip",
+"a": [
+"Having achieved so much, he became careless.",
+"After he had achieved so much, he became careless.",
+"Having achieved so much, he grew careless."
+],
+"n": "Having achieved so much, he became careless.",
+"x": "„Having + Partizip II“ ersetzt elegant einen „after he had …“-Nebensatz – typisch für gehobenes Englisch (B2+)."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Warum Startups scheitern",
+"v": [
+{
+"t": "to burn through cash",
+"m": "Geld verbrennen",
+"y": "Umgangssprache",
+"e": "The start-up burned through ten million in a year.",
+"d": "Das Startup verbrannte in einem Jahr zehn Millionen."
+},
+{
+"t": "product-market fit",
+"m": "Passung zwischen Produkt und Markt",
+"y": "Fachbegriff",
+"e": "They never found product-market fit.",
+"d": "Sie fanden nie die Passung zwischen Produkt und Markt."
+},
+{
+"t": "to pivot",
+"m": "das Geschäftsmodell grundlegend ändern",
+"y": "Fachbegriff",
+"e": "After six months the company pivoted to B2B.",
+"d": "Nach sechs Monaten schwenkte die Firma auf B2B um."
+},
+{
+"t": "to run out of steam",
+"m": "die Puste ausgehen",
+"y": "Redewendung",
+"e": "The project ran out of steam in the second year.",
+"d": "Dem Projekt ging im zweiten Jahr die Puste aus."
+},
+{
+"t": "a gut feeling",
+"m": "ein Bauchgefühl",
+"y": "Umgangssprache",
+"e": "Don't rely only on your gut feeling.",
+"d": "Verlass dich nicht nur auf dein Bauchgefühl."
+},
+{
+"t": "to bootstrap",
+"m": "ohne Investoren aus eigener Kraft aufbauen",
+"y": "Fachbegriff",
+"e": "We bootstrapped the company with our savings.",
+"d": "Wir haben die Firma mit unseren Ersparnissen ohne Investoren aufgebaut."
+}
+],
+"text": "Around nine out of ten start-ups fail, and the reasons are surprisingly similar. The most common one is not a lack of money but the lack of [[product-market fit]]: founders build something they love, based on [[a gut feeling]], without checking whether enough people would actually pay for it. Funded by investors, many young companies then [[burn through cash]] on marketing and new staff before their product is ready. When growth doesn't come, they have two options: [[pivot]] to a new idea or quietly [[run out of steam]]. Some of the most famous companies, including Slack and Instagram, started as something completely different. Founders who [[bootstrap]] their business tend to grow more slowly but are forced to listen to customers from day one. Either way, the lesson is the same: test cheaply, learn fast, and don't {{make a living}} out of wishful thinking.",
+"de": "Rund neun von zehn Startups scheitern, und die Gründe sind überraschend ähnlich. Der häufigste ist nicht Geldmangel, sondern die fehlende Passung zwischen Produkt und Markt: Gründer bauen etwas, das sie lieben, basierend auf einem Bauchgefühl, ohne zu prüfen, ob genug Menschen tatsächlich dafür zahlen würden. Von Investoren finanziert, verbrennen viele junge Firmen dann Geld für Marketing und neue Mitarbeiter, bevor ihr Produkt fertig ist. Wenn das Wachstum ausbleibt, haben sie zwei Möglichkeiten: auf eine neue Idee umschwenken oder dass ihnen leise die Puste ausgeht. Einige der bekanntesten Firmen, darunter Slack und Instagram, haben als etwas völlig anderes angefangen. Gründer, die ihr Unternehmen ohne Investoren aufbauen, wachsen tendenziell langsamer, sind aber gezwungen, ihren Kunden vom ersten Tag an zuzuhören. So oder so ist die Lehre dieselbe: günstig testen, schnell lernen und nicht von Wunschdenken leben.",
+"tasks": [
+{
+"q": 1,
+"p": "What is the most common reason why start-ups fail?",
+"h": "product-market fit, gut feeling",
+"kw": [
+"product-market fit",
+"pay"
+],
+"n": "The most common reason is a lack of product-market fit: founders follow a gut feeling and never check whether enough people would pay for their product.",
+"x": "„a lack of“ + Nomen = ein Mangel an. Sehr nützlich in Business-Englisch."
+},
+{
+"q": 1,
+"p": "What does it mean when a company pivots? Give an example from the text.",
+"h": "to pivot",
+"kw": [
+"pivot",
+"Slack",
+"Instagram"
+],
+"n": "When a company pivots, it changes its business idea completely. Slack and Instagram, for example, started as something totally different.",
+"x": "„for example“ kann mitten im Satz zwischen Kommas stehen."
+},
+{
+"q": 1,
+"p": "Would you rather bootstrap a business or take money from investors? Why?",
+"h": "to bootstrap, to burn through cash",
+"kw": [
+"bootstrap",
+"investors"
+],
+"n": "I'd rather bootstrap it. It would grow more slowly, but I'd keep control and wouldn't be tempted to burn through cash before the product was ready.",
+"x": "„would rather + Infinitiv ohne to“ = lieber wollen. „before the product was ready“ – Backshift im hypothetischen Satz."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Allein reisen",
+"v": [
+{
+"t": "to step out of one's comfort zone",
+"m": "die Komfortzone verlassen",
+"y": "Redewendung",
+"e": "Travelling alone made me step out of my comfort zone.",
+"d": "Allein zu reisen hat mich aus meiner Komfortzone geholt."
+},
+{
+"t": "self-reliant",
+"m": "selbstständig, auf sich selbst gestellt",
+"y": "gehoben",
+"e": "You become far more self-reliant.",
+"d": "Man wird viel selbstständiger."
+},
+{
+"t": "to strike up a friendship",
+"m": "Freundschaft schließen",
+"y": "gehoben",
+"e": "I struck up a friendship with two Canadians.",
+"d": "Ich habe mich mit zwei Kanadiern angefreundet."
+},
+{
+"t": "to feel out of place",
+"m": "sich fehl am Platz fühlen",
+"y": "Umgangssprache",
+"e": "At first I felt out of place in the hostel.",
+"d": "Anfangs fühlte ich mich im Hostel fehl am Platz."
+},
+{
+"t": "to be at one's own pace",
+"m": "im eigenen Tempo",
+"y": "Redewendung",
+"e": "I explored the city at my own pace.",
+"d": "Ich habe die Stadt in meinem eigenen Tempo erkundet."
+},
+{
+"t": "to keep one's wits about one",
+"m": "wachsam bleiben, einen klaren Kopf behalten",
+"y": "Redewendung",
+"e": "In big stations, keep your wits about you.",
+"d": "Bleib in großen Bahnhöfen wachsam."
+}
+],
+"text": "Travelling alone for the first time forces you to [[step out of your comfort zone]]. There is nobody to read the map, order food or decide what to do next, so you quickly become more [[self-reliant]]. On my first solo trip to Lisbon, I [[felt out of place]] for a day or two, eating dinner alone while groups laughed around me. Then I joined a free walking tour and [[struck up a friendship]] with a nurse from Brazil and two students from Canada. The biggest advantage is freedom: you see everything [[at your own pace]], and if you love a place, you simply stay longer. Of course, you need to [[keep your wits about you]], especially at night and in crowded trams. But the confidence you gain is worth it. As I learnt, {{trial and error}} works for travel, too.",
+"de": "Wer zum ersten Mal allein reist, muss seine Komfortzone verlassen. Niemand liest die Karte, bestellt das Essen oder entscheidet, was als Nächstes passiert, also wird man schnell selbstständiger. Auf meiner ersten Solo-Reise nach Lissabon fühlte ich mich ein, zwei Tage fehl am Platz, als ich allein zu Abend aß, während um mich herum Gruppen lachten. Dann machte ich eine kostenlose Stadtführung mit und freundete mich mit einer Krankenschwester aus Brasilien und zwei Studenten aus Kanada an. Der größte Vorteil ist die Freiheit: Man sieht alles im eigenen Tempo, und wenn man einen Ort liebt, bleibt man einfach länger. Natürlich muss man wachsam bleiben, besonders nachts und in vollen Straßenbahnen. Aber das Selbstvertrauen, das man gewinnt, lohnt sich. Wie ich gelernt habe, funktioniert Ausprobieren auch beim Reisen.",
+"tasks": [
+{
+"p": "Allein zu reisen hat mich aus meiner Komfortzone geholt.",
+"h": "to step out of one's comfort zone – Gerundium als Subjekt",
+"a": [
+"Travelling alone made me step out of my comfort zone.",
+"Traveling alone made me step out of my comfort zone.",
+"Travelling alone forced me to step out of my comfort zone."
+],
+"n": "Travelling alone pushed me out of my comfort zone.",
+"x": "Gerundium als Subjekt („Travelling alone …“). „make someone do“ ohne „to“, aber „force someone TO do“."
+},
+{
+"p": "Anfangs fühlte ich mich völlig fehl am Platz.",
+"h": "to feel out of place",
+"a": [
+"At first I felt completely out of place.",
+"At first, I felt completely out of place.",
+"In the beginning I felt completely out of place."
+],
+"n": "At first, I felt completely out of place.",
+"x": "„at first“ = anfangs (Gegensatz zu später). „feel – felt – felt“."
+},
+{
+"p": "Bleib in großen Bahnhöfen wachsam.",
+"h": "to keep one's wits about one",
+"a": [
+"Keep your wits about you in big stations.",
+"In big stations, keep your wits about you.",
+"Keep your wits about you in large stations."
+],
+"n": "Keep your wits about you in big stations.",
+"x": "Die Wendung endet mit „about you“ – das Pronomen passt sich an (about me, about us …)."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Doping im Radsport",
+"v": [
+{
+"t": "performance-enhancing drugs",
+"m": "leistungssteigernde Mittel",
+"y": "Fachbegriff",
+"e": "He admitted taking performance-enhancing drugs.",
+"d": "Er gab zu, leistungssteigernde Mittel genommen zu haben."
+},
+{
+"t": "to be stripped of something",
+"m": "etwas aberkannt bekommen",
+"y": "gehoben",
+"e": "He was stripped of all seven titles.",
+"d": "Ihm wurden alle sieben Titel aberkannt."
+},
+{
+"t": "to come clean",
+"m": "auspacken, die Wahrheit sagen",
+"y": "Umgangssprache",
+"e": "After years of lies he finally came clean.",
+"d": "Nach Jahren voller Lügen packte er endlich aus."
+},
+{
+"t": "a level playing field",
+"m": "Chancengleichheit, faire Bedingungen",
+"y": "Redewendung",
+"e": "Strict testing creates a level playing field.",
+"d": "Strenge Kontrollen schaffen faire Bedingungen."
+},
+{
+"t": "to tarnish someone's reputation",
+"m": "jemandes Ruf beschädigen",
+"y": "gehoben",
+"e": "The scandal tarnished the sport's reputation.",
+"d": "Der Skandal beschädigte den Ruf des Sports."
+},
+{
+"t": "to get away with something",
+"m": "mit etwas durchkommen",
+"y": "Umgangssprache",
+"e": "For years he got away with it.",
+"d": "Jahrelang kam er damit durch."
+}
+],
+"text": "For seven years, Lance Armstrong was the face of cycling: a cancer survivor who won the Tour de France from 1999 to 2005. For most of that time, he [[got away with]] doping, passing hundreds of tests and attacking anyone who accused him. In 2012, however, a detailed investigation proved that his team had run one of the most sophisticated doping programmes in sport, using [[performance-enhancing drugs]] and blood transfusions. Armstrong [[was stripped of]] all seven titles and, a few months later, [[came clean]] in a famous television interview. The scandal [[tarnished the reputation]] of the whole sport, partly because many of his rivals had also doped. Today, athletes must report their location every day so that testers can turn up unannounced. The aim is [[a level playing field]], although few experts believe doping has {{vanished into thin air}}.",
+"de": "Sieben Jahre lang war Lance Armstrong das Gesicht des Radsports: ein Krebsüberlebender, der die Tour de France von 1999 bis 2005 gewann. Den Großteil dieser Zeit kam er mit Doping durch, bestand Hunderte Tests und griff jeden an, der ihn beschuldigte. 2012 bewies jedoch eine ausführliche Untersuchung, dass sein Team eines der ausgeklügeltsten Dopingprogramme im Sport betrieben hatte, mit leistungssteigernden Mitteln und Bluttransfusionen. Armstrong wurden alle sieben Titel aberkannt, und ein paar Monate später packte er in einem berühmten Fernsehinterview aus. Der Skandal beschädigte den Ruf des ganzen Sports, auch weil viele seiner Konkurrenten ebenfalls gedopt hatten. Heute müssen Athleten täglich ihren Aufenthaltsort melden, damit Kontrolleure unangekündigt auftauchen können. Das Ziel sind faire Bedingungen, auch wenn nur wenige Experten glauben, dass Doping sich in Luft aufgelöst hat.",
+"tasks": [
+{
+"q": 1,
+"p": "How did Armstrong get away with doping for so long?",
+"h": "to get away with, tests",
+"kw": [
+"tests",
+"attack"
+],
+"n": "He passed hundreds of tests thanks to a sophisticated programme, and he attacked anyone who accused him, so people were afraid to speak out.",
+"x": "„thanks to“ = dank. „speak out“ = sich öffentlich äußern."
+},
+{
+"q": 1,
+"p": "What happened after the investigation in 2012?",
+"h": "to be stripped of, to come clean",
+"kw": [
+"stripped",
+"came clean"
+],
+"n": "He was stripped of all seven Tour de France titles, and a few months later he came clean in a TV interview.",
+"x": "Passiv „was stripped of“ – der Titel kommt mit „of“."
+},
+{
+"q": 1,
+"p": "Do you think doping will ever disappear from professional sport? Why (not)?",
+"h": "a level playing field",
+"kw": [
+"level playing field",
+"money"
+],
+"n": "I doubt it. As long as there's so much money involved, some athletes will try to cheat, but strict testing can at least create a more level playing field.",
+"x": "„I doubt it“ ist eine elegante Kurzantwort. „as long as“ = solange."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Die Hochzeitsplanung",
+"v": [
+{
+"t": "to be on the same page",
+"m": "auf einer Wellenlänge sein, sich einig sein",
+"y": "Redewendung",
+"e": "Make sure you're on the same page about the budget.",
+"d": "Stellt sicher, dass ihr euch beim Budget einig seid."
+},
+{
+"t": "to go over budget",
+"m": "das Budget überschreiten",
+"y": "Fachbegriff",
+"e": "Most couples go over budget.",
+"d": "Die meisten Paare überschreiten ihr Budget."
+},
+{
+"t": "to delegate",
+"m": "delegieren, abgeben",
+"y": "gehoben",
+"e": "Delegate small tasks to your friends.",
+"d": "Gib kleine Aufgaben an deine Freunde ab."
+},
+{
+"t": "to get cold feet",
+"m": "kalte Füße bekommen",
+"y": "Redewendung",
+"e": "He's not getting cold feet, he's just nervous.",
+"d": "Er bekommt keine kalten Füße, er ist nur nervös."
+},
+{
+"t": "a last-minute hitch",
+"m": "ein Problem in letzter Minute",
+"y": "Umgangssprache",
+"e": "Despite a last-minute hitch, the day was perfect.",
+"d": "Trotz eines Problems in letzter Minute war der Tag perfekt."
+},
+{
+"t": "to be over the moon",
+"m": "überglücklich sein",
+"y": "Redewendung",
+"e": "We were over the moon when she said yes.",
+"d": "Wir waren überglücklich, als sie Ja sagte."
+}
+],
+"text": "Planning a wedding is like running a small project, and the first rule is to make sure both partners [[are on the same page]]. Before booking anything, agree on three things: the number of guests, the overall budget and what matters most to you. Couples who skip this step almost always [[go over budget]], because every supplier has an 'optional extra'. The second rule: [[delegate]]. Friends and family usually want to help, whether that means building a playlist or collecting the cake. Expect at least one [[last-minute hitch]] – a missing suit, rain on an outdoor ceremony or a supplier who cancels – and decide in advance not to let it spoil the day. Being nervous is normal and doesn't mean you're [[getting cold feet]]. On the day itself, put your phone away. Most couples say afterwards that they were [[over the moon]], and that the small problems didn't matter at all. {{Break the ice}} between the two families early.",
+"de": "Eine Hochzeit zu planen ist wie ein kleines Projekt zu leiten, und die erste Regel ist, sicherzustellen, dass beide Partner sich einig sind. Bevor ihr irgendetwas bucht, einigt euch auf drei Dinge: die Gästezahl, das Gesamtbudget und was euch am wichtigsten ist. Paare, die diesen Schritt überspringen, überschreiten fast immer ihr Budget, weil jeder Dienstleister ein „optionales Extra“ hat. Die zweite Regel: Delegieren. Freunde und Familie wollen meist helfen, ob das bedeutet, eine Playlist zu erstellen oder die Torte abzuholen. Rechnet mit mindestens einem Problem in letzter Minute – ein fehlender Anzug, Regen bei der Trauung im Freien oder ein Dienstleister, der absagt – und beschließt vorher, euch den Tag davon nicht verderben zu lassen. Nervös zu sein ist normal und heißt nicht, dass man kalte Füße bekommt. Am Tag selbst: Handy weg. Die meisten Paare sagen hinterher, dass sie überglücklich waren und die kleinen Probleme gar keine Rolle spielten. Brecht früh das Eis zwischen den beiden Familien.",
+"tasks": [
+{
+"p": "Bevor wir etwas buchen, sollten wir uns einig sein.",
+"h": "to be on the same page",
+"a": [
+"Before we book anything, we should be on the same page.",
+"We should be on the same page before we book anything.",
+"Before booking anything, we should be on the same page."
+],
+"n": "We should make sure we're on the same page before we book anything.",
+"x": "Nach „before“ steht kein „will“. „make sure“ macht den Satz natürlicher."
+},
+{
+"p": "Die meisten Paare überschreiten ihr Budget.",
+"h": "to go over budget",
+"a": [
+"Most couples go over budget.",
+"Most couples go over their budget.",
+"Most of the couples go over budget."
+],
+"n": "Most couples end up going over budget.",
+"x": "„most couples“ ohne „of the“, wenn allgemein gemeint. „end up + -ing“ = am Ende etwas tun."
+},
+{
+"p": "Wir waren überglücklich, als sie Ja gesagt hat.",
+"h": "to be over the moon",
+"a": [
+"We were over the moon when she said yes.",
+"We were over the moon when she said 'yes'.",
+"We were over the moon when she said yes!"
+],
+"n": "We were over the moon when she said yes.",
+"x": "Im Englischen Simple Past für ein abgeschlossenes Ereignis („said“), kein Present Perfect."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Die Geschichte von Minecraft",
+"v": [
+{
+"t": "a side project",
+"m": "ein Nebenprojekt",
+"y": "Fachbegriff",
+"e": "Minecraft started as a side project.",
+"d": "Minecraft begann als Nebenprojekt."
+},
+{
+"t": "to take off",
+"m": "durchstarten, abheben (Erfolg)",
+"y": "Umgangssprache",
+"e": "The game took off thanks to YouTube.",
+"d": "Das Spiel startete dank YouTube durch."
+},
+{
+"t": "word of mouth",
+"m": "Mundpropaganda",
+"y": "Fachbegriff",
+"e": "It spread purely by word of mouth.",
+"d": "Es verbreitete sich nur durch Mundpropaganda."
+},
+{
+"t": "to sell out",
+"m": "sich verkaufen, verkaufen (Firma)",
+"y": "Umgangssprache",
+"e": "Fans accused him of selling out.",
+"d": "Fans warfen ihm vor, sich verkauft zu haben."
+},
+{
+"t": "open-ended",
+"m": "offen, ohne festes Ende",
+"y": "gehoben",
+"e": "The game is completely open-ended.",
+"d": "Das Spiel ist völlig offen."
+},
+{
+"t": "to strike gold",
+"m": "einen Volltreffer landen, auf eine Goldader stoßen",
+"y": "Redewendung",
+"e": "With his first game he struck gold.",
+"d": "Mit seinem ersten Spiel landete er einen Volltreffer."
+}
+],
+"text": "In 2009, the Swedish programmer Markus Persson released an early version of a game he had built as [[a side project]] in his spare time. It had no story, no goal and simple blocky graphics. Yet Minecraft's [[open-ended]] world, where players could build anything they imagined, turned out to be irresistible. With no marketing budget at all, the game spread through [[word of mouth]] and countless YouTube videos, and it [[took off]] in a way nobody had predicted. Persson had [[struck gold]]. In 2014, he sold his company to Microsoft for 2.5 billion dollars; some fans accused him of [[selling out]], while he admitted that the fame had become too much for him. Today Minecraft is the best-selling video game of all time, used in schools to teach coding and teamwork. Not bad for something that started as {{a hidden gem}} for a few hundred players.",
+"de": "2009 veröffentlichte der schwedische Programmierer Markus Persson eine frühe Version eines Spiels, das er in seiner Freizeit als Nebenprojekt gebaut hatte. Es hatte keine Geschichte, kein Ziel und simple klotzige Grafik. Doch die offene Welt von Minecraft, in der Spieler alles bauen konnten, was sie sich vorstellten, erwies sich als unwiderstehlich. Ganz ohne Marketingbudget verbreitete sich das Spiel durch Mundpropaganda und unzählige YouTube-Videos, und es startete auf eine Weise durch, die niemand vorhergesagt hatte. Persson hatte einen Volltreffer gelandet. 2014 verkaufte er seine Firma für 2,5 Milliarden Dollar an Microsoft; einige Fans warfen ihm vor, sich verkauft zu haben, während er zugab, dass ihm der Ruhm zu viel geworden war. Heute ist Minecraft das meistverkaufte Videospiel aller Zeiten und wird in Schulen genutzt, um Programmieren und Teamarbeit zu lehren. Nicht schlecht für etwas, das als Geheimtipp für ein paar Hundert Spieler begann.",
+"tasks": [
+{
+"p": "Das Spiel verbreitete sich nur durch Mundpropaganda.",
+"h": "word of mouth",
+"a": [
+"The game spread purely by word of mouth.",
+"The game spread only by word of mouth.",
+"The game spread only through word of mouth.",
+"The game spread purely through word of mouth."
+],
+"n": "The game spread purely by word of mouth.",
+"x": "„by word of mouth“ ist die feste Wendung. „purely“ klingt eleganter als „only“."
+},
+{
+"p": "Mit seinem ersten Spiel landete er einen Volltreffer.",
+"h": "to strike gold – strike ist unregelmäßig",
+"a": [
+"With his first game he struck gold.",
+"He struck gold with his first game.",
+"With his very first game he struck gold."
+],
+"n": "He struck gold with his very first game.",
+"x": "„strike – struck – struck“. „very first“ betont: gleich das allererste."
+},
+{
+"p": "Einige Fans warfen ihm vor, sich verkauft zu haben.",
+"h": "to accuse someone of + -ing",
+"a": [
+"Some fans accused him of selling out.",
+"Some fans accused him of having sold out."
+],
+"n": "Some fans accused him of selling out.",
+"x": "„accuse someone OF + -ing“. Das deutsche „vorwerfen“ hat eine andere Struktur – Achtung!"
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Die Mondlandung und der Kalte Krieg",
+"v": [
+{
+"t": "to be neck and neck",
+"m": "Kopf an Kopf liegen",
+"y": "Redewendung",
+"e": "The two superpowers were neck and neck.",
+"d": "Die beiden Supermächte lagen Kopf an Kopf."
+},
+{
+"t": "to raise the stakes",
+"m": "den Einsatz erhöhen",
+"y": "Redewendung",
+"e": "Sputnik raised the stakes dramatically.",
+"d": "Sputnik erhöhte den Einsatz dramatisch."
+},
+{
+"t": "to pull out all the stops",
+"m": "alle Register ziehen",
+"y": "Redewendung",
+"e": "NASA pulled out all the stops.",
+"d": "Die NASA zog alle Register."
+},
+{
+"t": "a propaganda coup",
+"m": "ein Propagandaerfolg",
+"y": "Fachbegriff",
+"e": "The first satellite was a huge propaganda coup.",
+"d": "Der erste Satellit war ein riesiger Propagandaerfolg."
+},
+{
+"t": "to fall behind",
+"m": "ins Hintertreffen geraten",
+"y": "Umgangssprache",
+"e": "The Soviets fell behind in the late sixties.",
+"d": "Die Sowjets gerieten Ende der Sechziger ins Hintertreffen."
+},
+{
+"t": "to capture the imagination",
+"m": "die Fantasie beflügeln",
+"y": "gehoben",
+"e": "The landing captured the imagination of millions.",
+"d": "Die Landung beflügelte die Fantasie von Millionen."
+}
+],
+"text": "When the Soviet Union launched Sputnik in 1957, Americans were shocked. The tiny satellite was [[a propaganda coup]] that suggested communist science was ahead. Four years later, Yuri Gagarin became the first human in space, and the United States seemed to [[fall behind]] again. President Kennedy responded by [[raising the stakes]]: America would land a man on the Moon before the end of the decade. For a few years the two rivals were [[neck and neck]], but NASA [[pulled out all the stops]], employing 400,000 people at its peak. On 20 July 1969, Neil Armstrong stepped onto the Moon while around 600 million people watched live. The landing [[captured the imagination]] of the world and, in Cold War terms, settled the space race. Having spent around 25 billion dollars, the US proved that money can achieve the impossible. Some still claim NASA {{got away with}} a fake, but the evidence is overwhelming.",
+"de": "Als die Sowjetunion 1957 Sputnik startete, waren die Amerikaner geschockt. Der winzige Satellit war ein Propagandaerfolg, der nahelegte, dass die kommunistische Wissenschaft vorn lag. Vier Jahre später wurde Juri Gagarin der erste Mensch im All, und die Vereinigten Staaten schienen erneut ins Hintertreffen zu geraten. Präsident Kennedy reagierte, indem er den Einsatz erhöhte: Amerika würde vor Ende des Jahrzehnts einen Menschen auf dem Mond landen. Ein paar Jahre lang lagen die beiden Rivalen Kopf an Kopf, aber die NASA zog alle Register und beschäftigte in der Spitze 400.000 Menschen. Am 20. Juli 1969 betrat Neil Armstrong den Mond, während rund 600 Millionen Menschen live zusahen. Die Landung beflügelte die Fantasie der Welt und entschied, in der Logik des Kalten Krieges, den Wettlauf ins All. Nachdem sie rund 25 Milliarden Dollar ausgegeben hatten, bewiesen die USA, dass Geld das Unmögliche schaffen kann. Manche behaupten bis heute, die NASA sei mit einer Fälschung durchgekommen, doch die Beweise sind erdrückend.",
+"tasks": [
+{
+"p": "Die NASA zog alle Register.",
+"h": "to pull out all the stops",
+"a": [
+"NASA pulled out all the stops.",
+"The NASA pulled out all the stops."
+],
+"n": "NASA pulled out all the stops.",
+"x": "Abkürzungen, die man als Wort spricht (NASA, NATO), stehen ohne Artikel."
+},
+{
+"p": "Die beiden Länder lagen jahrelang Kopf an Kopf.",
+"h": "to be neck and neck",
+"a": [
+"The two countries were neck and neck for years.",
+"For years the two countries were neck and neck.",
+"The two countries were neck and neck for years on end."
+],
+"n": "For years, the two countries were neck and neck.",
+"x": "„for years“ = jahrelang. Ohne Artikel vor „years“."
+},
+{
+"p": "Nachdem er die Rede gehört hatte, wollte er Astronaut werden.",
+"h": "Partizipialsatz (Wiederholung L31): Having + Partizip",
+"a": [
+"Having heard the speech, he wanted to become an astronaut.",
+"After he had heard the speech, he wanted to become an astronaut.",
+"After hearing the speech, he wanted to become an astronaut."
+],
+"n": "Having heard the speech, he wanted to become an astronaut.",
+"x": "„become“ = werden (nicht „get“). „become an astronaut“ mit Artikel vor Berufen!"
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Verhandeln wie ein Profi",
+"v": [
+{
+"t": "to drive a hard bargain",
+"m": "hart verhandeln",
+"y": "Redewendung",
+"e": "Our supplier drives a hard bargain.",
+"d": "Unser Lieferant verhandelt hart."
+},
+{
+"t": "common ground",
+"m": "eine gemeinsame Basis",
+"y": "gehoben",
+"e": "Look for common ground first.",
+"d": "Such zuerst nach einer gemeinsamen Basis."
+},
+{
+"t": "to meet someone halfway",
+"m": "jemandem entgegenkommen",
+"y": "Redewendung",
+"e": "Can you meet me halfway on the price?",
+"d": "Können Sie mir beim Preis entgegenkommen?"
+},
+{
+"t": "to anchor",
+"m": "einen Ankerwert setzen",
+"y": "Fachbegriff",
+"e": "The first number anchors the whole negotiation.",
+"d": "Die erste Zahl setzt den Anker für die ganze Verhandlung."
+},
+{
+"t": "a fallback option",
+"m": "eine Rückfalloption",
+"y": "Fachbegriff",
+"e": "Always have a fallback option.",
+"d": "Hab immer eine Rückfalloption."
+},
+{
+"t": "to call someone's bluff",
+"m": "jemanden beim Wort nehmen, jemandes Bluff aufdecken",
+"y": "Redewendung",
+"e": "She called his bluff and he backed down.",
+"d": "Sie nahm ihn beim Wort, und er gab nach."
+}
+],
+"text": "Whether you are discussing a salary or buying a car, a few principles make negotiations easier. First, know your [[fallback option]]: what will you do if there is no deal? The better your alternative, the more confidently you can negotiate. Second, think about who says the first number. Research shows that the opening offer tends to [[anchor]] the whole discussion, so if you know the market well, it can pay to go first. Third, don't treat the other side as an enemy. Even people who [[drive a hard bargain]] want a solution, and finding [[common ground]] early creates trust. If you get stuck, propose a trade instead of simply asking: 'If you can deliver faster, I can [[meet you halfway]] on the price.' Finally, stay calm when someone threatens to walk away; sometimes the best response is to [[call their bluff]]. Above all, don't {{turn a blind eye to}} the details in the contract.",
+"de": "Ob man über ein Gehalt spricht oder ein Auto kauft – ein paar Grundsätze machen Verhandlungen leichter. Erstens: Kenne deine Rückfalloption. Was tust du, wenn es keine Einigung gibt? Je besser deine Alternative, desto selbstbewusster kannst du verhandeln. Zweitens: Denk darüber nach, wer die erste Zahl nennt. Forschung zeigt, dass das Eröffnungsangebot tendenziell den Anker für die ganze Diskussion setzt; wenn du den Markt gut kennst, kann es sich also lohnen, anzufangen. Drittens: Behandle die Gegenseite nicht als Feind. Selbst Leute, die hart verhandeln, wollen eine Lösung, und früh eine gemeinsame Basis zu finden, schafft Vertrauen. Wenn du feststeckst, schlag einen Tausch vor, statt einfach zu fordern: „Wenn Sie schneller liefern können, komme ich Ihnen beim Preis entgegen.“ Und schließlich: Bleib ruhig, wenn jemand droht, das Gespräch abzubrechen; manchmal ist die beste Antwort, ihn beim Wort zu nehmen. Vor allem: Sieh bei den Details im Vertrag nicht weg.",
+"tasks": [
+{
+"q": 1,
+"p": "Why is it important to know your fallback option?",
+"h": "a fallback option",
+"kw": [
+"fallback",
+"alternative",
+"confident"
+],
+"n": "Because the better your alternative is, the more confidently you can negotiate – you don't need the deal at any price.",
+"x": "„the + Komparativ …, the + Komparativ“ = je … desto. Sehr elegante Struktur."
+},
+{
+"q": 1,
+"p": "Should you say the first number in a negotiation? Explain.",
+"h": "to anchor",
+"kw": [
+"anchor",
+"market"
+],
+"n": "It depends. The first offer tends to anchor the discussion, so if you know the market well, it can pay to go first.",
+"x": "„It depends“ ist eine typische, natürliche Einleitung. „it can pay to …“ = es kann sich lohnen."
+},
+{
+"q": 1,
+"p": "How would you negotiate the allowance for your temporary role? Use at least two new expressions.",
+"h": "common ground, meet halfway",
+"kw": [
+"common ground",
+"halfway"
+],
+"n": "I'd start by finding common ground: we both want the project to succeed. Then I'd mention the collective agreement and suggest a trade – if they can't pay the full difference, maybe they could meet me halfway with a car allowance.",
+"x": "Konditional „I'd start by + -ing“. „collective agreement“ = Tarifvertrag."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Nachtzüge sind zurück",
+"v": [
+{
+"t": "to make a comeback",
+"m": "ein Comeback feiern",
+"y": "Redewendung",
+"e": "Night trains are making a comeback.",
+"d": "Nachtzüge feiern ein Comeback."
+},
+{
+"t": "carbon footprint",
+"m": "CO₂-Fußabdruck",
+"y": "Fachbegriff",
+"e": "A train has a much smaller carbon footprint.",
+"d": "Ein Zug hat einen viel kleineren CO₂-Fußabdruck."
+},
+{
+"t": "to doze off",
+"m": "eindösen",
+"y": "Umgangssprache",
+"e": "I dozed off somewhere near Salzburg.",
+"d": "Irgendwo bei Salzburg bin ich eingedöst."
+},
+{
+"t": "to be well worth it",
+"m": "sich absolut lohnen",
+"y": "Redewendung",
+"e": "The upgrade to a sleeper was well worth it.",
+"d": "Das Upgrade auf ein Schlafabteil hat sich absolut gelohnt."
+},
+{
+"t": "cramped",
+"m": "beengt, eng",
+"y": "gehoben",
+"e": "The couchettes are a bit cramped.",
+"d": "Die Liegewagen sind etwas beengt."
+},
+{
+"t": "to phase out",
+"m": "auslaufen lassen, schrittweise abschaffen",
+"y": "Fachbegriff",
+"e": "Many routes were phased out in the 2000s.",
+"d": "Viele Strecken wurden in den 2000ern abgeschafft."
+}
+],
+"text": "Twenty years ago, European railways [[phased out]] most of their night trains, arguing that cheap flights had made them unprofitable. Today, they are [[making a comeback]]. Austria's Nightjet network now connects cities such as Vienna, Hamburg, Paris and Rome, and new private operators have entered the market. The main reason is climate change: a night train has a far smaller [[carbon footprint]] than a plane, and you save a hotel night as well. The experience is mixed. Six-person couchettes can feel [[cramped]], and delays are common. But there is something magical about falling asleep in Germany and waking up in Italy. On my trip from Düsseldorf to Vienna, I [[dozed off]] after a glass of wine and woke up to snowy mountains. The private compartment cost extra, but it was [[well worth it]]. Sometimes travelling {{at your own pace}} means travelling while you sleep.",
+"de": "Vor zwanzig Jahren schafften Europas Bahnen die meisten Nachtzüge ab, mit dem Argument, Billigflüge hätten sie unrentabel gemacht. Heute feiern sie ein Comeback. Österreichs Nightjet-Netz verbindet inzwischen Städte wie Wien, Hamburg, Paris und Rom, und neue private Anbieter sind in den Markt eingestiegen. Der Hauptgrund ist der Klimawandel: Ein Nachtzug hat einen viel kleineren CO₂-Fußabdruck als ein Flugzeug, und man spart zusätzlich eine Hotelnacht. Das Erlebnis ist gemischt. Sechser-Liegewagen können sich beengt anfühlen, und Verspätungen sind häufig. Aber es hat etwas Magisches, in Deutschland einzuschlafen und in Italien aufzuwachen. Auf meiner Fahrt von Düsseldorf nach Wien dämmerte ich nach einem Glas Wein ein und wachte vor verschneiten Bergen auf. Das Privatabteil kostete extra, aber es hat sich absolut gelohnt. Manchmal heißt Reisen im eigenen Tempo, im Schlaf zu reisen.",
+"tasks": [
+{
+"p": "Nachtzüge feiern ein Comeback.",
+"h": "to make a comeback – Verlaufsform",
+"a": [
+"Night trains are making a comeback.",
+"Sleeper trains are making a comeback."
+],
+"n": "Night trains are making a comeback.",
+"x": "Verlaufsform, weil es eine aktuelle Entwicklung ist („are making“)."
+},
+{
+"p": "Ich bin irgendwo bei Salzburg eingedöst.",
+"h": "to doze off",
+"a": [
+"I dozed off somewhere near Salzburg.",
+"I dozed off somewhere around Salzburg."
+],
+"n": "I dozed off somewhere near Salzburg.",
+"x": "„near“ = in der Nähe von. „bei“ nie mit „by“ übersetzen, wenn ein Ort gemeint ist."
+},
+{
+"p": "Das Privatabteil war teurer, aber es hat sich absolut gelohnt.",
+"h": "to be well worth it",
+"a": [
+"The private compartment was more expensive, but it was well worth it.",
+"The private compartment cost more, but it was well worth it.",
+"The private compartment was more expensive but well worth it."
+],
+"n": "The private compartment cost extra, but it was well worth it.",
+"x": "„it was worth it“ – nie „it has paid off“ in diesem Sinne. „well“ verstärkt."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Die Psychologie der Fans",
+"v": [
+{
+"t": "to be a die-hard fan",
+"m": "ein eingefleischter Fan sein",
+"y": "Umgangssprache",
+"e": "My dad is a die-hard Gladbach fan.",
+"d": "Mein Vater ist eingefleischter Gladbach-Fan."
+},
+{
+"t": "to bask in reflected glory",
+"m": "sich im Glanz anderer sonnen",
+"y": "Redewendung",
+"e": "After a win, fans bask in reflected glory.",
+"d": "Nach einem Sieg sonnen sich Fans im Glanz ihres Teams."
+},
+{
+"t": "a sense of belonging",
+"m": "ein Zugehörigkeitsgefühl",
+"y": "gehoben",
+"e": "The stadium gives people a sense of belonging.",
+"d": "Das Stadion gibt den Menschen ein Zugehörigkeitsgefühl."
+},
+{
+"t": "to distance oneself from",
+"m": "sich distanzieren von",
+"y": "gehoben",
+"e": "After a defeat, some fans distance themselves from the team.",
+"d": "Nach einer Niederlage distanzieren sich manche Fans vom Team."
+},
+{
+"t": "through thick and thin",
+"m": "durch dick und dünn",
+"y": "Redewendung",
+"e": "Real fans stick with their club through thick and thin.",
+"d": "Echte Fans halten durch dick und dünn zu ihrem Verein."
+},
+{
+"t": "to be part and parcel of",
+"m": "fester Bestandteil sein von",
+"y": "Redewendung",
+"e": "Disappointment is part and parcel of being a fan.",
+"d": "Enttäuschung gehört zum Fansein einfach dazu."
+}
+],
+"text": "Why do millions of people suffer every weekend for a team they don't play for? Psychologists have studied this for decades. One finding is that fans [[bask in reflected glory]]: after a win, students in a famous American study were more likely to wear their university's shirt and to say 'we won' rather than 'they won'. After a defeat, many [[distanced themselves from]] the team and said 'they lost'. [[Die-hard fans]] are different. For them, the club is part of their identity, and supporting it [[through thick and thin]] gives them [[a sense of belonging]] that is hard to find elsewhere: the same seats, the same songs, the same friends for twenty years. Losing [[is part and parcel of]] that experience; it even makes rare victories feel more special. Anyone who has stood in the Nordkurve after a late winner knows the feeling. Over the years, the club becomes a kind of family, even when the team {{falls behind}} in the table.",
+"de": "Warum leiden Millionen Menschen jedes Wochenende für eine Mannschaft, in der sie nicht spielen? Psychologen untersuchen das seit Jahrzehnten. Ein Befund ist, dass sich Fans im Glanz anderer sonnen: Nach einem Sieg trugen Studenten in einer berühmten amerikanischen Studie häufiger das Shirt ihrer Uni und sagten eher „wir haben gewonnen“ als „sie haben gewonnen“. Nach einer Niederlage distanzierten sich viele vom Team und sagten „sie haben verloren“. Eingefleischte Fans sind anders. Für sie ist der Verein Teil ihrer Identität, und ihn durch dick und dünn zu unterstützen, gibt ihnen ein Zugehörigkeitsgefühl, das anderswo schwer zu finden ist: dieselben Plätze, dieselben Lieder, dieselben Freunde seit zwanzig Jahren. Verlieren gehört zu diesem Erlebnis einfach dazu; es macht seltene Siege sogar besonders. Wer schon mal nach einem späten Siegtor in der Nordkurve stand, kennt das Gefühl. Mit den Jahren wird der Verein zu einer Art Familie, auch wenn das Team in der Tabelle ins Hintertreffen gerät.",
+"tasks": [
+{
+"q": 1,
+"p": "What does 'basking in reflected glory' mean? Use the study as an example.",
+"h": "to bask in reflected glory",
+"kw": [
+"reflected glory",
+"we won"
+],
+"n": "It means feeling proud of someone else's success. In the study, students wore their university shirts and said 'we won' after a victory.",
+"x": "„someone else's“ – das Genitiv-s hängt an „else“."
+},
+{
+"q": 1,
+"p": "How are die-hard fans different from other fans?",
+"h": "through thick and thin, identity",
+"kw": [
+"thick and thin",
+"identity"
+],
+"n": "Die-hard fans don't distance themselves after defeats. The club is part of their identity, so they support it through thick and thin.",
+"x": "Kontraste: „Unlike other fans, die-hard fans …“ wäre eine elegante Alternative."
+},
+{
+"q": 1,
+"p": "Describe your best moment as a Gladbach fan.",
+"h": "a sense of belonging, over the moon (L35)",
+"kw": [
+"stadium",
+"felt"
+],
+"n": "My best moment was a late winner in the Nordkurve. Everyone around me was hugging strangers, and I felt a real sense of belonging – I was over the moon.",
+"x": "„a late winner“ = ein spätes Siegtor. Gefühle in der Vergangenheit mit „felt“."
+}
+]
+}
 ]
