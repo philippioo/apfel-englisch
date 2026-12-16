@@ -1,0 +1,859 @@
+[
+{
+"topic": "Geschichte",
+"title": "Der Buchdruck verändert alles",
+"v": [
+{
+"t": "to herald",
+"m": "einläuten, ankündigen",
+"y": "gehoben",
+"e": "The printing press heralded a new era.",
+"d": "Der Buchdruck läutete eine neue Ära ein."
+},
+{
+"t": "to churn out",
+"m": "am laufenden Band produzieren",
+"y": "Umgangssprache",
+"e": "Printers churned out thousands of pamphlets.",
+"d": "Drucker produzierten Tausende Flugschriften am laufenden Band."
+},
+{
+"t": "to undermine",
+"m": "untergraben",
+"y": "gehoben",
+"e": "Cheap books undermined the Church's authority.",
+"d": "Billige Bücher untergruben die Autorität der Kirche."
+},
+{
+"t": "to have a monopoly on",
+"m": "ein Monopol haben auf",
+"y": "Fachbegriff",
+"e": "Monks had a monopoly on knowledge.",
+"d": "Mönche hatten ein Monopol auf Wissen."
+},
+{
+"t": "unprecedented",
+"m": "beispiellos",
+"y": "gehoben",
+"e": "Ideas spread at an unprecedented speed.",
+"d": "Ideen verbreiteten sich in beispiellosem Tempo."
+},
+{
+"t": "to fan the flames",
+"m": "Öl ins Feuer gießen",
+"y": "Redewendung",
+"e": "Pamphlets fanned the flames of conflict.",
+"d": "Flugschriften gossen Öl ins Feuer des Konflikts."
+}
+],
+"text": "Before Johannes Gutenberg built his printing press in Mainz around 1450, a single book had to be copied by hand, which could take a monk over a year. Books were rare and expensive, and the Church effectively [[had a monopoly on]] written knowledge. Gutenberg's invention [[heralded]] a revolution. Within fifty years, European printers had [[churned out]] around twenty million books, and ideas began to travel at [[unprecedented]] speed. When Martin Luther published his criticism of the Church in 1517, printers turned it into cheap pamphlets that spread across Germany in weeks. These texts [[undermined]] the authority of Rome and [[fanned the flames]] of the Reformation, which eventually led to decades of religious war. Historians often compare the printing press to the internet: both made information accessible to ordinary people, and both were blamed for spreading chaos and false claims. Once again, a technology had {{tipped the balance}} of power – and those who {{hung on to}} the old order could not stop it.",
+"de": "Bevor Johannes Gutenberg um 1450 in Mainz seine Druckerpresse baute, musste jedes einzelne Buch von Hand abgeschrieben werden, was einen Mönch über ein Jahr kosten konnte. Bücher waren selten und teuer, und die Kirche hatte faktisch ein Monopol auf geschriebenes Wissen. Gutenbergs Erfindung läutete eine Revolution ein. Innerhalb von fünfzig Jahren hatten europäische Drucker rund zwanzig Millionen Bücher am laufenden Band produziert, und Ideen begannen, sich in beispiellosem Tempo zu verbreiten. Als Martin Luther 1517 seine Kritik an der Kirche veröffentlichte, machten Drucker daraus billige Flugschriften, die sich in Wochen über Deutschland verbreiteten. Diese Texte untergruben die Autorität Roms und gossen Öl ins Feuer der Reformation, die schließlich zu jahrzehntelangen Religionskriegen führte. Historiker vergleichen die Druckerpresse oft mit dem Internet: Beide machten Informationen für normale Menschen zugänglich, und beiden wurde vorgeworfen, Chaos und falsche Behauptungen zu verbreiten. Wieder einmal hatte eine Technologie das Machtgleichgewicht verschoben – und wer an der alten Ordnung festhielt, konnte sie nicht aufhalten.",
+"tasks": [
+{
+"p": "Innerhalb von fünfzig Jahren hatten die Drucker Millionen Bücher produziert.",
+"h": "Plusquamperfekt; to churn out",
+"a": [
+"Within fifty years, printers had churned out millions of books.",
+"Within fifty years the printers had churned out millions of books.",
+"Within fifty years, printers had produced millions of books."
+],
+"n": "Within fifty years, printers had churned out millions of books.",
+"x": "„within“ = innerhalb von (Zeit). „millions OF books“ – ohne Zahl davor mit „of“."
+},
+{
+"p": "Ideen verbreiteten sich in beispiellosem Tempo.",
+"h": "unprecedented – at … speed",
+"a": [
+"Ideas spread at unprecedented speed.",
+"Ideas spread at an unprecedented speed.",
+"Ideas spread at an unprecedented pace."
+],
+"n": "Ideas spread at an unprecedented speed.",
+"x": "„at a … speed/pace“. „spread – spread – spread“ ist unregelmäßig."
+},
+{
+"p": "Kaum war das Buch gedruckt, wurde es schon verboten.",
+"h": "Inversion: Hardly had … when …",
+"a": [
+"Hardly had the book been printed when it was banned.",
+"No sooner had the book been printed than it was banned.",
+"Scarcely had the book been printed when it was banned."
+],
+"n": "Hardly had the book been printed when it was banned.",
+"x": "C1-Inversion: „Hardly had … when …“ oder „No sooner had … than …“ – nie „than“ mit „hardly“."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Aktien vs. Sparbuch",
+"v": [
+{
+"t": "compound interest",
+"m": "Zinseszins",
+"y": "Fachbegriff",
+"e": "Compound interest is the eighth wonder of the world.",
+"d": "Der Zinseszins ist das achte Weltwunder."
+},
+{
+"t": "to weather a storm",
+"m": "einen Sturm überstehen",
+"y": "Redewendung",
+"e": "Patient investors weathered the storm.",
+"d": "Geduldige Anleger überstanden den Sturm."
+},
+{
+"t": "to diversify",
+"m": "streuen, diversifizieren",
+"y": "Fachbegriff",
+"e": "An ETF lets you diversify cheaply.",
+"d": "Ein ETF erlaubt dir, günstig zu streuen."
+},
+{
+"t": "to time the market",
+"m": "den richtigen Zeitpunkt am Markt erwischen",
+"y": "Fachbegriff",
+"e": "Nobody can reliably time the market.",
+"d": "Niemand kann zuverlässig den richtigen Einstiegszeitpunkt erwischen."
+},
+{
+"t": "to panic-sell",
+"m": "in Panik verkaufen",
+"y": "Umgangssprache",
+"e": "Many people panic-sold in March 2020.",
+"d": "Viele verkauften im März 2020 in Panik."
+},
+{
+"t": "in the long run",
+"m": "auf lange Sicht",
+"y": "Redewendung",
+"e": "In the long run, shares have beaten savings accounts.",
+"d": "Auf lange Sicht haben Aktien Sparbücher geschlagen."
+}
+],
+"text": "Germans are famous for loving their savings accounts. Yet with interest rates often below inflation, money in such accounts loses value {{in real terms}}. Historically, a broad global share index has returned around seven percent a year [[in the long run]]. Thanks to [[compound interest]], that difference becomes enormous: 200 euros a month over thirty years could grow to roughly 240,000 euros in shares, compared with about 90,000 in a typical savings account. Many beginners therefore choose an ETF, a fund that tracks an index and lets them [[diversify]] across thousands of companies at low cost. The catch is volatility. In 2008 and again in March 2020, markets crashed, and many investors [[panic-sold]] at the worst possible moment. Those who stayed calm [[weathered the storm]] and recovered within a few years. Experts agree that nobody can reliably [[time the market]]. This is not financial advice, but a simple rule applies: only invest money you won't need for at least ten years, and keep an emergency fund as a {{safety net}}.",
+"de": "Die Deutschen sind berühmt dafür, ihr Sparbuch zu lieben. Doch mit Zinsen, die oft unter der Inflation liegen, verliert Geld auf solchen Konten real an Wert. Historisch hat ein breiter weltweiter Aktienindex auf lange Sicht rund sieben Prozent pro Jahr eingebracht. Dank des Zinseszinses wird dieser Unterschied enorm: 200 Euro im Monat über dreißig Jahre könnten in Aktien auf rund 240.000 Euro wachsen, verglichen mit etwa 90.000 auf einem typischen Sparkonto. Viele Einsteiger wählen deshalb einen ETF, einen Fonds, der einen Index abbildet und es ihnen ermöglicht, kostengünstig über Tausende Unternehmen zu streuen. Der Haken ist die Schwankung. 2008 und erneut im März 2020 stürzten die Märkte ab, und viele Anleger verkauften im schlechtesten Moment in Panik. Wer ruhig blieb, überstand den Sturm und erholte sich innerhalb weniger Jahre. Experten sind sich einig, dass niemand zuverlässig den richtigen Zeitpunkt erwischen kann. Das ist keine Anlageberatung, aber eine einfache Regel gilt: Investiere nur Geld, das du mindestens zehn Jahre nicht brauchst, und halte einen Notgroschen als Sicherheitsnetz.",
+"tasks": [
+{
+"q": 1,
+"p": "What role does compound interest play in long-term investing?",
+"h": "compound interest, in the long run",
+"kw": [
+"compound interest",
+"grow"
+],
+"n": "Compound interest means you earn returns on your returns, so small monthly amounts can grow enormously in the long run.",
+"x": "„returns on your returns“ erklärt den Zinseszins knapp."
+},
+{
+"q": 1,
+"p": "Why is panic-selling usually a bad idea?",
+"h": "to panic-sell, to weather the storm",
+"kw": [
+"worst",
+"recover"
+],
+"n": "Because you usually sell at the worst possible moment and lock in your losses. Investors who weathered the storm recovered within a few years.",
+"x": "„lock in losses“ = Verluste realisieren."
+},
+{
+"q": 1,
+"p": "What should someone sort out before they start investing in an ETF?",
+"h": "emergency fund, debts, safety net",
+"kw": [
+"emergency fund",
+"debt"
+],
+"n": "First they should pay off expensive debts and build an emergency fund. Only money they won't need for at least ten years should go into an ETF.",
+"x": "„pay off debts“ = Schulden tilgen. Schritt für Schritt mit „First … Only …“."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Eine Safari in Tansania",
+"v": [
+{
+"t": "to catch a glimpse of",
+"m": "einen Blick erhaschen auf",
+"y": "gehoben",
+"e": "We caught a glimpse of a leopard.",
+"d": "Wir erhaschten einen Blick auf einen Leoparden."
+},
+{
+"t": "awe-inspiring",
+"m": "ehrfurchtgebietend",
+"y": "gehoben",
+"e": "The migration is an awe-inspiring sight.",
+"d": "Die Tierwanderung ist ein ehrfurchtgebietender Anblick."
+},
+{
+"t": "to keep one's distance",
+"m": "Abstand halten",
+"y": "Umgangssprache",
+"e": "Guides keep their distance from the animals.",
+"d": "Guides halten Abstand zu den Tieren."
+},
+{
+"t": "to come face to face with",
+"m": "Auge in Auge stehen mit",
+"y": "Redewendung",
+"e": "We came face to face with an elephant.",
+"d": "Wir standen Auge in Auge mit einem Elefanten."
+},
+{
+"t": "to strike lucky",
+"m": "Glück haben",
+"y": "Umgangssprache",
+"e": "On the last day we struck lucky.",
+"d": "Am letzten Tag hatten wir Glück."
+},
+{
+"t": "a once-in-a-lifetime experience",
+"m": "ein einmaliges Erlebnis",
+"y": "Redewendung",
+"e": "It was a once-in-a-lifetime experience.",
+"d": "Es war ein einmaliges Erlebnis."
+}
+],
+"text": "At half past five, our jeep left the camp in the Serengeti. The guide warned us that animals don't follow a timetable; some visitors spend days without seeing a single big cat. For the first hour we only [[caught a glimpse of]] a few gazelles. Then, around a bend, we suddenly [[came face to face with]] an elephant family crossing the track. Our guide switched off the engine and [[kept his distance]] – 'They have right of way,' he whispered. Later that week we [[struck lucky]]: a lioness was hunting near the river, and we watched in silence as she moved through the grass. The highlight, though, was the great migration, an [[awe-inspiring]] river crossing of thousands of wildebeest. Safaris aren't cheap, and you have to {{fork out}} for park fees and guides. But for us, it was [[a once-in-a-lifetime experience]] that put every zoo {{to shame}}.",
+"de": "Um halb sechs verließ unser Jeep das Camp in der Serengeti. Der Guide warnte uns, dass Tiere keinem Fahrplan folgen; manche Besucher verbringen Tage, ohne eine einzige Großkatze zu sehen. In der ersten Stunde erhaschten wir nur einen Blick auf ein paar Gazellen. Dann, hinter einer Kurve, standen wir plötzlich Auge in Auge mit einer Elefantenfamilie, die den Weg überquerte. Unser Guide stellte den Motor ab und hielt Abstand – „Sie haben Vorfahrt“, flüsterte er. Später in der Woche hatten wir Glück: Eine Löwin jagte in der Nähe des Flusses, und wir sahen schweigend zu, wie sie sich durchs Gras bewegte. Der Höhepunkt war jedoch die große Tierwanderung, eine ehrfurchtgebietende Flussüberquerung Tausender Gnus. Safaris sind nicht billig, und man muss für Parkgebühren und Guides blechen. Aber für uns war es ein einmaliges Erlebnis, das jeden Zoo in den Schatten stellte.",
+"tasks": [
+{
+"p": "Hinter einer Kurve standen wir plötzlich Auge in Auge mit einem Elefanten.",
+"h": "to come face to face with",
+"a": [
+"Around a bend, we suddenly came face to face with an elephant.",
+"Round a bend we suddenly came face to face with an elephant.",
+"Behind a bend, we suddenly came face to face with an elephant."
+],
+"n": "Around a bend, we suddenly came face to face with an elephant.",
+"x": "„around/round a bend“ = hinter einer Kurve (wörtlich: um eine Kurve herum)."
+},
+{
+"p": "Wir sahen schweigend zu, wie die Löwin jagte.",
+"h": "watch + Objekt + -ing; in silence",
+"a": [
+"We watched in silence as the lioness hunted.",
+"We watched the lioness hunting in silence.",
+"We silently watched the lioness hunt.",
+"We watched in silence as the lioness was hunting."
+],
+"n": "We watched in silence as the lioness hunted.",
+"x": "„watch someone do/doing“ oder „watch as …“ – nie „watch how“ für einen Vorgang."
+},
+{
+"p": "Es war ein Erlebnis, das man nur einmal im Leben hat.",
+"h": "a once-in-a-lifetime experience",
+"a": [
+"It was a once-in-a-lifetime experience.",
+"It was truly a once-in-a-lifetime experience."
+],
+"n": "It was a once-in-a-lifetime experience.",
+"x": "Mehrteilige Adjektive vor Nomen werden mit Bindestrichen verbunden."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Die Olympischen Spiele: Kosten und Nutzen",
+"v": [
+{
+"t": "a white elephant",
+"m": "ein teures, nutzloses Prestigeobjekt",
+"y": "Redewendung",
+"e": "Many Olympic stadiums became white elephants.",
+"d": "Viele Olympiastadien wurden zu teuren Ruinen."
+},
+{
+"t": "to spiral",
+"m": "(Kosten) ausufern",
+"y": "Fachbegriff",
+"e": "Costs spiralled to four times the budget.",
+"d": "Die Kosten stiegen auf das Vierfache des Budgets."
+},
+{
+"t": "to foot the bill",
+"m": "die Rechnung bezahlen",
+"y": "Redewendung",
+"e": "Taxpayers had to foot the bill.",
+"d": "Die Steuerzahler mussten die Rechnung bezahlen."
+},
+{
+"t": "a legacy",
+"m": "ein Vermächtnis, Erbe",
+"y": "gehoben",
+"e": "London promised a lasting legacy.",
+"d": "London versprach ein bleibendes Vermächtnis."
+},
+{
+"t": "to outweigh",
+"m": "überwiegen",
+"y": "gehoben",
+"e": "The costs outweighed the benefits.",
+"d": "Die Kosten überwogen den Nutzen."
+},
+{
+"t": "to pull out of",
+"m": "sich zurückziehen aus",
+"y": "Umgangssprache",
+"e": "Hamburg pulled out of the bidding.",
+"d": "Hamburg zog sich aus der Bewerbung zurück."
+}
+],
+"text": "Hosting the Olympic Games is supposed to bring prestige, tourists and investment. In practice, costs almost always [[spiral]]. A study by Oxford University found that every Games since 1960 has gone over budget, on average by more than 150 percent. Athens 2004 is a cautionary tale: several of its venues quickly became [[white elephants]], decaying because nobody needed them afterwards, and Greek taxpayers had to [[foot the bill]] during the financial crisis. London 2012 did better, turning its Olympic Park into housing and parks – a genuine [[legacy]]. Still, many economists argue that the costs [[outweigh]] the benefits for most cities. Voters seem to agree: Hamburg, Munich and Boston all [[pulled out of]] the bidding after referendums. The IOC has reacted by promising cheaper Games with existing venues. Whether that {{reins in}} costs remains to be seen, but cities are no longer willing to {{bear the brunt}} for two weeks of glory.",
+"de": "Olympische Spiele auszurichten, soll Prestige, Touristen und Investitionen bringen. In der Praxis ufern die Kosten fast immer aus. Eine Studie der Universität Oxford ergab, dass alle Spiele seit 1960 das Budget überschritten haben, im Schnitt um mehr als 150 Prozent. Athen 2004 ist ein warnendes Beispiel: Mehrere Austragungsstätten wurden schnell zu teuren Ruinen, die verfielen, weil sie danach niemand brauchte, und die griechischen Steuerzahler mussten während der Finanzkrise die Rechnung bezahlen. London 2012 machte es besser und verwandelte seinen Olympiapark in Wohnungen und Parks – ein echtes Vermächtnis. Trotzdem argumentieren viele Ökonomen, dass für die meisten Städte die Kosten den Nutzen überwiegen. Die Wähler scheinen zuzustimmen: Hamburg, München und Boston zogen sich nach Volksabstimmungen aus der Bewerbung zurück. Das IOC hat reagiert und günstigere Spiele mit bestehenden Sportstätten versprochen. Ob das die Kosten zügelt, bleibt abzuwarten, aber Städte sind nicht mehr bereit, für zwei Wochen Ruhm die Hauptlast zu tragen.",
+"tasks": [
+{
+"q": 1,
+"p": "What is a 'white elephant'? Give an example from the text.",
+"h": "a white elephant, Athens",
+"kw": [
+"Athens",
+"nobody",
+"expensive"
+],
+"n": "It's something that cost a lot of money but is useless afterwards. Several venues in Athens became white elephants because nobody needed them after 2004.",
+"x": "„cost“ bleibt im Past unverändert: cost – cost – cost."
+},
+{
+"q": 1,
+"p": "Why did cities like Hamburg pull out of the bidding?",
+"h": "to pull out of, referendum, to outweigh",
+"kw": [
+"referendum",
+"costs"
+],
+"n": "Because voters rejected the plans in referendums. They believed the costs would outweigh the benefits and that taxpayers would have to foot the bill.",
+"x": "„reject“ = ablehnen. „would have to“ – Konditional in der Vergangenheit."
+},
+{
+"q": 1,
+"p": "Should Germany bid for the Olympics again? Argue for or against.",
+"h": "a legacy, to foot the bill",
+"kw": [
+"legacy",
+"cost"
+],
+"n": "I'd argue against it, unless the Games used existing venues only. Otherwise there's a real risk that taxpayers foot the bill for stadiums that become white elephants instead of a lasting legacy.",
+"x": "„unless“ = es sei denn. „I'd argue for/against“ = ich würde dafür/dagegen argumentieren."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Nachbarschaftsstreit",
+"v": [
+{
+"t": "to fall on deaf ears",
+"m": "auf taube Ohren stoßen",
+"y": "Redewendung",
+"e": "My complaints fell on deaf ears.",
+"d": "Meine Beschwerden stießen auf taube Ohren."
+},
+{
+"t": "to bite one's tongue",
+"m": "sich auf die Zunge beißen",
+"y": "Redewendung",
+"e": "I had to bite my tongue.",
+"d": "Ich musste mir auf die Zunge beißen."
+},
+{
+"t": "to trim",
+"m": "stutzen, zurückschneiden",
+"y": "Umgangssprache",
+"e": "He trims the hedge twice a year.",
+"d": "Er schneidet die Hecke zweimal im Jahr."
+},
+{
+"t": "a mediator",
+"m": "ein Schlichter, Mediator",
+"y": "Fachbegriff",
+"e": "They agreed to see a mediator.",
+"d": "Sie stimmten zu, einen Mediator aufzusuchen."
+},
+{
+"t": "to bury the hatchet",
+"m": "das Kriegsbeil begraben",
+"y": "Redewendung",
+"e": "In the end they buried the hatchet.",
+"d": "Am Ende begruben sie das Kriegsbeil."
+},
+{
+"t": "a sore point",
+"m": "ein wunder Punkt",
+"y": "Redewendung",
+"e": "The hedge is still a sore point.",
+"d": "Die Hecke ist immer noch ein wunder Punkt."
+}
+],
+"text": "It started with a hedge. Mr Becker's conifers had grown so tall that they blocked the afternoon sun in the Schmidts' garden. A polite request [[fell on deaf ears]], a second one less polite, and soon the two families {{were at loggerheads}}. Mrs Schmidt admits she often had to [[bite her tongue]] when she met him in the street. Within a year, the dispute had {{escalated}}: anonymous notes, complaints about parking, even a letter from a lawyer. Neighbour disputes are surprisingly common in Germany, and many end up in court, where they cost thousands and rarely make anyone happier. The Schmidts eventually suggested [[a mediator]]. In two sessions, both sides finally explained what really bothered them, and Mr Becker agreed to [[trim]] the hedge twice a year. They have [[buried the hatchet]], although the parking situation is still [[a sore point]]. As the mediator put it, being right matters less than being able to {{clear the air}} without {{holding a grudge}}.",
+"de": "Es fing mit einer Hecke an. Herrn Beckers Koniferen waren so hoch gewachsen, dass sie die Nachmittagssonne im Garten der Schmidts blockierten. Eine höfliche Bitte wurde ignoriert, eine zweite weniger höfliche, und bald lagen sich die beiden Familien in den Haaren. Frau Schmidt gibt zu, dass sie sich oft auf die Zunge beißen musste, wenn sie ihm auf der Straße begegnete. Innerhalb eines Jahres war der Streit eskaliert: anonyme Zettel, Beschwerden übers Parken, sogar ein Anwaltsschreiben. Nachbarschaftsstreits sind in Deutschland überraschend häufig, und viele landen vor Gericht, wo sie Tausende kosten und selten jemanden glücklicher machen. Die Schmidts schlugen schließlich einen Mediator vor. In zwei Sitzungen erklärten beide Seiten endlich, was sie wirklich störte, und Herr Becker willigte ein, die Hecke zweimal im Jahr zu schneiden. Sie haben das Kriegsbeil begraben, auch wenn die Parksituation immer noch ein wunder Punkt ist. Wie der Mediator es formulierte: Recht zu haben ist weniger wichtig, als die Sache klären zu können, ohne nachtragend zu sein.",
+"tasks": [
+{
+"p": "Die beiden Familien liegen sich seit Jahren in den Haaren.",
+"h": "to be at loggerheads (Wiederholung L8) – Present Perfect + for",
+"a": [
+"The two families have been at loggerheads for years.",
+"Both families have been at loggerheads for years.",
+"The two families have been at loggerheads with each other for years."
+],
+"n": "The two families have been at loggerheads for years.",
+"x": "„seit Jahren“ + bis heute → Present Perfect („have been“) + „for years“. Nie Present Simple!"
+},
+{
+"p": "Ich musste mir auf die Zunge beißen.",
+"h": "to bite one's tongue",
+"a": [
+"I had to bite my tongue.",
+"I had to bite my tongue!"
+],
+"n": "I had to bite my tongue.",
+"x": "Possessivpronomen statt Artikel bei Körperteilen: „my tongue“, nicht „the tongue“."
+},
+{
+"p": "Am Ende haben sie das Kriegsbeil begraben.",
+"h": "to bury the hatchet",
+"a": [
+"In the end, they buried the hatchet.",
+"In the end they buried the hatchet.",
+"Eventually they buried the hatchet.",
+"In the end, they've buried the hatchet."
+],
+"n": "In the end, they buried the hatchet.",
+"x": "„in the end“ = schließlich, am Ende. „at the end“ = am Ende (eines Zeitraums/Orts)."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Spieleentwicklung: Crunch",
+"v": [
+{
+"t": "crunch",
+"m": "Crunch (extreme Überstunden vor dem Release)",
+"y": "Fachbegriff",
+"e": "The studio was accused of crunch.",
+"d": "Dem Studio wurde Crunch vorgeworfen."
+},
+{
+"t": "to come at a cost",
+"m": "seinen Preis haben",
+"y": "Redewendung",
+"e": "That polish came at a cost.",
+"d": "Dieser Feinschliff hatte seinen Preis."
+},
+{
+"t": "to meet a deadline",
+"m": "eine Frist einhalten",
+"y": "Fachbegriff",
+"e": "We worked all weekend to meet the deadline.",
+"d": "Wir haben das ganze Wochenende gearbeitet, um die Frist einzuhalten."
+},
+{
+"t": "to rush out",
+"m": "überstürzt herausbringen",
+"y": "Umgangssprache",
+"e": "The game was rushed out for Christmas.",
+"d": "Das Spiel wurde für Weihnachten überstürzt herausgebracht."
+},
+{
+"t": "to win over",
+"m": "für sich gewinnen, überzeugen",
+"y": "Umgangssprache",
+"e": "The update won over the critics.",
+"d": "Das Update überzeugte die Kritiker."
+},
+{
+"t": "to take a toll on",
+"m": "zusetzen, seinen Tribut fordern",
+"y": "Redewendung",
+"e": "Crunch takes a toll on developers' health.",
+"d": "Crunch setzt der Gesundheit der Entwickler zu."
+}
+],
+"text": "Behind many celebrated games lies an ugly practice known as [[crunch]]: weeks or months of sixty- to eighty-hour working weeks before a release. Rockstar's Red Dead Redemption 2 was praised for its incredible detail, but reports later revealed that this polish [[came at a cost]]. Crunch [[takes a heavy toll on]] developers' health and families, and many leave the industry by their mid-thirties. Paradoxically, crunch doesn't guarantee quality. Cyberpunk 2077 was [[rushed out]] in 2020 despite years of overtime, and it was so full of bugs on older consoles that Sony removed it from its store. The studio had {{cut corners}} on testing to [[meet the deadline]]. To its credit, it {{bounced back}}: after two years of patches and an expansion, the game finally [[won over]] critics. More and more developers are now unionising, and some studios have introduced four-day weeks. Players can help, too, by accepting delays rather than demanding games {{at someone's beck and call}}.",
+"de": "Hinter vielen gefeierten Spielen steckt eine hässliche Praxis namens Crunch: Wochen oder Monate mit 60- bis 80-Stunden-Wochen vor einem Release. Rockstars Red Dead Redemption 2 wurde für seine unglaublichen Details gelobt, doch Berichte zeigten später, dass dieser Feinschliff seinen Preis hatte. Crunch setzt der Gesundheit und den Familien der Entwickler stark zu, und viele verlassen die Branche bis Mitte dreißig. Paradoxerweise garantiert Crunch keine Qualität. Cyberpunk 2077 wurde 2020 trotz jahrelanger Überstunden überstürzt herausgebracht und war auf älteren Konsolen so voller Bugs, dass Sony es aus seinem Store nahm. Das Studio hatte beim Testen gespart, um die Deadline zu halten. Man muss ihm zugutehalten, dass es sich erholte: Nach zwei Jahren Patches und einer Erweiterung überzeugte das Spiel schließlich die Kritiker. Immer mehr Entwickler organisieren sich nun gewerkschaftlich, und manche Studios haben Vier-Tage-Wochen eingeführt. Auch Spieler können helfen, indem sie Verschiebungen akzeptieren, statt Spiele auf Abruf zu verlangen.",
+"tasks": [
+{
+"q": 1,
+"p": "Why didn't crunch guarantee quality in the case of Cyberpunk 2077?",
+"h": "to rush out, to cut corners",
+"kw": [
+"rushed",
+"bugs",
+"testing"
+],
+"n": "Because the game was rushed out to meet the deadline. The studio cut corners on testing, so it was full of bugs despite years of overtime.",
+"x": "„despite years of overtime“ – nach „despite“ ein Nomen, kein Satz."
+},
+{
+"q": 1,
+"p": "How does crunch take a toll on developers?",
+"h": "to take a toll on, health, families",
+"kw": [
+"health",
+"famil",
+"leave"
+],
+"n": "It damages their health and family life, and many developers burn out and leave the industry by their mid-thirties.",
+"x": "„by their mid-thirties“ = bis Mitte dreißig. „burn out“ als Verb."
+},
+{
+"q": 1,
+"p": "Would you rather wait longer for a game or get it on time with bugs? Why?",
+"h": "to come at a cost, to bounce back",
+"kw": [
+"wait",
+"bugs"
+],
+"n": "I'd rather wait. A rushed game might bounce back eventually, but the first impression matters, and I don't want developers' health to be the price.",
+"x": "„would rather + Infinitiv“; „the first impression matters“ = der erste Eindruck zählt."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Die Industrielle Revolution",
+"v": [
+{
+"t": "to usher in",
+"m": "einläuten, einleiten",
+"y": "gehoben",
+"e": "The steam engine ushered in a new age.",
+"d": "Die Dampfmaschine leitete ein neues Zeitalter ein."
+},
+{
+"t": "squalid",
+"m": "elend, verwahrlost",
+"y": "gehoben",
+"e": "Workers lived in squalid conditions.",
+"d": "Arbeiter lebten unter elenden Bedingungen."
+},
+{
+"t": "to toil",
+"m": "schuften",
+"y": "gehoben",
+"e": "Children toiled in the mills for twelve hours.",
+"d": "Kinder schufteten zwölf Stunden in den Fabriken."
+},
+{
+"t": "in search of",
+"m": "auf der Suche nach",
+"y": "gehoben",
+"e": "They moved to the city in search of work.",
+"d": "Sie zogen auf der Suche nach Arbeit in die Stadt."
+},
+{
+"t": "life expectancy",
+"m": "Lebenserwartung",
+"y": "Fachbegriff",
+"e": "Life expectancy has risen sharply.",
+"d": "Die Lebenserwartung ist stark gestiegen."
+},
+{
+"t": "a trade union",
+"m": "eine Gewerkschaft",
+"y": "Fachbegriff",
+"e": "She joined a trade union.",
+"d": "Sie trat einer Gewerkschaft bei."
+}
+],
+"text": "Few developments have changed daily life as profoundly as the Industrial Revolution. Starting in Britain around 1760, machines powered by water and later by steam [[ushered in]] an age of mass production. Textile mills could now produce in a day what had taken weavers weeks. Millions of people {{flocked to}} cities like Manchester [[in search of]] work, but what awaited them was often grim. Families lived in [[squalid]], overcrowded housing without clean water, and children as young as six [[toiled]] in factories and mines for twelve hours a day. [[Life expectancy]] in industrial towns fell below thirty. Yet the revolution also {{paved the way for}} modern prosperity: railways, cheaper goods and, eventually, laws limiting working hours. Workers organised the first [[trade unions]], risking their jobs to demand change. In that sense, industrialisation was {{a double-edged sword}} – a {{watershed moment}} that brought both misery and progress. Today's debates about AI and jobs sound remarkably similar.",
+"de": "Wenige Entwicklungen haben den Alltag so tiefgreifend verändert wie die Industrielle Revolution. Ab etwa 1760 in Großbritannien leiteten Maschinen, angetrieben von Wasser und später von Dampf, ein Zeitalter der Massenproduktion ein. Textilfabriken konnten jetzt an einem Tag herstellen, wofür Weber Wochen gebraucht hatten. Millionen Menschen strömten auf der Suche nach Arbeit in Städte wie Manchester, doch was sie erwartete, war oft trostlos. Familien lebten in elenden, überfüllten Unterkünften ohne sauberes Wasser, und Kinder ab sechs Jahren schufteten zwölf Stunden am Tag in Fabriken und Bergwerken. Die Lebenserwartung in Industriestädten sank unter dreißig. Doch die Revolution ebnete auch den Weg für modernen Wohlstand: Eisenbahnen, günstigere Waren und schließlich Gesetze, die die Arbeitszeit begrenzten. Arbeiter gründeten die ersten Gewerkschaften und riskierten ihre Jobs, um Veränderungen zu fordern. In diesem Sinne war die Industrialisierung ein zweischneidiges Schwert – eine Zäsur, die sowohl Elend als auch Fortschritt brachte. Heutige Debatten über KI und Arbeitsplätze klingen bemerkenswert ähnlich.",
+"tasks": [
+{
+"p": "Millionen Menschen strömten auf der Suche nach Arbeit in die Städte.",
+"h": "to flock to (Wiederholung L7); in search of",
+"a": [
+"Millions of people flocked to the cities in search of work.",
+"Millions of people flocked to cities in search of work.",
+"Millions flocked to the cities in search of work."
+],
+"n": "Millions of people flocked to the cities in search of work.",
+"x": "„in search of“ = auf der Suche nach. „work“ ist unzählbar – kein „a work“."
+},
+{
+"p": "Was sie erwartete, war oft trostlos.",
+"h": "What-Cleft (L55)",
+"a": [
+"What awaited them was often grim.",
+"What awaited them was often bleak.",
+"What was waiting for them was often grim."
+],
+"n": "What awaited them was often grim.",
+"x": "„await“ ist gehoben und braucht kein „for“; „wait FOR“ dagegen schon."
+},
+{
+"p": "Die Gewerkschaften ebneten den Weg für kürzere Arbeitszeiten.",
+"h": "to pave the way for (Wiederholung L19)",
+"a": [
+"The unions paved the way for shorter working hours.",
+"Trade unions paved the way for shorter working hours.",
+"Unions paved the way for shorter working hours."
+],
+"n": "Trade unions paved the way for shorter working hours.",
+"x": "Britisch „trade union“, amerikanisch „labor union“. „working hours“ = Arbeitszeit."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Lieferketten und der Suezkanal",
+"v": [
+{
+"t": "a bottleneck",
+"m": "ein Engpass",
+"y": "Fachbegriff",
+"e": "The canal is a global bottleneck.",
+"d": "Der Kanal ist ein weltweiter Engpass."
+},
+{
+"t": "to grind to a halt",
+"m": "zum Stillstand kommen",
+"y": "Redewendung",
+"e": "Global trade ground to a halt.",
+"d": "Der Welthandel kam zum Stillstand."
+},
+{
+"t": "to reverberate",
+"m": "nachhallen, sich auswirken",
+"y": "gehoben",
+"e": "The effects reverberated for months.",
+"d": "Die Auswirkungen hallten monatelang nach."
+},
+{
+"t": "just-in-time",
+"m": "bedarfsgerecht, ohne Lager (Just-in-time)",
+"y": "Fachbegriff",
+"e": "Just-in-time production has no buffer.",
+"d": "Just-in-time-Produktion hat keinen Puffer."
+},
+{
+"t": "to stockpile",
+"m": "Vorräte anlegen, horten",
+"y": "Fachbegriff",
+"e": "Companies began to stockpile chips.",
+"d": "Firmen begannen, Chips zu horten."
+},
+{
+"t": "to expose weaknesses",
+"m": "Schwächen offenlegen",
+"y": "gehoben",
+"e": "The crisis exposed weaknesses in the system.",
+"d": "Die Krise legte Schwächen im System offen."
+}
+],
+"text": "In March 2021, the container ship Ever Given got stuck in the Suez Canal for six days. Around twelve percent of world trade passes through this narrow [[bottleneck]], so more than 400 ships were soon waiting, and part of global shipping [[ground to a halt]]. The effects [[reverberated]] for months: containers ended up in the wrong ports, prices rose, and factories in Europe waited for parts. The incident [[exposed weaknesses]] that the pandemic had already revealed. For decades, companies had relied on [[just-in-time]] production, keeping almost no stock and ordering parts only when needed. It was efficient and cheap – until something went wrong. Car manufacturers, for instance, had to stop production because a few cheap chips were missing. Since then, many firms have started to [[stockpile]] critical components and to find suppliers closer to home. This makes products slightly more expensive, but, much like a {{safety net}}, resilience has a price that is {{well worth it}}.",
+"de": "Im März 2021 steckte das Containerschiff Ever Given sechs Tage im Suezkanal fest. Rund zwölf Prozent des Welthandels laufen durch diesen schmalen Engpass, sodass bald über 400 Schiffe warteten und ein Teil der weltweiten Schifffahrt zum Stillstand kam. Die Auswirkungen hallten monatelang nach: Container landeten in den falschen Häfen, Preise stiegen, und Fabriken in Europa warteten auf Teile. Der Vorfall legte Schwächen offen, die die Pandemie bereits gezeigt hatte. Jahrzehntelang hatten Unternehmen auf Just-in-time-Produktion gesetzt, kaum Lagerbestände gehalten und Teile erst bestellt, wenn sie gebraucht wurden. Es war effizient und billig – bis etwas schiefging. Autohersteller zum Beispiel mussten die Produktion stoppen, weil ein paar billige Chips fehlten. Seitdem haben viele Firmen begonnen, kritische Bauteile zu horten und Lieferanten näher an der Heimat zu suchen. Das macht Produkte etwas teurer, aber wie ein Sicherheitsnetz hat Widerstandsfähigkeit einen Preis, der sich absolut lohnt.",
+"tasks": [
+{
+"q": 1,
+"p": "Why did one stuck ship affect the whole world?",
+"h": "a bottleneck, to grind to a halt",
+"kw": [
+"bottleneck",
+"trade",
+"ships"
+],
+"n": "Because the Suez Canal is a bottleneck for about twelve percent of world trade. Hundreds of ships had to wait, and part of global shipping ground to a halt.",
+"x": "„had to wait“ – Vergangenheit von „must“."
+},
+{
+"q": 1,
+"p": "What is just-in-time production, and what is its weakness?",
+"h": "just-in-time, buffer, stock",
+"kw": [
+"stock",
+"needed"
+],
+"n": "Companies keep almost no stock and order parts only when they need them. It's cheap, but there's no buffer, so a single delay can stop production.",
+"x": "„a single delay“ = eine einzige Verzögerung – betont, wie wenig nötig ist."
+},
+{
+"q": 1,
+"p": "Have supply problems ever affected your work or daily life? Describe it.",
+"h": "to expose weaknesses, to stockpile",
+"kw": [
+"wait",
+"delay"
+],
+"n": "Yes, in 2021 I had to wait months for a new laptop because of the chip shortage. At work, some spare parts were delayed too, so we started to stockpile the most important ones.",
+"x": "„chip shortage“ = Chipmangel. „spare parts“ = Ersatzteile."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Die Transsibirische Eisenbahn – ein Traum mit Hindernissen",
+"v": [
+{
+"t": "to while away",
+"m": "(Zeit) vertreiben",
+"y": "gehoben",
+"e": "We whiled away the hours playing cards.",
+"d": "Wir vertrieben uns die Stunden mit Kartenspielen."
+},
+{
+"t": "monotonous",
+"m": "eintönig",
+"y": "gehoben",
+"e": "The landscape can be monotonous.",
+"d": "Die Landschaft kann eintönig sein."
+},
+{
+"t": "sooner or later",
+"m": "früher oder später",
+"y": "Redewendung",
+"e": "Sooner or later, everyone gets tired.",
+"d": "Früher oder später wird jeder müde."
+},
+{
+"t": "to put something on hold",
+"m": "etwas auf Eis legen",
+"y": "Redewendung",
+"e": "I've put the trip on hold.",
+"d": "Ich habe die Reise auf Eis gelegt."
+},
+{
+"t": "a bucket list",
+"m": "eine Löffelliste (Dinge, die man im Leben tun will)",
+"y": "Umgangssprache",
+"e": "The trip is on my bucket list.",
+"d": "Die Reise steht auf meiner Löffelliste."
+},
+{
+"t": "to be off-limits",
+"m": "tabu, nicht zugänglich sein",
+"y": "Umgangssprache",
+"e": "The route is currently off-limits for most travellers.",
+"d": "Die Strecke ist für die meisten Reisenden derzeit tabu."
+}
+],
+"text": "For decades, the Trans-Siberian Railway was at the top of many travellers' [[bucket lists]]. The journey from Moscow to Vladivostok covers more than 9,000 kilometres and seven time zones. Those who did it describe a strange rhythm: days of birch forests that can feel [[monotonous]], interrupted by brief stops where locals sell dumplings on the platform. Passengers [[while away]] the hours with tea, books and card games, and [[sooner or later]] someone {{strikes up a conversation}}, even without a common language. Since 2022, however, the route has been [[off-limits]] for most Western travellers because of the war in Ukraine and sanctions. Many have [[put]] their dreams [[on hold]] or switched to alternatives, such as the long train journeys through Central Asia or Canada's transcontinental line. It's a reminder that travel is never just about places; politics can {{set off}} or stop a journey as quickly as weather. For now, Iceland or Japan may be the more {{otherworldly}} – and accessible – choice.",
+"de": "Jahrzehntelang stand die Transsibirische Eisenbahn ganz oben auf der Löffelliste vieler Reisender. Die Fahrt von Moskau nach Wladiwostok umfasst mehr als 9.000 Kilometer und sieben Zeitzonen. Wer sie gemacht hat, beschreibt einen seltsamen Rhythmus: Tage voller Birkenwälder, die eintönig wirken können, unterbrochen von kurzen Halten, an denen Einheimische auf dem Bahnsteig Teigtaschen verkaufen. Die Fahrgäste vertreiben sich die Stunden mit Tee, Büchern und Kartenspielen, und früher oder später fängt jemand ein Gespräch an, selbst ohne gemeinsame Sprache. Seit 2022 ist die Strecke jedoch für die meisten westlichen Reisenden wegen des Kriegs in der Ukraine und der Sanktionen tabu. Viele haben ihre Träume auf Eis gelegt oder sind auf Alternativen umgestiegen, etwa die langen Zugreisen durch Zentralasien oder Kanadas transkontinentale Strecke. Es erinnert daran, dass Reisen nie nur mit Orten zu tun hat; Politik kann eine Reise so schnell beginnen oder stoppen lassen wie das Wetter. Vorerst sind Island oder Japan vielleicht die überirdischere – und zugänglichere – Wahl.",
+"tasks": [
+{
+"p": "Wir haben uns die Stunden mit Kartenspielen vertrieben.",
+"h": "to while away + -ing",
+"a": [
+"We whiled away the hours playing cards.",
+"We whiled away the hours by playing cards.",
+"We whiled the hours away playing cards."
+],
+"n": "We whiled away the hours playing cards.",
+"x": "„while away the time + -ing“ – das -ing beschreibt, womit."
+},
+{
+"p": "Ich habe die Reise vorerst auf Eis gelegt.",
+"h": "to put something on hold – for now",
+"a": [
+"I've put the trip on hold for now.",
+"I have put the trip on hold for now.",
+"For now, I've put the trip on hold.",
+"I've put the journey on hold for now."
+],
+"n": "I've put the trip on hold for now.",
+"x": "Present Perfect, weil die Entscheidung bis jetzt gilt. „for now“ = vorerst."
+},
+{
+"p": "Die Reise steht ganz oben auf meiner Löffelliste.",
+"h": "a bucket list – at the top of",
+"a": [
+"The trip is at the top of my bucket list.",
+"The journey is at the top of my bucket list.",
+"This trip is at the top of my bucket list."
+],
+"n": "The trip is at the top of my bucket list.",
+"x": "„at the top of“ = ganz oben auf. Ursprung: „kick the bucket“ = den Löffel abgeben."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Der Videoschiedsrichter",
+"v": [
+{
+"t": "to overturn a decision",
+"m": "eine Entscheidung zurücknehmen",
+"y": "Fachbegriff",
+"e": "VAR overturned the penalty decision.",
+"d": "Der VAR nahm die Elfmeterentscheidung zurück."
+},
+{
+"t": "to kill the atmosphere",
+"m": "die Stimmung zerstören",
+"y": "Umgangssprache",
+"e": "Long VAR checks kill the atmosphere.",
+"d": "Lange VAR-Checks zerstören die Stimmung."
+},
+{
+"t": "a clear and obvious error",
+"m": "ein klarer und offensichtlicher Fehler",
+"y": "Fachbegriff",
+"e": "VAR should only step in for a clear and obvious error.",
+"d": "Der VAR soll nur bei klaren und offensichtlichen Fehlern eingreifen."
+},
+{
+"t": "to split hairs",
+"m": "Haarspalterei betreiben",
+"y": "Redewendung",
+"e": "Millimetre offsides are just splitting hairs.",
+"d": "Millimeter-Abseits ist reine Haarspalterei."
+},
+{
+"t": "to be a bone of contention",
+"m": "ein Zankapfel sein",
+"y": "Redewendung",
+"e": "Handball rules remain a bone of contention.",
+"d": "Die Handspielregeln bleiben ein Zankapfel."
+},
+{
+"t": "to err on the side of caution",
+"m": "lieber auf Nummer sicher gehen",
+"y": "Redewendung",
+"e": "Referees err on the side of caution.",
+"d": "Schiedsrichter gehen lieber auf Nummer sicher."
+}
+],
+"text": "When the video assistant referee was introduced in the Bundesliga in 2017, the promise was simple: fewer injustices. VAR would only step in in the case of [[a clear and obvious error]]. Statistics suggest that it has worked to some extent; the number of wrong key decisions has fallen significantly. Yet few innovations have been such [[a bone of contention]]. Fans complain that long checks [[kill the atmosphere]]: you celebrate a goal, then wait three minutes, unsure whether it counts. Offside decisions measured in millimetres feel like [[splitting hairs]], and handball rules seem to change every season. Critics also say referees on the pitch have become hesitant, [[erring on the side of caution]] and leaving decisions to the screen. In some cases, VAR has even [[overturned decisions]] that were arguably correct. Supporters counter that fairness matters more than flow. Perhaps the solution lies in more transparency, as in rugby, where fans can hear the referees' discussion. Until then, the debate will {{flare up}} every weekend – and fans will {{dwell on}} every decision.",
+"de": "Als der Videoschiedsrichter 2017 in der Bundesliga eingeführt wurde, war das Versprechen einfach: weniger Ungerechtigkeiten. Der VAR sollte nur bei klaren und offensichtlichen Fehlern eingreifen. Statistiken deuten darauf hin, dass das bis zu einem gewissen Grad funktioniert hat; die Zahl falscher Schlüsselentscheidungen ist deutlich gesunken. Doch wenige Neuerungen waren ein solcher Zankapfel. Fans beklagen, dass lange Checks die Stimmung zerstören: Man bejubelt ein Tor und wartet dann drei Minuten, unsicher, ob es zählt. Abseitsentscheidungen im Millimeterbereich wirken wie Haarspalterei, und die Handspielregeln scheinen sich jede Saison zu ändern. Kritiker sagen außerdem, die Schiedsrichter auf dem Platz seien zögerlich geworden, gingen lieber auf Nummer sicher und überließen Entscheidungen dem Bildschirm. In manchen Fällen hat der VAR sogar Entscheidungen zurückgenommen, die wohl richtig waren. Befürworter halten dagegen, dass Fairness wichtiger ist als Spielfluss. Vielleicht liegt die Lösung in mehr Transparenz, wie im Rugby, wo Fans die Diskussion der Schiedsrichter hören können. Bis dahin wird die Debatte jedes Wochenende aufflammen – und Fans werden über jede Entscheidung grübeln.",
+"tasks": [
+{
+"q": 1,
+"p": "Why do many fans dislike VAR despite fewer wrong decisions?",
+"h": "to kill the atmosphere, to split hairs",
+"kw": [
+"atmosphere",
+"wait"
+],
+"n": "Because long checks kill the atmosphere – you can't celebrate a goal properly – and millimetre offside decisions feel like splitting hairs.",
+"x": "„despite fewer wrong decisions“ – Nomen nach „despite“."
+},
+{
+"q": 1,
+"p": "What does it mean that referees 'err on the side of caution'?",
+"h": "to err on the side of caution, hesitant",
+"kw": [
+"caution",
+"screen",
+"decision"
+],
+"n": "It means they play it safe: instead of making a clear decision themselves, they hesitate and leave it to the VAR screen.",
+"x": "„play it safe“ ist ein lockeres Synonym."
+},
+{
+"q": 1,
+"p": "How would you improve VAR?",
+"h": "transparency, a clear and obvious error",
+"kw": [
+"transparen",
+"faster",
+"clear"
+],
+"n": "I'd make it more transparent, like in rugby, so that fans can hear the discussion. I'd also set a time limit and only check clear and obvious errors, not millimetres.",
+"x": "Konditional „I'd make … I'd also …“ für Vorschläge."
+}
+]
+}
+]
