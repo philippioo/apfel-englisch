@@ -1,0 +1,862 @@
+[
+{
+"topic": "Alltag",
+"title": "Empezar de cero",
+"v": [
+{
+"t": "hacer borrón y cuenta nueva",
+"m": "einen Schlussstrich ziehen, neu anfangen",
+"y": "Redewendung",
+"e": "Decidió hacer borrón y cuenta nueva.",
+"d": "Sie beschloss, einen Schlussstrich zu ziehen."
+},
+{
+"t": "armarse de valor",
+"m": "all seinen Mut zusammennehmen",
+"y": "Redewendung",
+"e": "Me armé de valor y hablé con mi jefe.",
+"d": "Ich nahm all meinen Mut zusammen und sprach mit meinem Chef."
+},
+{
+"t": "echarse atrás",
+"m": "einen Rückzieher machen",
+"y": "Umgangssprache",
+"e": "En el último momento casi se echa atrás.",
+"d": "Im letzten Moment hätte sie fast einen Rückzieher gemacht."
+},
+{
+"t": "empezar de cero",
+"m": "bei null anfangen",
+"y": "neutral",
+"e": "Con cuarenta años empezó de cero.",
+"d": "Mit vierzig fing sie bei null an."
+},
+{
+"t": "la incertidumbre",
+"m": "die Ungewissheit",
+"y": "gehoben",
+"e": "La incertidumbre le quitaba el sueño.",
+"d": "Die Ungewissheit raubte ihr den Schlaf."
+},
+{
+"t": "a ciegas",
+"m": "blind, ins Blaue",
+"y": "neutral",
+"e": "No quería saltar a ciegas.",
+"d": "Sie wollte nicht blind springen."
+}
+],
+"text": "A los treinta y ocho años, Elena tenía un buen puesto en un banco de Madrid, pero cada domingo por la noche sentía angustia. Un día, después de una reunión especialmente dura, decidió [[hacer borrón y cuenta nueva]]. No quiso saltar [[a ciegas]]: durante un año ahorró, hizo un curso de cocina por las tardes y preparó un plan para abrir un pequeño restaurante en Cádiz. Cuando llegó el momento de dimitir, casi [[se echa atrás]]; la [[incertidumbre]] le quitaba el sueño. Al final [[se armó de valor]] y entregó la carta. [[Empezar de cero]] no fue fácil: los primeros meses trabajaba catorce horas al día y ganaba mucho menos. Pero dos años después, el restaurante funciona y Elena dice que no ha vuelto a sentir esa angustia de los domingos. Su consejo: cambiar de vida no exige valentía ciega, sino preparación. Antes de {{estar quemado}} del todo, conviene {{pedir ayuda}} y hacer números.",
+"de": "Mit achtunddreißig hatte Elena eine gute Stelle bei einer Bank in Madrid, doch jeden Sonntagabend spürte sie Beklemmung. Eines Tages, nach einem besonders harten Meeting, beschloss sie, einen Schlussstrich zu ziehen. Sie wollte nicht blind springen: Ein Jahr lang sparte sie, machte abends einen Kochkurs und arbeitete einen Plan aus, um ein kleines Restaurant in Cádiz zu eröffnen. Als der Moment der Kündigung kam, hätte sie fast einen Rückzieher gemacht; die Ungewissheit raubte ihr den Schlaf. Schließlich nahm sie all ihren Mut zusammen und gab das Schreiben ab. Bei null anzufangen war nicht leicht: In den ersten Monaten arbeitete sie vierzehn Stunden am Tag und verdiente viel weniger. Aber zwei Jahre später läuft das Restaurant, und Elena sagt, sie habe diese Sonntagsbeklemmung nie wieder gespürt. Ihr Rat: Ein Lebenswechsel erfordert keinen blinden Mut, sondern Vorbereitung. Bevor man völlig ausgebrannt ist, sollte man sich Hilfe holen und rechnen.",
+"tasks": [
+{
+"p": "Im letzten Moment hätte sie fast einen Rückzieher gemacht.",
+"h": "casi + Präsens (umgangssprachlich für „fast hätte“); echarse atrás",
+"a": [
+"En el último momento casi se echa atrás.",
+"En el último momento casi se echó atrás.",
+"En el último momento, casi se echa atrás."
+],
+"n": "En el último momento casi se echa atrás.",
+"x": "„casi + Präsens“ für etwas, das fast passiert wäre – typisch gesprochenes Spanisch."
+},
+{
+"p": "Ein Lebenswechsel erfordert keinen Mut, sondern Vorbereitung.",
+"h": "no … sino …",
+"a": [
+"Cambiar de vida no exige valentía, sino preparación.",
+"Cambiar de vida no requiere valor, sino preparación.",
+"Cambiar de vida no exige valor, sino preparación."
+],
+"n": "Cambiar de vida no exige valentía, sino preparación.",
+"x": "„sino“ nach Verneinung = sondern. Nicht „pero“!"
+},
+{
+"p": "Sie hat diese Beklemmung nie wieder gespürt.",
+"h": "volver a + Infinitiv (= wieder); no … nunca / no ha vuelto a",
+"a": [
+"No ha vuelto a sentir esa angustia.",
+"Nunca ha vuelto a sentir esa angustia.",
+"No ha vuelto a sentir nunca esa angustia."
+],
+"n": "No ha vuelto a sentir esa angustia.",
+"x": "„volver a + Infinitiv“ = wieder tun. Verneint: „no ha vuelto a“ = nie wieder."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Las cajas de botín y la ley",
+"v": [
+{
+"t": "las cajas de botín",
+"m": "die Lootboxen",
+"y": "Fachbegriff",
+"e": "El gobierno quiere regular las cajas de botín.",
+"d": "Die Regierung will Lootboxen regulieren."
+},
+{
+"t": "el azar",
+"m": "der Zufall",
+"y": "neutral",
+"e": "El contenido depende del azar.",
+"d": "Der Inhalt hängt vom Zufall ab."
+},
+{
+"t": "los menores",
+"m": "die Minderjährigen",
+"y": "Fachbegriff",
+"e": "Hay que proteger a los menores.",
+"d": "Man muss Minderjährige schützen."
+},
+{
+"t": "lucrarse",
+"m": "sich bereichern",
+"y": "gehoben",
+"e": "Las empresas se lucran con la adicción.",
+"d": "Die Firmen bereichern sich an der Sucht."
+},
+{
+"t": "engañoso",
+"m": "irreführend",
+"y": "gehoben",
+"e": "La publicidad era engañosa.",
+"d": "Die Werbung war irreführend."
+},
+{
+"t": "equiparar",
+"m": "gleichsetzen",
+"y": "gehoben",
+"e": "Quieren equipararlas al juego de azar.",
+"d": "Man will sie dem Glücksspiel gleichsetzen."
+}
+],
+"text": "Muchos videojuegos gratuitos ganan dinero con las [[cajas de botín]]: pagas con dinero real y recibes un objeto aleatorio, sin saber qué te tocará. Como el contenido depende del [[azar]], numerosos expertos opinan que se trata de un juego de apuestas encubierto. El problema es que muchos jugadores son [[menores]], más vulnerables a la emoción de abrir el siguiente sobre. Bélgica las prohibió en 2018, y en España el gobierno ha preparado una ley para [[equipararlas]] al juego de azar: estarían prohibidas para menores de edad y las empresas tendrían que mostrar claramente las probabilidades. Las asociaciones de consumidores acusan a la industria de [[lucrarse]] con mecanismos adictivos y de usar publicidad [[engañosa]], con mensajes del tipo '¡últimas horas!'. Las empresas responden que se trata de un elemento opcional y que los padres pueden activar el control parental. Mientras tanto, algunos estudios vinculan las cajas con problemas de ludopatía. Lo que parecía una {{moda pasajera}} ha {{arrasado}}, y la ley llega tarde.",
+"de": "Viele kostenlose Videospiele verdienen Geld mit Lootboxen: Man zahlt echtes Geld und erhält einen zufälligen Gegenstand, ohne zu wissen, was man bekommt. Da der Inhalt vom Zufall abhängt, meinen zahlreiche Experten, dass es sich um verstecktes Glücksspiel handelt. Das Problem ist, dass viele Spieler minderjährig sind und anfälliger für den Kick, das nächste Paket zu öffnen. Belgien hat sie 2018 verboten, und in Spanien hat die Regierung ein Gesetz vorbereitet, um sie dem Glücksspiel gleichzusetzen: Sie wären für Minderjährige verboten, und die Firmen müssten die Wahrscheinlichkeiten klar anzeigen. Verbraucherverbände werfen der Branche vor, sich an Suchtmechanismen zu bereichern und irreführende Werbung mit Botschaften wie „Nur noch wenige Stunden!“ zu nutzen. Die Firmen entgegnen, es handle sich um ein optionales Element, und Eltern könnten die Kindersicherung aktivieren. Unterdessen bringen einige Studien Lootboxen mit Spielsucht in Verbindung. Was wie eine Eintagsfliege aussah, hat sich durchgesetzt, und das Gesetz kommt spät.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué se comparan las cajas de botín con el juego de azar?",
+"h": "el azar, dinero real, aleatorio",
+"kw": [
+"azar",
+"aleatori",
+"dinero"
+],
+"n": "Porque pagas dinero real por un objeto aleatorio y el contenido depende del azar, como en una máquina tragaperras.",
+"x": "„la máquina tragaperras“ = Spielautomat. „comparar con“ = vergleichen mit."
+},
+{
+"q": 1,
+"p": "¿Qué propone la ley española?",
+"h": "equiparar, los menores, probabilidades",
+"kw": [
+"menores",
+"probabilidades",
+"prohib"
+],
+"n": "Propone equipararlas al juego de azar: estarían prohibidas para menores y las empresas tendrían que mostrar las probabilidades.",
+"x": "Konditional für Gesetzesvorhaben: „estarían, tendrían“."
+},
+{
+"q": 1,
+"p": "¿Crees que hay que prohibir las cajas de botín? Argumenta.",
+"h": "lucrarse, engañoso, los menores",
+"kw": [
+"prohib",
+"menores",
+"creo"
+],
+"n": "Creo que habría que prohibirlas para menores, porque las empresas se lucran con mecanismos adictivos. Para adultos, bastaría con mostrar las probabilidades de forma clara.",
+"x": "„bastar con“ = genügen. „habría que“ = man müsste."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "El Dos de Mayo",
+"v": [
+{
+"t": "el levantamiento",
+"m": "der Aufstand",
+"y": "gehoben",
+"e": "El levantamiento fue reprimido con dureza.",
+"d": "Der Aufstand wurde hart niedergeschlagen."
+},
+{
+"t": "hacer frente a",
+"m": "die Stirn bieten, sich stellen",
+"y": "neutral",
+"e": "El pueblo hizo frente al ejército francés.",
+"d": "Das Volk bot der französischen Armee die Stirn."
+},
+{
+"t": "fusilar",
+"m": "erschießen (hinrichten)",
+"y": "neutral",
+"e": "Fusilaron a cientos de madrileños.",
+"d": "Man erschoss Hunderte Madrilenen."
+},
+{
+"t": "la guerrilla",
+"m": "der Kleinkrieg, die Guerilla",
+"y": "Fachbegriff",
+"e": "La guerrilla desgastó al ejército francés.",
+"d": "Der Kleinkrieg zermürbte die französische Armee."
+},
+{
+"t": "desgastar",
+"m": "zermürben, abnutzen",
+"y": "gehoben",
+"e": "La guerra desgastó al imperio.",
+"d": "Der Krieg zermürbte das Reich."
+},
+{
+"t": "inmortalizar",
+"m": "verewigen",
+"y": "gehoben",
+"e": "Goya inmortalizó los fusilamientos.",
+"d": "Goya verewigte die Erschießungen."
+}
+],
+"text": "En 1808, las tropas de Napoleón habían entrado en España con la excusa de atacar Portugal. Pronto quedó claro que su objetivo era otro: el emperador obligó a los reyes españoles a renunciar al trono y nombró rey a su hermano José. El 2 de mayo, cuando los franceses intentaron llevarse de Madrid a los últimos miembros de la familia real, el pueblo se rebeló. Hombres y mujeres armados con cuchillos y piedras [[hicieron frente a]] uno de los ejércitos más poderosos del mundo. El [[levantamiento]] fue reprimido con dureza, y esa misma noche los franceses [[fusilaron]] a cientos de madrileños. Goya [[inmortalizó]] la escena en su famoso cuadro 'El 3 de mayo'. Sin embargo, la rebelión se extendió por todo el país. Durante seis años, la [[guerrilla]] —una palabra española que pasó a muchos idiomas— [[desgastó]] a las tropas francesas. Como en México con el Grito, el pueblo dijo basta, y {{se sublevó}}; la fecha se {{conmemora}} cada año en Madrid.",
+"de": "1808 waren Napoleons Truppen unter dem Vorwand, Portugal anzugreifen, in Spanien einmarschiert. Bald wurde klar, dass ihr Ziel ein anderes war: Der Kaiser zwang die spanischen Könige zum Thronverzicht und ernannte seinen Bruder Joseph zum König. Am 2. Mai, als die Franzosen versuchten, die letzten Mitglieder der Königsfamilie aus Madrid fortzubringen, erhob sich das Volk. Mit Messern und Steinen bewaffnete Männer und Frauen boten einer der mächtigsten Armeen der Welt die Stirn. Der Aufstand wurde hart niedergeschlagen, und noch in derselben Nacht erschossen die Franzosen Hunderte Madrilenen. Goya verewigte die Szene in seinem berühmten Gemälde „Der 3. Mai“. Doch die Rebellion breitete sich im ganzen Land aus. Sechs Jahre lang zermürbte der Kleinkrieg – „Guerrilla“, ein spanisches Wort, das in viele Sprachen überging – die französischen Truppen. Wie in Mexiko mit dem Grito sagte das Volk „Es reicht“ und erhob sich; das Datum wird jedes Jahr in Madrid gefeiert.",
+"tasks": [
+{
+"p": "Bald wurde klar, dass ihr Ziel ein anderes war.",
+"h": "quedar claro que",
+"a": [
+"Pronto quedó claro que su objetivo era otro.",
+"Pronto quedó claro que su objetivo era diferente.",
+"Pronto se hizo evidente que su objetivo era otro."
+],
+"n": "Pronto quedó claro que su objetivo era otro.",
+"x": "„quedar claro“ = klar werden. „otro“ ohne Artikel: „ein anderes“ (nie „un otro“)."
+},
+{
+"p": "Das Volk bot einer der mächtigsten Armeen die Stirn.",
+"h": "hacer frente a; uno de los … más …",
+"a": [
+"El pueblo hizo frente a uno de los ejércitos más poderosos.",
+"El pueblo hizo frente a uno de los ejércitos más poderosos del mundo."
+],
+"n": "El pueblo hizo frente a uno de los ejércitos más poderosos del mundo.",
+"x": "Superlativ: „el más … del mundo“ – mit „de“, nicht „en“."
+},
+{
+"p": "Goya verewigte die Szene in einem Gemälde.",
+"h": "inmortalizar",
+"a": [
+"Goya inmortalizó la escena en un cuadro.",
+"Goya inmortalizó la escena en una pintura."
+],
+"n": "Goya inmortalizó la escena en un cuadro.",
+"x": "„el cuadro“ = das Gemälde; „la pintura“ = Malerei/Gemälde/Farbe."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Mondragón, la cooperativa gigante",
+"v": [
+{
+"t": "la cooperativa",
+"m": "die Genossenschaft",
+"y": "Fachbegriff",
+"e": "Mondragón es la mayor cooperativa del mundo.",
+"d": "Mondragón ist die größte Genossenschaft der Welt."
+},
+{
+"t": "el socio",
+"m": "das Mitglied, der Teilhaber",
+"y": "Fachbegriff",
+"e": "Cada trabajador es socio de la empresa.",
+"d": "Jeder Arbeiter ist Teilhaber des Unternehmens."
+},
+{
+"t": "repartir beneficios",
+"m": "Gewinne verteilen",
+"y": "Fachbegriff",
+"e": "Los beneficios se reparten entre todos.",
+"d": "Die Gewinne werden unter allen verteilt."
+},
+{
+"t": "a contracorriente",
+"m": "gegen den Strom",
+"y": "Redewendung",
+"e": "Siempre han ido a contracorriente.",
+"d": "Sie sind immer gegen den Strom geschwommen."
+},
+{
+"t": "mantenerse a flote",
+"m": "sich über Wasser halten",
+"y": "Redewendung",
+"e": "En la crisis lograron mantenerse a flote.",
+"d": "In der Krise schafften sie es, sich über Wasser zu halten."
+},
+{
+"t": "la solidaridad",
+"m": "die Solidarität",
+"y": "neutral",
+"e": "Funciona gracias a la solidaridad.",
+"d": "Es funktioniert dank der Solidarität."
+}
+],
+"text": "En un valle del País Vasco nació en 1956 un experimento económico que hoy da trabajo a unas setenta mil personas: la Corporación Mondragón, la mayor [[cooperativa]] industrial del mundo. Fabrica desde electrodomésticos hasta piezas para coches, y tiene supermercados, un banco y una universidad. Su principio es sencillo pero revolucionario: la mayoría de los trabajadores son [[socios]], votan las decisiones importantes y se [[reparten]] los [[beneficios]]. Además, la diferencia entre el sueldo más alto y el más bajo está limitada, algo poco habitual. En tiempos de crisis, en lugar de despedir, las cooperativas recolocan a los trabajadores en otras empresas del grupo; gracias a esta [[solidaridad]], muchas lograron [[mantenerse a flote]] en 2008. No todo es perfecto: algunas empresas han quebrado, y críticos señalan que cada vez hay más empleados que no son socios. Aun así, Mondragón demuestra que se puede competir globalmente yendo [[a contracorriente]]. Como Elena, que hizo {{borrón y cuenta nueva}}, sus fundadores se {{armaron de valor}}.",
+"de": "In einem Tal im Baskenland entstand 1956 ein wirtschaftliches Experiment, das heute rund siebzigtausend Menschen beschäftigt: die Corporación Mondragón, die größte Industriegenossenschaft der Welt. Sie stellt von Haushaltsgeräten bis zu Autoteilen alles her und hat Supermärkte, eine Bank und eine Universität. Ihr Prinzip ist einfach, aber revolutionär: Die meisten Beschäftigten sind Teilhaber, stimmen über wichtige Entscheidungen ab und teilen sich die Gewinne. Außerdem ist der Unterschied zwischen dem höchsten und dem niedrigsten Gehalt begrenzt, was selten ist. In Krisenzeiten entlassen die Genossenschaften nicht, sondern versetzen die Beschäftigten in andere Firmen der Gruppe; dank dieser Solidarität konnten sich viele 2008 über Wasser halten. Nicht alles ist perfekt: Einige Firmen sind pleitegegangen, und Kritiker weisen darauf hin, dass es immer mehr Angestellte gibt, die keine Teilhaber sind. Dennoch beweist Mondragón, dass man gegen den Strom weltweit konkurrieren kann. Wie Elena, die einen Schlussstrich zog, nahmen auch seine Gründer all ihren Mut zusammen.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué hace diferente a Mondragón de una empresa normal?",
+"h": "socios, votar, repartir beneficios",
+"kw": [
+"socios",
+"votan",
+"beneficios"
+],
+"n": "La mayoría de los trabajadores son socios, votan las decisiones importantes y se reparten los beneficios. Además, la diferencia salarial está limitada.",
+"x": "„la diferencia salarial“ = Gehaltsunterschied."
+},
+{
+"q": 1,
+"p": "¿Cómo reaccionan las cooperativas en una crisis?",
+"h": "recolocar, la solidaridad, mantenerse a flote",
+"kw": [
+"despedir",
+"recoloc",
+"solidaridad"
+],
+"n": "En lugar de despedir, recolocan a los trabajadores en otras empresas del grupo. Gracias a esa solidaridad, muchas se mantuvieron a flote.",
+"x": "„recolocar“ = versetzen, neu unterbringen."
+},
+{
+"q": 1,
+"p": "¿Te gustaría trabajar en una cooperativa? ¿Por qué (no)?",
+"h": "el socio, repartir beneficios, a contracorriente",
+"kw": [
+"gustaría",
+"socio",
+"decisiones"
+],
+"n": "Me gustaría, porque como socio podría participar en las decisiones y en los beneficios. Aunque supongo que las votaciones a veces hacen que todo vaya más lento.",
+"x": "„hacer que + Subjuntivo“ = bewirken, dass."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "En AVE por España",
+"v": [
+{
+"t": "la alta velocidad",
+"m": "der Hochgeschwindigkeitsverkehr",
+"y": "Fachbegriff",
+"e": "España tiene la mayor red de alta velocidad de Europa.",
+"d": "Spanien hat das größte Hochgeschwindigkeitsnetz Europas."
+},
+{
+"t": "el trayecto",
+"m": "die Strecke, Fahrt",
+"y": "neutral",
+"e": "El trayecto dura dos horas y media.",
+"d": "Die Fahrt dauert zweieinhalb Stunden."
+},
+{
+"t": "quedarse tirado",
+"m": "liegen bleiben, festsitzen",
+"y": "Umgangssprache",
+"e": "Nos quedamos tirados en mitad de la nada.",
+"d": "Wir blieben mitten im Nirgendwo liegen."
+},
+{
+"t": "el retraso",
+"m": "die Verspätung",
+"y": "neutral",
+"e": "El tren llegó con diez minutos de retraso.",
+"d": "Der Zug kam mit zehn Minuten Verspätung an."
+},
+{
+"t": "sin contratiempos",
+"m": "ohne Zwischenfälle",
+"y": "gehoben",
+"e": "El viaje transcurrió sin contratiempos.",
+"d": "Die Reise verlief ohne Zwischenfälle."
+},
+{
+"t": "competir con",
+"m": "konkurrieren mit",
+"y": "neutral",
+"e": "El tren compite con el avión.",
+"d": "Der Zug konkurriert mit dem Flugzeug."
+}
+],
+"text": "Para muchos alemanes acostumbrados a los retrasos de la Deutsche Bahn, viajar en AVE por España es una sorpresa. El país tiene la red de [[alta velocidad]] más extensa de Europa y la segunda del mundo, después de China. El [[trayecto]] entre Madrid y Barcelona, de más de seiscientos kilómetros, dura unas dos horas y media, y el de Madrid a Sevilla, poco más de dos. Hasta hace poco, la compañía devolvía parte del billete si el tren llegaba con más de quince minutos de [[retraso]]. Desde que llegaron operadores low cost como Ouigo e Iryo, los precios han bajado mucho, y el tren [[compite con]] el avión en casi todas las rutas. Eso sí, no todo funciona [[sin contratiempos]]: en los últimos años ha habido averías e incidencias, y más de un viajero se ha [[quedado tirado]] durante horas. Además, la alta velocidad ha concentrado la inversión en las grandes ciudades, mientras muchos pueblos de la {{España vaciada}} perdieron sus trenes regionales. Aun así, para el viajero es un {{fenómeno}} difícil de superar.",
+"de": "Für viele Deutsche, die an die Verspätungen der Deutschen Bahn gewöhnt sind, ist eine Reise mit dem AVE durch Spanien eine Überraschung. Das Land hat das größte Hochgeschwindigkeitsnetz Europas und das zweitgrößte der Welt nach China. Die Fahrt zwischen Madrid und Barcelona, mehr als sechshundert Kilometer, dauert etwa zweieinhalb Stunden, die von Madrid nach Sevilla gut zwei. Bis vor Kurzem erstattete die Bahngesellschaft einen Teil des Fahrpreises, wenn der Zug mehr als fünfzehn Minuten Verspätung hatte. Seit Billiganbieter wie Ouigo und Iryo auf den Markt gekommen sind, sind die Preise stark gesunken, und der Zug konkurriert auf fast allen Strecken mit dem Flugzeug. Allerdings läuft nicht alles ohne Zwischenfälle: In den letzten Jahren gab es Pannen und Störungen, und so mancher Reisende saß stundenlang fest. Außerdem hat der Hochgeschwindigkeitsverkehr die Investitionen auf die Großstädte konzentriert, während viele Dörfer im entvölkerten Spanien ihre Regionalzüge verloren. Trotzdem ist es für Reisende ein schwer zu übertreffendes Phänomen.",
+"tasks": [
+{
+"p": "Der Zug kam mit zwanzig Minuten Verspätung an.",
+"h": "llegar con … de retraso",
+"a": [
+"El tren llegó con veinte minutos de retraso.",
+"El tren llegó con 20 minutos de retraso."
+],
+"n": "El tren llegó con veinte minutos de retraso.",
+"x": "Struktur: „llegar con X minutos de retraso“. Kein „tarde“ nötig."
+},
+{
+"p": "Seit die Billiganbieter da sind, sind die Preise gesunken.",
+"h": "desde que + Indikativ; Perfecto",
+"a": [
+"Desde que llegaron los operadores low cost, los precios han bajado.",
+"Desde que llegaron las compañías low cost, los precios han bajado.",
+"Desde que hay operadores low cost, los precios han bajado."
+],
+"n": "Desde que llegaron los operadores low cost, los precios han bajado.",
+"x": "„desde que“ + Vergangenheit (Indefinido) für den Startpunkt, Hauptsatz im Perfecto."
+},
+{
+"p": "So mancher Reisende saß stundenlang fest.",
+"h": "más de un + Singular; quedarse tirado",
+"a": [
+"Más de un viajero se quedó tirado durante horas.",
+"Más de un viajero se ha quedado tirado durante horas.",
+"Más de un pasajero se quedó tirado durante horas."
+],
+"n": "Más de un viajero se ha quedado tirado durante horas.",
+"x": "„más de un“ steht mit Singular: „más de un viajero se ha quedado“."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Pau Gasol, el pionero",
+"v": [
+{
+"t": "abrir camino",
+"m": "den Weg bereiten, Pionier sein",
+"y": "Redewendung",
+"e": "Gasol abrió camino a otros españoles.",
+"d": "Gasol bereitete anderen Spaniern den Weg."
+},
+{
+"t": "ser un referente",
+"m": "ein Vorbild sein",
+"y": "neutral",
+"e": "Es un referente dentro y fuera de la pista.",
+"d": "Er ist ein Vorbild auf und neben dem Platz."
+},
+{
+"t": "compaginar",
+"m": "vereinbaren, unter einen Hut bringen",
+"y": "neutral",
+"e": "Compaginaba el baloncesto con los estudios.",
+"d": "Er brachte Basketball und Studium unter einen Hut."
+},
+{
+"t": "el anillo",
+"m": "der Ring (Meisterschaftsring)",
+"y": "Fachbegriff",
+"e": "Ganó dos anillos con los Lakers.",
+"d": "Er gewann zwei Meisterringe mit den Lakers."
+},
+{
+"t": "la canasta",
+"m": "der Korb (Basketball)",
+"y": "Fachbegriff",
+"e": "Metió la canasta decisiva.",
+"d": "Er warf den entscheidenden Korb."
+},
+{
+"t": "retirar la camiseta",
+"m": "die Trikotnummer sperren (Ehrung)",
+"y": "Fachbegriff",
+"e": "Los Lakers retiraron su camiseta.",
+"d": "Die Lakers sperrten seine Trikotnummer."
+}
+],
+"text": "Antes de Pau Gasol, pocos europeos creían posible triunfar en la NBA. El jugador de Sant Boi, que de joven [[compaginaba]] el baloncesto con sus estudios de Medicina, llegó a la liga estadounidense en 2001 y fue elegido mejor novato del año. Su gran momento llegó con Los Angeles Lakers, junto a Kobe Bryant: ganó dos [[anillos]] de campeón, en 2009 y 2010. Gasol [[abrió camino]] para otros jugadores españoles y europeos, que ya no eran vistos como 'demasiado blandos' para la NBA. Con la selección española formó una generación de oro: campeones del mundo en 2006 y de Europa en tres ocasiones, con su hermano Marc. Más allá de las [[canastas]], Gasol [[es un referente]] por su compromiso social: trabaja con UNICEF y tiene una fundación contra la obesidad infantil. En 2023, los Lakers [[retiraron su camiseta]] con el número 16, un honor reservado a las leyendas. Como Nadal o Alonso, nunca {{se dio por vencido}}, y su carrera {{marcó un antes y un después}} en el baloncesto europeo.",
+"de": "Vor Pau Gasol hielten es nur wenige Europäer für möglich, in der NBA erfolgreich zu sein. Der Spieler aus Sant Boi, der in seiner Jugend Basketball und Medizinstudium unter einen Hut brachte, kam 2001 in die US-Liga und wurde zum besten Neuling des Jahres gewählt. Sein großer Moment kam bei den Los Angeles Lakers an der Seite von Kobe Bryant: Er gewann zwei Meisterringe, 2009 und 2010. Gasol bereitete anderen spanischen und europäischen Spielern den Weg, die nicht mehr als „zu weich“ für die NBA galten. Mit der spanischen Nationalmannschaft bildete er eine goldene Generation: Weltmeister 2006 und dreimal Europameister, zusammen mit seinem Bruder Marc. Über die Körbe hinaus ist Gasol ein Vorbild durch sein soziales Engagement: Er arbeitet mit UNICEF zusammen und hat eine Stiftung gegen Übergewicht bei Kindern. 2023 sperrten die Lakers sein Trikot mit der Nummer 16, eine Ehre, die Legenden vorbehalten ist. Wie Nadal oder Alonso gab er sich nie geschlagen, und seine Karriere markierte einen Wendepunkt im europäischen Basketball.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Por qué se dice que Gasol abrió camino?",
+"h": "abrir camino, europeos, NBA",
+"kw": [
+"europeos",
+"NBA",
+"camino"
+],
+"n": "Porque antes de él pocos europeos triunfaban en la NBA. Su éxito demostró que los jugadores españoles y europeos podían competir al máximo nivel.",
+"x": "„triunfar“ = erfolgreich sein."
+},
+{
+"q": 1,
+"p": "¿Por qué Gasol es un referente fuera de la pista?",
+"h": "compromiso social, fundación",
+"kw": [
+"UNICEF",
+"fundación",
+"social"
+],
+"n": "Por su compromiso social: trabaja con UNICEF y tiene una fundación contra la obesidad infantil.",
+"x": "„el compromiso“ = Engagement (nicht nur Kompromiss!)."
+},
+{
+"q": 1,
+"p": "¿Cómo compaginas tú el trabajo, la familia y tus objetivos personales?",
+"h": "compaginar, ser un referente",
+"kw": [
+"compagin",
+"trabajo",
+"familia"
+],
+"n": "No es fácil compaginarlo todo. Entreno temprano antes del trabajo, dedico las tardes a la familia y los domingos organizo la semana y mis finanzas.",
+"x": "„dedicar algo a“ = etwas einer Sache widmen."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Redes sociales y la trampa de compararse",
+"v": [
+{
+"t": "compararse con",
+"m": "sich vergleichen mit",
+"y": "neutral",
+"e": "Deja de compararte con los demás.",
+"d": "Hör auf, dich mit anderen zu vergleichen."
+},
+{
+"t": "el postureo",
+"m": "die Angeberei, das Posieren (Social Media)",
+"y": "Umgangssprache",
+"e": "Instagram está lleno de postureo.",
+"d": "Instagram ist voller Angeberei."
+},
+{
+"t": "aparentar",
+"m": "vortäuschen, den Schein wahren",
+"y": "neutral",
+"e": "Gastan dinero solo para aparentar.",
+"d": "Sie geben Geld nur aus, um den Schein zu wahren."
+},
+{
+"t": "la autoestima",
+"m": "das Selbstwertgefühl",
+"y": "neutral",
+"e": "Las redes pueden dañar la autoestima.",
+"d": "Soziale Netzwerke können dem Selbstwertgefühl schaden."
+},
+{
+"t": "desengancharse",
+"m": "sich lösen, loskommen",
+"y": "Umgangssprache",
+"e": "Me costó desengancharme del móvil.",
+"d": "Es fiel mir schwer, vom Handy loszukommen."
+},
+{
+"t": "la envidia",
+"m": "der Neid",
+"y": "neutral",
+"e": "Sentía envidia al ver sus fotos.",
+"d": "Ich empfand Neid, als ich ihre Fotos sah."
+}
+],
+"text": "Abres Instagram un domingo por la tarde: una amiga en las Maldivas, un excompañero que acaba de comprarse una casa, alguien con un cuerpo perfecto en el gimnasio. Sin darte cuenta, empiezas a [[compararte con]] todos ellos, y tu propia vida parece aburrida. Los psicólogos lo llaman comparación social, y las redes la han multiplicado. El problema es que comparamos nuestro día a día, con sus problemas, con los mejores momentos de los demás, a menudo editados y llenos de [[postureo]]. Hay incluso quien se endeuda para [[aparentar]] un nivel de vida que no tiene. Diversos estudios relacionan el uso intensivo de redes con más ansiedad, [[envidia]] y una [[autoestima]] más baja, sobre todo entre adolescentes. ¿Qué hacer? Los expertos recomiendan dejar de seguir cuentas que te hacen sentir mal, limitar el tiempo de uso y recordar que nadie publica sus peores días. Algunos optan por [[desengancharse]] por completo durante un mes. Si estás {{desbordado}}, {{desahogarse}} con alguien real ayuda más que un 'me gusta'.",
+"de": "Du öffnest Instagram an einem Sonntagnachmittag: eine Freundin auf den Malediven, ein ehemaliger Kollege, der sich gerade ein Haus gekauft hat, jemand mit einem perfekten Körper im Fitnessstudio. Ohne es zu merken, beginnst du, dich mit ihnen allen zu vergleichen, und dein eigenes Leben wirkt langweilig. Psychologen nennen das sozialen Vergleich, und die Netzwerke haben ihn vervielfacht. Das Problem ist, dass wir unseren Alltag mit seinen Problemen mit den besten Momenten der anderen vergleichen, oft bearbeitet und voller Angeberei. Manche verschulden sich sogar, um einen Lebensstandard vorzutäuschen, den sie nicht haben. Verschiedene Studien bringen intensive Nutzung sozialer Netzwerke mit mehr Angst, Neid und geringerem Selbstwertgefühl in Verbindung, vor allem bei Jugendlichen. Was tun? Experten empfehlen, Konten zu entfolgen, bei denen man sich schlecht fühlt, die Nutzungszeit zu begrenzen und daran zu denken, dass niemand seine schlechtesten Tage postet. Manche entscheiden sich, einen Monat ganz loszukommen. Wenn du überfordert bist, hilft es mehr, dich bei einem echten Menschen auszusprechen, als ein „Gefällt mir“.",
+"tasks": [
+{
+"p": "Hör auf, dich mit anderen zu vergleichen.",
+"h": "dejar de + Infinitiv; compararse con",
+"a": [
+"Deja de compararte con los demás.",
+"Deja de compararte con otros.",
+"Deja de compararte con otras personas."
+],
+"n": "Deja de compararte con los demás.",
+"x": "„dejar de + Infinitiv“ = aufhören zu. „los demás“ = die anderen."
+},
+{
+"p": "Manche verschulden sich, um den Schein zu wahren.",
+"h": "hay quien + Indikativ; para aparentar",
+"a": [
+"Hay quien se endeuda para aparentar.",
+"Hay gente que se endeuda para aparentar.",
+"Algunos se endeudan para aparentar."
+],
+"n": "Hay quien se endeuda para aparentar.",
+"x": "„hay quien“ = es gibt Leute, die … – mit Singular."
+},
+{
+"p": "Niemand postet seine schlechtesten Tage.",
+"h": "nadie + Verb; publicar",
+"a": [
+"Nadie publica sus peores días.",
+"Nadie sube sus peores días."
+],
+"n": "Nadie publica sus peores días.",
+"x": "„nadie“ vor dem Verb – ohne „no“. „peor“ = schlechter/schlechteste."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Cuentas robadas y ciberestafas",
+"v": [
+{
+"t": "la contraseña",
+"m": "das Passwort",
+"y": "neutral",
+"e": "Nunca compartas tu contraseña.",
+"d": "Teile niemals dein Passwort."
+},
+{
+"t": "la suplantación de identidad",
+"m": "der Identitätsdiebstahl, Phishing",
+"y": "Fachbegriff",
+"e": "Fue víctima de una suplantación de identidad.",
+"d": "Er wurde Opfer eines Identitätsdiebstahls."
+},
+{
+"t": "caer en la trampa",
+"m": "in die Falle tappen",
+"y": "Redewendung",
+"e": "Muchos jóvenes caen en la trampa.",
+"d": "Viele junge Leute tappen in die Falle."
+},
+{
+"t": "el enlace",
+"m": "der Link",
+"y": "neutral",
+"e": "No hagas clic en enlaces sospechosos.",
+"d": "Klick nicht auf verdächtige Links."
+},
+{
+"t": "la verificación en dos pasos",
+"m": "die Zwei-Faktor-Authentifizierung",
+"y": "Fachbegriff",
+"e": "Activa la verificación en dos pasos.",
+"d": "Aktiviere die Zwei-Faktor-Authentifizierung."
+},
+{
+"t": "desconfiar de",
+"m": "misstrauen",
+"y": "neutral",
+"e": "Desconfía de las ofertas demasiado buenas.",
+"d": "Misstraue Angeboten, die zu gut sind."
+}
+],
+"text": "Los jugadores se han convertido en un objetivo habitual de los ciberdelincuentes. Las cuentas de juegos populares pueden valer cientos de euros por sus objetos raros, y los estafadores lo saben. El método más común es la [[suplantación de identidad]]: el jugador recibe un mensaje que parece oficial, por ejemplo 'Has ganado una skin gratis' o 'Tu cuenta será suspendida', con un [[enlace]] a una página falsa casi idéntica a la original. Quien introduce allí su usuario y [[contraseña]] pierde la cuenta en minutos. Otra trampa frecuente son los supuestos intercambios en los que un desconocido promete un objeto valioso a cambio de otro y luego desaparece. Muchos jóvenes [[caen en la trampa]] porque confían en otros jugadores. Los expertos dan consejos sencillos: activar siempre la [[verificación en dos pasos]], no reutilizar contraseñas, comprobar la dirección de la web antes de iniciar sesión y [[desconfiar de]] las ofertas demasiado buenas. Como con las cajas de botín, la regla es la misma: si suena demasiado bien, probablemente sea {{engañoso}}.",
+"de": "Gamer sind zu einem häufigen Ziel von Cyberkriminellen geworden. Konten beliebter Spiele können wegen seltener Gegenstände Hunderte Euro wert sein, und Betrüger wissen das. Die häufigste Methode ist Phishing: Der Spieler erhält eine scheinbar offizielle Nachricht, etwa „Du hast einen kostenlosen Skin gewonnen“ oder „Dein Konto wird gesperrt“, mit einem Link auf eine gefälschte Seite, die dem Original fast gleicht. Wer dort Benutzername und Passwort eingibt, verliert das Konto in Minuten. Eine weitere häufige Falle sind angebliche Tauschgeschäfte, bei denen ein Unbekannter einen wertvollen Gegenstand im Austausch gegen einen anderen verspricht und dann verschwindet. Viele junge Leute tappen in die Falle, weil sie anderen Spielern vertrauen. Experten geben einfache Tipps: immer die Zwei-Faktor-Authentifizierung aktivieren, Passwörter nicht wiederverwenden, vor dem Einloggen die Webadresse prüfen und Angeboten misstrauen, die zu gut sind. Wie bei Lootboxen gilt dieselbe Regel: Wenn es zu gut klingt, ist es wahrscheinlich irreführend.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Cómo funciona la suplantación de identidad en los juegos?",
+"h": "mensaje oficial, enlace, página falsa",
+"kw": [
+"mensaje",
+"enlace",
+"falsa",
+"contraseña"
+],
+"n": "El jugador recibe un mensaje que parece oficial con un enlace a una página falsa. Si introduce allí su contraseña, los estafadores le roban la cuenta.",
+"x": "„parecer + Adjektiv“ = scheinen. „robar algo a alguien“ = jemandem etwas stehlen."
+},
+{
+"q": 1,
+"p": "¿Qué consejos dan los expertos para proteger la cuenta?",
+"h": "verificación en dos pasos, contraseñas, desconfiar",
+"kw": [
+"verificación",
+"contraseña",
+"desconf"
+],
+"n": "Activar la verificación en dos pasos, no reutilizar contraseñas, comprobar la dirección de la web y desconfiar de las ofertas demasiado buenas.",
+"x": "Aufzählungen mit Infinitiven: ruhig und klar."
+},
+{
+"q": 1,
+"p": "¿Alguna vez has caído (o casi) en una estafa en internet? Cuéntalo.",
+"h": "caer en la trampa, el enlace, desconfiar de",
+"kw": [
+"mensaje",
+"enlace",
+"casi"
+],
+"n": "Una vez casi caigo en la trampa: recibí un correo de 'mi banco' con un enlace. Por suerte, la dirección era rara y desconfié. Desde entonces tengo la verificación en dos pasos activada.",
+"x": "„casi caigo“ – Präsens für „fast wäre ich …“ (wie in L71)."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "La Movida madrileña",
+"v": [
+{
+"t": "romper con",
+"m": "brechen mit",
+"y": "neutral",
+"e": "Los jóvenes querían romper con el pasado.",
+"d": "Die Jungen wollten mit der Vergangenheit brechen."
+},
+{
+"t": "dar rienda suelta a",
+"m": "freien Lauf lassen",
+"y": "Redewendung",
+"e": "Dieron rienda suelta a su creatividad.",
+"d": "Sie ließen ihrer Kreativität freien Lauf."
+},
+{
+"t": "la contracultura",
+"m": "die Gegenkultur",
+"y": "gehoben",
+"e": "La Movida fue un movimiento de contracultura.",
+"d": "Die Movida war eine Gegenkulturbewegung."
+},
+{
+"t": "el desenfreno",
+"m": "die Zügellosigkeit",
+"y": "gehoben",
+"e": "Fueron años de libertad y desenfreno.",
+"d": "Es waren Jahre der Freiheit und Zügellosigkeit."
+},
+{
+"t": "provocador",
+"m": "provokant",
+"y": "neutral",
+"e": "Sus películas eran muy provocadoras.",
+"d": "Seine Filme waren sehr provokant."
+},
+{
+"t": "pasar factura",
+"m": "seinen Tribut fordern",
+"y": "Redewendung",
+"e": "Los excesos pasaron factura.",
+"d": "Die Exzesse forderten ihren Tribut."
+}
+],
+"text": "Tras casi cuarenta años de dictadura y censura, a finales de los setenta y principios de los ochenta Madrid vivió una explosión de libertad conocida como la Movida. Miles de jóvenes querían [[romper con]] el pasado gris y católico del franquismo y [[dieron rienda suelta a]] su creatividad. Surgieron grupos de música como Alaska y los Pegamoides o Radio Futura, fanzines, galerías de arte y bares que no cerraban hasta el amanecer. Uno de sus protagonistas fue un joven Pedro Almodóvar, cuyas primeras películas, llenas de humor, sexo y personajes marginales, resultaban muy [[provocadoras]]. La Movida fue un movimiento de [[contracultura]], pero también contó con el apoyo del alcalde de Madrid, Enrique Tierno Galván. Sin embargo, aquellos años de libertad y [[desenfreno]] tuvieron un lado oscuro: la heroína se extendió por la ciudad, y los excesos [[pasaron factura]] a muchos jóvenes. Hoy, la Movida se recuerda con nostalgia como el momento en que España volvió a respirar. Como la Transición en la política, fue un {{antes y un después}} en la cultura.",
+"de": "Nach fast vierzig Jahren Diktatur und Zensur erlebte Madrid Ende der Siebziger und Anfang der Achtziger eine Explosion der Freiheit, bekannt als Movida. Tausende junge Menschen wollten mit der grauen, katholischen Vergangenheit des Franquismus brechen und ließen ihrer Kreativität freien Lauf. Es entstanden Bands wie Alaska y los Pegamoides oder Radio Futura, Fanzines, Galerien und Bars, die bis zum Morgengrauen geöffnet hatten. Einer der Protagonisten war ein junger Pedro Almodóvar, dessen erste Filme voller Humor, Sex und Außenseiterfiguren sehr provokant wirkten. Die Movida war eine Gegenkulturbewegung, hatte aber auch die Unterstützung des Madrider Bürgermeisters Enrique Tierno Galván. Doch jene Jahre der Freiheit und Zügellosigkeit hatten eine Schattenseite: Heroin breitete sich in der Stadt aus, und die Exzesse forderten bei vielen jungen Menschen ihren Tribut. Heute erinnert man sich nostalgisch an die Movida als den Moment, in dem Spanien wieder aufatmete. Wie die Transición in der Politik markierte sie einen Wendepunkt in der Kultur.",
+"tasks": [
+{
+"p": "Sie ließen ihrer Kreativität freien Lauf.",
+"h": "dar rienda suelta a",
+"a": [
+"Dieron rienda suelta a su creatividad.",
+"Ellos dieron rienda suelta a su creatividad."
+],
+"n": "Dieron rienda suelta a su creatividad.",
+"x": "„la rienda“ = der Zügel: wörtlich „den Zügel locker lassen“."
+},
+{
+"p": "Almodóvar, dessen erste Filme sehr provokant waren, wurde berühmt.",
+"h": "cuyo/cuyas – Relativpronomen (dessen)",
+"a": [
+"Almodóvar, cuyas primeras películas eran muy provocadoras, se hizo famoso.",
+"Almodóvar, cuyas primeras películas resultaban muy provocadoras, se hizo famoso."
+],
+"n": "Almodóvar, cuyas primeras películas eran muy provocadoras, se hizo famoso.",
+"x": "„cuyo/cuya/cuyos/cuyas“ richtet sich nach dem FOLGENDEN Nomen (películas → cuyas)."
+},
+{
+"p": "Die Exzesse forderten ihren Tribut.",
+"h": "pasar factura",
+"a": [
+"Los excesos pasaron factura.",
+"Los excesos les pasaron factura."
+],
+"n": "Los excesos pasaron factura.",
+"x": "„pasar factura a alguien“ = sich bei jemandem rächen (Folgen haben)."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "El salario mínimo",
+"v": [
+{
+"t": "el salario mínimo",
+"m": "der Mindestlohn",
+"y": "Fachbegriff",
+"e": "El salario mínimo ha subido un 50 %.",
+"d": "Der Mindestlohn ist um 50 % gestiegen."
+},
+{
+"t": "la patronal",
+"m": "die Arbeitgeberverbände",
+"y": "Fachbegriff",
+"e": "La patronal se opuso a la subida.",
+"d": "Die Arbeitgeberverbände lehnten die Erhöhung ab."
+},
+{
+"t": "el sindicato",
+"m": "die Gewerkschaft",
+"y": "Fachbegriff",
+"e": "Los sindicatos pidieron más.",
+"d": "Die Gewerkschaften forderten mehr."
+},
+{
+"t": "destruir empleo",
+"m": "Arbeitsplätze vernichten",
+"y": "Fachbegriff",
+"e": "Temían que la subida destruyera empleo.",
+"d": "Man fürchtete, die Erhöhung vernichte Arbeitsplätze."
+},
+{
+"t": "a duras penas",
+"m": "mit Mühe und Not",
+"y": "Redewendung",
+"e": "Llegaba a duras penas a fin de mes.",
+"d": "Sie kam mit Mühe und Not bis zum Monatsende."
+},
+{
+"t": "negociar",
+"m": "verhandeln",
+"y": "neutral",
+"e": "Negociaron durante semanas.",
+"d": "Sie verhandelten wochenlang."
+}
+],
+"text": "Entre 2018 y 2024, el [[salario mínimo]] en España subió más de un cincuenta por ciento, hasta unos 1.130 euros al mes en catorce pagas. El gobierno y los [[sindicatos]] defendían que era necesario: muchos trabajadores, sobre todo jóvenes, mujeres y empleados del campo o la hostelería, llegaban [[a duras penas]] a fin de mes. La [[patronal]], en cambio, advertía de que una subida tan rápida podía [[destruir empleo]], especialmente en pequeñas empresas y en las regiones más pobres. Cada año, las partes se sentaban a [[negociar]], y no siempre había acuerdo. ¿Quién tenía razón? Los estudios no son unánimes. Algunos encontraron un ligero efecto negativo en el empleo de ciertos grupos, pero en general el número de trabajadores siguió creciendo y el paro bajó. Lo que sí está claro es que millones de personas ganaron poder adquisitivo. Como en Mondragón, el debate gira en torno a cómo repartir. Y, como siempre, nadie quiere {{dar su brazo a torcer}} ni que otros se {{lucren}} a su costa.",
+"de": "Zwischen 2018 und 2024 stieg der Mindestlohn in Spanien um mehr als fünfzig Prozent auf rund 1.130 Euro im Monat bei vierzehn Zahlungen. Regierung und Gewerkschaften argumentierten, sie sei notwendig: Viele Beschäftigte, vor allem Junge, Frauen und Angestellte in der Landwirtschaft oder Gastronomie, kamen nur mit Mühe und Not bis zum Monatsende. Die Arbeitgeberverbände warnten dagegen, eine so schnelle Erhöhung könne Arbeitsplätze vernichten, besonders in kleinen Betrieben und ärmeren Regionen. Jedes Jahr setzten sich die Parteien zum Verhandeln zusammen, und nicht immer gab es eine Einigung. Wer hatte recht? Die Studien sind sich nicht einig. Einige fanden einen leicht negativen Effekt auf die Beschäftigung bestimmter Gruppen, aber insgesamt wuchs die Zahl der Beschäftigten weiter, und die Arbeitslosigkeit sank. Klar ist, dass Millionen Menschen Kaufkraft gewonnen haben. Wie bei Mondragón dreht sich die Debatte darum, wie man verteilt. Und wie immer will niemand nachgeben, noch zulassen, dass sich andere auf seine Kosten bereichern.",
+"tasks": [
+{
+"q": 1,
+"p": "¿Qué argumentos tenían el gobierno y la patronal sobre la subida?",
+"h": "llegar a fin de mes, destruir empleo",
+"kw": [
+"fin de mes",
+"destruir",
+"empleo"
+],
+"n": "El gobierno y los sindicatos decían que muchos trabajadores llegaban a duras penas a fin de mes; la patronal advertía de que la subida podía destruir empleo.",
+"x": "„advertir de que“ = davor warnen, dass."
+},
+{
+"q": 1,
+"p": "¿Qué dicen los estudios sobre los efectos de la subida?",
+"h": "no unánimes, el paro bajó",
+"kw": [
+"unánime",
+"paro",
+"creciendo",
+"poder adquisitivo"
+],
+"n": "No son unánimes: algunos ven un ligero efecto negativo en ciertos grupos, pero en general el empleo siguió creciendo, el paro bajó y la gente ganó poder adquisitivo.",
+"x": "„seguir + Gerundium“ = weiterhin."
+},
+{
+"q": 1,
+"p": "¿Cómo negociarías una subida de sueldo con tu empresa?",
+"h": "negociar, argumentos, Konditional",
+"kw": [
+"negociaría",
+"argument",
+"responsabilidad"
+],
+"n": "Negociaría con datos: mostraría mis nuevas responsabilidades, los resultados del equipo y lo que se paga en puestos similares. Pediría la subida por escrito y con una fecha concreta.",
+"x": "„lo que se paga“ = was gezahlt wird. „por escrito“ (L29)."
+}
+]
+}
+]
