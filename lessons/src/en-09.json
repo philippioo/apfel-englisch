@@ -1,0 +1,863 @@
+[
+{
+"topic": "Reisen",
+"title": "Digitale Nomaden",
+"v": [
+{
+"t": "location-independent",
+"m": "ortsunabhängig",
+"y": "Fachbegriff",
+"e": "She works location-independent as a designer.",
+"d": "Sie arbeitet ortsunabhängig als Designerin."
+},
+{
+"t": "the novelty wears off",
+"m": "der Reiz des Neuen verfliegt",
+"y": "Redewendung",
+"e": "After a few months, the novelty wears off.",
+"d": "Nach ein paar Monaten verfliegt der Reiz des Neuen."
+},
+{
+"t": "to uproot one's life",
+"m": "alles hinter sich lassen, sein Leben entwurzeln",
+"y": "gehoben",
+"e": "He uprooted his life and moved to Bali.",
+"d": "Er ließ alles hinter sich und zog nach Bali."
+},
+{
+"t": "to blend in",
+"m": "sich anpassen, nicht auffallen",
+"y": "Umgangssprache",
+"e": "It's hard to blend in as a foreigner.",
+"d": "Als Ausländer ist es schwer, nicht aufzufallen."
+},
+{
+"t": "to call somewhere home",
+"m": "irgendwo zu Hause sein",
+"y": "Redewendung",
+"e": "I now call Lisbon home.",
+"d": "Lissabon ist jetzt mein Zuhause."
+},
+{
+"t": "a visa run",
+"m": "eine kurze Ausreise zur Visumsverlängerung",
+"y": "Fachbegriff",
+"e": "Every three months we did a visa run to Singapore.",
+"d": "Alle drei Monate reisten wir kurz nach Singapur aus, wegen des Visums."
+}
+],
+"text": "Since the pandemic made remote work normal, a growing number of people have become [[location-independent]]. Armed with a laptop, they work from co-working spaces in Lisbon, Bali or Mexico City, often earning a German salary while paying local rents. On social media, it looks like a permanent holiday. The reality is more complicated. Many digital nomads admit that after a few months [[the novelty wears off]]. Constantly changing places makes it hard to build friendships, and time zones can mean meetings at midnight. Legal questions are another {{grey area}}: some nomads work on tourist visas and do regular [[visa runs]], which is often not allowed. Locals have also become critical, since nomads can push up rents and rarely [[blend in]]. Not everyone who [[uproots their life]] stays on the road. Some eventually choose one city they [[call home]]; others return, having learnt what they really value. As one former nomad put it, freedom is great, but belonging is {{long overdue}} after two years of suitcases – a lesson worth taking {{on board}}.",
+"de": "Seit die Pandemie Homeoffice normal gemacht hat, ist eine wachsende Zahl von Menschen ortsunabhängig geworden. Mit einem Laptop ausgestattet, arbeiten sie aus Coworking-Spaces in Lissabon, Bali oder Mexiko-Stadt und verdienen oft ein deutsches Gehalt, während sie lokale Mieten zahlen. In den sozialen Medien sieht es aus wie Dauerurlaub. Die Realität ist komplizierter. Viele digitale Nomaden geben zu, dass nach ein paar Monaten der Reiz des Neuen verfliegt. Ständig den Ort zu wechseln, macht es schwer, Freundschaften aufzubauen, und Zeitzonen können Meetings um Mitternacht bedeuten. Rechtliche Fragen sind eine weitere Grauzone: Manche Nomaden arbeiten mit Touristenvisa und reisen regelmäßig kurz aus, was oft nicht erlaubt ist. Auch Einheimische sind kritisch geworden, da Nomaden die Mieten in die Höhe treiben können und selten nicht auffallen. Nicht jeder, der alles hinter sich lässt, bleibt unterwegs. Manche wählen schließlich eine Stadt, die ihr Zuhause wird; andere kehren zurück, nachdem sie gelernt haben, was ihnen wirklich wichtig ist. Wie es ein ehemaliger Nomade formulierte: Freiheit ist toll, aber nach zwei Jahren aus dem Koffer ist Zugehörigkeit längst überfällig – eine Lehre, die man beherzigen sollte.",
+"tasks": [
+{
+"p": "Nach ein paar Monaten verfliegt der Reiz des Neuen.",
+"h": "the novelty wears off",
+"a": [
+"After a few months, the novelty wears off.",
+"After a few months the novelty wears off.",
+"The novelty wears off after a few months."
+],
+"n": "After a few months, the novelty wears off.",
+"x": "„wear off“ = nachlassen (auch bei Medikamenten: „the painkiller wore off“)."
+},
+{
+"p": "Er ließ alles hinter sich und zog nach Lissabon.",
+"h": "to uproot one's life",
+"a": [
+"He uprooted his life and moved to Lisbon.",
+"He left everything behind and moved to Lisbon."
+],
+"n": "He uprooted his life and moved to Lisbon.",
+"x": "„move to“ = umziehen nach. „uproot“ – wörtlich: entwurzeln."
+},
+{
+"p": "Nachdem sie zwei Jahre gereist war, kehrte sie nach Hause zurück.",
+"h": "Partizipialsatz: Having + Partizip",
+"a": [
+"Having travelled for two years, she returned home.",
+"Having traveled for two years, she returned home.",
+"After travelling for two years, she returned home.",
+"After she had travelled for two years, she returned home."
+],
+"n": "Having travelled for two years, she returned home.",
+"x": "„return home“ – ohne „to“ vor „home“. Britisch „travelled“, amerikanisch „traveled“."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Der erste Marathon",
+"v": [
+{
+"t": "to hit the wall",
+"m": "einbrechen, an seine Grenze stoßen",
+"y": "Redewendung",
+"e": "I hit the wall at kilometre 32.",
+"d": "Bei Kilometer 32 bin ich eingebrochen."
+},
+{
+"t": "to pace oneself",
+"m": "sich seine Kräfte einteilen",
+"y": "Umgangssprache",
+"e": "Pace yourself – it's a long race.",
+"d": "Teil dir deine Kräfte ein – es ist ein langes Rennen."
+},
+{
+"t": "a personal best",
+"m": "eine persönliche Bestzeit",
+"y": "Fachbegriff",
+"e": "She set a new personal best.",
+"d": "Sie stellte eine neue persönliche Bestzeit auf."
+},
+{
+"t": "to go the distance",
+"m": "durchhalten, bis zum Ende gehen",
+"y": "Redewendung",
+"e": "Few beginners go the distance.",
+"d": "Wenige Anfänger halten bis zum Ende durch."
+},
+{
+"t": "to taper",
+"m": "das Training vor dem Wettkampf reduzieren",
+"y": "Fachbegriff",
+"e": "Runners taper in the last two weeks.",
+"d": "Läufer reduzieren in den letzten zwei Wochen das Training."
+},
+{
+"t": "to dig deep",
+"m": "die letzten Reserven mobilisieren",
+"y": "Redewendung",
+"e": "In the last kilometres you have to dig deep.",
+"d": "Auf den letzten Kilometern musst du die letzten Reserven mobilisieren."
+}
+],
+"text": "Running a marathon is on many people's {{bucket list}}, but 42.195 kilometres is a brutal distance. Most training plans last sixteen to twenty weeks and gradually increase the long Sunday run to about thirty kilometres. In the final two weeks, runners [[taper]], reducing their training so that their legs are fresh on race day. The biggest mistake beginners make is starting too fast. Carried along by the crowd and adrenaline, they forget to [[pace themselves]] and pay for it later. Around kilometre 30 to 35, many [[hit the wall]]: the body has used up its stored carbohydrates, and every step suddenly feels twice as heavy. That's when you have to [[dig deep]] – and when energy gels and the cheering spectators make a real difference. Crossing the finish line is an emotional moment, whether you set [[a personal best]] or simply [[went the distance]]. The training {{augments}} your fitness, but the experience changes how you see yourself. As many finishers say, if you can do this, you can {{push through}} almost anything.",
+"de": "Einen Marathon zu laufen steht auf der Löffelliste vieler Menschen, aber 42,195 Kilometer sind eine brutale Distanz. Die meisten Trainingspläne dauern sechzehn bis zwanzig Wochen und steigern den langen Sonntagslauf allmählich auf etwa dreißig Kilometer. In den letzten zwei Wochen reduzieren Läufer ihr Training, damit ihre Beine am Wettkampftag frisch sind. Der größte Fehler von Anfängern ist ein zu schneller Start. Von der Menge und dem Adrenalin mitgerissen, vergessen sie, sich ihre Kräfte einzuteilen, und zahlen später dafür. Um Kilometer 30 bis 35 brechen viele ein: Der Körper hat seine gespeicherten Kohlenhydrate aufgebraucht, und jeder Schritt fühlt sich plötzlich doppelt so schwer an. Dann muss man die letzten Reserven mobilisieren – und dann machen Energie-Gels und jubelnde Zuschauer einen echten Unterschied. Die Ziellinie zu überqueren ist ein emotionaler Moment, ob man eine persönliche Bestzeit aufstellt oder einfach durchgehalten hat. Das Training verbessert die Fitness, aber das Erlebnis verändert, wie man sich selbst sieht. Wie viele Finisher sagen: Wenn du das schaffst, kannst du dich durch fast alles durchkämpfen.",
+"tasks": [
+{
+"q": 1,
+"p": "What does it mean to 'hit the wall', and why does it happen?",
+"h": "to hit the wall, carbohydrates",
+"kw": [
+"carbohydrate",
+"heavy",
+"30"
+],
+"n": "It means you suddenly run out of energy, usually around kilometre 30 to 35, because the body has used up its stored carbohydrates.",
+"x": "„run out of“ = ausgehen (Vorrat). „use up“ = aufbrauchen."
+},
+{
+"q": 1,
+"p": "What is the biggest mistake marathon beginners make?",
+"h": "to pace oneself, crowd",
+"kw": [
+"fast",
+"pace"
+],
+"n": "They start too fast because the crowd and adrenaline carry them along, so they don't pace themselves and pay for it later in the race.",
+"x": "„pay for it“ = dafür büßen. Der Satz zeigt Ursache und Folge mit „because … so …“."
+},
+{
+"q": 1,
+"p": "Would you like to run a marathon or another big challenge? Explain your plan.",
+"h": "to go the distance, to dig deep, a personal best",
+"kw": [
+"train",
+"goal"
+],
+"n": "I'd like to run a half marathon first. If I lose more weight and train three times a week, I think I could go the distance next autumn – and later maybe set a personal best.",
+"x": "Konditional Typ 1: „If I lose …, I think I could …“. „next autumn“ ohne Präposition."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Prokrastination besiegen",
+"v": [
+{
+"t": "to procrastinate",
+"m": "prokrastinieren, aufschieben",
+"y": "Fachbegriff",
+"e": "I tend to procrastinate when a task feels too big.",
+"d": "Ich neige dazu aufzuschieben, wenn eine Aufgabe zu groß wirkt."
+},
+{
+"t": "a looming deadline",
+"m": "eine drohende/nahende Frist",
+"y": "gehoben",
+"e": "Nothing motivates like a looming deadline.",
+"d": "Nichts motiviert so wie eine nahende Frist."
+},
+{
+"t": "to bite the bullet",
+"m": "in den sauren Apfel beißen",
+"y": "Redewendung",
+"e": "I finally bit the bullet and called the bank.",
+"d": "Ich biss endlich in den sauren Apfel und rief die Bank an."
+},
+{
+"t": "to get the ball rolling",
+"m": "den Stein ins Rollen bringen",
+"y": "Redewendung",
+"e": "Just write one sentence to get the ball rolling.",
+"d": "Schreib einfach einen Satz, um den Stein ins Rollen zu bringen."
+},
+{
+"t": "to break something down",
+"m": "etwas aufteilen, herunterbrechen",
+"y": "Umgangssprache",
+"e": "Break the project down into small steps.",
+"d": "Teile das Projekt in kleine Schritte auf."
+},
+{
+"t": "to keep putting off",
+"m": "immer wieder aufschieben",
+"y": "Umgangssprache",
+"e": "I keep putting off my tax return.",
+"d": "Ich schiebe meine Steuererklärung immer wieder auf."
+}
+],
+"text": "Almost everyone [[procrastinates]] sometimes, but for about one in five adults it's a chronic problem. Contrary to popular belief, procrastination is rarely about laziness. Psychologists see it as a way of avoiding unpleasant feelings: a task feels boring, overwhelming or scary, so we [[keep putting it off]] and do something more pleasant instead – until [[a looming deadline]] forces us to act. Fortunately, several strategies help. The first is to [[break]] big tasks [[down]] into steps so small they feel almost ridiculous: not 'do my tax return' but 'find last year's payslips'. The second is the two-minute rule: if something takes less than two minutes, do it immediately. Third, start with just five minutes to [[get the ball rolling]]; once you've started, carrying on is much easier. Finally, tackle the worst task first thing in the morning – [[bite the bullet]] and the rest of the day feels lighter. Being kind to yourself matters, too: guilt only {{fans the flames}}. Change your habits gradually and you'll {{stay ahead of the curve}} instead of chasing deadlines.",
+"de": "Fast jeder schiebt manchmal Dinge auf, aber für etwa jeden fünften Erwachsenen ist es ein chronisches Problem. Entgegen der verbreiteten Meinung hat Prokrastination selten mit Faulheit zu tun. Psychologen sehen darin eine Art, unangenehmen Gefühlen auszuweichen: Eine Aufgabe wirkt langweilig, überwältigend oder beängstigend, also schieben wir sie immer wieder auf und tun stattdessen etwas Angenehmeres – bis uns eine nahende Frist zum Handeln zwingt. Zum Glück helfen mehrere Strategien. Die erste ist, große Aufgaben in so kleine Schritte aufzuteilen, dass sie fast lächerlich wirken: nicht „Steuererklärung machen“, sondern „die Gehaltsabrechnungen vom letzten Jahr suchen“. Die zweite ist die Zwei-Minuten-Regel: Wenn etwas weniger als zwei Minuten dauert, erledige es sofort. Drittens: Fang mit nur fünf Minuten an, um den Stein ins Rollen zu bringen; wenn man einmal angefangen hat, ist Weitermachen viel leichter. Und schließlich: Nimm dir die schlimmste Aufgabe gleich morgens vor – beiß in den sauren Apfel, und der Rest des Tages fühlt sich leichter an. Freundlich zu sich selbst zu sein, ist auch wichtig: Schuldgefühle gießen nur Öl ins Feuer. Ändere deine Gewohnheiten schrittweise, und du bist der Entwicklung voraus, statt Fristen hinterherzulaufen.",
+"tasks": [
+{
+"p": "Ich schiebe meine Steuererklärung immer wieder auf.",
+"h": "to keep putting off",
+"a": [
+"I keep putting off my tax return.",
+"I keep putting my tax return off.",
+"I keep on putting off my tax return."
+],
+"n": "I keep putting off my tax return.",
+"x": "„keep + -ing“ = immer wieder etwas tun. „tax return“ = Steuererklärung."
+},
+{
+"p": "Teile das Projekt in kleine Schritte auf.",
+"h": "to break something down into",
+"a": [
+"Break the project down into small steps.",
+"Break down the project into small steps.",
+"Break the project into small steps."
+],
+"n": "Break the project down into small steps.",
+"x": "Trennbares Phrasal Verb: Objekt kann zwischen „break“ und „down“ stehen. Pronomen MUSS dazwischen: „break it down“."
+},
+{
+"p": "Entgegen der verbreiteten Meinung ist Prokrastination keine Faulheit.",
+"h": "Contrary to popular belief",
+"a": [
+"Contrary to popular belief, procrastination isn't laziness.",
+"Contrary to popular belief, procrastination is not laziness.",
+"Contrary to popular belief, procrastination is not about laziness."
+],
+"n": "Contrary to popular belief, procrastination isn't laziness.",
+"x": "„contrary to popular belief“ ist eine feste, gehobene Wendung – perfekt für Texte und Präsentationen."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Toxisches Verhalten online",
+"v": [
+{
+"t": "to rage-quit",
+"m": "wütend das Spiel verlassen",
+"y": "Umgangssprache",
+"e": "He rage-quit after losing twice.",
+"d": "Er verließ nach zwei Niederlagen wütend das Spiel."
+},
+{
+"t": "to vent one's frustration",
+"m": "seinem Frust Luft machen",
+"y": "gehoben",
+"e": "Players vent their frustration in chat.",
+"d": "Spieler machen ihrem Frust im Chat Luft."
+},
+{
+"t": "a toxic environment",
+"m": "ein toxisches Umfeld",
+"y": "Fachbegriff",
+"e": "The chat had become a toxic environment.",
+"d": "Der Chat war zu einem toxischen Umfeld geworden."
+},
+{
+"t": "to keep a level head",
+"m": "einen kühlen Kopf bewahren",
+"y": "Redewendung",
+"e": "Try to keep a level head when you lose.",
+"d": "Versuch, beim Verlieren einen kühlen Kopf zu bewahren."
+},
+{
+"t": "anonymity",
+"m": "Anonymität",
+"y": "Fachbegriff",
+"e": "Anonymity makes people bolder.",
+"d": "Anonymität macht Menschen dreister."
+},
+{
+"t": "to mute",
+"m": "stummschalten",
+"y": "Umgangssprache",
+"e": "Just mute toxic players.",
+"d": "Schalte toxische Spieler einfach stumm."
+}
+],
+"text": "Anyone who plays competitive online games has experienced it: insults in the chat, teammates who blame everyone else, players who [[rage-quit]] and leave their team outnumbered. Surveys suggest that around three quarters of online players have been harassed, and many women and minorities face particularly vicious abuse. Psychologists point to [[anonymity]] as one cause: without a face or a name, people say things they would never say in person. Competitive pressure adds to it, as players [[vent their frustration]] on the nearest target. Riot Games and Valve use systems that detect abusive language and punish repeat offenders, while some games reward friendly behaviour with bonuses. Players can protect themselves too: [[mute]] abusive players immediately rather than arguing, report them, and remember that a lost match is not worth getting upset about. Keeping [[a level head]] is not only healthier but often helps your team win. A [[toxic environment]] isn't inevitable; like {{procrastination}}, it can be changed with the right habits – if communities {{bite the bullet}} and call it out.",
+"de": "Wer kompetitive Onlinespiele spielt, hat es erlebt: Beleidigungen im Chat, Mitspieler, die allen anderen die Schuld geben, Spieler, die wütend das Spiel verlassen und ihr Team in Unterzahl zurücklassen. Umfragen deuten darauf hin, dass rund drei Viertel der Onlinespieler belästigt wurden, und viele Frauen und Minderheiten erleben besonders heftige Anfeindungen. Psychologen nennen Anonymität als eine Ursache: Ohne Gesicht und Namen sagen Menschen Dinge, die sie persönlich nie sagen würden. Der Wettbewerbsdruck verstärkt das, da Spieler ihrem Frust am nächstbesten Ziel Luft machen. Riot Games und Valve nutzen Systeme, die beleidigende Sprache erkennen und Wiederholungstäter bestrafen, während manche Spiele freundliches Verhalten mit Boni belohnen. Auch Spieler können sich schützen: beleidigende Spieler sofort stummschalten statt zu streiten, sie melden und daran denken, dass ein verlorenes Match es nicht wert ist, sich aufzuregen. Einen kühlen Kopf zu bewahren ist nicht nur gesünder, sondern hilft dem Team oft zu gewinnen. Ein toxisches Umfeld ist nicht unvermeidlich; wie Prokrastination lässt es sich mit den richtigen Gewohnheiten ändern – wenn Communitys in den sauren Apfel beißen und es klar benennen.",
+"tasks": [
+{
+"q": 1,
+"p": "Why are people often more aggressive online than in real life?",
+"h": "anonymity, to vent one's frustration",
+"kw": [
+"anonym",
+"face",
+"frustration"
+],
+"n": "Because of anonymity: without a face or a name, they say things they'd never say in person. Competitive pressure also makes them vent their frustration on others.",
+"x": "„in person“ = persönlich, von Angesicht zu Angesicht."
+},
+{
+"q": 1,
+"p": "What are developers doing against toxic behaviour?",
+"h": "detect, punish, reward",
+"kw": [
+"detect",
+"punish",
+"reward"
+],
+"n": "They use systems that detect abusive language and punish repeat offenders, and some games reward friendly behaviour with bonuses.",
+"x": "„repeat offenders“ = Wiederholungstäter. Britisch „behaviour“, amerikanisch „behavior“."
+},
+{
+"q": 1,
+"p": "How do you react when someone is toxic in a game?",
+"h": "to mute, to keep a level head",
+"kw": [
+"mute",
+"report"
+],
+"n": "I usually mute them straight away and report them. Arguing never helps, and keeping a level head means I can still focus on the game.",
+"x": "„straight away“ = sofort (britisch). „never helps“ – Häufigkeitsadverb vor dem Verb."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Kolumbus und die Folgen",
+"v": [
+{
+"t": "to set sail",
+"m": "in See stechen",
+"y": "gehoben",
+"e": "Columbus set sail in August 1492.",
+"d": "Kolumbus stach im August 1492 in See."
+},
+{
+"t": "to lay claim to",
+"m": "Anspruch erheben auf",
+"y": "gehoben",
+"e": "Spain laid claim to the new lands.",
+"d": "Spanien erhob Anspruch auf die neuen Länder."
+},
+{
+"t": "to decimate",
+"m": "dezimieren",
+"y": "gehoben",
+"e": "Diseases decimated the native population.",
+"d": "Krankheiten dezimierten die einheimische Bevölkerung."
+},
+{
+"t": "far-reaching consequences",
+"m": "weitreichende Folgen",
+"y": "gehoben",
+"e": "The voyage had far-reaching consequences.",
+"d": "Die Reise hatte weitreichende Folgen."
+},
+{
+"t": "to be convinced of",
+"m": "überzeugt sein von",
+"y": "gehoben",
+"e": "He was convinced of his calculations.",
+"d": "Er war von seinen Berechnungen überzeugt."
+},
+{
+"t": "to miscalculate",
+"m": "sich verrechnen, falsch einschätzen",
+"y": "gehoben",
+"e": "Columbus badly miscalculated the distance.",
+"d": "Kolumbus hatte sich bei der Entfernung stark verrechnet."
+}
+],
+"text": "In August 1492, Christopher Columbus [[set sail]] from Spain with three small ships, [[convinced of]] a simple idea: by sailing west, he would reach Asia. In fact, he had badly [[miscalculated]] the size of the Earth – had America not been in the way, his crew would almost certainly have died of hunger. After ten weeks at sea, they landed on an island in the Bahamas. Columbus believed until his death that he had reached India, which is why the inhabitants were called 'Indians'. The consequences were [[far-reaching]]. Spain and Portugal quickly [[laid claim to]] huge territories, and European colonists brought diseases such as smallpox, against which the native peoples had no immunity. Within a century, epidemics, war and forced labour had [[decimated]] the indigenous population, possibly by up to ninety percent. At the same time, potatoes, maize and tomatoes reached Europe and changed its diet forever. Columbus is therefore a {{bone of contention}}: hero of discovery or symbol of conquest? Like industrialisation, his voyage {{cut both ways}}.",
+"de": "Im August 1492 stach Christoph Kolumbus mit drei kleinen Schiffen von Spanien aus in See, überzeugt von einer einfachen Idee: Wenn er nach Westen segelte, würde er Asien erreichen. Tatsächlich hatte er sich bei der Größe der Erde stark verrechnet – wäre Amerika nicht im Weg gewesen, wäre seine Mannschaft fast sicher verhungert. Nach zehn Wochen auf See landeten sie auf einer Insel der Bahamas. Kolumbus glaubte bis zu seinem Tod, Indien erreicht zu haben, weshalb die Bewohner „Indianer“ genannt wurden. Die Folgen waren weitreichend. Spanien und Portugal erhoben schnell Anspruch auf riesige Gebiete, und europäische Kolonisten brachten Krankheiten wie die Pocken mit, gegen die die einheimischen Völker keine Immunität hatten. Innerhalb eines Jahrhunderts hatten Seuchen, Krieg und Zwangsarbeit die indigene Bevölkerung dezimiert, möglicherweise um bis zu neunzig Prozent. Gleichzeitig gelangten Kartoffeln, Mais und Tomaten nach Europa und veränderten seine Ernährung für immer. Kolumbus ist deshalb ein Zankapfel: Held der Entdeckung oder Symbol der Eroberung? Wie die Industrielle Revolution hatte seine Reise zwei Seiten.",
+"tasks": [
+{
+"p": "Wäre Amerika nicht im Weg gewesen, wäre die Mannschaft verhungert.",
+"h": "Inversion Typ 3: Had … not …",
+"a": [
+"Had America not been in the way, the crew would have starved.",
+"Had America not been in the way, the crew would have died of hunger.",
+"If America hadn't been in the way, the crew would have starved."
+],
+"n": "Had America not been in the way, the crew would have starved.",
+"x": "Inversion mit Verneinung: „Had America NOT been …“ – nie „Hadn't America been“ in formellem Englisch."
+},
+{
+"p": "Er war von seinen Berechnungen völlig überzeugt.",
+"h": "to be convinced of",
+"a": [
+"He was completely convinced of his calculations.",
+"He was totally convinced of his calculations.",
+"He was fully convinced of his calculations."
+],
+"n": "He was completely convinced of his calculations.",
+"x": "„convinced OF something“, aber „convinced THAT + Satz“."
+},
+{
+"p": "Die Reise hatte weitreichende Folgen für beide Kontinente.",
+"h": "far-reaching consequences",
+"a": [
+"The voyage had far-reaching consequences for both continents.",
+"The journey had far-reaching consequences for both continents.",
+"The voyage had far-reaching consequences for both of the continents."
+],
+"n": "The voyage had far-reaching consequences for both continents.",
+"x": "„voyage“ = (lange) Seereise. „journey“ geht auch, „travel“ als Nomen nicht."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Greenwashing",
+"v": [
+{
+"t": "to greenwash",
+"m": "sich grüner darstellen, als man ist",
+"y": "Fachbegriff",
+"e": "The airline was accused of greenwashing.",
+"d": "Der Airline wurde Greenwashing vorgeworfen."
+},
+{
+"t": "to offset",
+"m": "ausgleichen, kompensieren",
+"y": "Fachbegriff",
+"e": "They offset their emissions by planting trees.",
+"d": "Sie kompensieren ihre Emissionen durch Baumpflanzungen."
+},
+{
+"t": "a token gesture",
+"m": "eine symbolische Geste (ohne echte Wirkung)",
+"y": "Redewendung",
+"e": "The paper straw was just a token gesture.",
+"d": "Der Papierstrohhalm war nur eine symbolische Geste."
+},
+{
+"t": "to jump on the bandwagon",
+"m": "auf den Zug aufspringen",
+"y": "Redewendung",
+"e": "Every brand jumped on the green bandwagon.",
+"d": "Jede Marke sprang auf den grünen Zug auf."
+},
+{
+"t": "to hold someone accountable",
+"m": "jemanden zur Verantwortung ziehen",
+"y": "gehoben",
+"e": "Consumers want to hold companies accountable.",
+"d": "Verbraucher wollen Firmen zur Verantwortung ziehen."
+},
+{
+"t": "misleading",
+"m": "irreführend",
+"y": "gehoben",
+"e": "The label 'climate-neutral' can be misleading.",
+"d": "Das Label „klimaneutral“ kann irreführend sein."
+}
+],
+"text": "As climate change has become a top concern for consumers, almost every company has [[jumped on the bandwagon]]. Products are labelled 'eco', 'green' or 'climate-neutral', often with pictures of leaves and forests. But many of these claims are [[misleading]]. A study by the European Commission found that more than half of environmental claims were vague or unfounded. Companies that [[greenwash]] typically exaggerate small improvements or rely on cheap certificates to [[offset]] their emissions instead of reducing them. Some offset projects protect forests that were never at risk, or count the same trees twice. Other measures are mere [[token gestures]]: a fast-food chain switching to paper straws while its supply chain remains unchanged. Regulators have begun to [[hold companies accountable]]. From 2026, the EU bans generic claims like 'climate-neutral' unless they can be proved. For consumers, the lesson is to look for concrete figures and independent labels. Like brands that {{sell an image}}, greenwashers rely on feelings, and a healthy dose of scepticism helps you {{read between the lines}}.",
+"de": "Seit der Klimawandel für Verbraucher zu einem Topthema geworden ist, ist fast jedes Unternehmen auf den Zug aufgesprungen. Produkte werden als „öko“, „grün“ oder „klimaneutral“ gekennzeichnet, oft mit Bildern von Blättern und Wäldern. Doch viele dieser Behauptungen sind irreführend. Eine Studie der Europäischen Kommission ergab, dass mehr als die Hälfte der Umweltaussagen vage oder unbegründet war. Firmen, die Greenwashing betreiben, übertreiben typischerweise kleine Verbesserungen oder setzen auf billige Zertifikate, um ihre Emissionen zu kompensieren, statt sie zu senken. Manche Kompensationsprojekte schützen Wälder, die nie bedroht waren, oder zählen dieselben Bäume doppelt. Andere Maßnahmen sind bloß symbolische Gesten: eine Fast-Food-Kette, die auf Papierstrohhalme umstellt, während ihre Lieferkette unverändert bleibt. Regulierer haben begonnen, Unternehmen zur Verantwortung zu ziehen. Ab 2026 verbietet die EU pauschale Aussagen wie „klimaneutral“, sofern sie nicht belegt werden können. Für Verbraucher heißt die Lehre: auf konkrete Zahlen und unabhängige Siegel achten. Wie Marken, die ein Image verkaufen, setzen Greenwasher auf Gefühle, und eine gesunde Portion Skepsis hilft, zwischen den Zeilen zu lesen.",
+"tasks": [
+{
+"q": 1,
+"p": "What are typical greenwashing techniques mentioned in the text?",
+"h": "to offset, token gestures, misleading",
+"kw": [
+"exaggerate",
+"offset",
+"certificate"
+],
+"n": "Companies exaggerate small improvements, rely on cheap certificates to offset emissions instead of reducing them, or make token gestures like switching to paper straws.",
+"x": "„instead of + -ing“: „instead of reducing them“."
+},
+{
+"q": 1,
+"p": "Why are some offset projects criticised?",
+"h": "never at risk, count twice",
+"kw": [
+"risk",
+"twice"
+],
+"n": "Because some protect forests that were never at risk, so nothing really changes, and others count the same trees twice.",
+"x": "„at risk“ = gefährdet. „count twice“ = doppelt zählen."
+},
+{
+"q": 1,
+"p": "How can consumers avoid falling for greenwashing?",
+"h": "concrete figures, independent labels, to fall for (L2)",
+"kw": [
+"figures",
+"labels",
+"independent"
+],
+"n": "They should look for concrete figures instead of vague words, trust independent labels and be sceptical of pictures of leaves and forests. That way they won't fall for misleading claims.",
+"x": "„be sceptical of“ (britisch), „skeptical“ (amerikanisch). „That way …“ = so."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Touristenfallen und Betrugsmaschen",
+"v": [
+{
+"t": "a tourist trap",
+"m": "eine Touristenfalle",
+"y": "Umgangssprache",
+"e": "Restaurants next to sights are often tourist traps.",
+"d": "Restaurants neben Sehenswürdigkeiten sind oft Touristenfallen."
+},
+{
+"t": "to be wary of",
+"m": "vorsichtig sein bei, misstrauen",
+"y": "gehoben",
+"e": "Be wary of strangers offering help at ATMs.",
+"d": "Sei vorsichtig bei Fremden, die am Geldautomaten Hilfe anbieten."
+},
+{
+"t": "to fall prey to",
+"m": "zum Opfer fallen",
+"y": "gehoben",
+"e": "Many tourists fall prey to the ring scam.",
+"d": "Viele Touristen fallen dem Ring-Trick zum Opfer."
+},
+{
+"t": "too good to be true",
+"m": "zu schön, um wahr zu sein",
+"y": "Redewendung",
+"e": "If an offer seems too good to be true, it usually is.",
+"d": "Wenn ein Angebot zu schön scheint, um wahr zu sein, ist es das meist auch."
+},
+{
+"t": "street-smart",
+"m": "gewieft, mit Straßenerfahrung",
+"y": "Umgangssprache",
+"e": "You need to be street-smart in big cities.",
+"d": "In Großstädten muss man gewieft sein."
+},
+{
+"t": "to keep an eye on",
+"m": "im Auge behalten",
+"y": "Umgangssprache",
+"e": "Keep an eye on your bag.",
+"d": "Behalte deine Tasche im Auge."
+}
+],
+"text": "Most trips go smoothly, but every popular destination has its scams, and tourists who are jet-lagged and distracted are easy targets. In Paris, someone 'finds' a gold ring right in front of you and offers to sell it cheaply. In Bangkok, a friendly stranger tells you the Grand Palace is closed today and suggests a tuk-tuk tour that ends in an overpriced gem shop. To avoid [[falling prey to]] such tricks, it pays to be [[street-smart]]. [[Be wary of]] strangers who approach you first, especially near sights and cash machines. If an offer sounds [[too good to be true]], it almost always is. [[Keep an eye on]] your belongings in crowds, and use official taxis or apps with fixed prices. Restaurants with picture menus and staff touting for business outside are often [[tourist traps]]. But a little caution keeps your holiday – and your wallet – intact, and you won't need to {{offset}} the loss later. Above all, don't let one bad experience spoil a whole country.",
+"de": "Die meisten Reisen verlaufen reibungslos, aber jedes beliebte Reiseziel hat seine Betrugsmaschen, und Touristen mit Jetlag und abgelenkt sind leichte Ziele. In Paris „findet“ jemand direkt vor dir einen Goldring und bietet ihn billig an. In Bangkok erzählt dir ein freundlicher Fremder, der Königspalast sei heute geschlossen, und schlägt eine Tuk-Tuk-Tour vor, die in einem überteuerten Edelsteinladen endet. Um solchen Tricks nicht zum Opfer zu fallen, lohnt es sich, gewieft zu sein. Sei vorsichtig bei Fremden, die dich zuerst ansprechen, besonders in der Nähe von Sehenswürdigkeiten und Geldautomaten. Wenn ein Angebot zu schön klingt, um wahr zu sein, ist es das fast immer auch. Behalte deine Sachen in Menschenmengen im Auge und nutze offizielle Taxis oder Apps mit Festpreisen. Restaurants mit Bildermenüs und Personal, das draußen Kunden anwirbt, sind oft Touristenfallen. Aber ein wenig Vorsicht hält deinen Urlaub – und deinen Geldbeutel – intakt, und du musst den Verlust später nicht ausgleichen. Vor allem: Lass dir von einer schlechten Erfahrung nicht ein ganzes Land verderben.",
+"tasks": [
+{
+"p": "Wenn ein Angebot zu schön scheint, um wahr zu sein, ist es das meistens auch.",
+"h": "too good to be true",
+"a": [
+"If an offer seems too good to be true, it usually is.",
+"If an offer seems too good to be true, it usually is too.",
+"If an offer looks too good to be true, it usually is.",
+"If an offer sounds too good to be true, it usually is."
+],
+"n": "If an offer seems too good to be true, it usually is.",
+"x": "Elliptische Antwort: „it usually is“ – das Adjektiv wird nicht wiederholt."
+},
+{
+"p": "Behalte deine Tasche in Menschenmengen im Auge.",
+"h": "to keep an eye on",
+"a": [
+"Keep an eye on your bag in crowds.",
+"Keep an eye on your bag in crowded places.",
+"In crowds, keep an eye on your bag."
+],
+"n": "Keep an eye on your bag in crowds.",
+"x": "„in crowds“ = in Menschenmengen. Feste Wendung „keep an eye on“ mit „an“."
+},
+{
+"p": "Viele Touristen fallen diesem Trick zum Opfer.",
+"h": "to fall prey to",
+"a": [
+"Many tourists fall prey to this trick.",
+"Lots of tourists fall prey to this trick.",
+"Many tourists fall prey to this scam."
+],
+"n": "Many tourists fall prey to this trick.",
+"x": "„prey“ = Beute – ohne Artikel in der Wendung „fall prey to“."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Spielmanipulation",
+"v": [
+{
+"t": "match-fixing",
+"m": "Spielmanipulation",
+"y": "Fachbegriff",
+"e": "Match-fixing is a serious crime.",
+"d": "Spielmanipulation ist eine schwere Straftat."
+},
+{
+"t": "to throw a match",
+"m": "ein Spiel absichtlich verlieren",
+"y": "Umgangssprache",
+"e": "He was paid to throw the match.",
+"d": "Er wurde bezahlt, um das Spiel absichtlich zu verlieren."
+},
+{
+"t": "to be in cahoots with",
+"m": "unter einer Decke stecken mit",
+"y": "Umgangssprache",
+"e": "The referee was in cahoots with gamblers.",
+"d": "Der Schiedsrichter steckte mit Wettbetrügern unter einer Decke."
+},
+{
+"t": "to rig",
+"m": "manipulieren, (Wahl, Spiel) fälschen",
+"y": "Umgangssprache",
+"e": "Criminal gangs rigged lower-league matches.",
+"d": "Kriminelle Banden manipulierten Spiele unterer Ligen."
+},
+{
+"t": "suspicious betting patterns",
+"m": "auffällige Wettmuster",
+"y": "Fachbegriff",
+"e": "Analysts flagged suspicious betting patterns.",
+"d": "Analysten meldeten auffällige Wettmuster."
+},
+{
+"t": "to bring the game into disrepute",
+"m": "dem Ansehen des Sports schaden",
+"y": "Fachbegriff",
+"e": "His behaviour brought the game into disrepute.",
+"d": "Sein Verhalten schadete dem Ansehen des Sports."
+}
+],
+"text": "In 2005, German football was shaken by a scandal: referee Robert Hoyzer admitted that he had [[rigged]] several matches, having been [[in cahoots with]] a Croatian betting gang. He gave dubious penalties and sent off players in exchange for money and a television. Hoyzer was sentenced to over two years in prison. Since then, [[match-fixing]] has not disappeared; it has moved to places where it is harder to detect. Criminal networks target lower leagues and youth tournaments, where players earn little and a few hundred euros can persuade someone to [[throw a match]] or simply concede a corner at a certain minute. Online betting makes this possible worldwide. To fight back, federations work with data companies that monitor [[suspicious betting patterns]] in real time; sudden large bets on an unlikely result trigger an alert. Players who [[bring the game into disrepute]] face lifelong bans. Still, investigators admit they only uncover a fraction of cases. Like {{greenwashing}}, it thrives where nobody looks closely, and it is the honest fans who {{bear the brunt of}} it.",
+"de": "2005 wurde der deutsche Fußball von einem Skandal erschüttert: Schiedsrichter Robert Hoyzer gab zu, mehrere Spiele manipuliert zu haben, nachdem er mit einer kroatischen Wettbande unter einer Decke gesteckt hatte. Er gab fragwürdige Elfmeter und Platzverweise im Austausch für Geld und einen Fernseher. Hoyzer wurde zu über zwei Jahren Haft verurteilt. Seitdem ist Spielmanipulation nicht verschwunden; sie hat sich dorthin verlagert, wo sie schwerer zu entdecken ist. Kriminelle Netzwerke nehmen untere Ligen und Jugendturniere ins Visier, wo Spieler wenig verdienen und ein paar hundert Euro jemanden überreden können, ein Spiel absichtlich zu verlieren oder einfach in einer bestimmten Minute eine Ecke zuzulassen. Online-Wetten machen das weltweit möglich. Als Gegenmaßnahme arbeiten Verbände mit Datenfirmen zusammen, die auffällige Wettmuster in Echtzeit überwachen; plötzliche hohe Einsätze auf ein unwahrscheinliches Ergebnis lösen einen Alarm aus. Spieler, die dem Ansehen des Sports schaden, werden lebenslang gesperrt. Trotzdem geben Ermittler zu, dass sie nur einen Bruchteil der Fälle aufdecken. Wie Greenwashing gedeiht es dort, wo niemand genau hinsieht, und es sind die ehrlichen Fans, die die Hauptlast tragen.",
+"tasks": [
+{
+"q": 1,
+"p": "What did Robert Hoyzer do, and what was the consequence?",
+"h": "to rig, to be in cahoots with",
+"kw": [
+"rigged",
+"betting",
+"prison"
+],
+"n": "He rigged several matches because he was in cahoots with a betting gang. He was sentenced to over two years in prison.",
+"x": "„be sentenced to“ = verurteilt werden zu."
+},
+{
+"q": 1,
+"p": "Why are lower leagues particularly vulnerable to match-fixing?",
+"h": "earn little, to throw a match",
+"kw": [
+"earn",
+"money",
+"little"
+],
+"n": "Because players there earn little money, so a few hundred euros can be enough to persuade someone to throw a match. There is also less attention from the media.",
+"x": "„be enough to …“ = reichen, um … „persuade“ = überreden."
+},
+{
+"q": 1,
+"p": "How do federations try to detect match-fixing today?",
+"h": "suspicious betting patterns, real time",
+"kw": [
+"betting patterns",
+"data",
+"alert"
+],
+"n": "They work with data companies that monitor suspicious betting patterns in real time. When there are sudden large bets on an unlikely result, an alert is triggered.",
+"x": "Passiv „an alert is triggered“ = ein Alarm wird ausgelöst."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Einsam in der großen Stadt",
+"v": [
+{
+"t": "to feel isolated",
+"m": "sich isoliert fühlen",
+"y": "gehoben",
+"e": "Many newcomers feel isolated at first.",
+"d": "Viele Neue fühlen sich anfangs isoliert."
+},
+{
+"t": "to reach out to",
+"m": "sich melden bei, auf jemanden zugehen",
+"y": "Umgangssprache",
+"e": "Don't be afraid to reach out to old friends.",
+"d": "Hab keine Angst, dich bei alten Freunden zu melden."
+},
+{
+"t": "to drift apart",
+"m": "sich auseinanderleben",
+"y": "Umgangssprache",
+"e": "We drifted apart after school.",
+"d": "Wir haben uns nach der Schule auseinandergelebt."
+},
+{
+"t": "a support network",
+"m": "ein soziales Netz, Unterstützungsnetzwerk",
+"y": "gehoben",
+"e": "Build a support network in your new city.",
+"d": "Bau dir in deiner neuen Stadt ein soziales Netz auf."
+},
+{
+"t": "to put down roots",
+"m": "Wurzeln schlagen",
+"y": "Redewendung",
+"e": "It takes years to put down roots.",
+"d": "Es dauert Jahre, Wurzeln zu schlagen."
+},
+{
+"t": "to make the first move",
+"m": "den ersten Schritt machen",
+"y": "Redewendung",
+"e": "Someone has to make the first move.",
+"d": "Einer muss den ersten Schritt machen."
+}
+],
+"text": "Big cities are full of people, yet loneliness is widespread. In Germany, surveys suggest that around one in four adults [[feels isolated]] at least some of the time, and young adults are affected more than many expect. Moving for a job is a common trigger: you leave your friends behind, colleagues have their own lives, and old friendships slowly [[drift apart]]. Building [[a support network]] usually starts with regular contact rather than big gestures: a weekly sports club, a language exchange or volunteering puts you in the same room as the same people again and again – and that repetition is what turns strangers into friends. It also helps to [[reach out to]] old friends instead of waiting for them. Somebody has to [[make the first move]], and it might as well be you. It takes time to [[put down roots]], often more than a year. As digital nomads have learnt, a place you {{call home}} is built on people, not views – so {{get the ball rolling}} this week.",
+"de": "Großstädte sind voller Menschen, und doch ist Einsamkeit weit verbreitet. In Deutschland deuten Umfragen darauf hin, dass sich etwa jeder vierte Erwachsene zumindest zeitweise isoliert fühlt, und junge Erwachsene sind stärker betroffen, als viele erwarten. Ein Umzug für den Job ist ein häufiger Auslöser: Man lässt seine Freunde zurück, Kollegen haben ihr eigenes Leben, und alte Freundschaften leben sich langsam auseinander. Ein soziales Netz aufzubauen, beginnt meist mit regelmäßigem Kontakt statt großen Gesten: Ein wöchentlicher Sportverein, ein Sprachtandem oder ein Ehrenamt bringt dich immer wieder mit denselben Menschen in einen Raum – und genau diese Wiederholung macht aus Fremden Freunde. Es hilft auch, sich bei alten Freunden zu melden, statt auf sie zu warten. Einer muss den ersten Schritt machen, und das kannst genauso gut du sein. Es braucht Zeit, Wurzeln zu schlagen, oft mehr als ein Jahr. Wie digitale Nomaden gelernt haben, beruht ein Zuhause auf Menschen, nicht auf Aussichten – also bring den Stein diese Woche ins Rollen.",
+"tasks": [
+{
+"p": "Wir haben uns nach der Schule auseinandergelebt.",
+"h": "to drift apart",
+"a": [
+"We drifted apart after school.",
+"We drifted apart after we finished school.",
+"We've drifted apart since school."
+],
+"n": "We drifted apart after school.",
+"x": "„drift – drifted“. Abgeschlossener Zeitpunkt („after school“) → Simple Past."
+},
+{
+"p": "Einer muss den ersten Schritt machen – warum nicht du?",
+"h": "to make the first move",
+"a": [
+"Someone has to make the first move – why not you?",
+"Somebody has to make the first move – why not you?",
+"Someone has to make the first move, so why not you?"
+],
+"n": "Someone has to make the first move – why not you?",
+"x": "„einer“ (= irgendjemand) → „someone/somebody“, nicht „one“."
+},
+{
+"p": "Es dauert oft mehr als ein Jahr, Wurzeln zu schlagen.",
+"h": "to put down roots – It takes …",
+"a": [
+"It often takes more than a year to put down roots.",
+"It often takes over a year to put down roots.",
+"Putting down roots often takes more than a year."
+],
+"n": "It often takes more than a year to put down roots.",
+"x": "„It takes + Zeit + to do something“ = Es dauert …, etwas zu tun."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Virtual Reality – Hype oder Zukunft?",
+"v": [
+{
+"t": "to live up to the hype",
+"m": "den Erwartungen gerecht werden",
+"y": "Redewendung",
+"e": "VR hasn't lived up to the hype yet.",
+"d": "VR ist dem Hype noch nicht gerecht geworden."
+},
+{
+"t": "motion sickness",
+"m": "Bewegungsübelkeit, Reisekrankheit",
+"y": "Fachbegriff",
+"e": "Fast movements can cause motion sickness.",
+"d": "Schnelle Bewegungen können Übelkeit verursachen."
+},
+{
+"t": "a gimmick",
+"m": "eine Spielerei, ein Werbegag",
+"y": "Umgangssprache",
+"e": "Critics called VR an expensive gimmick.",
+"d": "Kritiker nannten VR eine teure Spielerei."
+},
+{
+"t": "to be in its infancy",
+"m": "in den Kinderschuhen stecken",
+"y": "Redewendung",
+"e": "The technology is still in its infancy.",
+"d": "Die Technologie steckt noch in den Kinderschuhen."
+},
+{
+"t": "to go mainstream",
+"m": "massentauglich werden",
+"y": "Fachbegriff",
+"e": "Will VR ever go mainstream?",
+"d": "Wird VR jemals massentauglich?"
+},
+{
+"t": "to take something with a pinch of salt",
+"m": "etwas mit Vorsicht genießen",
+"y": "Redewendung",
+"e": "Take the marketing with a pinch of salt.",
+"d": "Genieß die Werbung mit Vorsicht."
+}
+],
+"text": "For more than a decade, tech companies have promised that virtual reality is about to change everything. Meta alone has invested tens of billions of dollars in VR headsets and its 'metaverse'. Yet VR has not [[lived up to the hype]] so far. Sales remain a fraction of those of consoles, and many headsets end up gathering dust after the first few weeks. There are several reasons. Headsets are still heavy, the battery lasts only a few hours, and fast movement causes [[motion sickness]] in a significant number of players. Many games feel like tech demos rather than full experiences, which is why critics dismiss VR as an expensive [[gimmick]]. Fans, on the other hand, argue that the technology is simply [[in its infancy]]. Games like Half-Life: Alyx show what is possible, and lighter glasses could finally help VR [[go mainstream]]. Whatever happens, it's wise to [[take]] marketing promises [[with a pinch of salt]]. The industry {{jumped on the bandwagon}} before, and gamers have learnt to {{be wary of}} revolutions announced in press releases.",
+"de": "Seit über einem Jahrzehnt versprechen Tech-Firmen, dass Virtual Reality kurz davor steht, alles zu verändern. Allein Meta hat zig Milliarden Dollar in VR-Brillen und sein „Metaverse“ investiert. Doch bisher ist VR dem Hype nicht gerecht geworden. Die Verkäufe sind nur ein Bruchteil derer von Konsolen, und viele Brillen verstauben nach den ersten Wochen. Dafür gibt es mehrere Gründe. Die Brillen sind immer noch schwer, der Akku hält nur ein paar Stunden, und schnelle Bewegungen verursachen bei einem erheblichen Teil der Spieler Übelkeit. Viele Spiele wirken eher wie Tech-Demos als wie vollwertige Erlebnisse, weshalb Kritiker VR als teure Spielerei abtun. Fans dagegen argumentieren, dass die Technologie schlicht noch in den Kinderschuhen steckt. Spiele wie Half-Life: Alyx zeigen, was möglich ist, und leichtere Brillen könnten VR endlich massentauglich machen. Was auch immer passiert, es ist klug, Werbeversprechen mit Vorsicht zu genießen. Die Branche ist schon früher auf Züge aufgesprungen, und Gamer haben gelernt, bei Revolutionen, die in Pressemitteilungen angekündigt werden, vorsichtig zu sein.",
+"tasks": [
+{
+"q": 1,
+"p": "Why hasn't VR lived up to the hype so far?",
+"h": "heavy, battery, motion sickness",
+"kw": [
+"heavy",
+"battery",
+"sick"
+],
+"n": "Because headsets are still heavy, the battery doesn't last long, many people get motion sickness, and lots of games feel like tech demos.",
+"x": "„last“ als Verb = halten, dauern. „lots of“ ist informeller als „many“."
+},
+{
+"q": 1,
+"p": "How do VR fans respond to the criticism?",
+"h": "to be in its infancy, to go mainstream",
+"kw": [
+"infancy",
+"Half-Life",
+"lighter"
+],
+"n": "They argue that the technology is still in its infancy. Games like Half-Life: Alyx show what is possible, and lighter glasses could help VR go mainstream.",
+"x": "„respond to“ = reagieren auf. „argue that“ leitet ein Argument ein."
+},
+{
+"q": 1,
+"p": "Have you tried VR? Would you buy a headset? Why (not)?",
+"h": "a gimmick, to take something with a pinch of salt",
+"kw": [
+"tried",
+"buy"
+],
+"n": "I tried it once at a friend's place. It was impressive for half an hour, but I felt a bit sick afterwards. I wouldn't buy one yet – for me it's still more of a gimmick.",
+"x": "„more of a …“ = eher ein … „at a friend's place“ = bei einem Freund."
+}
+]
+}
+]
