@@ -1,0 +1,859 @@
+[
+{
+"topic": "Reisen",
+"title": "Overtourism und Gegenmaßnahmen",
+"v": [
+{
+"t": "to bear the brunt of",
+"m": "die Hauptlast tragen",
+"y": "gehoben",
+"e": "Residents bear the brunt of mass tourism.",
+"d": "Die Anwohner tragen die Hauptlast des Massentourismus."
+},
+{
+"t": "a tipping point",
+"m": "ein Kipppunkt",
+"y": "gehoben",
+"e": "Barcelona has reached a tipping point.",
+"d": "Barcelona hat einen Kipppunkt erreicht."
+},
+{
+"t": "to curb",
+"m": "eindämmen, begrenzen",
+"y": "gehoben",
+"e": "The city wants to curb short-term rentals.",
+"d": "Die Stadt will Kurzzeitvermietungen eindämmen."
+},
+{
+"t": "to soar",
+"m": "in die Höhe schießen",
+"y": "gehoben",
+"e": "Rents have soared in the city centre.",
+"d": "Die Mieten in der Innenstadt sind in die Höhe geschossen."
+},
+{
+"t": "to strike a balance",
+"m": "ein Gleichgewicht finden",
+"y": "Redewendung",
+"e": "Cities must strike a balance between income and quality of life.",
+"d": "Städte müssen ein Gleichgewicht zwischen Einnahmen und Lebensqualität finden."
+},
+{
+"t": "a knock-on effect",
+"m": "ein Folgeeffekt, Dominoeffekt",
+"y": "Fachbegriff",
+"e": "Rising rents have a knock-on effect on local shops.",
+"d": "Steigende Mieten haben einen Folgeeffekt auf lokale Läden."
+}
+],
+"text": "Not until locals in Barcelona sprayed water pistols at tourists in 2024 did many travellers realise how angry residents had become. The city has clearly reached [[a tipping point]]. While tourism brings billions, it is residents who [[bear the brunt of]] crowded streets, noise and [[soaring]] rents. Short-term rentals have [[a knock-on effect]]: as flats are turned into holiday apartments, families are {{priced out}} and traditional shops are replaced by souvenir stands. Cities are now trying to [[curb]] the boom. Amsterdam has banned new hotels in the centre, Venice charges day-trippers an entry fee, and Barcelona plans to phase out all tourist flats by 2028. Critics warn that some measures could {{backfire on}} the cities by hurting small businesses. The real challenge is to [[strike a balance]] between income and quality of life. As travellers, we can help by visiting off-season and, as the Icelanders would say, not treating every place as though it existed {{in the middle of nowhere}} just for us.",
+"de": "Erst als Einheimische in Barcelona 2024 Touristen mit Wasserpistolen bespritzten, merkten viele Reisende, wie wütend die Anwohner geworden waren. Die Stadt hat eindeutig einen Kipppunkt erreicht. Während der Tourismus Milliarden bringt, sind es die Anwohner, die die Hauptlast tragen: volle Straßen, Lärm und explodierende Mieten. Kurzzeitvermietungen haben einen Folgeeffekt: Wenn Wohnungen in Ferienapartments umgewandelt werden, werden Familien verdrängt und traditionelle Läden durch Souvenirstände ersetzt. Städte versuchen nun, den Boom einzudämmen. Amsterdam hat neue Hotels im Zentrum verboten, Venedig verlangt von Tagesgästen eine Eintrittsgebühr, und Barcelona will bis 2028 alle Ferienwohnungen abschaffen. Kritiker warnen, dass manche Maßnahmen für die Städte nach hinten losgehen könnten, weil sie kleinen Betrieben schaden. Die eigentliche Herausforderung ist, ein Gleichgewicht zwischen Einnahmen und Lebensqualität zu finden. Als Reisende können wir helfen, indem wir außerhalb der Saison reisen und nicht jeden Ort so behandeln, als läge er nur für uns mitten im Nirgendwo.",
+"tasks": [
+{
+"p": "Erst als die Mieten explodierten, reagierte die Stadt.",
+"h": "Inversion: Not until …, did …",
+"a": [
+"Not until rents exploded did the city react.",
+"Not until rents soared did the city react.",
+"Only when rents exploded did the city react.",
+"Not until the rents exploded did the city react."
+],
+"n": "Not until rents soared did the city react.",
+"x": "C1-Struktur: Nach „Not until …“ am Satzanfang folgt Inversion im Hauptsatz („did the city react“)."
+},
+{
+"p": "Es sind die Anwohner, die die Hauptlast tragen.",
+"h": "Cleft sentence: It is … who …; to bear the brunt of",
+"a": [
+"It is the residents who bear the brunt.",
+"It's the residents who bear the brunt.",
+"It is the residents who bear the brunt of it.",
+"It's the locals who bear the brunt."
+],
+"n": "It is the residents who bear the brunt.",
+"x": "Spaltsatz („It is … who …“) betont ein Satzglied – typisch für gehobenes Englisch."
+},
+{
+"p": "Die Maßnahme könnte für die Stadt nach hinten losgehen.",
+"h": "to backfire on (Wiederholung aus L16)",
+"a": [
+"The measure could backfire on the city.",
+"The measure might backfire on the city.",
+"This measure could backfire on the city."
+],
+"n": "The measure could backfire on the city.",
+"x": "„backfire on someone“ – mit „on“ zeigt man, wen es trifft."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Mentale Stärke im Tennis",
+"v": [
+{
+"t": "to unravel",
+"m": "aus den Fugen geraten, sich auflösen",
+"y": "gehoben",
+"e": "His game started to unravel in the third set.",
+"d": "Sein Spiel geriet im dritten Satz aus den Fugen."
+},
+{
+"t": "to dwell on",
+"m": "grübeln über, sich aufhalten mit",
+"y": "gehoben",
+"e": "Don't dwell on missed chances.",
+"d": "Grübel nicht über vergebene Chancen."
+},
+{
+"t": "to keep one's composure",
+"m": "die Fassung bewahren",
+"y": "gehoben",
+"e": "She kept her composure under pressure.",
+"d": "Sie bewahrte unter Druck die Fassung."
+},
+{
+"t": "to be in the zone",
+"m": "voll im Flow sein",
+"y": "Umgangssprache",
+"e": "When he's in the zone, nobody can beat him.",
+"d": "Wenn er im Flow ist, kann ihn niemand schlagen."
+},
+{
+"t": "a mental edge",
+"m": "ein mentaler Vorteil",
+"y": "Fachbegriff",
+"e": "Experience gives older players a mental edge.",
+"d": "Erfahrung gibt älteren Spielern einen mentalen Vorteil."
+},
+{
+"t": "to fall apart",
+"m": "zusammenbrechen, zerfallen",
+"y": "Umgangssprache",
+"e": "After the double fault, he fell apart.",
+"d": "Nach dem Doppelfehler brach er zusammen."
+}
+],
+"text": "Tennis is often described as the loneliest sport. There are no teammates, no substitutes and, in most tournaments, no coaching during the match. That is why the difference between the top ten and the top hundred is rarely technique; it is the mind. Even world-class players can [[unravel]] within minutes: one double fault, an argument with the umpire, and suddenly their game [[falls apart]]. The best players have learnt not to [[dwell on]] mistakes. Between points, they follow fixed routines – adjusting their strings, taking deep breaths – to [[keep their composure]]. Novak Djokovic has said that he visualises difficult situations in advance so that nothing {{catches him off guard}}. When everything clicks, players describe being [[in the zone]], where time seems to slow down. Over a five-set match, such habits give them [[a mental edge]] that their opponents simply cannot match. As data analysts admit, statistics don't {{tell the whole story}}.",
+"de": "Tennis wird oft als einsamste Sportart beschrieben. Es gibt keine Mitspieler, keine Auswechselspieler und bei den meisten Turnieren kein Coaching während des Spiels. Deshalb ist der Unterschied zwischen den Top Ten und den Top Hundert selten die Technik; es ist der Kopf. Selbst Weltklassespieler können innerhalb von Minuten aus den Fugen geraten: ein Doppelfehler, ein Streit mit dem Schiedsrichter, und plötzlich bricht ihr Spiel zusammen. Die besten Spieler haben gelernt, nicht über Fehler zu grübeln. Zwischen den Punkten folgen sie festen Routinen – Saiten richten, tief durchatmen –, um die Fassung zu bewahren. Novak Djokovic hat gesagt, dass er sich schwierige Situationen vorab vorstellt, damit ihn nichts überrumpelt. Wenn alles passt, beschreiben Spieler, im Flow zu sein, wo die Zeit langsamer zu laufen scheint. Über ein Fünf-Satz-Match geben ihnen solche Gewohnheiten einen mentalen Vorteil, mit dem ihre Gegner schlicht nicht mithalten können. Wie Datenanalysten zugeben, zeigen Statistiken nicht die ganze Wahrheit.",
+"tasks": [
+{
+"q": 1,
+"p": "Why is tennis called 'the loneliest sport'?",
+"h": "no teammates, no coaching",
+"kw": [
+"teammates",
+"coach"
+],
+"n": "Because players are completely on their own: there are no teammates, no substitutes and usually no coaching during the match.",
+"x": "„on their own“ = auf sich allein gestellt."
+},
+{
+"q": 1,
+"p": "What do top players do to keep their composure between points?",
+"h": "to keep one's composure, routines",
+"kw": [
+"routine",
+"breath"
+],
+"n": "They follow fixed routines, such as adjusting their strings or taking deep breaths, and they don't dwell on mistakes.",
+"x": "„such as“ leitet Beispiele ein – eleganter als „like“ in formellem Englisch."
+},
+{
+"q": 1,
+"p": "Describe a situation where you kept your composure – or fell apart – under pressure.",
+"h": "to keep one's composure, to fall apart, to unravel",
+"kw": [
+"pressure",
+"composure"
+],
+"n": "At work, a big system failure hit just before a deadline. I felt my plan starting to unravel, but I took a deep breath, kept my composure and focused on one problem at a time.",
+"x": "„feel something starting to …“ – Wahrnehmungsverb + Objekt + -ing. „one … at a time“ (L28)."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Die Kunst des Entschuldigens",
+"v": [
+{
+"t": "to own up to",
+"m": "zugeben, eingestehen",
+"y": "Umgangssprache",
+"e": "He finally owned up to his mistake.",
+"d": "Er gab seinen Fehler endlich zu."
+},
+{
+"t": "a non-apology",
+"m": "eine Schein-Entschuldigung",
+"y": "Umgangssprache",
+"e": "'Sorry if you were offended' is a non-apology.",
+"d": "„Sorry, falls du dich angegriffen fühlst“ ist eine Schein-Entschuldigung."
+},
+{
+"t": "to make amends",
+"m": "etwas wiedergutmachen",
+"y": "gehoben",
+"e": "He tried to make amends with flowers.",
+"d": "Er versuchte, es mit Blumen wiedergutzumachen."
+},
+{
+"t": "to shift the blame",
+"m": "die Schuld abwälzen",
+"y": "Redewendung",
+"e": "Don't shift the blame onto others.",
+"d": "Wälze die Schuld nicht auf andere ab."
+},
+{
+"t": "to clear the air",
+"m": "die Luft reinigen, etwas klären",
+"y": "Redewendung",
+"e": "We need to talk to clear the air.",
+"d": "Wir müssen reden, um die Sache zu klären."
+},
+{
+"t": "to hold a grudge",
+"m": "nachtragend sein, einen Groll hegen",
+"y": "Redewendung",
+"e": "She doesn't hold grudges.",
+"d": "Sie ist nicht nachtragend."
+}
+],
+"text": "Few things are as hard as a genuine apology. Most of us have heard – or given – [[a non-apology]]: 'I'm sorry if you felt hurt' or 'Mistakes were made.' Such phrases avoid responsibility and often make things worse. Psychologists suggest that a good apology has three parts. First, [[own up to]] what you did, specifically and without excuses. Second, acknowledge the effect on the other person; resist the urge to [[shift the blame]] or explain why you were stressed. Third, offer to [[make amends]] and say what you will do differently. Had more people followed these steps, far fewer friendships would have ended over trivial arguments. Timing matters too: an apology a year later is better than none, but the sooner you [[clear the air]], the less likely the other person is to [[hold a grudge]]. Even if they refuse to accept it, you will have {{stood your ground}} as someone who takes responsibility.",
+"de": "Wenige Dinge sind so schwer wie eine echte Entschuldigung. Die meisten von uns haben schon eine Schein-Entschuldigung gehört – oder ausgesprochen: „Es tut mir leid, falls du dich verletzt gefühlt hast“ oder „Es wurden Fehler gemacht.“ Solche Formulierungen weichen der Verantwortung aus und machen es oft schlimmer. Psychologen schlagen vor, dass eine gute Entschuldigung drei Teile hat. Erstens: Gib zu, was du getan hast, konkret und ohne Ausreden. Zweitens: Erkenne die Wirkung auf die andere Person an; widerstehe dem Drang, die Schuld abzuwälzen oder zu erklären, warum du gestresst warst. Drittens: Biete an, es wiedergutzumachen, und sag, was du anders machen wirst. Hätten mehr Menschen diese Schritte befolgt, wären weit weniger Freundschaften an Kleinigkeiten zerbrochen. Auch der Zeitpunkt zählt: Eine Entschuldigung ein Jahr später ist besser als keine, aber je früher man die Sache klärt, desto unwahrscheinlicher ist es, dass der andere nachtragend bleibt. Selbst wenn er sie nicht annimmt, hast du dich als jemand behauptet, der Verantwortung übernimmt.",
+"tasks": [
+{
+"p": "Hätte er sich früher entschuldigt, wäre die Freundschaft nicht zerbrochen.",
+"h": "Inversion im Konditionalsatz Typ 3: Had he …",
+"a": [
+"Had he apologised earlier, the friendship would not have ended.",
+"Had he apologized earlier, the friendship wouldn't have ended.",
+"Had he apologised earlier, the friendship wouldn't have broken up.",
+"If he had apologised earlier, the friendship wouldn't have ended."
+],
+"n": "Had he apologised earlier, the friendship wouldn't have ended.",
+"x": "„Had he …“ ersetzt „If he had …“ – gehobene Inversion (C1). Britisch „apologise“, amerikanisch „apologize“."
+},
+{
+"p": "Wälze die Schuld nicht auf deine Kollegen ab.",
+"h": "to shift the blame onto",
+"a": [
+"Don't shift the blame onto your colleagues.",
+"Do not shift the blame onto your colleagues.",
+"Don't shift the blame on to your colleagues."
+],
+"n": "Don't shift the blame onto your colleagues.",
+"x": "„shift the blame ONTO someone“. „colleagues“ – Schreibweise mit „-eagues“."
+},
+{
+"p": "Sie ist überhaupt nicht nachtragend.",
+"h": "to hold a grudge – überhaupt nicht = at all",
+"a": [
+"She doesn't hold grudges at all.",
+"She doesn't hold a grudge at all.",
+"She does not hold grudges at all.",
+"She never holds grudges."
+],
+"n": "She doesn't hold grudges at all.",
+"x": "„at all“ steht am Satzende und verstärkt die Verneinung."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Esport als Beruf",
+"v": [
+{
+"t": "to go pro",
+"m": "Profi werden",
+"y": "Umgangssprache",
+"e": "He went pro at seventeen.",
+"d": "Er wurde mit siebzehn Profi."
+},
+{
+"t": "a short shelf life",
+"m": "eine kurze Haltbarkeit, kurzlebig",
+"y": "Redewendung",
+"e": "Esports careers have a short shelf life.",
+"d": "Esport-Karrieren sind kurzlebig."
+},
+{
+"t": "to peak",
+"m": "den Höhepunkt erreichen",
+"y": "Fachbegriff",
+"e": "Most players peak in their early twenties.",
+"d": "Die meisten Spieler erreichen ihren Höhepunkt Anfang zwanzig."
+},
+{
+"t": "to fall by the wayside",
+"m": "auf der Strecke bleiben",
+"y": "Redewendung",
+"e": "Thousands of hopefuls fall by the wayside.",
+"d": "Tausende Hoffnungsträger bleiben auf der Strecke."
+},
+{
+"t": "a gruelling schedule",
+"m": "ein zermürbender Zeitplan",
+"y": "gehoben",
+"e": "Pros follow a gruelling schedule.",
+"d": "Profis folgen einem zermürbenden Zeitplan."
+},
+{
+"t": "to have something to fall back on",
+"m": "etwas haben, worauf man zurückgreifen kann",
+"y": "Redewendung",
+"e": "Make sure you have something to fall back on.",
+"d": "Sorg dafür, dass du einen Plan B hast."
+}
+],
+"text": "Millions of teenagers dream of [[going pro]] in games like League of Legends or Counter-Strike. The top players earn six-figure salaries, travel the world and play in sold-out arenas. Yet the reality behind the dream is harsh. Professional teams follow [[a gruelling schedule]] of ten to twelve hours of practice a day, and for every star, thousands of hopefuls [[fall by the wayside]]. Reaction times also decline early: most players [[peak]] in their early twenties, so careers tend to have [[a short shelf life]]. Several former pros have spoken openly about {{burnout}}, isolation and neglected education. Coaches therefore advise young players to finish school and to [[have something to fall back on]]. Some ex-players become streamers, analysts or coaches themselves; others start from scratch in completely different jobs. Esports can be a {{stepping stone}}, but only for a few is it a lifelong career. Ironically, the ones who {{keep their composure}} away from the screen often last longest.",
+"de": "Millionen Jugendliche träumen davon, in Spielen wie League of Legends oder Counter-Strike Profi zu werden. Die Top-Spieler verdienen sechsstellige Gehälter, reisen um die Welt und spielen in ausverkauften Arenen. Doch die Realität hinter dem Traum ist hart. Profiteams folgen einem zermürbenden Zeitplan mit zehn bis zwölf Stunden Training pro Tag, und auf jeden Star kommen Tausende Hoffnungsträger, die auf der Strecke bleiben. Auch die Reaktionszeit lässt früh nach: Die meisten Spieler erreichen ihren Höhepunkt Anfang zwanzig, sodass Karrieren meist kurzlebig sind. Mehrere ehemalige Profis haben offen über Burnout, Isolation und vernachlässigte Bildung gesprochen. Trainer raten jungen Spielern deshalb, die Schule abzuschließen und einen Plan B zu haben. Manche Ex-Spieler werden Streamer, Analysten oder selbst Trainer; andere fangen in völlig anderen Berufen bei null an. Esport kann ein Sprungbrett sein, aber nur für wenige ist er eine lebenslange Karriere. Ironischerweise halten die am längsten durch, die abseits des Bildschirms die Fassung bewahren.",
+"tasks": [
+{
+"q": 1,
+"p": "Why do esports careers have a short shelf life?",
+"h": "to peak, reaction time",
+"kw": [
+"peak",
+"reaction",
+"twenties"
+],
+"n": "Because reaction times decline early. Most players peak in their early twenties, and after that younger players overtake them.",
+"x": "„overtake“ = überholen. „after that“ verbindet zeitlich."
+},
+{
+"q": 1,
+"p": "What advice do coaches give young players, and why?",
+"h": "to have something to fall back on",
+"kw": [
+"school",
+"fall back"
+],
+"n": "They advise them to finish school and have something to fall back on, because most hopefuls fall by the wayside and even successful careers end early.",
+"x": "„advise someone to do“ – Verb mit „s“ (advise), Nomen mit „c“ (advice)."
+},
+{
+"q": 1,
+"p": "Imagine your younger brother wants to go pro. What would you tell him?",
+"h": "a gruelling schedule, to fall by the wayside",
+"kw": [
+"school",
+"practice"
+],
+"n": "I'd tell him to go for it, but realistically: it means a gruelling schedule and most people fall by the wayside. So I'd ask him to finish school first and treat gaming as a bonus, not a plan.",
+"x": "„go for it“ = mach es! „realistically“ als eingeschobenes Adverb."
+}
+]
+},
+{
+"topic": "Geschichte",
+"title": "Die Kubakrise",
+"v": [
+{
+"t": "brinkmanship",
+"m": "Politik am Rande des Abgrunds",
+"y": "Fachbegriff",
+"e": "The crisis was a textbook case of brinkmanship.",
+"d": "Die Krise war ein Lehrbuchbeispiel für Politik am Abgrund."
+},
+{
+"t": "to back down",
+"m": "nachgeben, einen Rückzieher machen",
+"y": "Umgangssprache",
+"e": "Neither side wanted to back down first.",
+"d": "Keine Seite wollte zuerst nachgeben."
+},
+{
+"t": "to save face",
+"m": "das Gesicht wahren",
+"y": "Redewendung",
+"e": "The deal allowed Khrushchev to save face.",
+"d": "Der Deal erlaubte Chruschtschow, das Gesicht zu wahren."
+},
+{
+"t": "a hair's breadth",
+"m": "um Haaresbreite",
+"y": "Redewendung",
+"e": "The world was a hair's breadth from nuclear war.",
+"d": "Die Welt war um Haaresbreite von einem Atomkrieg entfernt."
+},
+{
+"t": "to defuse",
+"m": "entschärfen",
+"y": "gehoben",
+"e": "Secret talks defused the crisis.",
+"d": "Geheime Gespräche entschärften die Krise."
+},
+{
+"t": "behind closed doors",
+"m": "hinter verschlossenen Türen",
+"y": "Redewendung",
+"e": "The real deal was made behind closed doors.",
+"d": "Der eigentliche Deal wurde hinter verschlossenen Türen gemacht."
+}
+],
+"text": "In October 1962, an American spy plane photographed Soviet nuclear missiles in Cuba, just 150 kilometres from Florida. For thirteen days, the world watched a dangerous game of [[brinkmanship]]. President Kennedy ordered a naval blockade, and Soviet ships headed towards it. Neither side wanted to [[back down]] first, since doing so would look like weakness. At one point, a Soviet submarine officer refused to launch a nuclear torpedo; historians now believe the world came within [[a hair's breadth]] of disaster. What [[defused]] the crisis was a compromise negotiated [[behind closed doors]]. Publicly, the Soviets removed their missiles from Cuba. Secretly, the US promised to withdraw its own missiles from Turkey – a detail that allowed Khrushchev to [[save face]]. Both leaders had {{called each other's bluff}}, but each also left the other a way out. Afterwards, a direct hotline between Washington and Moscow was set up – arguably the crisis's only {{silver lining}}.",
+"de": "Im Oktober 1962 fotografierte ein amerikanisches Spionageflugzeug sowjetische Atomraketen auf Kuba, nur 150 Kilometer von Florida entfernt. Dreizehn Tage lang sah die Welt einem gefährlichen Spiel am Rande des Abgrunds zu. Präsident Kennedy ordnete eine Seeblockade an, und sowjetische Schiffe steuerten darauf zu. Keine Seite wollte zuerst nachgeben, da das wie Schwäche aussehen würde. Einmal weigerte sich ein sowjetischer U-Boot-Offizier, einen Atomtorpedo abzufeuern; Historiker glauben heute, dass die Welt um Haaresbreite an einer Katastrophe vorbeischrammte. Was die Krise entschärfte, war ein Kompromiss, der hinter verschlossenen Türen ausgehandelt wurde. Öffentlich zogen die Sowjets ihre Raketen aus Kuba ab. Insgeheim versprachen die USA, ihre eigenen Raketen aus der Türkei abzuziehen – ein Detail, das Chruschtschow erlaubte, das Gesicht zu wahren. Beide Führer hatten den Bluff des anderen aufgedeckt, aber jeder ließ dem anderen auch einen Ausweg. Danach wurde ein direkter heißer Draht zwischen Washington und Moskau eingerichtet – wohl der einzige Silberstreif der Krise.",
+"tasks": [
+{
+"p": "Keine Seite wollte zuerst nachgeben.",
+"h": "to back down – neither",
+"a": [
+"Neither side wanted to back down first.",
+"Neither of the sides wanted to back down first."
+],
+"n": "Neither side wanted to back down first.",
+"x": "„neither“ + Singular-Nomen + bejahtes Verb. Nie doppelte Verneinung („neither … didn't“)."
+},
+{
+"p": "Was die Krise entschärfte, war ein geheimer Kompromiss.",
+"h": "What-Cleft: What … was …; to defuse",
+"a": [
+"What defused the crisis was a secret compromise.",
+"What defused the crisis was a secret deal."
+],
+"n": "What defused the crisis was a secret compromise.",
+"x": "Spaltsatz mit „What …“ stellt die Information ans Ende, wo sie betont wird."
+},
+{
+"p": "Der Deal erlaubte ihm, das Gesicht zu wahren.",
+"h": "to save face – allow someone to",
+"a": [
+"The deal allowed him to save face.",
+"The deal let him save face.",
+"The deal enabled him to save face."
+],
+"n": "The deal allowed him to save face.",
+"x": "„allow someone TO do“, aber „let someone do“ (ohne to)."
+}
+]
+},
+{
+"topic": "Wirtschaft",
+"title": "Die Macht der Marken",
+"v": [
+{
+"t": "brand loyalty",
+"m": "Markentreue",
+"y": "Fachbegriff",
+"e": "Apple enjoys enormous brand loyalty.",
+"d": "Apple genießt enorme Markentreue."
+},
+{
+"t": "to command a premium",
+"m": "einen Aufpreis erzielen",
+"y": "Fachbegriff",
+"e": "Strong brands command a premium.",
+"d": "Starke Marken erzielen einen Aufpreis."
+},
+{
+"t": "to tap into",
+"m": "anzapfen, ansprechen, nutzen",
+"y": "gehoben",
+"e": "The ad taps into feelings of nostalgia.",
+"d": "Die Werbung spricht nostalgische Gefühle an."
+},
+{
+"t": "to dilute a brand",
+"m": "eine Marke verwässern",
+"y": "Fachbegriff",
+"e": "Too many cheap products dilute the brand.",
+"d": "Zu viele billige Produkte verwässern die Marke."
+},
+{
+"t": "to be synonymous with",
+"m": "gleichbedeutend sein mit",
+"y": "gehoben",
+"e": "Tempo is synonymous with tissues in Germany.",
+"d": "Tempo ist in Deutschland gleichbedeutend mit Taschentüchern."
+},
+{
+"t": "to sell an image",
+"m": "ein Image verkaufen",
+"y": "Redewendung",
+"e": "Nike doesn't sell shoes; it sells an image.",
+"d": "Nike verkauft keine Schuhe, sondern ein Image."
+}
+],
+"text": "Why would anyone pay three times as much for a T-shirt with a small logo on it? The answer is the power of brands. A strong brand can [[command a premium]] because people associate it with quality, status or a certain lifestyle. Nike, for example, doesn't really sell shoes; it [[sells an image]] of determination and victory. Its adverts [[tap into]] our wish to become a better version of ourselves. Some brands become so successful that they [[are synonymous with]] the product itself: Germans ask for a Tempo, not a tissue. Once established, [[brand loyalty]] is incredibly valuable – loyal customers forgive mistakes and recommend the brand for free, the same {{word of mouth}} that made Minecraft famous. However, brands are fragile. Luxury companies are careful not to [[dilute their brand]] with cheap products or discounts. And as Wirecard showed, a single scandal can {{wipe out}} decades of trust overnight.",
+"de": "Warum sollte jemand das Dreifache für ein T-Shirt mit einem kleinen Logo darauf bezahlen? Die Antwort ist die Macht der Marken. Eine starke Marke kann einen Aufpreis erzielen, weil Menschen sie mit Qualität, Status oder einem bestimmten Lebensstil verbinden. Nike zum Beispiel verkauft eigentlich keine Schuhe, sondern ein Image von Entschlossenheit und Sieg. Seine Werbung spricht unseren Wunsch an, eine bessere Version unserer selbst zu werden. Manche Marken werden so erfolgreich, dass sie gleichbedeutend mit dem Produkt selbst sind: Deutsche fragen nach einem Tempo, nicht nach einem Taschentuch. Einmal aufgebaut, ist Markentreue unglaublich wertvoll – treue Kunden verzeihen Fehler und empfehlen die Marke kostenlos weiter, dieselbe Mundpropaganda, die Minecraft berühmt gemacht hat. Marken sind jedoch zerbrechlich. Luxusunternehmen achten darauf, ihre Marke nicht mit billigen Produkten oder Rabatten zu verwässern. Und wie Wirecard gezeigt hat, kann ein einziger Skandal jahrzehntelanges Vertrauen über Nacht auslöschen.",
+"tasks": [
+{
+"q": 1,
+"p": "Why can strong brands command a premium?",
+"h": "to command a premium, associate",
+"kw": [
+"associate",
+"quality",
+"status"
+],
+"n": "Because people associate them with quality, status or a lifestyle, so they're willing to pay more than the product itself is worth.",
+"x": "„be willing to“ = bereit sein zu. „associate A with B“."
+},
+{
+"q": 1,
+"p": "What does it mean that Nike 'sells an image'?",
+"h": "to sell an image, to tap into",
+"kw": [
+"image",
+"feeling",
+"determination"
+],
+"n": "It means Nike sells a feeling rather than a product: its adverts tap into our wish for determination and success, and the shoes are almost secondary.",
+"x": "„rather than“ = eher als. „secondary“ = zweitrangig."
+},
+{
+"q": 1,
+"p": "Which brand are you loyal to, and why?",
+"h": "brand loyalty, to be synonymous with",
+"kw": [
+"loyal",
+"because"
+],
+"n": "I'm quite loyal to Apple. Their products work well together, so switching would be a hassle – but honestly, part of it is also the image.",
+"x": "„a hassle“ = umständlich, nervig. „honestly“ als ehrlicher Einschub."
+}
+]
+},
+{
+"topic": "Reisen",
+"title": "Japan: Kulturschock positiv",
+"v": [
+{
+"t": "to bow",
+"m": "sich verbeugen",
+"y": "Fachbegriff",
+"e": "Shop staff bow when you enter.",
+"d": "Verkäufer verbeugen sich, wenn man hereinkommt."
+},
+{
+"t": "to be taken aback",
+"m": "verblüfft, überrascht sein",
+"y": "gehoben",
+"e": "I was taken aback by how quiet the trains were.",
+"d": "Ich war verblüfft, wie leise die Züge waren."
+},
+{
+"t": "meticulous",
+"m": "akribisch, peinlich genau",
+"y": "gehoben",
+"e": "The service was meticulous.",
+"d": "Der Service war peinlich genau."
+},
+{
+"t": "to tread carefully",
+"m": "behutsam vorgehen",
+"y": "Redewendung",
+"e": "In temples you should tread carefully.",
+"d": "In Tempeln sollte man behutsam vorgehen."
+},
+{
+"t": "to put to shame",
+"m": "in den Schatten stellen, beschämen",
+"y": "Redewendung",
+"e": "Tokyo's punctuality puts Deutsche Bahn to shame.",
+"d": "Tokios Pünktlichkeit stellt die Deutsche Bahn in den Schatten."
+},
+{
+"t": "to rub off on someone",
+"m": "auf jemanden abfärben",
+"y": "Redewendung",
+"e": "The calm atmosphere rubbed off on me.",
+"d": "Die ruhige Atmosphäre färbte auf mich ab."
+}
+],
+"text": "On my first day in Tokyo I [[was taken aback]] by how quiet everything was. In a packed underground train, nobody talked on the phone, and even teenagers whispered. Japanese politeness is [[meticulous]]: shop staff [[bow]] when you enter, taxi doors open automatically, and people queue in perfect lines on the platform. The trains are so punctual that they [[put]] Deutsche Bahn [[to shame]]; when a train once left twenty seconds early, the company issued a public apology. As a foreigner, you should [[tread carefully]] at first. Don't tip, because it can be seen as rude, take off your shoes when asked, and don't eat while walking. Rather than finding these rules stressful, I found them relaxing. After two weeks, the calm had [[rubbed off on]] me, and I came home noticeably more patient. Japan was a feast for the eyes, but more than that, it {{tipped the balance}} in how I think about respect.",
+"de": "An meinem ersten Tag in Tokio war ich verblüfft, wie leise alles war. In einer vollen U-Bahn telefonierte niemand, und selbst Teenager flüsterten. Japanische Höflichkeit ist peinlich genau: Verkäufer verbeugen sich, wenn man hereinkommt, Taxitüren öffnen sich automatisch, und die Leute stehen am Bahnsteig in perfekten Reihen an. Die Züge sind so pünktlich, dass sie die Deutsche Bahn in den Schatten stellen; als einmal ein Zug zwanzig Sekunden zu früh abfuhr, entschuldigte sich das Unternehmen öffentlich. Als Ausländer sollte man anfangs behutsam vorgehen. Gib kein Trinkgeld, weil das als unhöflich gelten kann, zieh die Schuhe aus, wenn man dich bittet, und iss nicht im Gehen. Statt diese Regeln stressig zu finden, fand ich sie entspannend. Nach zwei Wochen war die Ruhe auf mich abgefärbt, und ich kam merklich geduldiger nach Hause. Japan war eine Augenweide, aber mehr noch hat es den Ausschlag dafür gegeben, wie ich über Respekt denke.",
+"tasks": [
+{
+"p": "Ich war verblüfft, wie leise alles war.",
+"h": "to be taken aback by",
+"a": [
+"I was taken aback by how quiet everything was.",
+"I was taken aback by how quiet it all was."
+],
+"n": "I was taken aback by how quiet everything was.",
+"x": "„by how + Adjektiv + Subjekt + Verb“ – kein „wie“ = „like“! Indirekte Frage ohne Inversion."
+},
+{
+"p": "Seine Ruhe färbte auf mich ab.",
+"h": "to rub off on",
+"a": [
+"His calm rubbed off on me.",
+"His calmness rubbed off on me.",
+"His composure rubbed off on me."
+],
+"n": "His calm rubbed off on me.",
+"x": "„rub – rubbed“: Konsonantenverdopplung nach kurzem Vokal."
+},
+{
+"p": "Statt die Regeln stressig zu finden, fand ich sie entspannend.",
+"h": "Rather than + Grundform/-ing",
+"a": [
+"Rather than finding the rules stressful, I found them relaxing.",
+"Instead of finding the rules stressful, I found them relaxing.",
+"Rather than find the rules stressful, I found them relaxing."
+],
+"n": "Rather than finding the rules stressful, I found them relaxing.",
+"x": "„find something + Adjektiv“ = etwas … finden. „rather than“ ist gehobener als „instead of“."
+}
+]
+},
+{
+"topic": "Sport",
+"title": "Frauenfußball im Aufschwung",
+"v": [
+{
+"t": "to gain momentum",
+"m": "an Fahrt gewinnen",
+"y": "gehoben",
+"e": "Women's football is gaining momentum.",
+"d": "Frauenfußball gewinnt an Fahrt."
+},
+{
+"t": "to be long overdue",
+"m": "längst überfällig sein",
+"y": "Redewendung",
+"e": "Equal pay is long overdue.",
+"d": "Gleiche Bezahlung ist längst überfällig."
+},
+{
+"t": "to break records",
+"m": "Rekorde brechen",
+"y": "Fachbegriff",
+"e": "The final broke attendance records.",
+"d": "Das Finale brach Zuschauerrekorde."
+},
+{
+"t": "a pay gap",
+"m": "ein Gehaltsunterschied",
+"y": "Fachbegriff",
+"e": "The pay gap remains enormous.",
+"d": "Der Gehaltsunterschied bleibt enorm."
+},
+{
+"t": "to get a foot in the door",
+"m": "einen Fuß in die Tür bekommen",
+"y": "Redewendung",
+"e": "Sponsors want to get a foot in the door early.",
+"d": "Sponsoren wollen früh einen Fuß in die Tür bekommen."
+},
+{
+"t": "on its own merits",
+"m": "nach seinen eigenen Stärken",
+"y": "gehoben",
+"e": "Judge the plan on its own merits.",
+"d": "Beurteile den Plan nach seinen eigenen Stärken."
+}
+],
+"text": "Until 1970, the German Football Association officially banned women's football, claiming it was 'unsuitable for the female body'. Today's packed stadiums are {{a far cry from}} those days. Since the 2022 European Championship, the women's game has been [[gaining momentum]] at remarkable speed. The final at Wembley [[broke records]] with over 87,000 spectators, and Barcelona regularly fills its stadium for women's matches. Sponsors are trying to [[get a foot in the door]] while prices are still low. Yet huge challenges remain. [[The pay gap]] is enormous: many Bundesliga players still need a second job because small budgets limit salaries. Players also complain about poor pitches and limited medical support. Most fans agree that more investment is [[long overdue]]. The key, many say, is to stop comparing the women's game with the men's and to judge it [[on its own merits]] – and with the {{crunched numbers}} showing growing audiences, the business case is getting stronger.",
+"de": "Bis 1970 verbot der Deutsche Fußball-Bund offiziell den Frauenfußball mit der Begründung, er sei „für den weiblichen Körper ungeeignet“. Die vollen Stadien von heute sind weit entfernt von jener Zeit. Seit der Europameisterschaft 2022 gewinnt der Frauenfußball in bemerkenswertem Tempo an Fahrt. Das Finale in Wembley brach mit über 87.000 Zuschauern Rekorde, und Barcelona füllt sein Stadion regelmäßig bei Frauenspielen. Sponsoren versuchen, einen Fuß in die Tür zu bekommen, solange die Preise noch niedrig sind. Doch es bleiben große Herausforderungen. Der Gehaltsunterschied ist enorm: Viele Bundesliga-Spielerinnen brauchen immer noch einen Zweitjob, weil kleine Budgets die Gehälter begrenzen. Spielerinnen beklagen auch schlechte Plätze und begrenzte medizinische Betreuung. Die meisten Fans sind sich einig, dass mehr Investitionen längst überfällig sind. Der Schlüssel sei, so sagen viele, den Frauenfußball nicht mehr mit dem der Männer zu vergleichen und ihn nach seinen eigenen Stärken zu beurteilen – und da die ausgewerteten Zahlen wachsende Zuschauerzahlen zeigen, wird das wirtschaftliche Argument immer stärker.",
+"tasks": [
+{
+"q": 1,
+"p": "How have attitudes to women's football changed since 1970?",
+"h": "a far cry from (L21), to break records",
+"kw": [
+"banned",
+"record",
+"stadium"
+],
+"n": "In 1970 it was still banned in Germany. Today it breaks attendance records – the final at Wembley had over 87,000 spectators, which is a far cry from those days.",
+"x": "„attitudes“ ist Plural → „have changed“. „which is a far cry from …“ bezieht sich auf den ganzen Satz."
+},
+{
+"q": 1,
+"p": "What problems do many Bundesliga players still face?",
+"h": "a pay gap, second job",
+"kw": [
+"pay gap",
+"second job"
+],
+"n": "There is still a huge pay gap, so many players need a second job. They also complain about poor pitches and limited medical support.",
+"x": "„face problems“ = mit Problemen konfrontiert sein."
+},
+{
+"q": 1,
+"p": "Do you think women's football should be compared with men's football? Explain.",
+"h": "on its own merits, long overdue",
+"kw": [
+"merits",
+"compare"
+],
+"n": "Not really. It's a different game with its own strengths, so it should be judged on its own merits. That said, equal conditions like good pitches are long overdue.",
+"x": "„That said, …“ = Trotzdem/Allerdings – elegant, um einzuschränken."
+}
+]
+},
+{
+"topic": "Alltag",
+"title": "Ordnung schaffen: Minimalismus",
+"v": [
+{
+"t": "to declutter",
+"m": "ausmisten",
+"y": "Umgangssprache",
+"e": "I decluttered my whole flat in a weekend.",
+"d": "Ich habe an einem Wochenende meine ganze Wohnung ausgemistet."
+},
+{
+"t": "to hang on to",
+"m": "behalten, festhalten an",
+"y": "Umgangssprache",
+"e": "Why do we hang on to things we never use?",
+"d": "Warum behalten wir Dinge, die wir nie benutzen?"
+},
+{
+"t": "sentimental value",
+"m": "ideeller Wert, Erinnerungswert",
+"y": "gehoben",
+"e": "The watch has sentimental value.",
+"d": "Die Uhr hat Erinnerungswert."
+},
+{
+"t": "to weigh someone down",
+"m": "jemanden belasten",
+"y": "Redewendung",
+"e": "Too much stuff can weigh you down.",
+"d": "Zu viel Zeug kann einen belasten."
+},
+{
+"t": "to go overboard",
+"m": "es übertreiben",
+"y": "Umgangssprache",
+"e": "Don't go overboard and throw everything away.",
+"d": "Übertreib es nicht und wirf nicht alles weg."
+},
+{
+"t": "a sense of relief",
+"m": "ein Gefühl der Erleichterung",
+"y": "gehoben",
+"e": "I felt a huge sense of relief afterwards.",
+"d": "Danach empfand ich große Erleichterung."
+}
+],
+"text": "The average European household owns around ten thousand items, many of which are never used. Minimalists argue that all this stuff [[weighs us down]], costing money, space and attention. Their solution is to [[declutter]] radically. A popular method is to take every item in your hand and ask whether it is genuinely useful or brings you joy. If not, it goes – sold, donated or recycled. The hardest part is letting go of things with [[sentimental value]]. We [[hang on to]] old letters, concert tickets and gifts out of guilt, even though they stay in a box for years. One tip is to photograph them before giving them away; the memory remains, the object doesn't. Of course, it is possible to [[go overboard]]: throwing out things you'll have to {{fork out}} for again later is not minimalism, just waste. Most people who try it, though, report [[a sense of relief]] – and they {{rack up}} far fewer impulse purchases afterwards.",
+"de": "Ein durchschnittlicher europäischer Haushalt besitzt rund zehntausend Gegenstände, von denen viele nie benutzt werden. Minimalisten argumentieren, dass all das Zeug uns belastet und Geld, Platz und Aufmerksamkeit kostet. Ihre Lösung ist, radikal auszumisten. Eine beliebte Methode ist, jeden Gegenstand in die Hand zu nehmen und zu fragen, ob er wirklich nützlich ist oder Freude bereitet. Wenn nicht, kommt er weg – verkauft, gespendet oder recycelt. Am schwersten ist es, sich von Dingen mit Erinnerungswert zu trennen. Wir behalten alte Briefe, Konzertkarten und Geschenke aus schlechtem Gewissen, obwohl sie jahrelang in einer Kiste liegen. Ein Tipp ist, sie zu fotografieren, bevor man sie weggibt; die Erinnerung bleibt, der Gegenstand nicht. Natürlich kann man es übertreiben: Dinge wegzuwerfen, für die man später wieder blechen muss, ist kein Minimalismus, sondern Verschwendung. Die meisten, die es ausprobieren, berichten aber von einem Gefühl der Erleichterung – und häufen danach weit weniger Impulskäufe an.",
+"tasks": [
+{
+"p": "Warum behalten wir Dinge, die wir nie benutzen?",
+"h": "to hang on to",
+"a": [
+"Why do we hang on to things we never use?",
+"Why do we hang on to things that we never use?",
+"Why do we hang onto things we never use?"
+],
+"n": "Why do we hang on to things we never use?",
+"x": "Relativpronomen als Objekt darf wegfallen: „things (that) we never use“."
+},
+{
+"p": "Die Uhr hat für mich einen großen Erinnerungswert.",
+"h": "sentimental value",
+"a": [
+"The watch has great sentimental value for me.",
+"The watch has a lot of sentimental value for me.",
+"The watch has huge sentimental value to me.",
+"The watch has a lot of sentimental value to me."
+],
+"n": "The watch has a lot of sentimental value to me.",
+"x": "„sentimental value“ ist unzählbar → kein „a“. „to me“ oder „for me“ sind beide möglich."
+},
+{
+"p": "Übertreib es nicht!",
+"h": "to go overboard – Imperativ verneint",
+"a": [
+"Don't go overboard!",
+"Don't go overboard.",
+"Do not go overboard!"
+],
+"n": "Don't go overboard!",
+"x": "Verneinter Imperativ: „Don't + Grundform“."
+}
+]
+},
+{
+"topic": "Gaming",
+"title": "Spielsucht – wo ist die Grenze?",
+"v": [
+{
+"t": "compulsive",
+"m": "zwanghaft",
+"y": "Fachbegriff",
+"e": "Compulsive gaming is now a recognised disorder.",
+"d": "Zwanghaftes Spielen ist inzwischen eine anerkannte Störung."
+},
+{
+"t": "to spiral out of control",
+"m": "außer Kontrolle geraten",
+"y": "Redewendung",
+"e": "His gaming spiralled out of control.",
+"d": "Sein Spielen geriet außer Kontrolle."
+},
+{
+"t": "to take precedence over",
+"m": "Vorrang haben vor",
+"y": "gehoben",
+"e": "Gaming took precedence over everything else.",
+"d": "Das Spielen hatte Vorrang vor allem anderen."
+},
+{
+"t": "a warning sign",
+"m": "ein Warnzeichen",
+"y": "Fachbegriff",
+"e": "Losing interest in friends is a warning sign.",
+"d": "Das Interesse an Freunden zu verlieren, ist ein Warnzeichen."
+},
+{
+"t": "to cut back on",
+"m": "einschränken, reduzieren",
+"y": "Umgangssprache",
+"e": "I've cut back on gaming during the week.",
+"d": "Ich habe das Spielen unter der Woche reduziert."
+},
+{
+"t": "to keep in check",
+"m": "in Schach halten, unter Kontrolle halten",
+"y": "Redewendung",
+"e": "Set timers to keep your habits in check.",
+"d": "Stell Timer, um deine Gewohnheiten unter Kontrolle zu halten."
+}
+],
+"text": "Since 2019, the World Health Organization has recognised 'gaming disorder' as an illness. This doesn't mean that playing for several hours is a problem in itself. Researchers estimate that only around three percent of players show truly [[compulsive]] behaviour. The key question is not how long you play, but what you give up for it. [[Warning signs]] include gaming [[taking precedence over]] sleep, work, friends and meals, losing control over when to stop, and carrying on despite clear negative consequences. For some people, a hobby gradually [[spirals out of control]], often during stressful phases of life when games offer an escape. Experts recommend simple strategies to [[keep]] gaming [[in check]]: fixed playing times, no screens in the bedroom, and turning off notifications. If you notice you need to [[cut back on]] gaming but can't, it's worth talking to someone. Games aren't the enemy; like {{loot boxes}}, the danger lies in the {{slippery slope}}, not the first step.",
+"de": "Seit 2019 erkennt die Weltgesundheitsorganisation „Gaming Disorder“ als Krankheit an. Das bedeutet nicht, dass mehrere Stunden Spielen an sich ein Problem sind. Forscher schätzen, dass nur rund drei Prozent der Spieler wirklich zwanghaftes Verhalten zeigen. Die entscheidende Frage ist nicht, wie lange man spielt, sondern was man dafür aufgibt. Zu den Warnzeichen gehören, dass Spielen Vorrang vor Schlaf, Arbeit, Freunden und Mahlzeiten hat, dass man die Kontrolle darüber verliert, wann man aufhört, und dass man trotz klarer negativer Folgen weitermacht. Bei manchen Menschen gerät ein Hobby nach und nach außer Kontrolle, oft in stressigen Lebensphasen, in denen Spiele eine Flucht bieten. Experten empfehlen einfache Strategien, um das Spielen unter Kontrolle zu halten: feste Spielzeiten, keine Bildschirme im Schlafzimmer und ausgeschaltete Benachrichtigungen. Wenn du merkst, dass du das Spielen einschränken müsstest, es aber nicht schaffst, lohnt es sich, mit jemandem zu reden. Spiele sind nicht der Feind; wie bei Lootboxen liegt die Gefahr in der schiefen Bahn, nicht im ersten Schritt.",
+"tasks": [
+{
+"q": 1,
+"p": "According to the text, what is the key question when it comes to gaming addiction?",
+"h": "not how long, but what you give up",
+"kw": [
+"give up",
+"how long"
+],
+"n": "The key question is not how long you play, but what you give up for it – like sleep, work or friends.",
+"x": "„not … but …“ = nicht …, sondern … Im Englischen „but“, nicht „rather“."
+},
+{
+"q": 1,
+"p": "Name three warning signs of compulsive gaming.",
+"h": "to take precedence over, warning signs",
+"kw": [
+"sleep",
+"control",
+"consequences"
+],
+"n": "Gaming takes precedence over sleep and friends, you lose control over when to stop, and you carry on despite negative consequences.",
+"x": "„carry on despite + Nomen“ – kein „of“ nach „despite“!"
+},
+{
+"q": 1,
+"p": "How do you keep your own screen time in check?",
+"h": "to keep in check, to cut back on",
+"kw": [
+"time",
+"phone"
+],
+"n": "I try to keep it in check by leaving my phone outside the bedroom and setting a limit for social media. During busy weeks I also cut back on gaming.",
+"x": "„by + -ing“ beschreibt die Methode. „busy weeks“ = stressige Wochen."
+}
+]
+}
+]
