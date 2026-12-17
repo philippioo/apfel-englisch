@@ -11,6 +11,8 @@
 "d": "Man trennt den Müll in vier Sorten.",
 "k": "わける",
 "r": "wakeru",
+"et": "ゴミを 四種類に 分けます。",
+"ek2": "ゴミを よんしゅるいに わけます。",
 "ek": "ゴミを よんしゅるいに わけます。",
 "er": "Gomi o yon shurui ni wakemasu."
 },
@@ -22,6 +24,8 @@
 "d": "Brennbarer Müll ist am Montag.",
 "k": "もえるゴミ",
 "r": "moeru gomi",
+"et": "燃えるゴミは 月曜日 です。",
+"ek2": "もえるゴミは つきようび です。",
 "ek": "もえるゴミは つきようび です。",
 "er": "Moeru gomi wa tsuki youbi desu."
 },
@@ -33,6 +37,8 @@
 "d": "Die Wochentage für die Müllabfuhr sind festgelegt.",
 "k": "ようび",
 "r": "youbi",
+"et": "ゴミを 出す曜日 が 決まって います。",
+"ek2": "ゴミを だすようび が きまって います。",
 "ek": "ゴミを だすようび が きまって います。",
 "er": "Gomi o dasu youbi ga kimatte imasu."
 },
@@ -44,6 +50,8 @@
 "d": "In dieser Stadt gibt es genaue Regeln.",
 "k": "きまり",
 "r": "kimari",
+"et": "この町には 細かい決まりが あります。",
+"ek2": "このまちには こまかいきまりが あります。",
 "ek": "このまちには こまかいきまりが あります。",
 "er": "Kono machi ni wa komakai kimari ga arimasu."
 },
@@ -55,6 +63,8 @@
 "d": "Ich wurde vom Nachbarn ermahnt.",
 "k": "ちゅういする",
 "r": "chuui suru",
+"et": "隣の 人に 注意されました。",
+"ek2": "となりの ひとに ちゅういされました。",
 "ek": "となりの ひとに ちゅういされました。",
 "er": "Tonari no hito ni chuui saremashita."
 },
@@ -66,6 +76,8 @@
 "d": "Das Trennen ist etwas lästig.",
 "k": "めんどう",
 "r": "mendou",
+"et": "分別は 少し面倒です。",
+"ek2": "ぶんべつは すこしめんどうです。",
 "ek": "ぶんべつは すこしめんどうです。",
 "er": "Bunbetsu wa sukoshi mendou desu."
 }
@@ -152,6 +164,8 @@
 "d": "Als Kind habe ich Karten gesammelt.",
 "k": "あつめる",
 "r": "atsumeru",
+"et": "子どもの 頃、 カードを 集めて いました。",
+"ek2": "こどもの ころ、 カードを あつめて いました。",
 "ek": "こどもの ころ、 カードを あつめて いました。",
 "er": "Kodomo no koro, kaado o atsumete imashita."
 },
@@ -163,6 +177,8 @@
 "d": "Ich habe mit Freunden Pokémon getauscht.",
 "k": "こうかんする",
 "r": "koukan suru",
+"et": "友達と ポケモンを 交換しました。",
+"ek2": "ともだちと ポケモンを こうかんしました。",
 "ek": "ともだちと ポケモンを こうかんしました。",
 "er": "Tomodachi to pokemon o koukan shimashita."
 },
@@ -174,6 +190,8 @@
 "d": "Man zieht Pokémon stark heran.",
 "k": "そだてる",
 "r": "sodateru",
+"et": "ポケモンを 強く育てます。",
+"ek2": "ポケモンを つよくそだてます。",
 "ek": "ポケモンを つよくそだてます。",
 "er": "Pokemon o tsuyoku sodatemasu."
 },
@@ -185,6 +203,8 @@
 "d": "Nächsten Monat erscheint ein neues Spiel.",
 "k": "はつばいする",
 "r": "hatsubai suru",
+"et": "新しいゲームが 来月発売されます。",
+"ek2": "あたらしいゲームが らいげつはつばいされます。",
 "ek": "あたらしいゲームが らいげつはつばいされます。",
 "er": "Atarashii geemu ga raigetsu hatsubai saremasu."
 },
@@ -196,6 +216,8 @@
 "d": "Pikachu ist sehr beliebt.",
 "k": "にんきがある",
 "r": "ninki ga aru",
+"et": "ピカチュウは とても人気が あります。",
+"ek2": "ピカチュウは とてもにんきが あります。",
 "ek": "ピカチュウは とてもにんきが あります。",
 "er": "Pikachuu wa totemo ninki ga arimasu."
 },
@@ -207,6 +229,8 @@
 "d": "Auch als Erwachsener mag ich Spiele.",
 "k": "おとなになっても",
 "r": "otona ni natte mo",
+"et": "大人に なっても ゲームが 好きです。",
+"ek2": "おとなに なっても ゲームが すきです。",
 "ek": "おとなに なっても ゲームが すきです。",
 "er": "Otona ni natte mo geemu ga suki desu."
 }
@@ -264,6 +288,8 @@
 "d": "Japan modernisierte sich in großer Eile.",
 "k": "きんだいか",
 "r": "kindaika",
+"et": "日本 は 急いで 近代化しました。",
+"ek2": "にほん は いそいで きんだいかしました。",
 "ek": "にほん は いそいで きんだいかしました。",
 "er": "Nihon wa isoide kindaika shimashita."
 },
@@ -275,6 +301,8 @@
 "d": "Man lernte westliche Technik.",
 "k": "せいよう",
 "r": "seiyou",
+"et": "西洋の 技術を 学びました。",
+"ek2": "せいようの ぎじゅつを まなびました。",
 "ek": "せいようの ぎじゅつを まなびました。",
 "er": "Seiyou no gijutsu o manabimashita."
 },
@@ -286,6 +314,8 @@
 "d": "Man übernahm neue Ideen.",
 "k": "とりいれる",
 "r": "toriireru",
+"et": "新しい考えを 取り入れました。",
+"ek2": "あたらしいかんがえを とりいれました。",
 "ek": "あたらしいかんがえを とりいれました。",
 "er": "Atarashii kangae o toriiremashita."
 },
@@ -297,6 +327,8 @@
 "d": "Die Regierung führte viele Reformen durch.",
 "k": "かいかく",
 "r": "kaikaku",
+"et": "政府は 多くの 改革を しました。",
+"ek2": "せいふは おおくの かいかくを しました。",
 "ek": "せいふは おおくの かいかくを しました。",
 "er": "Seifu wa ooku no kaikaku o shimashita."
 },
@@ -308,6 +340,8 @@
 "d": "1872 wurde die erste Eisenbahn gebaut.",
 "k": "てつどう",
 "r": "tetsudou",
+"et": "千八百七十二年に 最初の 鉄道が できました。",
+"ek2": "せんはっぴゃくななじゅうにねんに さいしょの てつどうが できました。",
 "ek": "せんはっぴゃくななじゅうにねんに さいしょの てつどうが できました。",
 "er": "Sen happyaku nanajuu ni nen ni saisho no tetsudou ga dekimashita."
 },
@@ -319,6 +353,8 @@
 "d": "Die Stadt wuchs rasch.",
 "k": "きゅうそくに",
 "r": "kyuusoku ni",
+"et": "町は 急速に大きくなりました。",
+"ek2": "まちは きゅうそくにおおきくなりました。",
 "ek": "まちは きゅうそくにおおきくなりました。",
 "er": "Machi wa kyuusoku ni ookiku narimashita."
 }
@@ -402,6 +438,8 @@
 "d": "Nach der Uni fing ich bei einer Bank an.",
 "k": "しゅうしょくする",
 "r": "shuushoku suru",
+"et": "大学を 出て、 銀行に 就職しました。",
+"ek2": "だいがくを でて、 ぎんこうに しゅうしょくしました。",
 "ek": "だいがくを でて、 ぎんこうに しゅうしょくしました。",
 "er": "Daigaku o dete, ginkou ni shuushoku shimashita."
 },
@@ -413,6 +451,8 @@
 "d": "Mein Vater arbeitete bis zur Rente in derselben Firma.",
 "k": "ていねん",
 "r": "teinen",
+"et": "父は 定年まで 同じ会社で 働きました。",
+"ek2": "ちちは ていねんまで おなじかいしゃで はたらきました。",
 "ek": "ちちは ていねんまで おなじかいしゃで はたらきました。",
 "er": "Chichi wa teinen made onaji kaisha de hatarakimashita."
 },
@@ -424,6 +464,8 @@
 "d": "Ich habe letztes Jahr den Job gewechselt.",
 "k": "てんしょくする",
 "r": "tenshoku suru",
+"et": "去年転職しました。",
+"ek2": "きょねんてんしょくしました。",
 "ek": "きょねんてんしょくしました。",
 "er": "Kyonen tenshoku shimashita."
 },
@@ -435,6 +477,8 @@
 "d": "Das Gehalt ist etwas gestiegen.",
 "k": "きゅうりょう",
 "r": "kyuuryou",
+"et": "給料が 少し上がりました。",
+"ek2": "きゅうりょうが すこしあがりました。",
 "ek": "きゅうりょうが すこしあがりました。",
 "er": "Kyuuryou ga sukoshi agarimashita."
 },
@@ -446,6 +490,8 @@
 "d": "Ich möchte einen sicheren Job.",
 "k": "あんてい",
 "r": "antei",
+"et": "安定した仕事が ほしいです。",
+"ek2": "あんていしたしごとが ほしいです。",
 "ek": "あんていしたしごとが ほしいです。",
 "er": "Antei shita shigoto ga hoshii desu."
 },
@@ -457,6 +503,8 @@
 "d": "Ich mache jeden Tag zwei Überstunden.",
 "k": "ざんぎょう",
 "r": "zangyou",
+"et": "毎日二時間残業して います。",
+"ek2": "まいにちにじかんざんぎょうして います。",
 "ek": "まいにちにじかんざんぎょうして います。",
 "er": "Mainichi ni jikan zangyou shite imasu."
 }
@@ -514,6 +562,8 @@
 "d": "Im Sommer habe ich den Fuji bestiegen.",
 "k": "のぼる",
 "r": "noboru",
+"et": "夏に 富士山 に 登りました。",
+"ek2": "なつに ふじさん に のぼりました。",
 "ek": "なつに ふじさん に のぼりました。",
 "er": "Natsu ni Fujisan ni noborimashita."
 },
@@ -525,6 +575,8 @@
 "d": "Am Gipfel kamen wir um vier Uhr morgens an.",
 "k": "ちょうじょう",
 "r": "choujou",
+"et": "頂上に 着いたのは 朝四時 でした。",
+"ek2": "ちょうじょうに ついたのは あさよじ でした。",
 "ek": "ちょうじょうに ついたのは あさよじ でした。",
 "er": "Choujou ni tsuita no wa asa yoji deshita."
 },
@@ -536,6 +588,8 @@
 "d": "Auf dem Gipfel sahen wir den Sonnenaufgang.",
 "k": "ひので",
 "r": "hinode",
+"et": "頂上で 日の出を 見ました。",
+"ek2": "ちょうじょうで ひのでを みました。",
 "ek": "ちょうじょうで ひのでを みました。",
 "er": "Choujou de hinode o mimashita."
 },
@@ -547,6 +601,8 @@
 "d": "Wir schliefen ein wenig in der Berghütte.",
 "k": "やまごや",
 "r": "yamagoya",
+"et": "山小屋 で少し寝ました。",
+"ek2": "やまごや ですこしねました。",
 "ek": "やまごや ですこしねました。",
 "er": "yamagoya de sukoshi nemashita."
 },
@@ -558,6 +614,8 @@
 "d": "Bereite dich gut vor.",
 "k": "じゅんび",
 "r": "junbi",
+"et": "しっかり準備して ください。",
+"ek2": "しっかりじゅんびして ください。",
 "ek": "しっかりじゅんびして ください。",
 "er": "Shikkari junbi shite kudasai."
 },
@@ -569,6 +627,8 @@
 "d": "Auf dem Gipfel war es sehr kalt.",
 "k": "さむい",
 "r": "samui",
+"et": "頂上は とても寒かったです。",
+"ek2": "ちょうじょうは とてもさむかったです。",
 "ek": "ちょうじょうは とてもさむかったです。",
 "er": "Choujou wa totemo samukatta desu."
 }
@@ -655,6 +715,8 @@
 "d": "Das Sommerturnier findet im August statt.",
 "k": "たいかい",
 "r": "taikai",
+"et": "夏の 大会は 八月に あります。",
+"ek2": "なつの たいかいは はちがつに あります。",
 "ek": "なつの たいかいは はちがつに あります。",
 "er": "Natsu no taikai wa hachi gatsu ni arimasu."
 },
@@ -666,6 +728,8 @@
 "d": "Meine Familie kam, um mich anzufeuern.",
 "k": "おうえんする",
 "r": "ouen suru",
+"et": "家族が 応援に 来て くれました。",
+"ek2": "かぞくが おうえんに きて くれました。",
 "ek": "かぞくが おうえんに きて くれました。",
 "er": "Kazoku ga ouen ni kite kuremashita."
 },
@@ -677,6 +741,8 @@
 "d": "Wir trainieren mit dem Ziel, zu gewinnen.",
 "k": "めざす",
 "r": "mezasu",
+"et": "優勝を 目指して 練習して います。",
+"ek2": "ゆうしょうを めざして れんしゅうして います。",
 "ek": "ゆうしょうを めざして れんしゅうして います。",
 "er": "Yuushou o mezashite renshuu shite imasu."
 },
@@ -688,6 +754,8 @@
 "d": "Schulen aus dem ganzen Land kommen zusammen.",
 "k": "ぜんこく",
 "r": "zenkoku",
+"et": "全国から 学校が 集まります。",
+"ek2": "ぜんこくから がっこうが あつまります。",
 "ek": "ぜんこくから がっこうが あつまります。",
 "er": "Zenkoku kara gakkou ga atsumarimasu."
 },
@@ -699,6 +767,8 @@
 "d": "Die Spieler, die verloren hatten, weinten.",
 "k": "なく",
 "r": "naku",
+"et": "負けた選手たちは 泣いて いました。",
+"ek2": "まけたせんしゅたちは ないて いました。",
 "ek": "まけたせんしゅたちは ないて いました。",
 "er": "Maketa senshutachi wa naite imashita."
 },
@@ -710,6 +780,8 @@
 "d": "Ich bin so schnell gerannt, wie ich konnte.",
 "k": "いっしょうけんめい",
 "r": "isshou kenmei",
+"et": "一生懸命走りました。",
+"ek2": "いっしょうけんめいはしりました。",
 "ek": "いっしょうけんめいはしりました。",
 "er": "Isshou kenmei hashirimashita."
 }
@@ -766,6 +838,8 @@
 "d": "Die Kirschblüten sind sehr schön.",
 "k": "さくら",
 "r": "sakura",
+"et": "桜が とてもきれいです。",
+"ek2": "さくらが とてもきれいです。",
 "ek": "さくらが とてもきれいです。",
 "er": "Sakura ga totemo kirei desu."
 },
@@ -777,6 +851,8 @@
 "d": "Die Kirschbäume blühen Ende März.",
 "k": "さく",
 "r": "saku",
+"et": "桜は 三月の 終わりに 咲きます。",
+"ek2": "さくらは さんがつの おわりに さきます。",
 "ek": "さくらは さんがつの おわりに さきます。",
 "er": "Sakura wa san gatsu no owari ni sakimasu."
 },
@@ -788,6 +864,8 @@
 "d": "In einer Woche fielen die Blüten ab.",
 "k": "ちる",
 "r": "chiru",
+"et": "一週間で 花が 散りました。",
+"ek2": "いちしゅうかんで はなが ちりました。",
 "ek": "いちしゅうかんで はなが ちりました。",
 "er": "Ichi shuukan de hana ga chirimashita."
 },
@@ -799,6 +877,8 @@
 "d": "Die neuen Mitarbeiter reservieren den Platz.",
 "k": "ばしょとり",
 "r": "basho tori",
+"et": "新入社員が 場所取りを します。",
+"ek2": "しんにゅうしゃいんが ばしょとりを します。",
 "ek": "しんにゅうしゃいんが ばしょとりを します。",
 "er": "Shinnyuu shain ga basho tori o shimasu."
 },
@@ -810,6 +890,8 @@
 "d": "Ich freue mich aufs Hanami.",
 "k": "たのしみにする",
 "r": "tanoshimi ni suru",
+"et": "お花見を 楽しみに して います。",
+"ek2": "おはなみを たのしみに して います。",
 "ek": "おはなみを たのしみに して います。",
 "er": "Ohanami o tanoshimi ni shite imasu."
 },
@@ -821,6 +903,8 @@
 "d": "Am Abend kam richtig Stimmung auf.",
 "k": "もりあがる",
 "r": "moriagaru",
+"et": "夜に なると、 とても盛り上がりました。",
+"ek2": "よるに なると、 とてももりあがりました。",
 "ek": "よるに なると、 とてももりあがりました。",
 "er": "Yoru ni naruto, totemo moriagarimashita."
 }
@@ -907,6 +991,8 @@
 "d": "Ich habe ein großes Plüschtier gewonnen.",
 "k": "けいひん",
 "r": "keihin",
+"et": "大きなぬいぐるみの 景品を 取りました。",
+"ek2": "おおきなぬいぐるみの けいひんを とりました。",
 "ek": "おおきなぬいぐるみの けいひんを とりました。",
 "er": "Ookina nuigurumi no keihin o torimashita."
 },
@@ -918,6 +1004,8 @@
 "d": "Man bekommt es kaum.",
 "k": "とる",
 "r": "toru",
+"et": "なかなか取れません。",
+"ek2": "なかなかとれません。",
 "ek": "なかなかとれません。",
 "er": "Nakanaka toremasen."
 },
@@ -929,6 +1017,8 @@
 "d": "Ich habe es viele Male versucht.",
 "k": "ちょうせんする",
 "r": "chousen suru",
+"et": "何度も 挑戦しました。",
+"ek2": "なんども ちょうせんしました。",
 "ek": "なんども ちょうせんしました。",
 "er": "Nan do mo chousen shimashita."
 },
@@ -940,6 +1030,8 @@
 "d": "Die Zahl der Spielhallen nimmt ab.",
 "k": "へる",
 "r": "heru",
+"et": "ゲームセンターの 数が 減って います。",
+"ek2": "ゲームセンターの かずが へって います。",
 "ek": "ゲームセンターの かずが へって います。",
 "er": "Geemu sentaa no kazu ga hette imasu."
 },
@@ -951,6 +1043,8 @@
 "d": "Ich mag die Atmosphäre des Ladens.",
 "k": "ふんいき",
 "r": "fun'iki",
+"et": "店の 雰囲気が 好きです。",
+"ek2": "みせの ふんいきが すきです。",
 "ek": "みせの ふんいきが すきです。",
 "er": "Mise no fun'iki ga suki desu."
 },
@@ -962,6 +1056,8 @@
 "d": "Drinnen ist es sehr laut.",
 "k": "うるさい",
 "r": "urusai",
+"et": "中は とてもうるさいです。",
+"ek2": "なかは とてもうるさいです。",
 "ek": "なかは とてもうるさいです。",
 "er": "Naka wa totemo urusai desu."
 }
@@ -1019,6 +1115,8 @@
 "d": "1945 wurde die Atombombe abgeworfen.",
 "k": "げんばく",
 "r": "genbaku",
+"et": "千九百四十五年に 原爆が 落とされました。",
+"ek2": "せんきゅうひゃくよんじゅうごねんに げんばくが おとされました。",
 "ek": "せんきゅうひゃくよんじゅうごねんに げんばくが おとされました。",
 "er": "Sen kyuuhyaku yonjuu go nen ni genbaku ga otosaremashita."
 },
@@ -1030,6 +1128,8 @@
 "d": "Ich habe den Schlüssel fallen lassen.",
 "k": "おとす",
 "r": "otosu",
+"et": "鍵を 落としました。",
+"ek2": "かぎを おとしました。",
 "ek": "かぎを おとしました。",
 "er": "Kagi o otoshimashita."
 },
@@ -1041,6 +1141,8 @@
 "d": "Viele Menschen wurden zu Opfern.",
 "k": "ぎせい",
 "r": "gisei",
+"et": "多くの 人が 犠牲に なりました。",
+"ek2": "おおくの ひとが ぎせいに なりました。",
 "ek": "おおくの ひとが ぎせいに なりました。",
 "er": "Ooku no hito ga gisei ni narimashita."
 },
@@ -1052,6 +1154,8 @@
 "d": "Wir beten für den Frieden.",
 "k": "いのる",
 "r": "inoru",
+"et": "平和を 祈ります。",
+"ek2": "へいわを いのります。",
 "ek": "へいわを いのります。",
 "er": "Heiwa o inorimasu."
 },
@@ -1063,6 +1167,8 @@
 "d": "Vergesst diesen Tag nicht.",
 "k": "わすれない",
 "r": "wasurenai",
+"et": "この日を 忘れないで ください。",
+"ek2": "このひを わすれないで ください。",
 "ek": "このひを わすれないで ください。",
 "er": "Kono hi o wasurenaide kudasai."
 },
@@ -1074,6 +1180,8 @@
 "d": "Sie geben ihre Erfahrungen an junge Menschen weiter.",
 "k": "つたえる",
 "r": "tsutaeru",
+"et": "経験を 若い人に 伝えて います。",
+"ek2": "けいけんを わかいひとに つたえて います。",
 "ek": "けいけんを わかいひとに つたえて います。",
 "er": "Keiken o wakai hito ni tsutaete imasu."
 }
@@ -1143,7 +1251,7 @@
 }
 ],
 "tk": "せんきゅうひゃくよんじゅうごねんはちがつむいか の あさ、 アメリカの ひこうき が ひろしまに げんばくを おとしました。 まちは いっしゅんで こわれ、 そのとしの うちに やくじゅうよんまんにんが ぎせいに なりました。 みっかごには ながさきにも げんばくが おとされました。 いま、 ひろしまの へいわきねんこうえんには まいとしたくさんの ひとが おとずれ、 しずかにいのります。 げんばくドームは、 こわれたままの すがたで のこされて います。 いきのこったひとたちは「ひばくしゃ」と よばれ、 じぶんの けいけんを わかいせだいに つたえて きました。 「このことを わすれないで ほしい」と いうおもいは、 いまも かわりません。 へいわを まもることの たいせつさを おしえて くれるばしょです。",
-"tr": "Sen kyuuhyaku yonjuu go nen hachigatsu muika no asa, Amerika no hikouki ga Hiroshima ni genbaku o otoshimashita. Machi wa isshun de koware, sono toshi no uchi ni yakujuu yon mannin ga gisei ni narimashita. Mikkago ni wa Nagasaki ni mo genbaku ga otosaremashita. Ima, Hiroshima no heiwa kinen kouen ni wa maitoshi takusan no hito ga otozure, shizuka ni inorimasu. Genbaku doomu wa, kowareta mama no sugata de nokosarete imasu. Ikinokotta hitotachi wa \"hibakusha\" to yobare, jibun no keiken o wakai sedai ni tsutaete kimashita. \"kono koto o wasurenaide hoshii\" to iu omoi wa, ima mo kawarimasen. Heiwa o mamoru koto no taisetsusa o oshiete kureru basho desu."
+"tr": "Sen kyuuhyaku yonjuu go nen hachigatsu muika no asa, Amerika no hikouki ga Hiroshima ni genbaku o otoshimashita. Machi wa isshun de koware, sono toshi no uchi ni yakujuu yon mannin ga gisei ni narimashita. Mikkago ni wa Nagasaki ni mo genbaku ga otosaremashita. Ima, Hiroshima no heiwa kinen kouen ni wa maitoshi takusan no hito ga otozure, shizuka ni inorimasu. Genbaku doomu wa, kowareta mama no sugata de nokosarete imasu. Ikinokotta hitotachi wa \"hibakusha\"to yobare, jibun no keiken o wakai sedai ni tsutaete kimashita.\"kono koto o wasurenaide hoshii\" to iu omoi wa, ima mo kawarimasen. Heiwa o mamoru koto no taisetsusa o oshiete kureru basho desu."
 },
 {
 "topic": "Wirtschaft",
@@ -1157,6 +1265,8 @@
 "d": "Durch den schwachen Yen wurden Reisen billiger.",
 "k": "えんやす",
 "r": "en'yasu",
+"et": "円安で 旅行が 安くなりました。",
+"ek2": "えんやすで りょこうが やすくなりました。",
 "ek": "えんやすで りょこうが やすくなりました。",
 "er": "En'yasu de ryokou ga yasuku narimashita."
 },
@@ -1168,6 +1278,8 @@
 "d": "Die Preise steigen.",
 "k": "ぶっか",
 "r": "bukka",
+"et": "物価が 上がって います。",
+"ek2": "ぶっかが あがって います。",
 "ek": "ぶっかが あがって います。",
 "er": "Bukka ga agatte imasu."
 },
@@ -1179,6 +1291,8 @@
 "d": "Japan importiert viele Lebensmittel.",
 "k": "ゆにゅう",
 "r": "yunyuu",
+"et": "日本 は 食べ物の 多くを 輸入して います。",
+"ek2": "にほん は たべものの おおくを ゆにゅうして います。",
 "ek": "にほん は たべものの おおくを ゆにゅうして います。",
 "er": "Nihon wa tabemono no ooku o yunyuu shite imasu."
 },
@@ -1190,6 +1304,8 @@
 "d": "Ausländische Touristen sind mehr geworden.",
 "k": "かんこうきゃく",
 "r": "kankou kyaku",
+"et": "外国人観光客が 増えました。",
+"ek2": "がいこくにんかんこうきゃくが ふえました。",
 "ek": "がいこくにんかんこうきゃくが ふえました。",
 "er": "Gaikokunin kankou kyaku ga fuemashita."
 },
@@ -1201,6 +1317,8 @@
 "d": "Der schwache Yen wirkt sich aufs Leben aus.",
 "k": "えいきょう",
 "r": "eikyou",
+"et": "円安は 生活に 影響します。",
+"ek2": "えんやすは せいかつに えいきょうします。",
 "ek": "えんやすは せいかつに えいきょうします。",
 "er": "En'yasu wa seikatsu ni eikyou shimasu."
 },
@@ -1212,6 +1330,8 @@
 "d": "Viele Haushalte haben wegen der Preiserhöhungen Probleme.",
 "k": "こまる",
 "r": "komaru",
+"et": "値上げで 困って いる家庭が 多いです。",
+"ek2": "ねあげで こまって いるかていが おおいです。",
 "ek": "ねあげで こまって いるかていが おおいです。",
 "er": "Neage de komatte iru katei ga ooi desu."
 }

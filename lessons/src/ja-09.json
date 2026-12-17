@@ -11,6 +11,8 @@
 "d": "Ich übernachtete in einer Tempelherberge auf dem Koyasan.",
 "k": "しゅくぼう",
 "r": "shukubou",
+"et": "高野山 の 宿坊に 泊まりました。",
+"ek2": "こうやさん の しゅくぼうに とまりました。",
 "ek": "こうやさん の しゅくぼうに とまりました。",
 "er": "Kouyasan no shukubou ni tomarimashita."
 },
@@ -22,6 +24,8 @@
 "d": "Mönche üben sich in strenger Askese.",
 "k": "しゅぎょう",
 "r": "shugyou",
+"et": "僧侶は 厳しい修行を します。",
+"ek2": "そうりょは きびしいしゅぎょうを します。",
 "ek": "そうりょは きびしいしゅぎょうを します。",
 "er": "Souryo wa kibishii shugyou o shimasu."
 },
@@ -33,6 +37,8 @@
 "d": "Das Abendessen war vegetarische Tempelküche.",
 "k": "しょうじんりょうり",
 "r": "shoujin ryouri",
+"et": "夕食は 精進料理でした。",
+"ek2": "ゆうしょくは しょうじんりょうりでした。",
 "ek": "ゆうしょくは しょうじんりょうりでした。",
 "er": "Yuushoku wa shoujin ryouri deshita."
 },
@@ -44,6 +50,8 @@
 "d": "Ich saß in der Stille des Morgens.",
 "k": "せいじゃく",
 "r": "seijaku",
+"et": "朝の 静寂の 中で 座りました。",
+"ek2": "あさの せいじゃくの なかで すわりました。",
 "ek": "あさの せいじゃくの なかで すわりました。",
 "er": "Asa no seijaku no naka de suwarimashita."
 },
@@ -55,6 +63,8 @@
 "d": "Es war ein Erlebnis, bei dem man sich innerlich gereinigt fühlt.",
 "k": "こころがあらわれる",
 "r": "kokoro ga arawareru",
+"et": "心が 洗われるような体験でした。",
+"ek2": "こころが あらわれるようなたいけんでした。",
 "ek": "こころが あらわれるようなたいけんでした。",
 "er": "Kokoro ga arawareru you na taiken deshita."
 },
@@ -66,6 +76,8 @@
 "d": "Ich besuchte den Okunoin und betete.",
 "k": "さんぱいする",
 "r": "sanpai suru",
+"et": "奥之院 に 参拝しました。",
+"ek2": "おくのいん に さんぱいしました。",
 "ek": "おくのいん に さんぱいしました。",
 "er": "Okunoin ni sanpai shimashita."
 }
@@ -149,6 +161,8 @@
 "d": "Er wurde in vier Gewichtsklassen Champion.",
 "k": "かいきゅう",
 "r": "kaikyuu",
+"et": "四つ の 階級で 王者に なりました。",
+"ek2": "よっつ の かいきゅうで おうじゃに なりました。",
 "ek": "よっつ の かいきゅうで おうじゃに なりました。",
 "er": "yottsu no kaikyuu de ouja ni narimashita."
 },
@@ -160,6 +174,8 @@
 "d": "Er ist als Profi weiterhin ungeschlagen.",
 "k": "むはい",
 "r": "muhai",
+"et": "プロで 無敗を 続けて います。",
+"ek2": "プロで むはいを つづけて います。",
 "ek": "プロで むはいを つづけて います。",
 "er": "Puro de muhai o tsuzukete imasu."
 },
@@ -171,6 +187,8 @@
 "d": "Er gewann mit überwältigender Stärke.",
 "k": "あっとうてき",
 "r": "attouteki",
+"et": "圧倒的な強さで 勝ちました。",
+"ek2": "あっとうてきなつよさで かちました。",
 "ek": "あっとうてきなつよさで かちました。",
 "er": "Attouteki na tsuyosa de kachimashita."
 },
@@ -182,6 +200,8 @@
 "d": "Er verteidigte seinen Titel.",
 "k": "ぼうえいする",
 "r": "bouei suru",
+"et": "タイトルを 防衛しました。",
+"ek2": "タイトルを ぼうえいしました。",
 "ek": "タイトルを ぼうえいしました。",
 "er": "Taitoru o bouei shimashita."
 },
@@ -193,6 +213,8 @@
 "d": "Er ist Weltmeister aller vier Verbände.",
 "k": "とういつおうじゃ",
 "r": "touitsu ouja",
+"et": "四団体の 統一王者です。",
+"ek2": "よんだんたいの とういつおうじゃです。",
 "ek": "よんだんたいの とういつおうじゃです。",
 "er": "Yon dantai no touitsu ouja desu."
 },
@@ -204,6 +226,8 @@
 "d": "Wer auch nur einen Moment unachtsam ist, verliert.",
 "k": "ゆだんする",
 "r": "yudan suru",
+"et": "一瞬でも 油断すると 負けます。",
+"ek2": "いっしゅんでも ゆだんすると まけます。",
 "ek": "いっしゅんでも ゆだんすると まけます。",
 "er": "Isshun de mo yudan suru to makemasu."
 }
@@ -248,7 +272,7 @@
 }
 ],
 "tk": "いのうえなおや は「モンスター」と よばれるにほん の プロボクサーです。 プロに なってから いちど も まけたことが ないむはいの まま、 よっつ の かいきゅうで せかいチャンピオンに なりました。 とくにバンタムきゅうと スーパーバンタムきゅうでは、 よっつ の しゅようだんたいの ベルトを すべててに いれ、 ふたつの かいきゅうで とういつおうじゃに なりました。 これは れきしじょうでも ごくわずかなせんしゅしか たっせいして いないいぎょうです。 かれの つよみは、 スピードと パワーに くわえ、 あいての うごきを せいかくによむちからです。 おおくの しあいを ノックアウトで おわらせるあっとうてきなつよさから、 かいがいの せんもんかにも「せかいさいこうの せんしゅの ひとり」と ひょうかされて います。 それでも いのうえは「いっしゅんでも ゆだんすると まける」と いい、 まいしあい、 けんきょにじゅんびを つづけて います。 タイトルを ぼうえいするたびに、 にほん なかが ねっきょうします。 ほんばんに つよいだけでなく、 じみちなどりょくの ひとなのです。",
-"tr": "Inoue Naoya wa \"monsutaa\" to yobareru Nihon no puro bokusaa desu. Puro ni natte kara ichido mo maketa koto ga nai muhai no mama, yottsu no kaikyuu de sekai chanpion ni narimashita. Tokuni bantamukyuu to suupaa bantamukyuu de wa, yottsu no shuyou dantai no beruto o subete te ni ire, futatsu no kaikyuu de touitsu ouja ni narimashita. Kore wa rekishijou de mo goku wazuka na senshu shika tassei shite inai igyou desu. Kare no tsuyomi wa, supiido to pawaa ni kuwae, aite no ugoki o seikaku ni yomu chikara desu. Ooku no shiai o nokkuauto de owaraseru attouteki na tsuyosa kara, kaigai no senmonka ni mo \"sekai saikou no senshu no hitori\" to hyouka sarete imasu. Sore de mo Inoue wa \"isshun de mo yudan suruto makeru\" to ii, maishiai, kenkyo ni junbi o tsuzukete imasu. Taitoru o bouei suru tabi ni, Nihon naka ga nekkyou shimasu. Honban ni tsuyoi dake de naku, jimichi na doryoku no hito na no desu."
+"tr": "Inoue Naoya wa \"monsutaa\"to yobareru Nihon no puro bokusaa desu. Puro ni natte kara ichido mo maketa koto ga nai muhai no mama, yottsu no kaikyuu de sekai chanpion ni narimashita. Tokuni bantamukyuu to suupaa bantamukyuu de wa, yottsu no shuyou dantai no beruto o subete te ni ire, futatsu no kaikyuu de touitsu ouja ni narimashita. Kore wa rekishijou de mo goku wazuka na senshu shika tassei shite inai igyou desu. Kare no tsuyomi wa, supiido to pawaa ni kuwae, aite no ugoki o seikaku ni yomu chikara desu. Ooku no shiai o nokkuauto de owaraseru attouteki na tsuyosa kara, kaigai no senmonka ni mo\"sekai saikou no senshu no hitori\"to hyouka sarete imasu. Sore de mo Inoue wa\"isshun de mo yudan suruto makeru\" to ii, maishiai, kenkyo ni junbi o tsuzukete imasu. Taitoru o bouei suru tabi ni, Nihon naka ga nekkyou shimasu. Honban ni tsuyoi dake de naku, jimichi na doryoku no hito na no desu."
 },
 {
 "topic": "Alltag",
@@ -262,6 +286,8 @@
 "d": "Ich pflege meine Mutter.",
 "k": "かいご",
 "r": "kaigo",
+"et": "母の 介護を して います。",
+"ek2": "ははの かいごを して います。",
 "ek": "ははの かいごを して います。",
 "er": "Haha no kaigo o shite imasu."
 },
@@ -273,6 +299,8 @@
 "d": "Ich mache mir Sorgen um den Lebensabend.",
 "k": "ろうご",
 "r": "rougo",
+"et": "老後の 生活が 心配です。",
+"ek2": "ろうごの せいかつが しんぱいです。",
 "ek": "ろうごの せいかつが しんぱいです。",
 "er": "Rougo no seikatsu ga shinpai desu."
 },
@@ -284,6 +312,8 @@
 "d": "Mein Großvater ist ins Heim gezogen.",
 "k": "しせつ",
 "r": "shisetsu",
+"et": "祖父は 施設に 入りました。",
+"ek2": "そふは しせつに はいりました。",
 "ek": "そふは しせつに はいりました。",
 "er": "Sofu wa shisetsu ni hairimashita."
 },
@@ -295,6 +325,8 @@
 "d": "Ich vereinbare Arbeit und Pflege.",
 "k": "りょうりつする",
 "r": "ryouritsu suru",
+"et": "仕事と 介護を 両立して います。",
+"ek2": "しごとと かいごを りょうりつして います。",
 "ek": "しごとと かいごを りょうりつして います。",
 "er": "Shigoto to kaigo o ryouritsu shite imasu."
 },
@@ -306,6 +338,8 @@
 "d": "Kündigungen wegen Pflege sind ein gesellschaftliches Problem.",
 "k": "かいごりしょく",
 "r": "kaigo rishoku",
+"et": "介護離職が 社会問題に なって います。",
+"ek2": "かいごりしょくが しゃかいもんだいに なって います。",
 "ek": "かいごりしょくが しゃかいもんだいに なって います。",
 "er": "Kaigo rishoku ga shakai mondai ni natte imasu."
 },
@@ -317,6 +351,8 @@
 "d": "Schultere nicht alles allein.",
 "k": "かかえこむ",
 "r": "kakaekomu",
+"et": "一人で 抱え込まないで ください。",
+"ek2": "ひとりで かかえこまないで ください。",
 "ek": "ひとりで かかえこまないで ください。",
 "er": "Hitori de kakaekomanaide kudasai."
 }
@@ -403,6 +439,8 @@
 "d": "Die Grenze zwischen Spiel und Arbeit ist unscharf.",
 "k": "きょうかい",
 "r": "kyoukai",
+"et": "遊びと 仕事の 境界が あいまいです。",
+"ek2": "あそびと しごとの きょうかいが あいまいです。",
 "ek": "あそびと しごとの きょうかいが あいまいです。",
 "er": "Asobi to shigoto no kyoukai ga aimai desu."
 },
@@ -414,6 +452,8 @@
 "d": "Esport ist eine neue Disziplin.",
 "k": "きょうぎ",
 "r": "kyougi",
+"et": "eスポーツは 新しい競技です。",
+"ek2": "eスポーツは あたらしいきょうぎです。",
 "ek": "eスポーツは あたらしいきょうぎです。",
 "er": "E supootsu wa atarashii kyougi desu."
 },
@@ -425,6 +465,8 @@
 "d": "Der Bekanntheitsgrad ist gestiegen.",
 "k": "にんちど",
 "r": "ninchi do",
+"et": "認知度が 上がりました。",
+"ek2": "にんちどが あがりました。",
 "ek": "にんちどが あがりました。",
 "er": "Ninchi do ga agarimashita."
 },
@@ -436,6 +478,8 @@
 "d": "Die Entscheidung ist umstritten.",
 "k": "さんぴりょうろん",
 "r": "sanpi ryouron",
+"et": "その決定は 賛否両論です。",
+"ek2": "そのけっていは さんぴりょうろんです。",
 "ek": "そのけっていは さんぴりょうろんです。",
 "er": "Sono kettei wa sanpi ryouron desu."
 },
@@ -447,6 +491,8 @@
 "d": "Ein offizielles Turnier wurde veranstaltet.",
 "k": "こうしき",
 "r": "koushiki",
+"et": "公式の 大会が 開かれました。",
+"ek2": "こうしきの たいかいが ひらかれました。",
 "ek": "こうしきの たいかいが ひらかれました。",
 "er": "Koushiki no taikai ga hirakaremashita."
 },
@@ -458,6 +504,8 @@
 "d": "Man stieß das alte Bild um.",
 "k": "くつがえす",
 "r": "kutsugaesu",
+"et": "古いイメージを 覆しました。",
+"ek2": "ふるいイメージを くつがえしました。",
 "ek": "ふるいイメージを くつがえしました。",
 "er": "Furui imeeji o kutsugaeshimashita."
 }
@@ -501,7 +549,7 @@
 }
 ],
 "tk": "eスポーツは ほんとうに スポーツなのでしょうか。 このといには いまも さんぴりょうろんが あります。 からだを あまりうごかさないので、 スポーツとは よべないと いういけんが あるいっぽうで、 たかいしゅうちゅうりょくや しゅんじの はんだん、 チームワークが ひつようなてんは、 ほかの きょうぎと かわらないと いういけんも あります。 じっさい、 プロせんしゅは いちにちに じゅうじかんいじょうれんしゅうし、 たいりょくづくりや メンタルトレーニングも いって います。 にせんにじゅうさんねんの アジアきょうぎたいかいでは eスポーツが せいしきなメダルしゅもくに なり、 こくさいオリンピックいいんかいも「オリンピックeスポーツゲームズ」の かいさいを はっぴょうしました。 にほん では いぜん、 ゲームは「こどもの あそび」と いうイメージが つよく、 にんちどは ひくかったのですが、 プロの かつやくに よって そのイメージは くつがえされつつ あります。 あそびと スポーツの きょうかいは、 これからも かわって いくでしょう。 こうしきの ばが ふえるほど、 へんけんは へって いくはずです。",
-"tr": "E supootsu wa hontou ni supootsu na no deshou ka. Kono toi ni wa ima mo sanpi ryouron ga arimasu. Karada o amari ugokasanai node, supootsu to wa yobenai to iu iken ga aru ippou de, takai shuuchuuryoku ya shunji no handan, chiimuwaaku ga hitsuyou na ten wa, hoka no kyougi to kawaranai to iu iken mo arimasu. Jissai, puro senshu wa ichinichi ni juu jikan ijou renshuu shi, tairyoku zukuri ya mentaru toreeningu mo itte imasu. Nisen nijuu san nen no Ajia kyougi taikai de wa e supootsu ga seishiki na medaru shumoku ni nari, kokusai orinpikku iin kai mo \"orinpikku e supootsu geemuzu\" no kaisai o happyou shimashita. Nihon de wa izen, geemu wa \"kodomo no asobi\" to iu imeeji ga tsuyoku, ninchi do wa hikukatta no desu ga, puro no katsuyaku ni yotte sono imeeji wa kutsugaesaretsutsu arimasu. Asobi to supootsu no kyoukai wa, kore kara mo kawatte ikudeshou. Koushiki no ba ga fueru hodo, henken wa hette iku hazu desu."
+"tr": "E supootsu wa hontou ni supootsu na no deshou ka. Kono toi ni wa ima mo sanpi ryouron ga arimasu. Karada o amari ugokasanai node, supootsu to wa yobenai to iu iken ga aru ippou de, takai shuuchuuryoku ya shunji no handan, chiimuwaaku ga hitsuyou na ten wa, hoka no kyougi to kawaranai to iu iken mo arimasu. Jissai, puro senshu wa ichinichi ni juu jikan ijou renshuu shi, tairyoku zukuri ya mentaru toreeningu mo itte imasu. Nisen nijuu san nen no Ajia kyougi taikai de wa e supootsu ga seishiki na medaru shumoku ni nari, kokusai orinpikku iin kai mo \"orinpikku e supootsu geemuzu\"no kaisai o happyou shimashita. Nihon de wa izen, geemu wa\"kodomo no asobi\" to iu imeeji ga tsuyoku, ninchi do wa hikukatta no desu ga, puro no katsuyaku ni yotte sono imeeji wa kutsugaesaretsutsu arimasu. Asobi to supootsu no kyoukai wa, kore kara mo kawatte ikudeshou. Koushiki no ba ga fueru hodo, henken wa hette iku hazu desu."
 },
 {
 "topic": "Geschichte",
@@ -515,6 +563,8 @@
 "d": "Sie ist eine Pionierin der Frauenbildung.",
 "k": "せんくしゃ",
 "r": "senkusha",
+"et": "彼女は 女子教育の 先駆者です。",
+"ek2": "かのじょは じょしきょういくの せんくしゃです。",
 "ek": "かのじょは じょしきょういくの せんくしゃです。",
 "er": "Kanojo wa joshi kyouiku no senkusha desu."
 },
@@ -526,6 +576,8 @@
 "d": "Sie gründete 1900 eine Schule.",
 "k": "そうせつする",
 "r": "sousetsu suru",
+"et": "千九百年に 学校を 創設しました。",
+"ek2": "せんきゅうひゃくねんに がっこうを そうせつしました。",
 "ek": "せんきゅうひゃくねんに がっこうを そうせつしました。",
 "er": "Sen kyuuhyaku nen ni gakkou o sousetsu shimashita."
 },
@@ -537,6 +589,8 @@
 "d": "Sie blieb ihrer Überzeugung bis zum Ende treu.",
 "k": "つらぬく",
 "r": "tsuranuku",
+"et": "最後まで 信念を 貫きました。",
+"ek2": "さいごまで しんねんを つらぬきました。",
 "ek": "さいごまで しんねんを つらぬきました。",
 "er": "Saigo made shinnen o tsuranukimashita."
 },
@@ -548,6 +602,8 @@
 "d": "Es ist ein seiner Zeit vorauseilender Gedanke.",
 "k": "さきどりする",
 "r": "sakidori suru",
+"et": "時代を 先取りした考えです。",
+"ek2": "じだいを さきどりしたかんがえです。",
 "ek": "じだいを さきどりしたかんがえです。",
 "er": "Jidai o sakidori shita kangae desu."
 },
@@ -559,6 +615,8 @@
 "d": "Sie strebte die Unabhängigkeit der Frauen an.",
 "k": "じりつ",
 "r": "jiritsu",
+"et": "女性の 自立を 目指しました。",
+"ek2": "じょせいの じりつを めざしました。",
 "ek": "じょせいの じりつを めざしました。",
 "er": "Josei no jiritsu o mezashimashita."
 },
@@ -570,6 +628,8 @@
 "d": "Ihr Porträt wurde auf dem neuen Geldschein verwendet.",
 "k": "しょうぞう",
 "r": "shouzou",
+"et": "新しいお札 に 肖像が 使われました。",
+"ek2": "あたらしいおさつ に しょうぞうが つかわれました。",
 "ek": "あたらしいおさつ に しょうぞうが つかわれました。",
 "er": "Atarashii osatsu ni shouzou ga tsukawaremashita."
 }
@@ -656,6 +716,8 @@
 "d": "Die Automatisierung der Arbeit schreitet voran.",
 "k": "じどうか",
 "r": "jidouka",
+"et": "作業の 自動化が 進んで います。",
+"ek2": "さぎょうの じどうかが すすんで います。",
 "ek": "さぎょうの じどうかが すすんで います。",
 "er": "Sagyou no jidouka ga susunde imasu."
 },
@@ -667,6 +729,8 @@
 "d": "Man ersetzt menschliche Arbeit durch KI.",
 "k": "おきかえる",
 "r": "okikaeru",
+"et": "人の 仕事を AIに 置き換えます。",
+"ek2": "ひとの しごとを AIに おきかえます。",
 "ek": "ひとの しごとを AIに おきかえます。",
 "er": "Hito no shigoto o AI ni okikaemasu."
 },
@@ -678,6 +742,8 @@
 "d": "Japans Produktivität gilt als niedrig.",
 "k": "せいさんせい",
 "r": "seisansei",
+"et": "日本 の 生産性は 低いと 言われます。",
+"ek2": "にほん の せいさんせいは ひくいと いわれます。",
 "ek": "にほん の せいさんせいは ひくいと いわれます。",
 "er": "Nihon no seisansei wa hikui to iwaremasu."
 },
@@ -689,6 +755,8 @@
 "d": "Es fehlen IT-Fachkräfte.",
 "k": "じんざい",
 "r": "jinzai",
+"et": "IT人材が 不足して います。",
+"ek2": "ITじんざいが ふそくして います。",
 "ek": "ITじんざいが ふそくして います。",
 "er": "IT jinzai ga fusoku shite imasu."
 },
@@ -700,6 +768,8 @@
 "d": "Ich verfeinere neue Fähigkeiten.",
 "k": "スキルをみがく",
 "r": "sukiru o migaku",
+"et": "新しいスキルを 磨いて います。",
+"ek2": "あたらしいスキルを みがいて います。",
 "ek": "あたらしいスキルを みがいて います。",
 "er": "Atarashii sukiru o migaite imasu."
 },
@@ -711,6 +781,8 @@
 "d": "Manche empfinden KI als Bedrohung.",
 "k": "きょうい",
 "r": "kyoui",
+"et": "AIを 脅威と 感じる人も います。",
+"ek2": "AIを きょういと かんじるひとも います。",
 "ek": "AIを きょういと かんじるひとも います。",
 "er": "AI o kyoui to kanjiru hito mo imasu."
 }
@@ -753,7 +825,7 @@
 }
 ],
 "tk": "じんこうちのうの しんぽは、 にほん の はたらきかたにも おおきなへんかを もたらして います。 しょうしこうれいかで ひとでふそくが しんこくなにほん では、 AIに よるじどうかを きょういでは なく、 チャンスと かんがえるひとも すくなくありません。 にほん の ろうどうせいさんせいは せんしんこくの なかで ひくいと いわれて きましたが、 しょるいさくせいや データにゅうりょくなどの たんじゅんなさぎょうを AIに おきかえることで、 ひとは よりそうぞうてきなしごとに しゅうちゅうできるようになると きたいされて います。 いっぽうで、 AIを つかいこなせるじんざいは おおはばにふそくして います。 せいふや きぎょうは、 しゃかいにんの まなびなおし「リスキリング」を しえんしはじめました。 せんもんかは「AIに しごとを うばわれるのでは なく、 AIを つかうひとに しごとを うばわれる」と してきします。 ねんれいに かんけいなく、 つねに あたらしいスキルを みがくことが、 これからの じだいを いきぬくかぎに なるでしょう。 せんけんのめい を もって じゅんびするひとが まきかえすのです。",
-"tr": "Jinkou chinou no shinpo wa, Nihon no hatarakikata ni mo ookina henka o motarashite imasu. Shoushi koureika de hitode fusoku ga shinkoku na Nihon de wa, AI ni yoru jidouka o kyoui de wa naku, chansu to kangaeru hito mo sukunaku arimasen. Nihon no roudou seisansei wa senshinkoku no naka de hikui to iwarete kimashita ga, shorui sakusei ya deeta nyuuryoku nado no tanjun na sagyou o AI ni okikaeru koto de, hito wa yori souzouteki na shigoto ni shuuchuu dekiru you ni naruto kitai sarete imasu. Ippou de, AI o tsukai konaseru jinzai wa oohaba ni fusoku shite imasu. Seifu ya kigyou wa, shakainin no manabinaoshi \"risu kiringu\" o shien shi hajimemashita. Senmonka wa \"AI ni shigoto o ubawareru node wa naku, AI o tsukau hito ni shigoto o ubawareru\" to shiteki shimasu. Nenrei ni kankei naku, tsune ni atarashii sukiru o migaku koto ga, kore kara no jidai o iki nuku kagi ni narudeshou. Senken no mei o motte junbi suru hito ga makikaesu no desu."
+"tr": "Jinkou chinou no shinpo wa, Nihon no hatarakikata ni mo ookina henka o motarashite imasu. Shoushi koureika de hitode fusoku ga shinkoku na Nihon de wa, AI ni yoru jidouka o kyoui de wa naku, chansu to kangaeru hito mo sukunaku arimasen. Nihon no roudou seisansei wa senshinkoku no naka de hikui to iwarete kimashita ga, shorui sakusei ya deeta nyuuryoku nado no tanjun na sagyou o AI ni okikaeru koto de, hito wa yori souzouteki na shigoto ni shuuchuu dekiru you ni naruto kitai sarete imasu. Ippou de, AI o tsukai konaseru jinzai wa oohaba ni fusoku shite imasu. Seifu ya kigyou wa, shakainin no manabinaoshi \"risu kiringu\"o shien shi hajimemashita. Senmonka wa\"AI ni shigoto o ubawareru node wa naku, AI o tsukau hito ni shigoto o ubawareru\" to shiteki shimasu. Nenrei ni kankei naku, tsune ni atarashii sukiru o migaku koto ga, kore kara no jidai o iki nuku kagi ni narudeshou. Senken no mei o motte junbi suru hito ga makikaesu no desu."
 },
 {
 "topic": "Reisen",
@@ -767,6 +839,8 @@
 "d": "Asakusa ist das typische Altstadtviertel.",
 "k": "したまち",
 "r": "shitamachi",
+"et": "浅草 は 下町の 代表です。",
+"ek2": "あさくさ は したまちの だいひょうです。",
 "ek": "あさくさ は したまちの だいひょうです。",
 "er": "Asakusa wa shitamachi no daihyou desu."
 },
@@ -778,6 +852,8 @@
 "d": "In der Altstadt gibt es Herzlichkeit.",
 "k": "にんじょう",
 "r": "ninjou",
+"et": "下町には 人情が あります。",
+"ek2": "したまちには にんじょうが あります。",
 "ek": "したまちには にんじょうが あります。",
 "er": "Shitamachi ni wa ninjou ga arimasu."
 },
@@ -789,6 +865,8 @@
 "d": "Ich bin durch schmale Gassen gegangen.",
 "k": "ろじ",
 "r": "roji",
+"et": "細い路地を 歩きました。",
+"ek2": "ほそいろじを あるきました。",
 "ek": "ほそいろじを あるきました。",
 "er": "Hosoi roji o arukimashita."
 },
@@ -800,6 +878,8 @@
 "d": "Es gibt eine althergebrachte Einkaufsstraße.",
 "k": "むかしながら",
 "r": "mukashinagara",
+"et": "昔ながらの 商店街が あります。",
+"ek2": "むかしながらの しょうてんがいが あります。",
 "ek": "むかしながらの しょうてんがいが あります。",
 "er": "Mukashinagara no shoutengai ga arimasu."
 },
@@ -811,6 +891,8 @@
 "d": "Es ist ein stimmungsvolles Stadtbild.",
 "k": "ふぜい",
 "r": "fuzei",
+"et": "風情の ある町並みです。",
+"ek2": "ふぜいの あるまちなみです。",
 "ek": "ふぜいの あるまちなみです。",
 "er": "Fuzei no aru machinami desu."
 },
@@ -822,6 +904,8 @@
 "d": "Durch die Neubebauung verschwanden alte Häuser.",
 "k": "さいかいはつ",
 "r": "saikaihatsu",
+"et": "再開発で 古い家が なくなりました。",
+"ek2": "さいかいはつで ふるいいえが なくなりました。",
 "ek": "さいかいはつで ふるいいえが なくなりました。",
 "er": "Saikaihatsu de furui ie ga nakunarimashita."
 }
@@ -890,8 +974,8 @@
 ]
 }
 ],
-"tk": "とうきょうと いうと こうそうビルや ネオンを そうぞうするひとが おおいですが、 すこしあるけば、 まったくちがうかおに であえます。 それが「したまち」です。 あさくさ ややなか 、 しばまた などの ちいきには、 むかしながらの もくぞうの いえや しょうてんがいが のこって います。 ほそいろじには うえきばちが ならび、 ねこが ひるねを して います。 おみせの ひとが じょうれんきゃくと せけんはなしを するすがたや、 きんじょの ひとどうしが たすけあうにんじょうも したまちの みりょくです。 とくにやなか は、 せんそうの くうしゅうを ひかくてきうけなかったため、 ふるいてらや いえが おおく、 ふぜいの あるまちなみが たのしめます。 しかし、 きんねんは さいかいはつや こうれいかに よって、 こうしたけしきは すこしずつ うしなわれつつ あります。 べんりさと でんとうを どうりょうりつさせるかが かだいです。 しまめぐりとは またちがうとうきょうの いちめんで、 したまちが かっきを とりもどすための とりくみも はじまって います。",
-"tr": "Tokyo to iuto kousou biru ya neon o souzou suru hito ga ooi desu ga, sukoshi arukeba, mattaku chigau kao ni deaemasu. Sore ga \"shitamachi\" desu. Asakusa ya Yanaka\\1 Shibamata nado no chiiki ni wa, mukashinagara no mokuzou no ie ya shoutengai ga nokotte imasu. Hosoi roji ni wa ueki bachi ga narabi, neko ga hirune o shite imasu. Omise no hito ga jouren kyaku to seken hanashi o suru sugata ya, kinjo no hitodoushi ga tasukeau ninjou mo shitamachi no miryoku desu. Tokuni Yanaka wa, sensou no kuushuu o hikakuteki ukenakatta tame, furui tera ya ie ga ooku, fuzei no aru machinami ga tanoshimemasu. Shikashi, kinnen wa saikaihatsu ya koureika ni yotte, kou shita keshiki wa sukoshi zutsu ushinawaretsutsu arimasu. Benrisa to dentou o dou ryouritsu saseru ka ga kadai desu. Shimameguri to wa mata chigau Tokyo no ichimen de, shitamachi ga kakki o torimodosu tame no torikumi mo hajimatte imasu."
+"tk": "とうきょうと いうと こうそうビルや ネオンを そうぞうするひとが おおいですが、 すこしあるけば、 まったくちがうかおに であえます。 それが「したまち」です。 あさくさ ややなか、 しばまた などの ちいきには、 むかしながらの もくぞうの いえや しょうてんがいが のこって います。 ほそいろじには うえきばちが ならび、 ねこが ひるねを して います。 おみせの ひとが じょうれんきゃくと せけんはなしを するすがたや、 きんじょの ひとどうしが たすけあうにんじょうも したまちの みりょくです。 とくにやなか は、 せんそうの くうしゅうを ひかくてきうけなかったため、 ふるいてらや いえが おおく、 ふぜいの あるまちなみが たのしめます。 しかし、 きんねんは さいかいはつや こうれいかに よって、 こうしたけしきは すこしずつ うしなわれつつ あります。 べんりさと でんとうを どうりょうりつさせるかが かだいです。 しまめぐりとは またちがうとうきょうの いちめんで、 したまちが かっきを とりもどすための とりくみも はじまって います。",
+"tr": "Tokyo to iuto kousou biru ya neon o souzou suru hito ga ooi desu ga, sukoshi arukeba, mattaku chigau kao ni deaemasu. Sore ga \"shitamachi\" desu. Asakusa ya Yanaka, Shibamata nado no chiiki ni wa, mukashinagara no mokuzou no ie ya shoutengai ga nokotte imasu. Hosoi roji ni wa ueki bachi ga narabi, neko ga hirune o shite imasu. Omise no hito ga jouren kyaku to seken hanashi o suru sugata ya, kinjo no hitodoushi ga tasukeau ninjou mo shitamachi no miryoku desu. Tokuni Yanaka wa, sensou no kuushuu o hikakuteki ukenakatta tame, furui tera ya ie ga ooku, fuzei no aru machinami ga tanoshimemasu. Shikashi, kinnen wa saikaihatsu ya koureika ni yotte, kou shita keshiki wa sukoshi zutsu ushinawaretsutsu arimasu. Benrisa to dentou o dou ryouritsu saseru ka ga kadai desu. Shimameguri to wa mata chigau Tokyo no ichimen de, shitamachi ga kakki o torimodosu tame no torikumi mo hajimatte imasu."
 },
 {
 "topic": "Sport",
@@ -905,6 +989,8 @@
 "d": "Es gibt Athleten, die mit Beinprothese laufen.",
 "k": "ぎそく",
 "r": "gisoku",
+"et": "義足で 走る選手も います。",
+"ek2": "ぎそくで はしるせんしゅも います。",
 "ek": "ぎそくで はしるせんしゅも います。",
 "er": "Gisoku de hashiru senshu mo imasu."
 },
@@ -916,6 +1002,8 @@
 "d": "Rollstuhlbasketball ist eindrucksvoll.",
 "k": "くるまいす",
 "r": "kuruma isu",
+"et": "車いすバスケは 迫力が あります。",
+"ek2": "くるまいすバスケは はくりょくが あります。",
 "ek": "くるまいすバスケは はくりょくが あります。",
 "er": "Kuruma isu basuke wa hakuryoku ga arimasu."
 },
@@ -927,6 +1015,8 @@
 "d": "Sie fordern ihre eigenen Grenzen heraus.",
 "k": "げんかいにいどむ",
 "r": "genkai ni idomu",
+"et": "彼らは 自分の 限界に 挑んで います。",
+"ek2": "かれらは じぶんの げんかいに いどんで います。",
 "ek": "かれらは じぶんの げんかいに いどんで います。",
 "er": "Karera wa jibun no genkai ni idonde imasu."
 },
@@ -938,6 +1028,8 @@
 "d": "Sie zerstörten festgefahrene Vorstellungen.",
 "k": "こていかんねん",
 "r": "kotei kannen",
+"et": "固定観念を 壊しました。",
+"ek2": "こていかんねんを こわしました。",
 "ek": "こていかんねんを こわしました。",
 "er": "Kotei kannen o kowashimashita."
 },
@@ -949,6 +1041,8 @@
 "d": "Das Potenzial des Menschen ist grenzenlos.",
 "k": "かのうせい",
 "r": "kanousei",
+"et": "人間の 可能性は 無限です。",
+"ek2": "にんげんの かのうせいは むげんです。",
 "ek": "にんげんの かのうせいは むげんです。",
 "er": "Ningen no kanousei wa mugen desu."
 },
@@ -960,6 +1054,8 @@
 "d": "Menschen mit und ohne Behinderung können es genießen.",
 "k": "しょうがい",
 "r": "shougai",
+"et": "障がいの ある人も ない人も 楽しめます。",
+"ek2": "しょうがいの あるひとも ないひとも たのしめます。",
 "ek": "しょうがいの あるひとも ないひとも たのしめます。",
 "er": "Shougai no aru hito mo nai hito mo tanoshimemasu."
 }
@@ -1017,6 +1113,8 @@
 "d": "Der Firmenchef entschuldigte sich auf der Pressekonferenz.",
 "k": "しゃざい",
 "r": "shazai",
+"et": "社長が 記者会見で 謝罪しました。",
+"ek2": "しゃちょうが きしゃかいけんで しゃざいしました。",
 "ek": "しゃちょうが きしゃかいけんで しゃざいしました。",
 "er": "Shachou ga kisha kaiken de shazai shimashita."
 },
@@ -1028,6 +1126,8 @@
 "d": "Es tut mir außerordentlich leid.",
 "k": "もうしわけない",
 "r": "moushiwake nai",
+"et": "大変申し訳ございません。",
+"ek2": "たいへんもうしわけございません。",
 "ek": "たいへんもうしわけございません。",
 "er": "Taihen moushiwake gozaimasen."
 },
@@ -1039,6 +1139,8 @@
 "d": "Der Chef übernahm die Verantwortung und trat zurück.",
 "k": "せきにんをとる",
 "r": "sekinin o toru",
+"et": "社長が 責任を 取って 辞任しました。",
+"ek2": "しゃちょうが せきにんを とって じにんしました。",
 "ek": "しゃちょうが せきにんを とって じにんしました。",
 "er": "Shachou ga sekinin o totte jinin shimashita."
 },
@@ -1050,6 +1152,8 @@
 "d": "Eine aufrichtige Reaktion ist wichtig.",
 "k": "せいい",
 "r": "seii",
+"et": "誠意の ある対応が 大切です。",
+"ek2": "せいいの あるたいおうが たいせつです。",
 "ek": "せいいの あるたいおうが たいせつです。",
 "er": "Seii no aru taiou ga taisetsu desu."
 },
@@ -1061,6 +1165,8 @@
 "d": "„Sumimasen“ ist das Schmiermittel der Beziehungen.",
 "k": "じゅんかつゆ",
 "r": "junkatsuyu",
+"et": "「すみません」は 人間関係の 潤滑油です。",
+"ek2": "「すみません」は にんげんかんけいの じゅんかつゆです。",
 "ek": "「すみません」は にんげんかんけいの じゅんかつゆです。",
 "er": "\"sumimasen\" wa ningen kankei no junkatsuyu desu."
 },
@@ -1072,6 +1178,8 @@
 "d": "Er gestand den Fehler sofort ein.",
 "k": "ひをみとめる",
 "r": "hi o mitomeru",
+"et": "すぐに 非を 認めました。",
+"ek2": "すぐに ひを みとめました。",
 "ek": "すぐに ひを みとめました。",
 "er": "Sugu ni hi o mitomemashita."
 }
@@ -1141,7 +1249,7 @@
 }
 ],
 "tk": "にほん ひとは いちにちに なんかい「すみません」と ゆうでしょうか。 このことばは、 あやまるときだけでなく、 ひとを よぶときや、 おれいを いうときにも つかわれます。 たとえば、 ドアを あけて もらったときに「すみません」と いうのは、 あいてに てまを かけさせたことへの きづかいです。 こうしたちいさなしゃざいは、 にんげんかんけいの じゅんかつゆの やくわりを はたして います。 いっぽう、 きぎょうの ふしょうじが あると、 けいえいしゃが きしゃかいけんで ふかくあたまを さげ、 「まことに もうしわけございません」と しゃざいするすがたが よくみられます。 にほん では、 まずひを みとめて あやまることが せいいの あらわれと かんがえられ、 トップが じにんして せきにんを とることも すくなくありません。 ドイツでは、 あやまると ほうてきにふりになると かんがえるひとも いるため、 にほん の しゃざいぶんかに おどろくがいこくにんも おおいです。 ただ、 かたちだけの しゃざいでは しんらいは もどりません。 ほんねと たてまえを みわけるめも ひつようです。",
-"tr": "Nihon hito wa ichinichi ni nan kai \"sumimasen\" to yuudeshou ka. Kono kotoba wa, ayamaru toki dake de naku, hito o yobu toki ya, orei o iu toki ni mo tsukawaremasu. Tatoeba, doa o akete moratta toki ni \"sumimasen\" to iu no wa, aite ni tema o kakesaseta koto e no kizukai desu. Kou shita chiisana shazai wa, ningen kankei no junkatsuyu no yakuwari o hatashite imasu. Ippou, kigyou no fushouji ga aruto, keieisha ga kisha kaiken de fukaku atama o sage, \"makoto ni moushiwake gozaimasen\" to shazai suru sugata ga yoku miraremasu. Nihon de wa, mazu hi o mitomete ayamaru koto ga seii no araware to kangaerare, toppu ga jinin shite sekinin o toru koto mo sukunaku arimasen. Doitsu de wa, ayamaruto houteki ni furi ni naru to kangaeru hito mo iru tame, Nihon no shazai bunka ni odoroku gaikokunin mo ooi desu. Tada, katachi dake no shazai de wa shinrai wa modorimasen. Honne to tatemae o miwakeru me mo hitsuyou desu."
+"tr": "Nihon hito wa ichinichi ni nan kai \"sumimasen\"to yuudeshou ka. Kono kotoba wa, ayamaru toki dake de naku, hito o yobu toki ya, orei o iu toki ni mo tsukawaremasu. Tatoeba, doa o akete moratta toki ni\"sumimasen\"to iu no wa, aite ni tema o kakesaseta koto e no kizukai desu. Kou shita chiisana shazai wa, ningen kankei no junkatsuyu no yakuwari o hatashite imasu. Ippou, kigyou no fushouji ga aruto, keieisha ga kisha kaiken de fukaku atama o sage,\"makoto ni moushiwake gozaimasen\" to shazai suru sugata ga yoku miraremasu. Nihon de wa, mazu hi o mitomete ayamaru koto ga seii no araware to kangaerare, toppu ga jinin shite sekinin o toru koto mo sukunaku arimasen. Doitsu de wa, ayamaruto houteki ni furi ni naru to kangaeru hito mo iru tame, Nihon no shazai bunka ni odoroku gaikokunin mo ooi desu. Tada, katachi dake no shazai de wa shinrai wa modorimasen. Honne to tatemae o miwakeru me mo hitsuyou desu."
 },
 {
 "topic": "Gaming",
@@ -1155,6 +1263,8 @@
 "d": "Ich spiele mit japanischen Untertiteln.",
 "k": "じまく",
 "r": "jimaku",
+"et": "日本 語の 字幕で 遊びます。",
+"ek2": "にほん ごの じまくで あそびます。",
 "ek": "にほん ごの じまくで あそびます。",
 "er": "Nihon go no jimaku de asobimasu."
 },
@@ -1166,6 +1276,8 @@
 "d": "Ich mag die japanischen Stimmen lieber als die englische Synchro.",
 "k": "ふきかえ",
 "r": "fukikae",
+"et": "英語の 吹き替えより 日本 語の 声が 好きです。",
+"ek2": "えいごの ふきかえより にほん ごの こえが すきです。",
 "ek": "えいごの ふきかえより にほん ごの こえが すきです。",
 "er": "Eigo no fukikae yori Nihon go no koe ga suki desu."
 },
@@ -1177,6 +1289,8 @@
 "d": "Durch Spiele ist mein Wortschatz gewachsen.",
 "k": "ごい",
 "r": "goi",
+"et": "ゲームで 語彙が 増えました。",
+"ek2": "ゲームで ごいが ふえました。",
 "ek": "ゲームで ごいが ふえました。",
 "er": "Geemu de goi ga fuemashita."
 },
@@ -1188,6 +1302,8 @@
 "d": "Mein Japanisch hat Fortschritte gemacht.",
 "k": "じょうたつする",
 "r": "joutatsu suru",
+"et": "日本 語が 上達しました。",
+"ek2": "にほん ごが じょうたつしました。",
 "ek": "にほん ごが じょうたつしました。",
 "er": "Nihon go ga joutatsu shimashita."
 },
@@ -1199,6 +1315,8 @@
 "d": "Ich ging völlig in der Geschichte auf.",
 "k": "ぼっとうする",
 "r": "bottou suru",
+"et": "物語に 没頭しました。",
+"ek2": "ものがたりに ぼっとうしました。",
 "ek": "ものがたりに ぼっとうしました。",
 "er": "Monogatari ni bottou shimashita."
 },
@@ -1210,6 +1328,8 @@
 "d": "Unbekannte Wörter schlage ich nach.",
 "k": "じしょをひく",
 "r": "jisho o hiku",
+"et": "わからない言葉は 辞書を 引きます。",
+"ek2": "わからないことばは じしょを ひきます。",
 "ek": "わからないことばは じしょを ひきます。",
 "er": "Wakaranai kotoba wa jisho o hikimasu."
 }

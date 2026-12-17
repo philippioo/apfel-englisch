@@ -1,0 +1,860 @@
+[
+ {
+  "topic": "Geschichte",
+  "title": "Prinz Shotoku und die Harmonie",
+  "v": [
+   {
+    "t": "摂政",
+    "m": "Regent",
+    "y": "Fachbegriff",
+    "e": "聖徳太子は摂政として政治を行いました。",
+    "d": "Prinz Shotoku regierte als Regent."
+   },
+   {
+    "t": "和を尊ぶ",
+    "m": "Harmonie hochschätzen",
+    "y": "gehoben",
+    "e": "日本人は和を尊ぶと言われます。",
+    "d": "Man sagt, Japaner schätzen die Harmonie hoch."
+   },
+   {
+    "t": "理念",
+    "m": "Leitgedanke, Ideal",
+    "y": "gehoben",
+    "e": "会社の理念を大切にしています。",
+    "d": "Wir legen Wert auf die Leitgedanken der Firma."
+   },
+   {
+    "t": "遣隋使",
+    "m": "Gesandtschaft an den Sui-Hof",
+    "y": "Fachbegriff",
+    "e": "遣隋使を中国に送りました。",
+    "d": "Er schickte Gesandte nach China an den Sui-Hof."
+   },
+   {
+    "t": "礎を築く",
+    "m": "den Grundstein legen",
+    "y": "gehoben",
+    "e": "国家の礎を築きました。",
+    "d": "Er legte den Grundstein des Staates."
+   },
+   {
+    "t": "業績",
+    "m": "Leistung, Verdienste",
+    "y": "gehoben",
+    "e": "彼の業績は高く評価されています。",
+    "d": "Seine Verdienste werden hoch geschätzt."
+   }
+  ],
+  "text": "聖徳太子は、六世紀の終わりから七世紀の初めにかけて、推古天皇の[[摂政]]として政治を支えた人物です。彼が定めたとされる「十七条憲法」の第一条は、「和を以て貴しとなす」という言葉で始まります。争いを避け、話し合いによって物事を決めることの大切さを説いたこの[[理念]]は、今でも日本人が[[和を尊ぶ]]心の原点だと言われることがあります。また、彼は[[遣隋使]]を中国に送り、進んだ制度や仏教の文化を積極的に取り入れました。こうして、天皇を中心とする国家の[[礎を築いた]]のです。一方で、一度に十人の話を聞き分けたという伝説をはじめ、彼の[[業績]]の多くは後の時代に作られたものではないかという説もあり、実在そのものを疑う研究者もいます。歴史上の英雄像は、{{固定観念}}にとらわれず見直す必要があるのかもしれません。定説が{{覆される}}ことも珍しくないのです。",
+  "de": "Prinz Shotoku ist eine Persönlichkeit, die vom Ende des 6. bis zum Anfang des 7. Jahrhunderts als Regent der Kaiserin Suiko die Politik stützte. Der erste Artikel der „17-Artikel-Verfassung“, die er erlassen haben soll, beginnt mit den Worten „Harmonie ist das Kostbarste“. Dieser Leitgedanke, der lehrt, wie wichtig es ist, Streit zu vermeiden und Dinge im Gespräch zu entscheiden, wird manchmal noch heute als Ursprung der japanischen Wertschätzung von Harmonie bezeichnet. Außerdem schickte er Gesandte an den Sui-Hof nach China und übernahm aktiv fortschrittliche Institutionen und buddhistische Kultur. So legte er den Grundstein für einen Staat mit dem Kaiser im Zentrum. Andererseits gibt es – angefangen mit der Legende, er habe zehn Menschen gleichzeitig zuhören können – die These, viele seiner Leistungen seien erst in späteren Zeiten erfunden worden, und manche Forscher bezweifeln sogar, dass er überhaupt existierte. Vielleicht muss man historische Heldenbilder ohne festgefahrene Vorstellungen überprüfen. Dass etablierte Lehrmeinungen umgestoßen werden, ist keine Seltenheit.",
+  "tasks": [
+   {
+    "p": "Er legte den Grundstein des Staates.",
+    "h": "国家; 礎を築く",
+    "a": [
+     "国家の礎を築きました。",
+     "彼は国家の礎を築きました。",
+     "国の礎を築いた。"
+    ],
+    "n": "彼は国家の礎を築きました。",
+    "x": "礎 = Grundstein. 築く = errichten, aufbauen."
+   },
+   {
+    "p": "Es gibt auch die These, dass viele Leistungen später erfunden wurden.",
+    "h": "〜ではないかという説",
+    "a": [
+     "多くの業績は後の時代に作られたものではないかという説もあります。",
+     "業績の多くは後で作られたという説もあります。",
+     "多くの業績は後の時代に作られたという説もあります。"
+    ],
+    "n": "多くの業績は後の時代に作られたものではないかという説もあります。",
+    "x": "〜ではないかという説 = die These/Vermutung, dass … (N1-typisch, vorsichtig)."
+   },
+   {
+    "p": "Man muss es ohne Vorurteile neu betrachten.",
+    "h": "〜にとらわれず; 見直す",
+    "a": [
+     "固定観念にとらわれず見直す必要があります。",
+     "偏見にとらわれずに見直す必要があります。",
+     "固定観念にとらわれないで見直すべきです。"
+    ],
+    "n": "固定観念にとらわれず見直す必要があります。",
+    "x": "〜にとらわれず = ohne sich von … gefangen nehmen zu lassen (schriftsprachlich)."
+   }
+  ]
+ },
+ {
+  "topic": "Wirtschaft",
+  "title": "Shinise – Firmen, die Jahrhunderte überleben",
+  "v": [
+   {
+    "t": "老舗",
+    "m": "alteingesessenes Geschäft",
+    "y": "neutral",
+    "e": "京都には老舗が多いです。",
+    "d": "In Kyoto gibt es viele Traditionsgeschäfte."
+   },
+   {
+    "t": "創業",
+    "m": "Gründung (eines Unternehmens)",
+    "y": "neutral",
+    "e": "創業三百年の和菓子屋です。",
+    "d": "Es ist eine 300 Jahre alte Süßwarenmanufaktur."
+   },
+   {
+    "t": "暖簾を守る",
+    "m": "den guten Namen des Hauses bewahren",
+    "y": "Redewendung",
+    "e": "父の代から暖簾を守っています。",
+    "d": "Seit der Generation meines Vaters bewahren wir den Namen des Hauses."
+   },
+   {
+    "t": "家業",
+    "m": "Familienbetrieb",
+    "y": "neutral",
+    "e": "家業を継ぐことにしました。",
+    "d": "Ich habe beschlossen, den Familienbetrieb zu übernehmen."
+   },
+   {
+    "t": "信用",
+    "m": "Vertrauen, Glaubwürdigkeit",
+    "y": "neutral",
+    "e": "信用を失うのは一瞬です。",
+    "d": "Vertrauen verliert man in einem Augenblick."
+   },
+   {
+    "t": "適応する",
+    "m": "sich anpassen",
+    "y": "gehoben",
+    "e": "時代の変化に適応しました。",
+    "d": "Man passte sich dem Wandel der Zeit an."
+   }
+  ],
+  "text": "日本には[[創業]]百年を超える企業が四万社以上あり、世界でも突出して多いと言われています。中でも、大阪の建設会社「金剛組」は五百七十八年に創業し、千四百年以上にわたって寺や神社を建て続けてきました。こうした[[老舗]]が長く存続できた理由は何でしょうか。専門家は、「[[信用]]を何より大切にすること」と「本業を守りながら時代に[[適応する]]こと」の二つを挙げます。例えば、京都のある和菓子屋は、伝統の味を守りつつ、ネット販売や洋風の新商品に挑戦しています。「[[暖簾を守る]]」とは、ただ古いやり方を続けることではなく、変えるべきものと変えてはいけないものを見極めることなのです。ただし、後継者不足によって、[[家業]]を畳む老舗も増えています。客への{{誠意}}を貫く経営と、長い目で見た{{戦略}}が、生き残りの鍵だと言えるでしょう。",
+  "de": "In Japan gibt es über 40.000 Unternehmen, die seit mehr als hundert Jahren bestehen – weltweit herausragend viele. Darunter wurde das Bauunternehmen „Kongo Gumi“ in Osaka im Jahr 578 gegründet und hat über 1.400 Jahre lang Tempel und Schreine gebaut. Warum konnten solche Traditionshäuser so lange bestehen? Experten nennen zwei Gründe: „Vertrauen über alles zu stellen“ und „sich dem Wandel der Zeit anzupassen und dabei das Kerngeschäft zu bewahren“. Eine Süßwarenmanufaktur in Kyoto etwa bewahrt den traditionellen Geschmack und probiert sich zugleich an Onlinehandel und westlich inspirierten neuen Produkten. „Den Namen des Hauses bewahren“ heißt nicht einfach, alte Methoden fortzuführen, sondern zu erkennen, was sich ändern muss und was sich nicht ändern darf. Allerdings schließen wegen fehlender Nachfolger auch immer mehr Traditionshäuser ihren Familienbetrieb. Man kann wohl sagen, dass eine Führung, die den Kunden gegenüber aufrichtig bleibt, und eine langfristige Strategie der Schlüssel zum Überleben sind.",
+  "tasks": [
+   {
+    "q": 1,
+    "p": "専門家によると、老舗が長く続いた理由は何ですか？",
+    "h": "Zwei Gründe (信用, 適応)",
+    "kw": [
+     "信用/しんよう|shinyou/shin'you",
+     "適応/てきおう|tekiou",
+     "本業/ほんぎょう|hongyou"
+    ],
+    "n": "信用を何より大切にすることと、本業を守りながら時代に適応することです。",
+    "x": "何より = mehr als alles andere."
+   },
+   {
+    "q": 1,
+    "p": "「暖簾を守る」とは、どういう意味ですか？",
+    "h": "Bedeutung? (変えるべきもの, 見極める)",
+    "kw": [
+     "変え/かえ|kae",
+     "見極め/みきわめ|mikiwame",
+     "古い/ふるい|furui"
+    ],
+    "n": "古いやり方をただ続けることではなく、変えるべきものと変えてはいけないものを見極めることです。",
+    "x": "見極める = genau erkennen, durchschauen."
+   },
+   {
+    "q": 1,
+    "p": "あなたの会社やあなたの町に、長く続いている店や会社はありますか？その理由は何だと思いますか？",
+    "h": "Ein langlebiges Geschäft und warum (〜からだと思います)",
+    "kw": [
+     "続/つづ|tsuzu",
+     "思/おも|omo"
+    ],
+    "n": "近所のパン屋は八十年以上続いています。味を変えずに、地元の客を大切にしてきたからだと思います。",
+    "x": "〜てきた = bis heute getan haben (Kontinuität)."
+   }
+  ]
+ },
+ {
+  "topic": "Reisen",
+  "title": "Kumano Kodo – der alte Pilgerweg",
+  "v": [
+   {
+    "t": "巡礼",
+    "m": "Pilgerschaft",
+    "y": "neutral",
+    "e": "巡礼の道を歩きました。",
+    "d": "Ich bin den Pilgerweg gegangen."
+   },
+   {
+    "t": "険しい",
+    "m": "steil, beschwerlich",
+    "y": "neutral",
+    "e": "険しい山道が続きます。",
+    "d": "Ein steiler Bergpfad zieht sich hin."
+   },
+   {
+    "t": "古来",
+    "m": "seit alters her",
+    "y": "gehoben",
+    "e": "古来、人々はこの山を敬ってきました。",
+    "d": "Seit alters her verehren die Menschen diesen Berg."
+   },
+   {
+    "t": "霊場",
+    "m": "heilige Stätte",
+    "y": "Fachbegriff",
+    "e": "熊野は日本有数の霊場です。",
+    "d": "Kumano ist eine der bedeutendsten heiligen Stätten Japans."
+   },
+   {
+    "t": "癒やされる",
+    "m": "Heilung/Erholung finden",
+    "y": "neutral",
+    "e": "森の中で心が癒やされました。",
+    "d": "Im Wald fand meine Seele Erholung."
+   },
+   {
+    "t": "道のり",
+    "m": "Wegstrecke, Weg",
+    "y": "neutral",
+    "e": "長い道のりでした。",
+    "d": "Es war ein langer Weg."
+   }
+  ],
+  "text": "紀伊半島の山奥にある熊野は、[[古来]]、神々が宿る特別な場所と考えられてきました。熊野本宮大社、熊野速玉大社、熊野那智大社の三つの神社を結ぶ[[巡礼]]の道が「熊野古道」です。平安時代には、天皇や貴族から庶民まで、多くの人々が「蟻の熊野詣」と呼ばれるほど列をなして歩きました。二〇〇四年には「紀伊山地の[[霊場]]と参詣道」として世界遺産に登録され、今では外国人の巡礼者も少なくありません。苔むした石畳や杉の巨木に囲まれた道は[[険しい]]ところもありますが、一歩一歩進むうちに、日常の悩みが小さく感じられ、心が[[癒やされて]]いきます。高さ百三十三メートルの那智の滝にたどり着いた時、長い[[道のり]]の疲れは感動に変わるでしょう。自然の中で歩くことに{{没頭する}}時間は、現代人にとって貴重です。昔の巡礼者たちの{{志}}に思いをはせながら歩いてみてください。",
+  "de": "Kumano tief in den Bergen der Kii-Halbinsel galt seit alters her als besonderer Ort, an dem Götter wohnen. Der Pilgerweg, der die drei Schreine Kumano Hongu Taisha, Kumano Hayatama Taisha und Kumano Nachi Taisha verbindet, ist der „Kumano Kodo“. In der Heian-Zeit gingen vom Kaiser über Adlige bis zum einfachen Volk so viele Menschen in Reihen hintereinander, dass man von der „Ameisen-Pilgerfahrt nach Kumano“ sprach. 2004 wurde er als „Heilige Stätten und Pilgerwege im Kii-Gebirge“ zum Welterbe erklärt, und heute sind auch ausländische Pilger nicht selten. Der Weg, umgeben von bemoostem Kopfsteinpflaster und riesigen Zedern, ist stellenweise beschwerlich, aber Schritt für Schritt kommen einem die Sorgen des Alltags kleiner vor, und die Seele findet Erholung. Wenn man den 133 Meter hohen Nachi-Wasserfall erreicht, verwandelt sich die Müdigkeit des langen Weges wohl in Ergriffenheit. Zeit, in der man ganz im Gehen in der Natur aufgeht, ist für moderne Menschen kostbar. Gehen Sie ihn doch einmal und denken Sie dabei an die hohen Ziele der Pilger von einst.",
+  "tasks": [
+   {
+    "p": "Schritt für Schritt kommen einem die Sorgen kleiner vor.",
+    "h": "一歩一歩; 〜うちに; 小さく感じられる",
+    "a": [
+     "一歩一歩進むうちに、悩みが小さく感じられます。",
+     "一歩一歩進むうちに、日常の悩みが小さく感じられます。",
+     "一歩ずつ進むうちに、悩みが小さく感じられる。"
+    ],
+    "n": "一歩一歩進むうちに、悩みが小さく感じられます。",
+    "x": "〜うちに = im Laufe von …, während. 感じられる = spontan empfunden werden."
+   },
+   {
+    "p": "Seit alters her galt es als besonderer Ort.",
+    "h": "古来; 〜と考えられてきた",
+    "a": [
+     "古来、特別な場所と考えられてきました。",
+     "古来、特別な場所だと考えられてきました。",
+     "古来から特別な場所と考えられてきた。"
+    ],
+    "n": "古来、特別な場所と考えられてきました。",
+    "x": "〜てきた = bis heute, über lange Zeit. Passiv 考えられる = gilt als."
+   },
+   {
+    "p": "Es war ein langer Weg, aber ich habe mich erholt.",
+    "h": "道のり; 癒やされる",
+    "a": [
+     "長い道のりでしたが、癒やされました。",
+     "長い道のりだったけど、心が癒やされました。",
+     "長い道のりでしたが、心が癒やされました。"
+    ],
+    "n": "長い道のりでしたが、心が癒やされました。",
+    "x": "癒やす = heilen; 癒やされる = Erholung/Heilung erfahren."
+   }
+  ]
+ },
+ {
+  "topic": "Sport",
+  "title": "Kendo – der Weg des Schwertes",
+  "v": [
+   {
+    "t": "礼に始まり礼に終わる",
+    "m": "beginnt und endet mit der Verbeugung",
+    "y": "Redewendung",
+    "e": "剣道は礼に始まり礼に終わります。",
+    "d": "Kendo beginnt und endet mit Respekt."
+   },
+   {
+    "t": "気迫",
+    "m": "Kampfgeist, Ausstrahlung",
+    "y": "gehoben",
+    "e": "すごい気迫で打ち込みました。",
+    "d": "Er schlug mit gewaltigem Kampfgeist zu."
+   },
+   {
+    "t": "残心",
+    "m": "wache Haltung nach dem Treffer",
+    "y": "Fachbegriff",
+    "e": "打った後も残心が大切です。",
+    "d": "Auch nach dem Schlag ist wache Aufmerksamkeit wichtig."
+   },
+   {
+    "t": "心技体",
+    "m": "Geist, Technik, Körper",
+    "y": "Fachbegriff",
+    "e": "心技体のバランスが必要です。",
+    "d": "Man braucht das Gleichgewicht von Geist, Technik und Körper."
+   },
+   {
+    "t": "段位",
+    "m": "Dan-Grad",
+    "y": "Fachbegriff",
+    "e": "八段は最も難しい段位です。",
+    "d": "Der 8. Dan ist der schwierigste Grad."
+   },
+   {
+    "t": "取り消す",
+    "m": "widerrufen, aberkennen",
+    "y": "neutral",
+    "e": "一本が取り消されました。",
+    "d": "Der Punkt wurde aberkannt."
+   }
+  ],
+  "text": "剣道は、竹刀と防具を使って戦う日本の武道です。勝つことだけが目的ではなく、「[[礼に始まり礼に終わる]]」という言葉の通り、相手を敬う心が何より重視されます。一本を取るには、正しい部位を打つだけでは不十分で、十分な[[気迫]]と正しい姿勢、そして打った後も油断せずに構える「[[残心]]」が必要です。もし一本を取った後にガッツポーズをすると、相手への敬意を欠く行為として一本が[[取り消される]]こともあります。また、剣道では[[心技体]]の三つがそろって初めて強くなれると言われます。最高位である八段の審査は合格率が一パーセント前後で、日本で最も難しい試験の一つとも言われています。高い[[段位]]を持つ剣士の多くは六十代、七十代で、年を重ねるほど深まるのも剣道の魅力です。{{和を尊ぶ}}文化や、{{昔ながら}}の礼儀を学ぶうえでも、剣道は{{欠かせない}}存在です。",
+  "de": "Kendo ist eine japanische Kampfkunst, bei der man mit Bambusschwert und Schutzausrüstung kämpft. Ziel ist nicht nur der Sieg; wie es heißt, „beginnt und endet es mit der Verbeugung“, und Respekt vor dem Gegner wird über alles gestellt. Für einen gültigen Treffer reicht es nicht, die richtige Stelle zu treffen – man braucht ausreichend Kampfgeist, korrekte Haltung und „Zanshin“, also auch nach dem Schlag wachsam in Position zu bleiben. Wer nach einem Treffer die Faust reckt, dem kann der Punkt als respektlose Geste aberkannt werden. Außerdem heißt es, man werde im Kendo erst stark, wenn Geist, Technik und Körper zusammenkommen. Die Prüfung zum 8. Dan, dem höchsten Grad, hat eine Erfolgsquote von etwa einem Prozent und gilt als eine der schwierigsten Prüfungen Japans. Viele Kämpfer mit hohen Graden sind in ihren Sechzigern oder Siebzigern – dass Kendo mit den Jahren immer tiefer wird, gehört zu seinem Reiz. Auch um die Kultur der Harmonie und althergebrachte Umgangsformen zu lernen, ist Kendo unverzichtbar.",
+  "tasks": [
+   {
+    "q": 1,
+    "p": "剣道で一本を取るためには、何が必要ですか？",
+    "h": "Was braucht ein gültiger Treffer? (気迫, 姿勢, 残心)",
+    "kw": [
+     "気迫/きはく|kihaku",
+     "姿勢/しせい|shisei",
+     "残心/ざんしん|zanshin"
+    ],
+    "n": "正しい部位を打つことに加えて、十分な気迫と正しい姿勢、そして残心が必要です。",
+    "x": "〜に加えて = zusätzlich zu."
+   },
+   {
+    "q": 1,
+    "p": "一本を取った後にガッツポーズをすると、どうなることがありますか？なぜですか？",
+    "h": "Was passiert und warum? (取り消される, 敬意)",
+    "kw": [
+     "取り消/とりけ|torike",
+     "敬意/けいい|keii"
+    ],
+    "n": "相手への敬意を欠く行為とされ、一本が取り消されることがあります。",
+    "x": "〜を欠く = an … mangeln lassen. 〜とされる = gilt als."
+   },
+   {
+    "q": 1,
+    "p": "「心技体」のうち、あなたにとって一番難しいのはどれですか？",
+    "h": "Was ist für dich am schwersten? (心/技/体 + 理由)",
+    "kw": [
+     "心/こころ|kokoro|しん|shin|技/わざ|waza|体/からだ|karada|たい|tai",
+     "難しい/むずかしい|muzukashii"
+    ],
+    "n": "私にとっては「心」が一番難しいです。体や技術は練習で伸ばせますが、本番で冷静さを保つのは簡単ではありません。",
+    "x": "〜のうち = unter, von (Auswahl). 保つ = bewahren."
+   }
+  ]
+ },
+ {
+  "topic": "Alltag",
+  "title": "Kintsugi – die Schönheit des Unvollkommenen",
+  "v": [
+   {
+    "t": "金継ぎ",
+    "m": "Reparatur mit Goldlack",
+    "y": "Fachbegriff",
+    "e": "割れた茶碗を金継ぎで直しました。",
+    "d": "Ich habe die zerbrochene Schale mit Kintsugi repariert."
+   },
+   {
+    "t": "侘び寂び",
+    "m": "Ästhetik des Schlichten und Vergänglichen",
+    "y": "Fachbegriff",
+    "e": "侘び寂びは説明しにくい美意識です。",
+    "d": "Wabi-Sabi ist ein schwer erklärbares Schönheitsideal."
+   },
+   {
+    "t": "不完全",
+    "m": "unvollkommen",
+    "y": "neutral",
+    "e": "不完全なものにも美しさがあります。",
+    "d": "Auch Unvollkommenes hat Schönheit."
+   },
+   {
+    "t": "趣",
+    "m": "Reiz, Geschmack, Stimmung",
+    "y": "gehoben",
+    "e": "古い家には趣があります。",
+    "d": "Alte Häuser haben ihren besonderen Reiz."
+   },
+   {
+    "t": "慈しむ",
+    "m": "liebevoll pflegen, wertschätzen",
+    "y": "gehoben",
+    "e": "物を慈しむ心を大切にします。",
+    "d": "Ich schätze die liebevolle Haltung zu Dingen."
+   },
+   {
+    "t": "価値を見出す",
+    "m": "Wert erkennen in",
+    "y": "gehoben",
+    "e": "傷に価値を見出しました。",
+    "d": "Man erkannte im Riss einen Wert."
+   }
+  ],
+  "text": "お気に入りの器が割れてしまったら、あなたはどうしますか。捨てて新しいものを買う人が多いかもしれません。しかし日本には、割れた器を漆でつなぎ、その継ぎ目を金で飾る「[[金継ぎ]]」という技術があります。傷を隠すのではなく、むしろ目立たせることで、器は世界に一つだけの新しい表情を持つようになります。この発想の根底にあるのが、[[不完全]]なものや古びたものの中に美しさを感じる「[[侘び寂び]]」の美意識です。欠けや色あせにも[[趣]]があり、時間とともに変化していく姿そのものに[[価値を見出す]]のです。最近では、使い捨ての時代への反省から、欧米でも金継ぎを習う人が増えています。物を[[慈しむ]]この考え方は、人間にも当てはまるかもしれません。失敗や傷があるからこそ、その人らしさが生まれるのです。茶室の{{静寂}}の中で器を眺めていると、自分の不完全さにも新しい{{可能性}}が見えてきます。{{老舗}}の職人に教わる教室も人気です。",
+  "de": "Was machen Sie, wenn Ihr Lieblingsgefäß zerbricht? Viele werfen es vielleicht weg und kaufen ein neues. In Japan aber gibt es eine Technik namens „Kintsugi“, bei der man zerbrochene Gefäße mit Urushi-Lack zusammenfügt und die Bruchstellen mit Gold verziert. Indem man die Risse nicht versteckt, sondern im Gegenteil hervorhebt, bekommt das Gefäß einen neuen, einzigartigen Ausdruck. Diesem Gedanken liegt das Schönheitsideal „Wabi-Sabi“ zugrunde, das Schönheit im Unvollkommenen und Gealterten empfindet. Auch Abplatzungen und verblasste Farben haben ihren Reiz, und man erkennt gerade im sich mit der Zeit wandelnden Erscheinungsbild einen Wert. In letzter Zeit lernen aus Reue über die Wegwerfgesellschaft auch in Europa und Amerika immer mehr Menschen Kintsugi. Diese Haltung, Dinge liebevoll wertzuschätzen, lässt sich vielleicht auch auf Menschen übertragen: Gerade wegen Fehlern und Narben entsteht das, was einen Menschen ausmacht. Wer in der Stille eines Teeraums ein Gefäß betrachtet, sieht auch in der eigenen Unvollkommenheit neue Möglichkeiten. Kurse bei Handwerkern aus Traditionshäusern sind ebenfalls beliebt.",
+  "tasks": [
+   {
+    "p": "Man versteckt die Risse nicht, sondern hebt sie hervor.",
+    "h": "〜のではなく、むしろ; 目立たせる",
+    "a": [
+     "傷を隠すのではなく、むしろ目立たせます。",
+     "傷を隠さずに、むしろ目立たせます。",
+     "傷を隠すのではなく、目立たせるのです。"
+    ],
+    "n": "傷を隠すのではなく、むしろ目立たせます。",
+    "x": "〜のではなく、むしろ〜 = nicht …, sondern vielmehr … Kausativ 目立たせる = auffallen lassen."
+   },
+   {
+    "p": "Gerade weil es Fehler gibt, entsteht die Persönlichkeit.",
+    "h": "〜からこそ = gerade weil",
+    "a": [
+     "失敗があるからこそ、その人らしさが生まれます。",
+     "失敗があるからこそ、その人らしさが生まれるのです。",
+     "失敗や傷があるからこそ、その人らしさが生まれます。"
+    ],
+    "n": "失敗があるからこそ、その人らしさが生まれるのです。",
+    "x": "〜からこそ betont den Grund: gerade deshalb. 〜らしさ = das Typische an …"
+   },
+   {
+    "p": "Auch alte Dinge haben ihren Reiz.",
+    "h": "趣がある",
+    "a": [
+     "古いものにも趣があります。",
+     "古い物にも趣がある。",
+     "古いものにも趣があるのです。"
+    ],
+    "n": "古いものにも趣があります。",
+    "x": "趣がある = Charme/Stimmung haben (vor allem bei Altem, Natur, Kunst)."
+   }
+  ]
+ },
+ {
+  "topic": "Gaming",
+  "title": "Gunpei Yokoi – alte Technik, neue Ideen",
+  "v": [
+   {
+    "t": "水平思考",
+    "m": "laterales Denken",
+    "y": "Fachbegriff",
+    "e": "水平思考で問題を解決しました。",
+    "d": "Er löste das Problem durch laterales Denken."
+   },
+   {
+    "t": "枯れた技術",
+    "m": "ausgereifte (alte) Technik",
+    "y": "Fachbegriff",
+    "e": "枯れた技術は安くて故障しにくいです。",
+    "d": "Ausgereifte Technik ist billig und robust."
+   },
+   {
+    "t": "斬新",
+    "m": "originell, neuartig",
+    "y": "gehoben",
+    "e": "斬新なアイデアに驚きました。",
+    "d": "Ich war überrascht von der originellen Idee."
+   },
+   {
+    "t": "発想",
+    "m": "Idee, Denkansatz",
+    "y": "neutral",
+    "e": "子どものような発想が大切です。",
+    "d": "Kindliche Ideen sind wichtig."
+   },
+   {
+    "t": "原動力",
+    "m": "Antriebskraft",
+    "y": "gehoben",
+    "e": "好奇心が成功の原動力でした。",
+    "d": "Neugier war die Antriebskraft des Erfolgs."
+   },
+   {
+    "t": "携帯型",
+    "m": "tragbar, Handheld-",
+    "y": "neutral",
+    "e": "携帯型ゲーム機で遊びます。",
+    "d": "Ich spiele auf einer Handheld-Konsole."
+   }
+  ],
+  "text": "横井軍平は、任天堂でゲームボーイを生み出した開発者です。彼の哲学は「[[枯れた技術]]の[[水平思考]]」という言葉で知られています。「枯れた技術」とは、すでに広く使われ、安くて安定した技術のことです。最新の技術を追うのではなく、そうした技術を新しい使い方で組み合わせることで、[[斬新]]な商品を生み出すという考え方です。千九百八十九年に発売されたゲームボーイは、ライバルの機械と比べて画面は白黒で性能も低かったのですが、電池が長持ちし、値段が安く、落としても壊れにくいという強みがありました。その結果、[[携帯型]]ゲーム機として世界中で一億台以上売れる大ヒットとなりました。性能の高さより遊びの楽しさを重視するこの[[発想]]は、後のDSやWii、Switchにも受け継がれ、任天堂の[[原動力]]となっています。{{圧倒的}}な性能がなくても勝てることを、彼は証明したのです。開発の{{道のり}}は失敗の連続でしたが、彼は決してあきらめませんでした。",
+  "de": "Gunpei Yokoi ist der Entwickler, der bei Nintendo den Game Boy erschuf. Seine Philosophie ist unter dem Schlagwort „laterales Denken mit ausgereifter Technik“ bekannt. „Ausgereifte Technik“ ist Technik, die schon weit verbreitet, billig und stabil ist. Statt der neuesten Technik nachzujagen, kombiniert man solche Technik auf neue Weise und schafft so originelle Produkte. Der 1989 erschienene Game Boy hatte im Vergleich zu den Geräten der Konkurrenz zwar einen Schwarzweißbildschirm und weniger Leistung, aber er hatte Stärken: Die Batterien hielten lange, er war billig und ging auch beim Herunterfallen kaum kaputt. Dadurch wurde er zum Riesenerfolg und verkaufte sich als Handheld-Konsole weltweit über 100 Millionen Mal. Dieser Ansatz, den Spielspaß über die Leistung zu stellen, wurde später an DS, Wii und Switch weitergegeben und ist zur Antriebskraft von Nintendo geworden. Er bewies, dass man auch ohne überwältigende Leistung gewinnen kann. Der Weg der Entwicklung war eine Kette von Fehlschlägen, doch er gab niemals auf.",
+  "tasks": [
+   {
+    "q": 1,
+    "p": "「枯れた技術の水平思考」とは、どんな考え方ですか？",
+    "h": "Was bedeutet die Philosophie? (枯れた技術, 新しい使い方)",
+    "kw": [
+     "技術/ぎじゅつ|gijutsu",
+     "新しい/あたらしい|atarashii",
+     "組み合わせ/くみあわせ|kumiawase|使い方/つかいかた|tsukaikata"
+    ],
+    "n": "すでに広く使われている安くて安定した技術を、新しい使い方で組み合わせて、斬新な商品を生み出すという考え方です。",
+    "x": "〜という考え方 = die Denkweise, dass …"
+   },
+   {
+    "q": 1,
+    "p": "ゲームボーイがライバルに勝てたのはなぜですか？",
+    "h": "Stärken des Game Boy (電池, 値段, 壊れにくい)",
+    "kw": [
+     "電池/でんち|denchi",
+     "安/やす|yasu",
+     "壊れにくい/こわれにくい|kowarenikui"
+    ],
+    "n": "画面は白黒で性能も低かったですが、電池が長持ちし、値段が安く、壊れにくかったからです。",
+    "x": "〜にくい = schwer zu … (壊れにくい = robust)."
+   },
+   {
+    "q": 1,
+    "p": "性能より楽しさが大切だと思いますか？あなたの好きなゲームを例に説明してください。",
+    "h": "Deine Meinung mit Beispiel (〜を例に挙げると)",
+    "kw": [
+     "性能/せいのう|seinou",
+     "楽し/たのし|tanoshi"
+    ],
+    "n": "はい、そう思います。例えば『テトリス』は単純なゲームですが、何十年たっても楽しいです。性能より発想が大事だと思います。",
+    "x": "例えば = zum Beispiel. 何十年たっても = auch nach Jahrzehnten."
+   }
+  ]
+ },
+ {
+  "topic": "Geschichte",
+  "title": "Tokio 1964 – die Spiele, die alles veränderten",
+  "v": [
+   {
+    "t": "開催国",
+    "m": "Gastgeberland",
+    "y": "neutral",
+    "e": "日本はアジア初の開催国になりました。",
+    "d": "Japan wurde das erste Gastgeberland in Asien."
+   },
+   {
+    "t": "威信をかける",
+    "m": "sein Ansehen aufs Spiel setzen",
+    "y": "gehoben",
+    "e": "国の威信をかけた大会でした。",
+    "d": "Es waren Spiele, bei denen das Ansehen des Landes auf dem Spiel stand."
+   },
+   {
+    "t": "聖火",
+    "m": "olympisches Feuer",
+    "y": "neutral",
+    "e": "聖火が国立競技場に到着しました。",
+    "d": "Das olympische Feuer kam im Nationalstadion an."
+   },
+   {
+    "t": "一変する",
+    "m": "sich völlig verändern",
+    "y": "gehoben",
+    "e": "東京の景色が一変しました。",
+    "d": "Das Stadtbild Tokios veränderte sich völlig."
+   },
+   {
+    "t": "悲願",
+    "m": "sehnlichster Wunsch",
+    "y": "gehoben",
+    "e": "金メダルは長年の悲願でした。",
+    "d": "Die Goldmedaille war der jahrelange sehnlichste Wunsch."
+   },
+   {
+    "t": "突貫工事",
+    "m": "Bauarbeiten im Eiltempo",
+    "y": "Fachbegriff",
+    "e": "突貫工事で道路を完成させました。",
+    "d": "Man stellte die Straße im Eiltempo fertig."
+   }
+  ],
+  "text": "千九百六十四年十月十日、アジアで初めてのオリンピックが東京で開幕しました。戦争に負けてから十九年、焼け野原から立ち直った日本にとって、オリンピックの[[開催国]]になることは国の[[悲願]]でした。国の[[威信をかけた]]準備は大がかりで、大会に間に合わせるため、首都高速道路や東海道新幹線などが[[突貫工事]]で次々と完成しました。わずか数年で、東京の景色は[[一変した]]のです。開会式で[[聖火]]の最終ランナーを務めたのは、原爆が落とされた日に広島県で生まれた十九歳の青年でした。そこには、平和な国として生まれ変わった日本を世界に示すという意味が込められていました。大会では、「東洋の魔女」と呼ばれた女子バレーボールチームが金メダルを獲得し、テレビの視聴率は六十六パーセントを超えました。この成功は、日本が経済大国へと成長する大きなきっかけになりました。選手たちの{{気迫}}と、仕事と準備を{{両立する}}市民の努力が、奇跡を支えたのです。",
+  "de": "Am 10. Oktober 1964 wurden in Tokio die ersten Olympischen Spiele Asiens eröffnet. Für Japan, das sich 19 Jahre nach der Kriegsniederlage aus der verbrannten Ebene wieder aufgerichtet hatte, war es ein nationaler Herzenswunsch, Gastgeberland der Spiele zu sein. Die Vorbereitungen, bei denen das Ansehen des Landes auf dem Spiel stand, waren gewaltig: Damit alles rechtzeitig fertig wurde, entstanden Stadtautobahnen und der Tokaido-Shinkansen nacheinander im Eiltempo. In nur wenigen Jahren veränderte sich das Stadtbild Tokios völlig. Als letzter Fackelläufer bei der Eröffnungsfeier lief ein 19-jähriger junger Mann, der am Tag des Atombombenabwurfs in der Präfektur Hiroshima geboren worden war. Damit sollte der Welt gezeigt werden, dass Japan als friedliches Land wiedergeboren war. Bei den Spielen gewann die Frauen-Volleyballmannschaft, die man die „Hexen des Ostens“ nannte, Gold, und die Fernsehquote lag über 66 Prozent. Dieser Erfolg wurde zum großen Anstoß dafür, dass Japan zur Wirtschaftsmacht heranwuchs. Der Kampfgeist der Athleten und die Mühe der Bürger, die Arbeit und Vorbereitungen unter einen Hut brachten, trugen dieses Wunder.",
+  "tasks": [
+   {
+    "p": "Für Japan war es ein Herzenswunsch, Gastgeberland zu werden.",
+    "h": "〜にとって; 開催国になること; 悲願",
+    "a": [
+     "日本にとって、開催国になることは悲願でした。",
+     "開催国になることは日本の悲願でした。",
+     "日本にとって開催国になるのは悲願だった。"
+    ],
+    "n": "日本にとって、開催国になることは悲願でした。",
+    "x": "Nominalisierung mit こと: 〜になること = das …-Werden."
+   },
+   {
+    "p": "In nur wenigen Jahren veränderte sich das Stadtbild völlig.",
+    "h": "わずか数年で; 一変する",
+    "a": [
+     "わずか数年で、景色が一変しました。",
+     "わずか数年で東京の景色は一変しました。",
+     "たった数年で景色が一変した。"
+    ],
+    "n": "わずか数年で、東京の景色は一変しました。",
+    "x": "わずか = nur, bloß (betont geringe Menge). 一変する = sich schlagartig ändern."
+   },
+   {
+    "p": "Darin steckte die Bedeutung, der Welt ein friedliches Japan zu zeigen.",
+    "h": "〜という意味が込められている",
+    "a": [
+     "平和な日本を世界に示すという意味が込められていました。",
+     "そこには平和な日本を世界に示すという意味が込められていました。"
+    ],
+    "n": "そこには、平和な日本を世界に示すという意味が込められていました。",
+    "x": "込める = hineinlegen; 意味が込められている = eine Bedeutung ist hineingelegt."
+   }
+  ]
+ },
+ {
+  "topic": "Wirtschaft",
+  "title": "Overtourism – zu viele Gäste?",
+  "v": [
+   {
+    "t": "訪日客",
+    "m": "Besucher aus dem Ausland",
+    "y": "Fachbegriff",
+    "e": "訪日客が過去最多になりました。",
+    "d": "Die Zahl der Auslandsbesucher erreichte einen Rekord."
+   },
+   {
+    "t": "恩恵",
+    "m": "Nutzen, Segen",
+    "y": "gehoben",
+    "e": "観光の恩恵を受けています。",
+    "d": "Man profitiert vom Tourismus."
+   },
+   {
+    "t": "観光公害",
+    "m": "Overtourism",
+    "y": "Fachbegriff",
+    "e": "京都では観光公害が問題です。",
+    "d": "In Kyoto ist Overtourism ein Problem."
+   },
+   {
+    "t": "分散させる",
+    "m": "verteilen, entzerren",
+    "y": "neutral",
+    "e": "観光客を地方に分散させます。",
+    "d": "Man verteilt Touristen auf die Regionen."
+   },
+   {
+    "t": "持続可能",
+    "m": "nachhaltig",
+    "y": "Fachbegriff",
+    "e": "持続可能な観光を目指します。",
+    "d": "Man strebt nachhaltigen Tourismus an."
+   },
+   {
+    "t": "二重価格",
+    "m": "doppelte Preise (für Ausländer)",
+    "y": "Fachbegriff",
+    "e": "二重価格には賛否があります。",
+    "d": "Doppelte Preise sind umstritten."
+   }
+  ],
+  "text": "円安の影響もあり、日本を訪れる[[訪日客]]は年間三千万人を超え、過去最多を記録しています。ホテルや飲食店、土産物店は大きな[[恩恵]]を受け、地方の経済にも明るい光が差しています。しかし一方で、京都の祇園や富士山の周辺などでは、混雑やごみ、私有地への立ち入りといった「[[観光公害]]」が深刻になっています。地元の住民がバスに乗れない、という声まで上がっています。そこで、各地でさまざまな対策が始まりました。富士山では登山者から通行料を取り、人数を制限しています。また、有名な観光地だけでなく地方の魅力を発信し、観光客を[[分散させる]]取り組みも進んでいます。さらに、外国人観光客にだけ高い料金を設定する「[[二重価格]]」の導入も議論されていますが、これには{{賛否両論}}があります。地域の暮らしと観光を両立させ、[[持続可能]]な観光をどう実現するか。日本の{{理念}}である「おもてなし」の真価が問われています。旅の新しい{{価値を見出す}}ことも、旅行者に求められているのかもしれません。",
+  "de": "Auch wegen des schwachen Yen übersteigt die Zahl der Auslandsbesucher in Japan 30 Millionen pro Jahr und erreicht Rekordwerte. Hotels, Restaurants und Souvenirläden profitieren stark, und auch auf die regionale Wirtschaft fällt helles Licht. Andererseits ist in Gegenden wie Gion in Kyoto oder rund um den Fuji „Overtourism“ mit Gedränge, Müll und dem Betreten von Privatgrundstücken ernst geworden. Es gibt sogar Stimmen von Einheimischen, die nicht mehr in den Bus kommen. Deshalb haben überall verschiedene Maßnahmen begonnen. Am Fuji verlangt man von Bergsteigern eine Gebühr und begrenzt ihre Zahl. Außerdem wird daran gearbeitet, nicht nur berühmte Ziele, sondern auch den Reiz der Regionen bekannt zu machen und die Touristen zu verteilen. Diskutiert wird auch die Einführung „doppelter Preise“, bei denen nur ausländische Touristen mehr zahlen – das ist allerdings umstritten. Wie lässt sich nachhaltiger Tourismus verwirklichen, der das Leben vor Ort und den Tourismus vereinbart? Der wahre Wert des Leitgedankens „Omotenashi“ steht auf dem Prüfstand. Vielleicht wird auch von Reisenden verlangt, neue Werte im Reisen zu entdecken.",
+  "tasks": [
+   {
+    "q": 1,
+    "p": "「観光公害」の例を二つ挙げてください。",
+    "h": "Zwei Beispiele (混雑, ごみ, 私有地)",
+    "kw": [
+     "混雑/こんざつ|konzatsu",
+     "ごみ/ゴミ|gomi",
+     "私有地/しゆうち|shiyuuchi/shiyuchi",
+     "バス/ばす|basu"
+    ],
+    "n": "観光地の混雑と、ごみの問題です。私有地への立ち入りも問題になっています。",
+    "x": "挙げる = anführen, nennen. 〜への立ち入り = das Betreten von …"
+   },
+   {
+    "q": 1,
+    "p": "観光公害に対して、どんな対策が取られていますか？",
+    "h": "Welche Maßnahmen? (通行料, 制限, 分散)",
+    "kw": [
+     "通行料/つうこうりょう|tsuukouryou/tsukoryo",
+     "制限/せいげん|seigen",
+     "分散/ぶんさん|bunsan"
+    ],
+    "n": "富士山で通行料を取って人数を制限したり、地方の魅力を発信して観光客を分散させたりしています。",
+    "x": "〜たり〜たりする = Beispiele aufzählen. 対策を取る = Maßnahmen ergreifen."
+   },
+   {
+    "q": 1,
+    "p": "「二重価格」について、あなたは賛成ですか、反対ですか？理由も述べてください。",
+    "h": "Pro oder contra mit Begründung (賛成/反対, なぜなら)",
+    "kw": [
+     "賛成/さんせい|sansei|反対/はんたい|hantai",
+     "理由/りゆう|riyuu|から|kara|ため|tame"
+    ],
+    "n": "条件付きで賛成です。地元の人の生活を守るための費用を観光客にも負担してもらうのは公平だと思います。ただ、差別にならないよう、説明が必要です。",
+    "x": "条件付きで = unter Bedingungen. 〜てもらう = jemanden etwas tun lassen (Gefallen). 〜ないよう = damit nicht."
+   }
+  ]
+ },
+ {
+  "topic": "Reisen",
+  "title": "Auf Bashos Spuren – Oku no Hosomichi",
+  "v": [
+   {
+    "t": "俳句",
+    "m": "Haiku",
+    "y": "neutral",
+    "e": "旅先で俳句を作りました。",
+    "d": "Auf der Reise schrieb ich ein Haiku."
+   },
+   {
+    "t": "紀行",
+    "m": "Reisebericht",
+    "y": "Fachbegriff",
+    "e": "これは江戸時代の紀行文です。",
+    "d": "Das ist ein Reisebericht aus der Edo-Zeit."
+   },
+   {
+    "t": "旅立つ",
+    "m": "aufbrechen (zu einer Reise)",
+    "y": "gehoben",
+    "e": "春に江戸から旅立ちました。",
+    "d": "Im Frühling brach er von Edo auf."
+   },
+   {
+    "t": "詠む",
+    "m": "(Gedicht) verfassen",
+    "y": "gehoben",
+    "e": "芭蕉はここで句を詠みました。",
+    "d": "Basho verfasste hier ein Gedicht."
+   },
+   {
+    "t": "無常",
+    "m": "Vergänglichkeit",
+    "y": "gehoben",
+    "e": "桜は無常の象徴です。",
+    "d": "Kirschblüten sind ein Symbol der Vergänglichkeit."
+   },
+   {
+    "t": "足跡をたどる",
+    "m": "jemandes Spuren folgen",
+    "y": "gehoben",
+    "e": "芭蕉の足跡をたどる旅をしました。",
+    "d": "Ich reiste auf Bashos Spuren."
+   }
+  ],
+  "text": "千六百八十九年の春、[[俳句]]の名人・松尾芭蕉は、弟子の曾良とともに江戸から東北へと[[旅立ちました]]。約百五十日、二千四百キロにも及ぶこの旅をもとに書かれた[[紀行]]文が『おくのほそ道』です。冒頭の「月日は百代の過客にして」という一文は、時間そのものを旅人にたとえ、人生は旅であるという考えを表しています。旅の途中、芭蕉は平泉で、かつて栄えた藤原氏の館の跡が草むらになっているのを見て、「夏草や兵どもが夢の跡」と[[詠みました]]。そこには、どんな栄光もいつかは消えるという[[無常]]の思いが込められています。また、山形の立石寺では、岩にしみ入るような蝉の声に深い静けさを感じ、名句を残しました。現在、芭蕉の[[足跡をたどる]]旅は、日本人にも外国人にも人気があります。三百年以上前の{{発想}}が今も心に響くのは、芭蕉が時代を{{先取りした}}詩人だったからかもしれません。時代の変化に流されない言葉の力を感じてみてください。",
+  "de": "Im Frühling 1689 brach der Haiku-Meister Matsuo Basho mit seinem Schüler Sora von Edo nach Tohoku auf. Der Reisebericht, der auf dieser etwa 150 Tage und 2.400 Kilometer langen Reise beruht, ist „Oku no Hosomichi“. Der Anfangssatz „Monde und Tage sind Wanderer von hundert Generationen“ vergleicht die Zeit selbst mit einem Reisenden und drückt den Gedanken aus, dass das Leben eine Reise ist. Unterwegs sah Basho in Hiraizumi, dass die Reste der Residenz der einst blühenden Fujiwara zu Grasland geworden waren, und dichtete: „Sommergras – von den Träumen der Krieger die Spuren“. Darin steckt das Gefühl der Vergänglichkeit: Jeder Ruhm vergeht irgendwann. Im Tempel Risshakuji in Yamagata empfand er im Zirpen der Zikaden, das gleichsam in den Felsen einsickert, eine tiefe Stille und hinterließ ein berühmtes Gedicht. Heute sind Reisen auf Bashos Spuren bei Japanern wie Ausländern beliebt. Dass Ideen von vor über 300 Jahren noch heute im Herzen nachhallen, liegt vielleicht daran, dass Basho ein Dichter war, der seiner Zeit voraus war. Spüren Sie die Kraft von Worten, die sich vom Wandel der Zeit nicht mitreißen lassen.",
+  "tasks": [
+   {
+    "p": "Er verglich die Zeit mit einem Reisenden.",
+    "h": "〜を〜にたとえる",
+    "a": [
+     "時間を旅人にたとえました。",
+     "彼は時間を旅人にたとえました。",
+     "時間そのものを旅人にたとえた。"
+    ],
+    "n": "彼は時間を旅人にたとえました。",
+    "x": "AをBにたとえる = A mit B vergleichen (bildlich)."
+   },
+   {
+    "p": "Jeder Ruhm vergeht irgendwann.",
+    "h": "どんな〜も; いつかは消える",
+    "a": [
+     "どんな栄光もいつかは消えます。",
+     "どんな栄光でもいつかは消える。",
+     "どんな栄光もいつか消えます。"
+    ],
+    "n": "どんな栄光もいつかは消えます。",
+    "x": "どんな〜も = jedes/jeglicher … auch. いつかは betont: früher oder später."
+   },
+   {
+    "p": "Die Reise auf Bashos Spuren ist beliebt.",
+    "h": "足跡をたどる旅; 人気がある",
+    "a": [
+     "芭蕉の足跡をたどる旅は人気があります。",
+     "芭蕉の足跡をたどる旅が人気です。",
+     "芭蕉の足跡をたどる旅は人気だ。"
+    ],
+    "n": "芭蕉の足跡をたどる旅は人気があります。",
+    "x": "Relativsatz vor dem Nomen: 足跡をたどる旅 = die Reise, die den Spuren folgt."
+   }
+  ]
+ },
+ {
+  "topic": "Sport",
+  "title": "Was der Sport uns lehrt – Abschluss",
+  "v": [
+   {
+    "t": "挫折",
+    "m": "Rückschlag, Scheitern",
+    "y": "neutral",
+    "e": "大きな挫折を経験しました。",
+    "d": "Ich habe einen großen Rückschlag erlebt."
+   },
+   {
+    "t": "粘り強い",
+    "m": "beharrlich, zäh",
+    "y": "neutral",
+    "e": "粘り強く練習を続けました。",
+    "d": "Er trainierte beharrlich weiter."
+   },
+   {
+    "t": "糧",
+    "m": "Nahrung (übertragen), Kraftquelle",
+    "y": "gehoben",
+    "e": "失敗を成長の糧にします。",
+    "d": "Ich mache Fehler zur Nahrung meines Wachstums."
+   },
+   {
+    "t": "積み重ね",
+    "m": "Anhäufung, stetiges Aufbauen",
+    "y": "neutral",
+    "e": "毎日の積み重ねが大切です。",
+    "d": "Das tägliche Dranbleiben ist wichtig."
+   },
+   {
+    "t": "締めくくる",
+    "m": "abschließen",
+    "y": "gehoben",
+    "e": "最後のレッスンを締めくくります。",
+    "d": "Ich schließe die letzte Lektion ab."
+   },
+   {
+    "t": "一期一会",
+    "m": "einmalige Begegnung",
+    "y": "Redewendung",
+    "e": "一期一会の出会いを大切にしましょう。",
+    "d": "Schätzen wir jede einmalige Begegnung."
+   }
+  ],
+  "text": "百回目のレッスンを[[締めくくる]]にあたり、スポーツが私たちに教えてくれることを考えてみましょう。これまで紹介してきた選手たちには、共通点があります。それは、誰もが大きな[[挫折]]を経験していることです。けがで長い間試合に出られなかった選手、大事な決勝で負けて涙を流した選手もいました。それでも彼らは[[粘り強く]]練習を続け、失敗を成長の[[糧]]にしてきました。どんな偉業も、一日では生まれません。目立たない毎日の[[積み重ね]]が、ある日、大きな結果となって表れるのです。これは語学の勉強も同じです。単語を一つ覚え、文を一つ読む。その小さな一歩が、気づけば大きな{{道のり}}になっています。そして、試合も出会いも[[一期一会]]です。同じ瞬間は二度と来ないからこそ、今日の一回を大切にしたいものです。百回のレッスン、本当にお疲れさまでした。日本語の{{スキルを磨く}}旅は、ここからが本番です。これからも自分の{{限界に挑み}}、それぞれの{{悲願}}に向かって進んでください。心から応援しています。",
+  "de": "Zum Abschluss der hundertsten Lektion wollen wir darüber nachdenken, was uns der Sport lehrt. Die Athleten, die wir bisher vorgestellt haben, haben etwas gemeinsam: Alle haben große Rückschläge erlebt. Es gab Athleten, die wegen Verletzungen lange nicht spielen konnten, und solche, die nach einer Niederlage im wichtigen Finale Tränen vergossen. Trotzdem haben sie beharrlich weitertrainiert und ihre Fehler zur Kraftquelle ihres Wachstums gemacht. Keine große Leistung entsteht an einem Tag. Das unscheinbare tägliche Dranbleiben zeigt sich eines Tages als großes Ergebnis. Beim Sprachenlernen ist es genauso: ein Wort lernen, einen Satz lesen. Diese kleinen Schritte sind, ehe man sich versieht, zu einem langen Weg geworden. Und jedes Spiel, jede Begegnung ist einmalig. Gerade weil derselbe Moment nie wiederkommt, möchte man das Heute schätzen. Hundert Lektionen – herzlichen Glückwunsch und vielen Dank für deine Ausdauer! Die Reise, deine Japanischkenntnisse zu verfeinern, fängt jetzt erst richtig an. Fordere weiter deine Grenzen heraus und geh auf deine Herzenswünsche zu. Ich drücke dir von Herzen die Daumen.",
+  "tasks": [
+   {
+    "q": 1,
+    "p": "本文で紹介された選手たちの共通点は何ですか？",
+    "h": "Gemeinsamkeit? (挫折, 糧)",
+    "kw": [
+     "挫折/ざせつ|zasetsu",
+     "糧/かて|kate",
+     "練習/れんしゅう|renshuu/renshu"
+    ],
+    "n": "誰もが大きな挫折を経験し、それでも粘り強く練習を続けて、失敗を成長の糧にしてきたことです。",
+    "x": "誰もが = jeder (ohne Ausnahme). それでも = trotzdem."
+   },
+   {
+    "q": 1,
+    "p": "「一期一会」とはどういう意味ですか？",
+    "h": "Bedeutung (同じ瞬間, 二度と)",
+    "kw": [
+     "瞬間/しゅんかん|shunkan|出会い/であい|deai",
+     "二度と/にどと|nido to/nidoto"
+    ],
+    "n": "同じ瞬間や出会いは二度と来ないので、一回一回を大切にするという意味です。",
+    "x": "二度と〜ない = nie wieder."
+   },
+   {
+    "q": 1,
+    "p": "百回のレッスンを終えた今、これからの目標を日本語で書いてください。",
+    "h": "Dein Ziel nach 100 Lektionen (〜たいと思っています; 〜ように)",
+    "kw": [
+     "目標/もくひょう|mokuhyou/mokuhyo",
+     "たい|tai"
+    ],
+    "n": "これからは、毎日少しずつ日本語のニュースを読み、来年は日本へ旅行して、現地の人と自然に話せるようになりたいと思っています。",
+    "x": "〜ようになりたい = (allmählich) können wollen. Glückwunsch – du hast alle 100 Lektionen geschafft!"
+   }
+  ]
+ }
+]

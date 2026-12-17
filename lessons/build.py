@@ -35,3 +35,22 @@ for lang in ("en", "es", "ja"):
     json.dump(out, open(f"{lang}.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(lang, len(out), "Lektionen,", os.path.getsize(f"{lang}.json") // 1024, "KB")
 print("\n".join(problems) if problems else "keine Probleme")
+
+# ---------- Lernen-Tab: je 10 Lektionen eine Einheit mit den Beispielsätzen ----------
+COL = [("#ff4d5e","#c92542"),("#2f7be0","#1d57a8"),("#3ddc84","#1fa864"),("#9b4fd6","#7032a6"),("#ff8a1f","#cc6a0e")]
+LV = {"en":["B1+","B2","B2+","C1","C1+","C2"],"es":["B1+","B2","B2+","C1","C1+","C2"],"ja":["N4–N3","N3","N3+","N2","N2+","N1"]}
+for lang in ("en", "es", "ja"):
+    if not os.path.exists(f"{lang}.json"): continue
+    pack = json.load(open(f"{lang}.json", encoding="utf-8"))
+    units = []
+    for b in range(0, len(pack), 10):
+        blk = pack[b:b+10]; s = []
+        for L in blk:
+            for v in L["v"]:
+                if lang == "ja": s.append([v.get("et") or v["e"], v.get("ek2") or v.get("ek") or v["e"], v.get("er", ""), v["d"]])
+                else: s.append([v["e"], v["d"]])
+        tops = list(dict.fromkeys(L["topic"] for L in blk))
+        c, d = COL[(b // 10) % len(COL)]
+        units.append({"id": f"{lang}-lx{b//10+1}", "name": f"Wortschatz {b+1}–{b+len(blk)}", "sub": LV[lang][min(5, (b//10)*6//10)] + " · Beispielsätze aus den Lehrer-Lektionen", "c": c, "d": d, "s": s})
+    json.dump(units, open(f"{lang}-units.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print(lang, len(units), "Lernen-Einheiten,", sum(len(u["s"]) for u in units), "Sätze")

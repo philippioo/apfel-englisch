@@ -1,0 +1,1388 @@
+[
+{
+"topic": "Geschichte",
+"title": "Prinz Shotoku und die Harmonie",
+"v": [
+{
+"t": "摂政",
+"m": "Regent",
+"y": "Fachbegriff",
+"e": "聖徳太子は摂政として政治を行いました。",
+"d": "Prinz Shotoku regierte als Regent.",
+"k": "せっしょう",
+"r": "sesshou",
+"et": "聖徳太子は 摂政と して 政治を 行いました。",
+"ek2": "しょうとくたいしは せっしょうと して せいじを おこないました。",
+"ek": "しょうとくたいしは せっしょうと して せいじを おこないました。",
+"er": "Shoutoku taishi wa sesshou to shite seiji o okonaimashita."
+},
+{
+"t": "和を尊ぶ",
+"m": "Harmonie hochschätzen",
+"y": "gehoben",
+"e": "日本人は和を尊ぶと言われます。",
+"d": "Man sagt, Japaner schätzen die Harmonie hoch.",
+"k": "わをとうとぶ",
+"r": "wa o toutobu",
+"et": "日本 人は 和を 尊ぶと 言われます。",
+"ek2": "にほん ひとは わを とうとぶと いわれます。",
+"ek": "にほん ひとは わを とうとぶと いわれます。",
+"er": "Nihon hito wa wa o toutobu to iwaremasu."
+},
+{
+"t": "理念",
+"m": "Leitgedanke, Ideal",
+"y": "gehoben",
+"e": "会社の理念を大切にしています。",
+"d": "Wir legen Wert auf die Leitgedanken der Firma.",
+"k": "りねん",
+"r": "rinen",
+"et": "会社の 理念を 大切にして います。",
+"ek2": "かいしゃの りねんを たいせつにして います。",
+"ek": "かいしゃの りねんを たいせつにして います。",
+"er": "Kaisha no rinen o taisetsu ni shite imasu."
+},
+{
+"t": "遣隋使",
+"m": "Gesandtschaft an den Sui-Hof",
+"y": "Fachbegriff",
+"e": "遣隋使を中国に送りました。",
+"d": "Er schickte Gesandte nach China an den Sui-Hof.",
+"k": "けんずいし",
+"r": "kenzuishi",
+"et": "遣隋使を 中国に 送りました。",
+"ek2": "けんずいしを ちゅうごくに おくりました。",
+"ek": "けんずいしを ちゅうごくに おくりました。",
+"er": "Kenzuishi o Chuugoku ni okurimashita."
+},
+{
+"t": "礎を築く",
+"m": "den Grundstein legen",
+"y": "gehoben",
+"e": "国家の礎を築きました。",
+"d": "Er legte den Grundstein des Staates.",
+"k": "いしずえをきずく",
+"r": "ishizue o kizuku",
+"et": "国家の 礎を 築きました。",
+"ek2": "こっかの いしずえを きずきました。",
+"ek": "こっかの いしずえを きずきました。",
+"er": "Kokka no ishizue o kizukimashita."
+},
+{
+"t": "業績",
+"m": "Leistung, Verdienste",
+"y": "gehoben",
+"e": "彼の業績は高く評価されています。",
+"d": "Seine Verdienste werden hoch geschätzt.",
+"k": "ぎょうせき",
+"r": "gyouseki",
+"et": "彼の 業績は 高く評価されて います。",
+"ek2": "かれの ぎょうせきは たかくひょうかされて います。",
+"ek": "かれの ぎょうせきは たかくひょうかされて います。",
+"er": "Kare no gyouseki wa takaku hyouka sarete imasu."
+}
+],
+"text": "聖徳太子は、六世紀の終わりから七世紀の初めにかけて、推古天皇の[[摂政]]として政治を支えた人物です。彼が定めたとされる「十七条憲法」の第一条は、「和を以て貴しとなす」という言葉で始まります。争いを避け、話し合いによって物事を決めることの大切さを説いたこの[[理念]]は、今でも日本人が[[和を尊ぶ]]心の原点だと言われることがあります。また、彼は[[遣隋使]]を中国に送り、進んだ制度や仏教の文化を積極的に取り入れました。こうして、天皇を中心とする国家の[[礎を築いた]]のです。一方で、一度に十人の話を聞き分けたという伝説をはじめ、彼の[[業績]]の多くは後の時代に作られたものではないかという説もあり、実在そのものを疑う研究者もいます。歴史上の英雄像は、{{固定観念}}にとらわれず見直す必要があるのかもしれません。定説が{{覆される}}ことも珍しくないのです。",
+"de": "Prinz Shotoku ist eine Persönlichkeit, die vom Ende des 6. bis zum Anfang des 7. Jahrhunderts als Regent der Kaiserin Suiko die Politik stützte. Der erste Artikel der „17-Artikel-Verfassung“, die er erlassen haben soll, beginnt mit den Worten „Harmonie ist das Kostbarste“. Dieser Leitgedanke, der lehrt, wie wichtig es ist, Streit zu vermeiden und Dinge im Gespräch zu entscheiden, wird manchmal noch heute als Ursprung der japanischen Wertschätzung von Harmonie bezeichnet. Außerdem schickte er Gesandte an den Sui-Hof nach China und übernahm aktiv fortschrittliche Institutionen und buddhistische Kultur. So legte er den Grundstein für einen Staat mit dem Kaiser im Zentrum. Andererseits gibt es – angefangen mit der Legende, er habe zehn Menschen gleichzeitig zuhören können – die These, viele seiner Leistungen seien erst in späteren Zeiten erfunden worden, und manche Forscher bezweifeln sogar, dass er überhaupt existierte. Vielleicht muss man historische Heldenbilder ohne festgefahrene Vorstellungen überprüfen. Dass etablierte Lehrmeinungen umgestoßen werden, ist keine Seltenheit.",
+"tasks": [
+{
+"p": "Er legte den Grundstein des Staates.",
+"h": "国家; 礎を築く",
+"a": [
+"国家の礎を築きました。",
+"彼は国家の礎を築きました。",
+"国の礎を築いた。"
+],
+"n": "彼は国家の礎を築きました。",
+"x": "礎 = Grundstein. 築く = errichten, aufbauen.",
+"ak": [
+"こっかのいしずえをきずきました。",
+"かれはこっかのいしずえをきずきました。",
+"くにのいしずえをきずいた。"
+],
+"ar": [
+"Kokka no ishizue o kizukimashita.",
+"Kare wa kokka no ishizue o kizukimashita.",
+"Kuni no ishizue o kizuita."
+]
+},
+{
+"p": "Es gibt auch die These, dass viele Leistungen später erfunden wurden.",
+"h": "〜ではないかという説",
+"a": [
+"多くの業績は後の時代に作られたものではないかという説もあります。",
+"業績の多くは後で作られたという説もあります。",
+"多くの業績は後の時代に作られたという説もあります。"
+],
+"n": "多くの業績は後の時代に作られたものではないかという説もあります。",
+"x": "〜ではないかという説 = die These/Vermutung, dass … (N1-typisch, vorsichtig).",
+"ak": [
+"おおくのぎょうせきはあとのじだいにつくられたものではないかというせつもあります。",
+"ぎょうせきのおおくはあとでつくられたというせつもあります。",
+"おおくのぎょうせきはあとのじだいにつくられたというせつもあります。"
+],
+"ar": [
+"Ooku no gyouseki wa ato no jidai ni tsukurareta mono de wa nai ka to iu setsu mo arimasu.",
+"Gyouseki no ooku wa ato de tsukurareta to iu setsu mo arimasu.",
+"Ooku no gyouseki wa ato no jidai ni tsukurareta to iu setsu mo arimasu."
+]
+},
+{
+"p": "Man muss es ohne Vorurteile neu betrachten.",
+"h": "〜にとらわれず; 見直す",
+"a": [
+"固定観念にとらわれず見直す必要があります。",
+"偏見にとらわれずに見直す必要があります。",
+"固定観念にとらわれないで見直すべきです。"
+],
+"n": "固定観念にとらわれず見直す必要があります。",
+"x": "〜にとらわれず = ohne sich von … gefangen nehmen zu lassen (schriftsprachlich).",
+"ak": [
+"こていかんねんにとらわれずみなおすひつようがあります。",
+"へんけんにとらわれずにみなおすひつようがあります。",
+"こていかんねんにとらわれないでみなおすべきです。"
+],
+"ar": [
+"Kotei kannen ni torawarezu minaosu hitsuyou ga arimasu.",
+"Henken ni torawarezu ni minaosu hitsuyou ga arimasu.",
+"Kotei kannen ni torawarenaide minaosubeki desu."
+]
+}
+],
+"tk": "しょうとくたいしは、 ろくせいきの おわりから ななせいきの はじめに かけて、 すいこてんのうの せっしょうと して せいじを ささえたじんぶつです。 かれが さだめたと される「じゅうななじょうけんぽう」の だいいちじょうは、 「わを もって とうとしと なす」と いうことばで はじまります。 あらそいを さけ、 はなしあいに よって ものごとを きめることの たいせつさを といたこのりねんは、 いまでも にほん ひとが わを とうとぶこころの げんてんだと いわれることが あります。 また、 かれは けんずいしを ちゅうごくに おくり、 すすんだせいどや ぶっきょうの ぶんかを せっきょくてきにとりいれました。 こうして、 てんのうを ちゅうしんと するこっかの いしずえを きずいたのです。 いっぽうで、 いちど に じゅうにんの はなしを ききわけたと いうでんせつを はじめ、 かれの ぎょうせきの おおくは あとの じだいに つくられたものでは ないかと いうせつも あり、 じつざいそのものを うたがうけんきゅうしゃも います。 れきしじょうの えいゆうぞうは、 こていかんねんに とらわれずみなおすひつようが あるのかも しれません。 ていせつが くつがえされることも めずらしくないのです。",
+"tr": "Shoutoku taishi wa, roku seiki no owari kara nana seiki no hajime ni kakete, Suiko tennou no sesshou to shite seiji o sasaeta jinbutsu desu. Kare ga sadameta to sareru \"juu nana jou kenpou\"no daiichi jou wa,\"wa o motte toutoshi to nasu\" to iu kotoba de hajimarimasu. Arasoi o sake, hanashiai ni yotte monogoto o kimeru koto no taisetsusa o toita kono rinen wa, ima de mo Nihon hito ga wa o toutobu kokoro no genten da to iwareru koto ga arimasu. Mata, kare wa kenzuishi o Chuugoku ni okuri, susunda seido ya bukkyou no bunka o sekkyokuteki ni toriiremashita. Kou shite, tennou o chuushin to suru kokka no ishizue o kizuita no desu. Ippou de, ichido ni juunin no hanashi o kikiwaketa to iu densetsu o hajime, kare no gyouseki no ooku wa ato no jidai ni tsukurareta mono de wa nai ka to iu setsu mo ari, jitsuzai sono mono o utagau kenkyuusha mo imasu. Rekishijou no eiyuu zou wa, kotei kannen ni torawarezu minaosu hitsuyou ga aru no ka mo shiremasen. Teisetsu ga kutsugaesareru koto mo mezurashiku nai no desu."
+},
+{
+"topic": "Wirtschaft",
+"title": "Shinise – Firmen, die Jahrhunderte überleben",
+"v": [
+{
+"t": "老舗",
+"m": "alteingesessenes Geschäft",
+"y": "neutral",
+"e": "京都には老舗が多いです。",
+"d": "In Kyoto gibt es viele Traditionsgeschäfte.",
+"k": "しにせ",
+"r": "shinise",
+"et": "京都には 老舗が 多いです。",
+"ek2": "きょうとには しにせが おおいです。",
+"ek": "きょうとには しにせが おおいです。",
+"er": "Kyoto ni wa shinise ga ooi desu."
+},
+{
+"t": "創業",
+"m": "Gründung (eines Unternehmens)",
+"y": "neutral",
+"e": "創業三百年の和菓子屋です。",
+"d": "Es ist eine 300 Jahre alte Süßwarenmanufaktur.",
+"k": "そうぎょう",
+"r": "sougyou",
+"et": "創業三百年の 和菓子屋です。",
+"ek2": "そうぎょうさんびゃくねんの わかしやです。",
+"ek": "そうぎょうさんびゃくねんの わかしやです。",
+"er": "Sougyou sanbyaku nen no wa kashiya desu."
+},
+{
+"t": "暖簾を守る",
+"m": "den guten Namen des Hauses bewahren",
+"y": "Redewendung",
+"e": "父の代から暖簾を守っています。",
+"d": "Seit der Generation meines Vaters bewahren wir den Namen des Hauses.",
+"k": "のれんをまもる",
+"r": "noren o mamoru",
+"et": "父の 代から 暖簾を 守って います。",
+"ek2": "ちちの だいから のれんを まもって います。",
+"ek": "ちちの だいから のれんを まもって います。",
+"er": "Chichi no dai kara noren o mamotte imasu."
+},
+{
+"t": "家業",
+"m": "Familienbetrieb",
+"y": "neutral",
+"e": "家業を継ぐことにしました。",
+"d": "Ich habe beschlossen, den Familienbetrieb zu übernehmen.",
+"k": "かぎょう",
+"r": "kagyou",
+"et": "家業を 継ぐことに しました。",
+"ek2": "かぎょうを つぐことに しました。",
+"ek": "かぎょうを つぐことに しました。",
+"er": "Kagyou o tsugu koto ni shimashita."
+},
+{
+"t": "信用",
+"m": "Vertrauen, Glaubwürdigkeit",
+"y": "neutral",
+"e": "信用を失うのは一瞬です。",
+"d": "Vertrauen verliert man in einem Augenblick.",
+"k": "しんよう",
+"r": "shin'you",
+"et": "信用を 失うのは 一瞬です。",
+"ek2": "しんようを うしなうのは いっしゅんです。",
+"ek": "しんようを うしなうのは いっしゅんです。",
+"er": "Shin'you o ushinau no wa isshun desu."
+},
+{
+"t": "適応する",
+"m": "sich anpassen",
+"y": "gehoben",
+"e": "時代の変化に適応しました。",
+"d": "Man passte sich dem Wandel der Zeit an.",
+"k": "てきおうする",
+"r": "tekiou suru",
+"et": "時代の 変化に 適応しました。",
+"ek2": "じだいの へんかに てきおうしました。",
+"ek": "じだいの へんかに てきおうしました。",
+"er": "Jidai no henka ni tekiou shimashita."
+}
+],
+"text": "日本には[[創業]]百年を超える企業が四万社以上あり、世界でも突出して多いと言われています。中でも、大阪の建設会社「金剛組」は五百七十八年に創業し、千四百年以上にわたって寺や神社を建て続けてきました。こうした[[老舗]]が長く存続できた理由は何でしょうか。専門家は、「[[信用]]を何より大切にすること」と「本業を守りながら時代に[[適応する]]こと」の二つを挙げます。例えば、京都のある和菓子屋は、伝統の味を守りつつ、ネット販売や洋風の新商品に挑戦しています。「[[暖簾を守る]]」とは、ただ古いやり方を続けることではなく、変えるべきものと変えてはいけないものを見極めることなのです。ただし、後継者不足によって、[[家業]]を畳む老舗も増えています。客への{{誠意}}を貫く経営と、長い目で見た{{戦略}}が、生き残りの鍵だと言えるでしょう。",
+"de": "In Japan gibt es über 40.000 Unternehmen, die seit mehr als hundert Jahren bestehen – weltweit herausragend viele. Darunter wurde das Bauunternehmen „Kongo Gumi“ in Osaka im Jahr 578 gegründet und hat über 1.400 Jahre lang Tempel und Schreine gebaut. Warum konnten solche Traditionshäuser so lange bestehen? Experten nennen zwei Gründe: „Vertrauen über alles zu stellen“ und „sich dem Wandel der Zeit anzupassen und dabei das Kerngeschäft zu bewahren“. Eine Süßwarenmanufaktur in Kyoto etwa bewahrt den traditionellen Geschmack und probiert sich zugleich an Onlinehandel und westlich inspirierten neuen Produkten. „Den Namen des Hauses bewahren“ heißt nicht einfach, alte Methoden fortzuführen, sondern zu erkennen, was sich ändern muss und was sich nicht ändern darf. Allerdings schließen wegen fehlender Nachfolger auch immer mehr Traditionshäuser ihren Familienbetrieb. Man kann wohl sagen, dass eine Führung, die den Kunden gegenüber aufrichtig bleibt, und eine langfristige Strategie der Schlüssel zum Überleben sind.",
+"tasks": [
+{
+"q": 1,
+"p": "専門家によると、老舗が長く続いた理由は何ですか？",
+"h": "Zwei Gründe (信用, 適応)",
+"kw": [
+"信用/しんよう|shinyou/shin'you",
+"適応/てきおう|tekiou",
+"本業/ほんぎょう|hongyou"
+],
+"n": "信用を何より大切にすることと、本業を守りながら時代に適応することです。",
+"x": "Romaji: Shin'you o nan yori taisetsu ni suru koto to, hongyou o mamorinagara jidai ni tekiou suru koto desu. · 何より = mehr als alles andere."
+},
+{
+"q": 1,
+"p": "「暖簾を守る」とは、どういう意味ですか？",
+"h": "Bedeutung? (変えるべきもの, 見極める)",
+"kw": [
+"変え/かえ|kae",
+"見極め/みきわめ|mikiwame",
+"古い/ふるい|furui"
+],
+"n": "古いやり方をただ続けることではなく、変えるべきものと変えてはいけないものを見極めることです。",
+"x": "Romaji: Furui yarikata o tada tsuzukeru koto de wa naku, kaerubeki mono to kaete wa ikenai mono o mikiwameru koto desu. · 見極める = genau erkennen, durchschauen."
+},
+{
+"q": 1,
+"p": "あなたの会社やあなたの町に、長く続いている店や会社はありますか？その理由は何だと思いますか？",
+"h": "Ein langlebiges Geschäft und warum (〜からだと思います)",
+"kw": [
+"続/つづ|tsuzu",
+"思/おも|omo"
+],
+"n": "近所のパン屋は八十年以上続いています。味を変えずに、地元の客を大切にしてきたからだと思います。",
+"x": "Romaji: Kinjo no panya wa hachijuu nen ijou tsuzuite imasu. Aji o kaezu ni, jimoto no kyaku o taisetsu ni shite kita kara da to omoimasu. · 〜てきた = bis heute getan haben (Kontinuität)."
+}
+],
+"tk": "にほん には そうぎょうひゃくねんを こえるきぎょうが よんまんしゃいじょうあり、 せかいでも とっしゅつして おおいと いわれて います。 なかでも、 おおさかの けんせつかいしゃ「こんごうぐみ」は ごひゃくななじゅうはちねんに そうぎょうし、 せんよんひゃくねんいじょうに わたって てらや じんじゃを たてつづけて きました。 こうしたしにせが ながくそんぞくできたりゆうは なんでしょうか。 せんもんかは、 「しんようを なんより たいせつにすること」と「ほんぎょうを まもりながら じだいに てきおうすること」の ふたつを あげます。 たとえば、 きょうとの あるわかしやは、 でんとうの あじを まもりつつ、 ネットはんばいや ようふうの しんしょうひんに ちょうせんして います。 「のれんを まもる」とは、 ただふるいやりかたを つづけることでは なく、 かえるべきものと かえては いけないものを みきわめることなのです。 ただし、 こうけいしゃふそくに よって、 かぎょうを たたむしにせも ふえて います。 きゃくへの せいいを つらぬくけいえいと、 ながいめで みたせんりゃくが、 いきのこりの かぎだと いえるでしょう。",
+"tr": "Nihon ni wa sougyou hyaku nen o koeru kigyou ga yon man sha ijou ari, sekai de mo tosshutsu shite ooi to iwarete imasu. Naka de mo, Osaka no kensetsu kaisha \"Kongougumi\" wa gohyaku nanajuu hachi nen ni sougyou shi, sen yonhyaku nen ijou ni watatte tera ya jinja o tate tsuzukete kimashita. Kou shita shinise ga nagaku sonzoku dekita riyuu wa nan deshou ka. Senmonka wa, \"shin'you o nan yori taisetsu ni suru koto\"to\"hongyou o mamorinagara jidai ni tekiou suru koto\"no futatsu o agemasu. Tatoeba, Kyoto no aru wa kashiya wa, dentou no aji o mamoritsutsu, netto hanbai ya youfuu no shinshouhin ni chousen shite imasu.\"noren o mamoru\" to wa, tada furui yarikata o tsuzukeru koto de wa naku, kaerubeki mono to kaete wa ikenai mono o mikiwameru koto na no desu. Tadashi, koukeisha fusoku ni yotte, kagyou o tatamu shinise mo fuete imasu. Kyaku e no seii o tsuranuku keiei to, nagai me de mita senryaku ga, ikinokori no kagi da to ierudeshou."
+},
+{
+"topic": "Reisen",
+"title": "Kumano Kodo – der alte Pilgerweg",
+"v": [
+{
+"t": "巡礼",
+"m": "Pilgerschaft",
+"y": "neutral",
+"e": "巡礼の道を歩きました。",
+"d": "Ich bin den Pilgerweg gegangen.",
+"k": "じゅんれい",
+"r": "junrei",
+"et": "巡礼の 道を 歩きました。",
+"ek2": "じゅんれいの みちを あるきました。",
+"ek": "じゅんれいの みちを あるきました。",
+"er": "Junrei no michi o arukimashita."
+},
+{
+"t": "険しい",
+"m": "steil, beschwerlich",
+"y": "neutral",
+"e": "険しい山道が続きます。",
+"d": "Ein steiler Bergpfad zieht sich hin.",
+"k": "けわしい",
+"r": "kewashii",
+"et": "険しい山道 が 続きます。",
+"ek2": "けわしいやまみち が つづきます。",
+"ek": "けわしいやまみち が つづきます。",
+"er": "Kewashii yamamichi ga tsuzukimasu."
+},
+{
+"t": "古来",
+"m": "seit alters her",
+"y": "gehoben",
+"e": "古来、人々はこの山を敬ってきました。",
+"d": "Seit alters her verehren die Menschen diesen Berg.",
+"k": "こらい",
+"r": "korai",
+"et": "古来、 人々は この山を 敬って きました。",
+"ek2": "こらい、 ひとびとは このやまを うやまって きました。",
+"ek": "こらい、 ひとびとは このやまを うやまって きました。",
+"er": "Korai, hitobito wa kono yama o uyamatte kimashita."
+},
+{
+"t": "霊場",
+"m": "heilige Stätte",
+"y": "Fachbegriff",
+"e": "熊野は日本有数の霊場です。",
+"d": "Kumano ist eine der bedeutendsten heiligen Stätten Japans.",
+"k": "れいじょう",
+"r": "reijou",
+"et": "熊野は 日本 有数の 霊場です。",
+"ek2": "くまのは にほん ゆうすうの れいじょうです。",
+"ek": "くまのは にほん ゆうすうの れいじょうです。",
+"er": "Kumano wa Nihon yuusuu no reijou desu."
+},
+{
+"t": "癒やされる",
+"m": "Heilung/Erholung finden",
+"y": "neutral",
+"e": "森の中で心が癒やされました。",
+"d": "Im Wald fand meine Seele Erholung.",
+"k": "いやされる",
+"r": "iyasareru",
+"et": "森の 中で 心が 癒やされました。",
+"ek2": "もりの なかで こころが いやされました。",
+"ek": "もりの なかで こころが いやされました。",
+"er": "Mori no naka de kokoro ga iyasaremashita."
+},
+{
+"t": "道のり",
+"m": "Wegstrecke, Weg",
+"y": "neutral",
+"e": "長い道のりでした。",
+"d": "Es war ein langer Weg.",
+"k": "みちのり",
+"r": "michinori",
+"et": "長い道のりでした。",
+"ek2": "ながいみちのりでした。",
+"ek": "ながいみちのりでした。",
+"er": "Nagai michinori deshita."
+}
+],
+"text": "紀伊半島の山奥にある熊野は、[[古来]]、神々が宿る特別な場所と考えられてきました。熊野本宮大社、熊野速玉大社、熊野那智大社の三つの神社を結ぶ[[巡礼]]の道が「熊野古道」です。平安時代には、天皇や貴族から庶民まで、多くの人々が「蟻の熊野詣」と呼ばれるほど列をなして歩きました。二〇〇四年には「紀伊山地の[[霊場]]と参詣道」として世界遺産に登録され、今では外国人の巡礼者も少なくありません。苔むした石畳や杉の巨木に囲まれた道は[[険しい]]ところもありますが、一歩一歩進むうちに、日常の悩みが小さく感じられ、心が[[癒やされて]]いきます。高さ百三十三メートルの那智の滝にたどり着いた時、長い[[道のり]]の疲れは感動に変わるでしょう。自然の中で歩くことに{{没頭する}}時間は、現代人にとって貴重です。昔の巡礼者たちの{{志}}に思いをはせながら歩いてみてください。",
+"de": "Kumano tief in den Bergen der Kii-Halbinsel galt seit alters her als besonderer Ort, an dem Götter wohnen. Der Pilgerweg, der die drei Schreine Kumano Hongu Taisha, Kumano Hayatama Taisha und Kumano Nachi Taisha verbindet, ist der „Kumano Kodo“. In der Heian-Zeit gingen vom Kaiser über Adlige bis zum einfachen Volk so viele Menschen in Reihen hintereinander, dass man von der „Ameisen-Pilgerfahrt nach Kumano“ sprach. 2004 wurde er als „Heilige Stätten und Pilgerwege im Kii-Gebirge“ zum Welterbe erklärt, und heute sind auch ausländische Pilger nicht selten. Der Weg, umgeben von bemoostem Kopfsteinpflaster und riesigen Zedern, ist stellenweise beschwerlich, aber Schritt für Schritt kommen einem die Sorgen des Alltags kleiner vor, und die Seele findet Erholung. Wenn man den 133 Meter hohen Nachi-Wasserfall erreicht, verwandelt sich die Müdigkeit des langen Weges wohl in Ergriffenheit. Zeit, in der man ganz im Gehen in der Natur aufgeht, ist für moderne Menschen kostbar. Gehen Sie ihn doch einmal und denken Sie dabei an die hohen Ziele der Pilger von einst.",
+"tasks": [
+{
+"p": "Schritt für Schritt kommen einem die Sorgen kleiner vor.",
+"h": "一歩一歩; 〜うちに; 小さく感じられる",
+"a": [
+"一歩一歩進むうちに、悩みが小さく感じられます。",
+"一歩一歩進むうちに、日常の悩みが小さく感じられます。",
+"一歩ずつ進むうちに、悩みが小さく感じられる。"
+],
+"n": "一歩一歩進むうちに、悩みが小さく感じられます。",
+"x": "〜うちに = im Laufe von …, während. 感じられる = spontan empfunden werden.",
+"ak": [
+"いっぽいっぽすすむうちに、なやみがちいさくかんじられます。",
+"いっぽいっぽすすむうちに、にちじょうのなやみがちいさくかんじられます。",
+"いっぽずつすすむうちに、なやみがちいさくかんじられる。"
+],
+"ar": [
+"ippo ippo susumu uchi ni, nayami ga chiisaku kanjiraremasu.",
+"ippo ippo susumu uchi ni, nichijou no nayami ga chiisaku kanjiraremasu.",
+"ippo zutsu susumu uchi ni, nayami ga chiisaku kanjirareru."
+]
+},
+{
+"p": "Seit alters her galt es als besonderer Ort.",
+"h": "古来; 〜と考えられてきた",
+"a": [
+"古来、特別な場所と考えられてきました。",
+"古来、特別な場所だと考えられてきました。",
+"古来から特別な場所と考えられてきた。"
+],
+"n": "古来、特別な場所と考えられてきました。",
+"x": "〜てきた = bis heute, über lange Zeit. Passiv 考えられる = gilt als.",
+"ak": [
+"こらい、とくべつなばしょとかんがえられてきました。",
+"こらい、とくべつなばしょだとかんがえられてきました。",
+"こらいからとくべつなばしょとかんがえられてきた。"
+],
+"ar": [
+"Korai, tokubetsu na basho to kangaerarete kimashita.",
+"Korai, tokubetsu na basho da to kangaerarete kimashita.",
+"Korai kara tokubetsu na basho to kangaerarete kita."
+]
+},
+{
+"p": "Es war ein langer Weg, aber ich habe mich erholt.",
+"h": "道のり; 癒やされる",
+"a": [
+"長い道のりでしたが、癒やされました。",
+"長い道のりだったけど、心が癒やされました。",
+"長い道のりでしたが、心が癒やされました。"
+],
+"n": "長い道のりでしたが、心が癒やされました。",
+"x": "癒やす = heilen; 癒やされる = Erholung/Heilung erfahren.",
+"ak": [
+"ながいみちのりでしたが、いやされました。",
+"ながいみちのりだったけど、こころがいやされました。",
+"ながいみちのりでしたが、こころがいやされました。"
+],
+"ar": [
+"Nagai michinori deshita ga, iyasaremashita.",
+"Nagai michinori datta kedo, kokoro ga iyasaremashita.",
+"Nagai michinori deshita ga, kokoro ga iyasaremashita."
+]
+}
+],
+"tk": "きいはんとうの やまおくに あるくまのは、 こらい、 かみがみが やどるとくべつなばしょと かんがえられて きました。 くまのほんぐうたいしゃ、 くまのはやたまたいしゃ、 くまのなちたいしゃの みっつの じんじゃを むすぶじゅんれいの みちが「くまのこどう」です。 へいあんじだいには、 てんのうや きぞくから しょみんまで、 おおくの ひとびとが「ありの くまのもうで」と よばれるほど れつを なして あるきました。 にせんよんねんには「きいさんちの れいじょうと さんけいみち」と して せかいいさんに とうろくされ、 いまでは がいこくにんの じゅんれいしゃも すくなくありません。 こけむしたいしだたみや すぎの きょぼくに かこまれたみちは けわしいところも ありますが、 いっぽいっぽ すすむうちに、 にちじょうの なやみが ちいさくかんじられ、 こころが いやされて いきます。 たかさひゃくさんじゅうさんメートルの なちの たきに たどりついたとき、 ながいみちのりの つかれは かんどうに かわるでしょう。 しぜんの なかで あるくことに ぼっとうするじかんは、 げんだいにんに とって きちょうです。 むかしの じゅんれいしゃたちの こころざしに おもいを はせながら あるいて みて ください。",
+"tr": "Kii hantou no yamaoku ni aru Kumano wa, korai, kamigami ga yadoru tokubetsu na basho to kangaerarete kimashita. Kumano honguu taisha, Kumano hayatama taisha, Kumano Nachi taisha no mittsu no jinja o musubu junrei no michi ga \"Kumano kodou\"desu. Heian jidai ni wa, tennou ya kizoku kara shomin made, ooku no hitobito ga\"ari no Kumano moude \"to yobareru hodo retsu o nashite arukimashita. Nisen yon nen ni wa\"Kii sanchi no reijou to sankeimichi \" to shite sekai isan ni touroku sare, ima de wa gaikokunin no junreisha mo sukunaku arimasen. Kokemushita ishidatami ya sugi no kyoboku ni kakomareta michi wa kewashii tokoro mo arimasu ga, ippo ippo susumu uchi ni, nichijou no nayami ga chiisaku kanjirare, kokoro ga iyasarete ikimasu. Takasa hyaku sanjuu san meetoru no Nachi no taki ni tadoritsuita toki, nagai michinori no tsukare wa kandou ni kawarudeshou. Shizen no naka de aruku koto ni bottou suru jikan wa, gendainin ni totte kichou desu. Mukashi no junreishatachi no kokorozashi ni omoi o hasenagara aruite mite kudasai."
+},
+{
+"topic": "Sport",
+"title": "Kendo – der Weg des Schwertes",
+"v": [
+{
+"t": "礼に始まり礼に終わる",
+"m": "beginnt und endet mit der Verbeugung",
+"y": "Redewendung",
+"e": "剣道は礼に始まり礼に終わります。",
+"d": "Kendo beginnt und endet mit Respekt.",
+"k": "れいにはじまりれいにおわる",
+"r": "rei ni hajimari rei ni owaru",
+"et": "剣道は 礼に 始まり礼に 終わります。",
+"ek2": "けんどうは れいに はじまりれいに おわります。",
+"ek": "けんどうは れいに はじまりれいに おわります。",
+"er": "Kendou wa rei ni hajimari rei ni owarimasu."
+},
+{
+"t": "気迫",
+"m": "Kampfgeist, Ausstrahlung",
+"y": "gehoben",
+"e": "すごい気迫で打ち込みました。",
+"d": "Er schlug mit gewaltigem Kampfgeist zu.",
+"k": "きはく",
+"r": "kihaku",
+"et": "すごい気迫で 打ち込みました。",
+"ek2": "すごいきはくで うちこみました。",
+"ek": "すごいきはくで うちこみました。",
+"er": "Sugoi kihaku de uchikomimashita."
+},
+{
+"t": "残心",
+"m": "wache Haltung nach dem Treffer",
+"y": "Fachbegriff",
+"e": "打った後も残心が大切です。",
+"d": "Auch nach dem Schlag ist wache Aufmerksamkeit wichtig.",
+"k": "ざんしん",
+"r": "zanshin",
+"et": "打った後も 残心が 大切です。",
+"ek2": "うったあとも ざんしんが たいせつです。",
+"ek": "うったあとも ざんしんが たいせつです。",
+"er": "Utta ato mo zanshin ga taisetsu desu."
+},
+{
+"t": "心技体",
+"m": "Geist, Technik, Körper",
+"y": "Fachbegriff",
+"e": "心技体のバランスが必要です。",
+"d": "Man braucht das Gleichgewicht von Geist, Technik und Körper.",
+"k": "しんぎたい",
+"r": "shingi tai",
+"et": "心技体の バランスが 必要です。",
+"ek2": "しんぎたいの バランスが ひつようです。",
+"ek": "しんぎたいの バランスが ひつようです。",
+"er": "Shingi tai no baransu ga hitsuyou desu."
+},
+{
+"t": "段位",
+"m": "Dan-Grad",
+"y": "Fachbegriff",
+"e": "八段は最も難しい段位です。",
+"d": "Der 8. Dan ist der schwierigste Grad.",
+"k": "だんい",
+"r": "dan'i",
+"et": "八段は 最も難しい段位です。",
+"ek2": "はちだんは もっともむずかしいだんいです。",
+"ek": "はちだんは もっともむずかしいだんいです。",
+"er": "Hachi dan wa mottomo muzukashii dan'i desu."
+},
+{
+"t": "取り消す",
+"m": "widerrufen, aberkennen",
+"y": "neutral",
+"e": "一本が取り消されました。",
+"d": "Der Punkt wurde aberkannt.",
+"k": "とりけす",
+"r": "torikesu",
+"et": "一本 が 取り消されました。",
+"ek2": "いっぽん が とりけされました。",
+"ek": "いっぽん が とりけされました。",
+"er": "ippon ga torikesaremashita."
+}
+],
+"text": "剣道は、竹刀と防具を使って戦う日本の武道です。勝つことだけが目的ではなく、「[[礼に始まり礼に終わる]]」という言葉の通り、相手を敬う心が何より重視されます。一本を取るには、正しい部位を打つだけでは不十分で、十分な[[気迫]]と正しい姿勢、そして打った後も油断せずに構える「[[残心]]」が必要です。もし一本を取った後にガッツポーズをすると、相手への敬意を欠く行為として一本が[[取り消される]]こともあります。また、剣道では[[心技体]]の三つがそろって初めて強くなれると言われます。最高位である八段の審査は合格率が一パーセント前後で、日本で最も難しい試験の一つとも言われています。高い[[段位]]を持つ剣士の多くは六十代、七十代で、年を重ねるほど深まるのも剣道の魅力です。{{和を尊ぶ}}文化や、{{昔ながら}}の礼儀を学ぶうえでも、剣道は{{欠かせない}}存在です。",
+"de": "Kendo ist eine japanische Kampfkunst, bei der man mit Bambusschwert und Schutzausrüstung kämpft. Ziel ist nicht nur der Sieg; wie es heißt, „beginnt und endet es mit der Verbeugung“, und Respekt vor dem Gegner wird über alles gestellt. Für einen gültigen Treffer reicht es nicht, die richtige Stelle zu treffen – man braucht ausreichend Kampfgeist, korrekte Haltung und „Zanshin“, also auch nach dem Schlag wachsam in Position zu bleiben. Wer nach einem Treffer die Faust reckt, dem kann der Punkt als respektlose Geste aberkannt werden. Außerdem heißt es, man werde im Kendo erst stark, wenn Geist, Technik und Körper zusammenkommen. Die Prüfung zum 8. Dan, dem höchsten Grad, hat eine Erfolgsquote von etwa einem Prozent und gilt als eine der schwierigsten Prüfungen Japans. Viele Kämpfer mit hohen Graden sind in ihren Sechzigern oder Siebzigern – dass Kendo mit den Jahren immer tiefer wird, gehört zu seinem Reiz. Auch um die Kultur der Harmonie und althergebrachte Umgangsformen zu lernen, ist Kendo unverzichtbar.",
+"tasks": [
+{
+"q": 1,
+"p": "剣道で一本を取るためには、何が必要ですか？",
+"h": "Was braucht ein gültiger Treffer? (気迫, 姿勢, 残心)",
+"kw": [
+"気迫/きはく|kihaku",
+"姿勢/しせい|shisei",
+"残心/ざんしん|zanshin"
+],
+"n": "正しい部位を打つことに加えて、十分な気迫と正しい姿勢、そして残心が必要です。",
+"x": "Romaji: Tadashii bui o utsu koto ni kuwaete, juubun na kihaku to tadashii shisei, soshite zanshin ga hitsuyou desu. · 〜に加えて = zusätzlich zu."
+},
+{
+"q": 1,
+"p": "一本を取った後にガッツポーズをすると、どうなることがありますか？なぜですか？",
+"h": "Was passiert und warum? (取り消される, 敬意)",
+"kw": [
+"取り消/とりけ|torike",
+"敬意/けいい|keii"
+],
+"n": "相手への敬意を欠く行為とされ、一本が取り消されることがあります。",
+"x": "Romaji: Aite e no keii o kaku koui to sare, ippon ga torikesareru koto ga arimasu. · 〜を欠く = an … mangeln lassen. 〜とされる = gilt als."
+},
+{
+"q": 1,
+"p": "「心技体」のうち、あなたにとって一番難しいのはどれですか？",
+"h": "Was ist für dich am schwersten? (心/技/体 + 理由)",
+"kw": [
+"心/こころ|kokoro|しん|shin|技/わざ|waza|体/からだ|karada|たい|tai",
+"難しい/むずかしい|muzukashii"
+],
+"n": "私にとっては「心」が一番難しいです。体や技術は練習で伸ばせますが、本番で冷静さを保つのは簡単ではありません。",
+"x": "Romaji: watashi ni totte wa \"kokoro\" ga ichiban muzukashii desu. Karada ya gijutsu wa renshuu de nobasemasu ga, honban de reiseisa o tamotsu no wa kantan de wa arimasen. · 〜のうち = unter, von (Auswahl). 保つ = bewahren."
+}
+],
+"tk": "けんどうは、 しないと ぼうぐを つかって たたかうにほん の ぶどうです。 かつことだけが もくてきでは なく、 「れいに はじまりれいに おわる」と いうことばの とおり、 あいてを うやまうこころが なんより じゅうしされます。 いっぽん を とるには、 ただしいぶいを うつだけでは ふじゅうぶんで、 じゅうぶんなきはくと ただしいしせい、 そしてうったあとも ゆだんせずに かまえる「ざんしん」が ひつようです。 もしいっぽん を とったあとに ガッツポーズを すると、 あいてへの けいいを かくこういと して いっぽん が とりけされることも あります。 また、 けんどうでは しんぎたいの みっつが そろって はじめてつよくなれると いわれます。 さいこういであるはちだんの しんさは ごうかくりつが いちパーセントぜんごで、 にほん でもっともむずかしいしけんの ひとつとも いわれて います。 たかいだんいを もつけんしの おおくは ろくじゅうだい、 ななじゅうだいで、 としを かさねるほど ふかまるのも けんどうの みりょくです。 わを とうとぶぶんかや、 むかしながらの れいぎを まなぶうえでも、 けんどうは かかせないそんざいです。",
+"tr": "Kendou wa, shinai to bougu o tsukatte tatakau Nihon no budou desu. Katsu koto dake ga mokuteki de wa naku, \"rei ni hajimari rei ni owaru\"to iu kotoba no toori, aite o uyamau kokoro ga nan yori juushi saremasu. Ippon o toru ni wa, tadashii bui o utsu dake de wa fujuubun de, juubun na kihaku to tadashii shisei, soshite utta ato mo yudan sezu ni kamaeru\"zanshin\" ga hitsuyou desu. Moshi ippon o totta ato ni gattsu poozu o suruto, aite e no keii o kaku koui to shite ippon ga torikesareru koto mo arimasu. Mata, kendou de wa shingi tai no mittsu ga sorotte hajimete tsuyoku nareru to iwaremasu. Saikoui de aru hachi dan no shinsa wa goukaku ritsu ga ichi paasento zengo de, Nihon de mottomo muzukashii shiken no hitotsu to mo iwarete imasu. Takai dan'i o motsu kenshi no ooku wa rokujuu dai, nanajuu dai de, toshi o kasaneru hodo fukamaru no mo kendou no miryoku desu. Wa o toutobu bunka ya, mukashinagara no reigi o manabu ue de mo, kendou wa kakasenai sonzai desu."
+},
+{
+"topic": "Alltag",
+"title": "Kintsugi – die Schönheit des Unvollkommenen",
+"v": [
+{
+"t": "金継ぎ",
+"m": "Reparatur mit Goldlack",
+"y": "Fachbegriff",
+"e": "割れた茶碗を金継ぎで直しました。",
+"d": "Ich habe die zerbrochene Schale mit Kintsugi repariert.",
+"k": "きんつぎ",
+"r": "kintsugi",
+"et": "割れた茶碗を 金継ぎで 直しました。",
+"ek2": "われたちゃわんを きんつぎで なおしました。",
+"ek": "われたちゃわんを きんつぎで なおしました。",
+"er": "Wareta chawan o kintsugi de naoshimashita."
+},
+{
+"t": "侘び寂び",
+"m": "Ästhetik des Schlichten und Vergänglichen",
+"y": "Fachbegriff",
+"e": "侘び寂びは説明しにくい美意識です。",
+"d": "Wabi-Sabi ist ein schwer erklärbares Schönheitsideal.",
+"k": "わびさび",
+"r": "wabisabi",
+"et": "侘び寂びは 説明しにくい美意識です。",
+"ek2": "わびさびは せつめいしにくいびいしきです。",
+"ek": "わびさびは せつめいしにくいびいしきです。",
+"er": "Wabisabi wa setsumei shinikui bi ishiki desu."
+},
+{
+"t": "不完全",
+"m": "unvollkommen",
+"y": "neutral",
+"e": "不完全なものにも美しさがあります。",
+"d": "Auch Unvollkommenes hat Schönheit.",
+"k": "ふかんぜん",
+"r": "fukanzen",
+"et": "不完全なものにも 美しさが あります。",
+"ek2": "ふかんぜんなものにも うつくしさが あります。",
+"ek": "ふかんぜんなものにも うつくしさが あります。",
+"er": "Fukanzen na mono ni mo utsukushisa ga arimasu."
+},
+{
+"t": "趣",
+"m": "Reiz, Geschmack, Stimmung",
+"y": "gehoben",
+"e": "古い家には趣があります。",
+"d": "Alte Häuser haben ihren besonderen Reiz.",
+"k": "おもむき",
+"r": "omomuki",
+"et": "古い家には 趣が あります。",
+"ek2": "ふるいいえには おもむきが あります。",
+"ek": "ふるいいえには おもむきが あります。",
+"er": "Furui ie ni wa omomuki ga arimasu."
+},
+{
+"t": "慈しむ",
+"m": "liebevoll pflegen, wertschätzen",
+"y": "gehoben",
+"e": "物を慈しむ心を大切にします。",
+"d": "Ich schätze die liebevolle Haltung zu Dingen.",
+"k": "いつくしむ",
+"r": "itsukushimu",
+"et": "物を 慈しむ心を 大切にします。",
+"ek2": "ものを いつくしむこころを たいせつにします。",
+"ek": "ものを いつくしむこころを たいせつにします。",
+"er": "Mono o itsukushimu kokoro o taisetsu ni shimasu."
+},
+{
+"t": "価値を見出す",
+"m": "Wert erkennen in",
+"y": "gehoben",
+"e": "傷に価値を見出しました。",
+"d": "Man erkannte im Riss einen Wert.",
+"k": "かちをみいだす",
+"r": "kachi o miidasu",
+"et": "傷に 価値を 見出しました。",
+"ek2": "きずに かちを みいだしました。",
+"ek": "きずに かちを みいだしました。",
+"er": "Kizu ni kachi o miidashimashita."
+}
+],
+"text": "お気に入りの器が割れてしまったら、あなたはどうしますか。捨てて新しいものを買う人が多いかもしれません。しかし日本には、割れた器を漆でつなぎ、その継ぎ目を金で飾る「[[金継ぎ]]」という技術があります。傷を隠すのではなく、むしろ目立たせることで、器は世界に一つだけの新しい表情を持つようになります。この発想の根底にあるのが、[[不完全]]なものや古びたものの中に美しさを感じる「[[侘び寂び]]」の美意識です。欠けや色あせにも[[趣]]があり、時間とともに変化していく姿そのものに[[価値を見出す]]のです。最近では、使い捨ての時代への反省から、欧米でも金継ぎを習う人が増えています。物を[[慈しむ]]この考え方は、人間にも当てはまるかもしれません。失敗や傷があるからこそ、その人らしさが生まれるのです。茶室の{{静寂}}の中で器を眺めていると、自分の不完全さにも新しい{{可能性}}が見えてきます。{{老舗}}の職人に教わる教室も人気です。",
+"de": "Was machen Sie, wenn Ihr Lieblingsgefäß zerbricht? Viele werfen es vielleicht weg und kaufen ein neues. In Japan aber gibt es eine Technik namens „Kintsugi“, bei der man zerbrochene Gefäße mit Urushi-Lack zusammenfügt und die Bruchstellen mit Gold verziert. Indem man die Risse nicht versteckt, sondern im Gegenteil hervorhebt, bekommt das Gefäß einen neuen, einzigartigen Ausdruck. Diesem Gedanken liegt das Schönheitsideal „Wabi-Sabi“ zugrunde, das Schönheit im Unvollkommenen und Gealterten empfindet. Auch Abplatzungen und verblasste Farben haben ihren Reiz, und man erkennt gerade im sich mit der Zeit wandelnden Erscheinungsbild einen Wert. In letzter Zeit lernen aus Reue über die Wegwerfgesellschaft auch in Europa und Amerika immer mehr Menschen Kintsugi. Diese Haltung, Dinge liebevoll wertzuschätzen, lässt sich vielleicht auch auf Menschen übertragen: Gerade wegen Fehlern und Narben entsteht das, was einen Menschen ausmacht. Wer in der Stille eines Teeraums ein Gefäß betrachtet, sieht auch in der eigenen Unvollkommenheit neue Möglichkeiten. Kurse bei Handwerkern aus Traditionshäusern sind ebenfalls beliebt.",
+"tasks": [
+{
+"p": "Man versteckt die Risse nicht, sondern hebt sie hervor.",
+"h": "〜のではなく、むしろ; 目立たせる",
+"a": [
+"傷を隠すのではなく、むしろ目立たせます。",
+"傷を隠さずに、むしろ目立たせます。",
+"傷を隠すのではなく、目立たせるのです。"
+],
+"n": "傷を隠すのではなく、むしろ目立たせます。",
+"x": "〜のではなく、むしろ〜 = nicht …, sondern vielmehr … Kausativ 目立たせる = auffallen lassen.",
+"ak": [
+"きずをかくすのではなく、むしろめだたせます。",
+"きずをかくさずに、むしろめだたせます。",
+"きずをかくすのではなく、めだたせるのです。"
+],
+"ar": [
+"Kizu o kakusu node wa naku, mushiro medatasemasu.",
+"Kizu o kakusazu ni, mushiro medatasemasu.",
+"Kizu o kakusu node wa naku, medataseru no desu."
+]
+},
+{
+"p": "Gerade weil es Fehler gibt, entsteht die Persönlichkeit.",
+"h": "〜からこそ = gerade weil",
+"a": [
+"失敗があるからこそ、その人らしさが生まれます。",
+"失敗があるからこそ、その人らしさが生まれるのです。",
+"失敗や傷があるからこそ、その人らしさが生まれます。"
+],
+"n": "失敗があるからこそ、その人らしさが生まれるのです。",
+"x": "〜からこそ betont den Grund: gerade deshalb. 〜らしさ = das Typische an …",
+"ak": [
+"しっぱいがあるからこそ、そのひとらしさがうまれます。",
+"しっぱいがあるからこそ、そのひとらしさがうまれるのです。",
+"しっぱいやきずがあるからこそ、そのひとらしさがうまれます。"
+],
+"ar": [
+"Shippai ga arukara koso, sono hitorashisa ga umaremasu.",
+"Shippai ga arukara koso, sono hitorashisa ga umareru no desu.",
+"Shippai ya kizu ga arukara koso, sono hitorashisa ga umaremasu."
+]
+},
+{
+"p": "Auch alte Dinge haben ihren Reiz.",
+"h": "趣がある",
+"a": [
+"古いものにも趣があります。",
+"古い物にも趣がある。",
+"古いものにも趣があるのです。"
+],
+"n": "古いものにも趣があります。",
+"x": "趣がある = Charme/Stimmung haben (vor allem bei Altem, Natur, Kunst).",
+"ak": [
+"ふるいものにもおもむきがあります。",
+"ふるいものにもおもむきがある。",
+"ふるいものにもおもむきがあるのです。"
+],
+"ar": [
+"Furui mono ni mo omomuki ga arimasu.",
+"Furui mono ni mo omomuki ga aru.",
+"Furui mono ni mo omomuki ga aru no desu."
+]
+}
+],
+"tk": "おきに はいりの うつわが われて しまったら、 あなたは どうしますか。 すてて あたらしいものを かうひとが おおいかも しれません。 しかしにほん には、 われたうつわを うるしで つなぎ、 そのつぎめを かねで かざる「きんつぎ」と いうぎじゅつが あります。 きずを かくすのでは なく、 むしろめだたせることで、 うつわは せかいに ひとつだけの あたらしいひょうじょうを もつようになります。 このはっそうの こんていに あるのが、 ふかんぜんなものや ふるびたものの なかに うつくしさを かんじる「わびさび」の びいしきです。 かけや いろあせにも おもむきが あり、 じかんと ともに へんかして いくすがたそのものに かちを みだすのです。 さいきんでは、 つかいすての じだいへの はんせいから、 おうべいでも きんつぎを ならうひとが ふえて います。 ものを いつくしむこのかんがえかたは、 にんげんにも あてはまるかも しれません。 しっぱいや きずが あるからこそ、 そのひとらしさが うまれるのです。 ちゃしつの せいじゃくの なかで うつわを ながめて いると、 じぶんの ふかんぜんさにも あたらしいかのうせいが みえて きます。 しにせの しょくにんに おそわるきょうしつも にんきです。",
+"tr": "Oki ni hairi no utsuwa ga warete shimattara, anata wa dou shimasu ka. Sutete atarashii mono o kau hito ga ooi ka mo shiremasen. Shikashi Nihon ni wa, wareta utsuwa o urushi de tsunagi, sono tsugime o kane de kazaru \"kintsugi\"to iu gijutsu ga arimasu. Kizu o kakusu node wa naku, mushiro medataseru koto de, utsuwa wa sekai ni hitotsu dake no atarashii hyoujou o motsu you ni narimasu. Kono hassou no kontei ni aru no ga, fukanzen na mono ya furubita mono no naka ni utsukushisa o kanjiru\"wabisabi\" no bi ishiki desu. Kake ya iroase ni mo omomuki ga ari, jikan to tomo ni henka shite iku sugata sono mono ni kachi o mi dasu no desu. Saikin de wa, tsukaisute no jidai e no hansei kara, oubei de mo kintsugi o narau hito ga fuete imasu. Mono o itsukushimu kono kangaekata wa, ningen ni mo atehamaru ka mo shiremasen. Shippai ya kizu ga arukara koso, sono hitorashisa ga umareru no desu. Chashitsu no seijaku no naka de utsuwa o nagamete iru to, jibun no fukanzensa ni mo atarashii kanousei ga miete kimasu. Shinise no shokunin ni osowaru kyoushitsu mo ninki desu."
+},
+{
+"topic": "Gaming",
+"title": "Gunpei Yokoi – alte Technik, neue Ideen",
+"v": [
+{
+"t": "水平思考",
+"m": "laterales Denken",
+"y": "Fachbegriff",
+"e": "水平思考で問題を解決しました。",
+"d": "Er löste das Problem durch laterales Denken.",
+"k": "すいへいしこう",
+"r": "suihei shikou",
+"et": "水平思考で 問題を 解決しました。",
+"ek2": "すいへいしこうで もんだいを かいけつしました。",
+"ek": "すいへいしこうで もんだいを かいけつしました。",
+"er": "Suihei shikou de mondai o kaiketsu shimashita."
+},
+{
+"t": "枯れた技術",
+"m": "ausgereifte (alte) Technik",
+"y": "Fachbegriff",
+"e": "枯れた技術は安くて故障しにくいです。",
+"d": "Ausgereifte Technik ist billig und robust.",
+"k": "かれたぎじゅつ",
+"r": "kareta gijutsu",
+"et": "枯れた技術は 安くて 故障しにくいです。",
+"ek2": "かれたぎじゅつは やすくて こしょうしにくいです。",
+"ek": "かれたぎじゅつは やすくて こしょうしにくいです。",
+"er": "Kareta gijutsu wa yasukute koshou shinikui desu."
+},
+{
+"t": "斬新",
+"m": "originell, neuartig",
+"y": "gehoben",
+"e": "斬新なアイデアに驚きました。",
+"d": "Ich war überrascht von der originellen Idee.",
+"k": "ざんしん",
+"r": "zanshin",
+"et": "斬新なアイデアに 驚きました。",
+"ek2": "ざんしんなアイデアに おどろきました。",
+"ek": "ざんしんなアイデアに おどろきました。",
+"er": "Zanshin na aidea ni odorokimashita."
+},
+{
+"t": "発想",
+"m": "Idee, Denkansatz",
+"y": "neutral",
+"e": "子どものような発想が大切です。",
+"d": "Kindliche Ideen sind wichtig.",
+"k": "はっそう",
+"r": "hassou",
+"et": "子どもの ような発想が 大切です。",
+"ek2": "こどもの ようなはっそうが たいせつです。",
+"ek": "こどもの ようなはっそうが たいせつです。",
+"er": "Kodomo no you na hassou ga taisetsu desu."
+},
+{
+"t": "原動力",
+"m": "Antriebskraft",
+"y": "gehoben",
+"e": "好奇心が成功の原動力でした。",
+"d": "Neugier war die Antriebskraft des Erfolgs.",
+"k": "げんどうりょく",
+"r": "gendouryoku",
+"et": "好奇心が 成功の 原動力でした。",
+"ek2": "こうきしんが せいこうの げんどうりょくでした。",
+"ek": "こうきしんが せいこうの げんどうりょくでした。",
+"er": "Koukishin ga seikou no gendouryoku deshita."
+},
+{
+"t": "携帯型",
+"m": "tragbar, Handheld-",
+"y": "neutral",
+"e": "携帯型ゲーム機で遊びます。",
+"d": "Ich spiele auf einer Handheld-Konsole.",
+"k": "けいたいがた",
+"r": "keitaigata",
+"et": "携帯型ゲーム機で 遊びます。",
+"ek2": "けいたいがたゲームきで あそびます。",
+"ek": "けいたいがたゲームきで あそびます。",
+"er": "Keitaigata geemu ki de asobimasu."
+}
+],
+"text": "横井軍平は、任天堂でゲームボーイを生み出した開発者です。彼の哲学は「[[枯れた技術]]の[[水平思考]]」という言葉で知られています。「枯れた技術」とは、すでに広く使われ、安くて安定した技術のことです。最新の技術を追うのではなく、そうした技術を新しい使い方で組み合わせることで、[[斬新]]な商品を生み出すという考え方です。千九百八十九年に発売されたゲームボーイは、ライバルの機械と比べて画面は白黒で性能も低かったのですが、電池が長持ちし、値段が安く、落としても壊れにくいという強みがありました。その結果、[[携帯型]]ゲーム機として世界中で一億台以上売れる大ヒットとなりました。性能の高さより遊びの楽しさを重視するこの[[発想]]は、後のDSやWii、Switchにも受け継がれ、任天堂の[[原動力]]となっています。{{圧倒的}}な性能がなくても勝てることを、彼は証明したのです。開発の{{道のり}}は失敗の連続でしたが、彼は決してあきらめませんでした。",
+"de": "Gunpei Yokoi ist der Entwickler, der bei Nintendo den Game Boy erschuf. Seine Philosophie ist unter dem Schlagwort „laterales Denken mit ausgereifter Technik“ bekannt. „Ausgereifte Technik“ ist Technik, die schon weit verbreitet, billig und stabil ist. Statt der neuesten Technik nachzujagen, kombiniert man solche Technik auf neue Weise und schafft so originelle Produkte. Der 1989 erschienene Game Boy hatte im Vergleich zu den Geräten der Konkurrenz zwar einen Schwarzweißbildschirm und weniger Leistung, aber er hatte Stärken: Die Batterien hielten lange, er war billig und ging auch beim Herunterfallen kaum kaputt. Dadurch wurde er zum Riesenerfolg und verkaufte sich als Handheld-Konsole weltweit über 100 Millionen Mal. Dieser Ansatz, den Spielspaß über die Leistung zu stellen, wurde später an DS, Wii und Switch weitergegeben und ist zur Antriebskraft von Nintendo geworden. Er bewies, dass man auch ohne überwältigende Leistung gewinnen kann. Der Weg der Entwicklung war eine Kette von Fehlschlägen, doch er gab niemals auf.",
+"tasks": [
+{
+"q": 1,
+"p": "「枯れた技術の水平思考」とは、どんな考え方ですか？",
+"h": "Was bedeutet die Philosophie? (枯れた技術, 新しい使い方)",
+"kw": [
+"技術/ぎじゅつ|gijutsu",
+"新しい/あたらしい|atarashii",
+"組み合わせ/くみあわせ|kumiawase|使い方/つかいかた|tsukaikata"
+],
+"n": "すでに広く使われている安くて安定した技術を、新しい使い方で組み合わせて、斬新な商品を生み出すという考え方です。",
+"x": "Romaji: Sudeni hiroku tsukawarete iru yasukute antei shita gijutsu o, atarashii tsukaikata de kumiawasete, zanshin na shouhin o umidasu to iu kangaekata desu. · 〜という考え方 = die Denkweise, dass …"
+},
+{
+"q": 1,
+"p": "ゲームボーイがライバルに勝てたのはなぜですか？",
+"h": "Stärken des Game Boy (電池, 値段, 壊れにくい)",
+"kw": [
+"電池/でんち|denchi",
+"安/やす|yasu",
+"壊れにくい/こわれにくい|kowarenikui"
+],
+"n": "画面は白黒で性能も低かったですが、電池が長持ちし、値段が安く、壊れにくかったからです。",
+"x": "Romaji: Gamen wa shirokuro de seinou mo hikukatta desu ga, denchi ga nagamochi shi, nedan ga yasuku, kowarenikukat ta kara desu. · 〜にくい = schwer zu … (壊れにくい = robust)."
+},
+{
+"q": 1,
+"p": "性能より楽しさが大切だと思いますか？あなたの好きなゲームを例に説明してください。",
+"h": "Deine Meinung mit Beispiel (〜を例に挙げると)",
+"kw": [
+"性能/せいのう|seinou",
+"楽し/たのし|tanoshi"
+],
+"n": "はい、そう思います。例えば『テトリス』は単純なゲームですが、何十年たっても楽しいです。性能より発想が大事だと思います。",
+"x": "Romaji: Hai, sou omoimasu. Tatoeba \"Tetorisu\" wa tanjun na geemu desu ga, nanjuu nen tatte mo tanoshii desu. Seinou yori hassou ga daiji da to omoimasu. · 例えば = zum Beispiel. 何十年たっても = auch nach Jahrzehnten."
+}
+],
+"tk": "よこいぐんぺいは、 にんてんどうで ゲームボーイを うみだしたかいはつしゃです。 かれの てつがくは「かれたぎじゅつの すいへいしこう」と いうことばで しられて います。 「かれたぎじゅつ」とは、 すでにひろくつかわれ、 やすくて あんていしたぎじゅつの ことです。 さいしんの ぎじゅつを おうのでは なく、 そうしたぎじゅつを あたらしいつかいかたで くみあわせることで、 ざんしんなしょうひんを うみだすと いうかんがえかたです。 せんきゅうひゃくはちじゅうきゅうねんに はつばいされたゲームボーイは、 ライバルの きかいと くらべて がめんは しろくろで せいのうも ひくかったのですが、 でんちが ながもちし、 ねだんが やすく、 おとしても こわれにくいと いうつよみが ありました。 そのけっか、 けいたいがたゲームきと して せかいちゅうで いちおくだいいじょううれるだいヒットと なりました。 せいのうの たかさより あそびの たのしさを じゅうしするこのはっそうは、 あとの DSや Wii、 Switchにも うけつがれ、 にんてんどうの げんどうりょくと なって います。 あっとうてきなせいのうが なくても かてることを、 かれは しょうめいしたのです。 かいはつの みちのりは しっぱいの れんぞくでしたが、 かれは けっしてあきらめませんでした。",
+"tr": "Yokoi Gunpei wa, nintendou de geemu booi o umidashita kaihatsusha desu. Kare no tetsugaku wa \"kareta gijutsu no suihei shikou\"to iu kotoba de shirarete imasu.\"kareta gijutsu\" to wa, sudeni hiroku tsukaware, yasukute antei shita gijutsu no koto desu. Saishin no gijutsu o ou node wa naku, sou shita gijutsu o atarashii tsukaikata de kumiawaseru koto de, zanshin na shouhin o umidasu to iu kangaekata desu. Sen kyuuhyaku hachijuu kyuu nen ni hatsubai sareta geemu booi wa, raibaru no kikai to kurabete gamen wa shirokuro de seinou mo hikukatta no desu ga, denchi ga nagamochi shi, nedan ga yasuku, otoshite mo kowarenikui to iu tsuyomi ga arimashita. Sono kekka, keitaigata geemu ki to shite sekaichuu de ichi oku dai ijou ureru daihitto to narimashita. Seinou no takasa yori asobi no tanoshisa o juushi suru kono hassou wa, ato no DS ya Wii, Switch ni mo uketsugare, nintendou no gendouryoku to natte imasu. Attouteki na seinou ga nakute mo kateru koto o, kare wa shoumei shita no desu. Kaihatsu no michinori wa shippai no renzoku deshita ga, kare wa kesshite akiramemasen deshita."
+},
+{
+"topic": "Geschichte",
+"title": "Tokio 1964 – die Spiele, die alles veränderten",
+"v": [
+{
+"t": "開催国",
+"m": "Gastgeberland",
+"y": "neutral",
+"e": "日本はアジア初の開催国になりました。",
+"d": "Japan wurde das erste Gastgeberland in Asien.",
+"k": "かいさいこく",
+"r": "kaisaikoku",
+"et": "日本 は アジア初の 開催国に なりました。",
+"ek2": "にほん は アジアはつの かいさいこくに なりました。",
+"ek": "にほん は アジアはつの かいさいこくに なりました。",
+"er": "Nihon wa Ajia hatsu no kaisaikoku ni narimashita."
+},
+{
+"t": "威信をかける",
+"m": "sein Ansehen aufs Spiel setzen",
+"y": "gehoben",
+"e": "国の威信をかけた大会でした。",
+"d": "Es waren Spiele, bei denen das Ansehen des Landes auf dem Spiel stand.",
+"k": "いしんをかける",
+"r": "ishin o kakeru",
+"et": "国の 威信を かけた大会でした。",
+"ek2": "くにの いしんを かけたたいかいでした。",
+"ek": "くにの いしんを かけたたいかいでした。",
+"er": "Kuni no ishin o kaketa taikai deshita."
+},
+{
+"t": "聖火",
+"m": "olympisches Feuer",
+"y": "neutral",
+"e": "聖火が国立競技場に到着しました。",
+"d": "Das olympische Feuer kam im Nationalstadion an.",
+"k": "せいか",
+"r": "seika",
+"et": "聖火が 国立競技場に 到着しました。",
+"ek2": "せいかが こくりつきょうぎじょうに とうちゃくしました。",
+"ek": "せいかが こくりつきょうぎじょうに とうちゃくしました。",
+"er": "Seika ga kokuritsu kyougijou ni touchaku shimashita."
+},
+{
+"t": "一変する",
+"m": "sich völlig verändern",
+"y": "gehoben",
+"e": "東京の景色が一変しました。",
+"d": "Das Stadtbild Tokios veränderte sich völlig.",
+"k": "いっぺんする",
+"r": "ippen suru",
+"et": "東京の 景色が 一変しました。",
+"ek2": "とうきょうの けしきが いっぺんしました。",
+"ek": "とうきょうの けしきが いっぺんしました。",
+"er": "Tokyo no keshiki ga ippen shimashita."
+},
+{
+"t": "悲願",
+"m": "sehnlichster Wunsch",
+"y": "gehoben",
+"e": "金メダルは長年の悲願でした。",
+"d": "Die Goldmedaille war der jahrelange sehnlichste Wunsch.",
+"k": "ひがん",
+"r": "higan",
+"et": "金メダルは 長年の 悲願でした。",
+"ek2": "きんメダルは ながねんの ひがんでした。",
+"ek": "きんメダルは ながねんの ひがんでした。",
+"er": "Kin medaru wa naganen no higan deshita."
+},
+{
+"t": "突貫工事",
+"m": "Bauarbeiten im Eiltempo",
+"y": "Fachbegriff",
+"e": "突貫工事で道路を完成させました。",
+"d": "Man stellte die Straße im Eiltempo fertig.",
+"k": "とっかんこうじ",
+"r": "tokkan kouji",
+"et": "突貫工事で 道路を 完成させました。",
+"ek2": "とっかんこうじで どうろを かんせいさせました。",
+"ek": "とっかんこうじで どうろを かんせいさせました。",
+"er": "Tokkan kouji de douro o kansei sasemashita."
+}
+],
+"text": "千九百六十四年十月十日、アジアで初めてのオリンピックが東京で開幕しました。戦争に負けてから十九年、焼け野原から立ち直った日本にとって、オリンピックの[[開催国]]になることは国の[[悲願]]でした。国の[[威信をかけた]]準備は大がかりで、大会に間に合わせるため、首都高速道路や東海道新幹線などが[[突貫工事]]で次々と完成しました。わずか数年で、東京の景色は[[一変した]]のです。開会式で[[聖火]]の最終ランナーを務めたのは、原爆が落とされた日に広島県で生まれた十九歳の青年でした。そこには、平和な国として生まれ変わった日本を世界に示すという意味が込められていました。大会では、「東洋の魔女」と呼ばれた女子バレーボールチームが金メダルを獲得し、テレビの視聴率は六十六パーセントを超えました。この成功は、日本が経済大国へと成長する大きなきっかけになりました。選手たちの{{気迫}}と、仕事と準備を{{両立する}}市民の努力が、奇跡を支えたのです。",
+"de": "Am 10. Oktober 1964 wurden in Tokio die ersten Olympischen Spiele Asiens eröffnet. Für Japan, das sich 19 Jahre nach der Kriegsniederlage aus der verbrannten Ebene wieder aufgerichtet hatte, war es ein nationaler Herzenswunsch, Gastgeberland der Spiele zu sein. Die Vorbereitungen, bei denen das Ansehen des Landes auf dem Spiel stand, waren gewaltig: Damit alles rechtzeitig fertig wurde, entstanden Stadtautobahnen und der Tokaido-Shinkansen nacheinander im Eiltempo. In nur wenigen Jahren veränderte sich das Stadtbild Tokios völlig. Als letzter Fackelläufer bei der Eröffnungsfeier lief ein 19-jähriger junger Mann, der am Tag des Atombombenabwurfs in der Präfektur Hiroshima geboren worden war. Damit sollte der Welt gezeigt werden, dass Japan als friedliches Land wiedergeboren war. Bei den Spielen gewann die Frauen-Volleyballmannschaft, die man die „Hexen des Ostens“ nannte, Gold, und die Fernsehquote lag über 66 Prozent. Dieser Erfolg wurde zum großen Anstoß dafür, dass Japan zur Wirtschaftsmacht heranwuchs. Der Kampfgeist der Athleten und die Mühe der Bürger, die Arbeit und Vorbereitungen unter einen Hut brachten, trugen dieses Wunder.",
+"tasks": [
+{
+"p": "Für Japan war es ein Herzenswunsch, Gastgeberland zu werden.",
+"h": "〜にとって; 開催国になること; 悲願",
+"a": [
+"日本にとって、開催国になることは悲願でした。",
+"開催国になることは日本の悲願でした。",
+"日本にとって開催国になるのは悲願だった。"
+],
+"n": "日本にとって、開催国になることは悲願でした。",
+"x": "Nominalisierung mit こと: 〜になること = das …-Werden.",
+"ak": [
+"にほんにとって、かいさいこくになることはひがんでした。",
+"かいさいこくになることはにほんのひがんでした。",
+"にほんにとってかいさいこくになるのはひがんだった。"
+],
+"ar": [
+"Nihon ni totte, kaisaikoku ni naru koto wa higan deshita.",
+"Kaisaikoku ni naru koto wa Nihon no higan deshita.",
+"Nihon ni totte kaisaikoku ni naru no wa higan datta."
+]
+},
+{
+"p": "In nur wenigen Jahren veränderte sich das Stadtbild völlig.",
+"h": "わずか数年で; 一変する",
+"a": [
+"わずか数年で、景色が一変しました。",
+"わずか数年で東京の景色は一変しました。",
+"たった数年で景色が一変した。"
+],
+"n": "わずか数年で、東京の景色は一変しました。",
+"x": "わずか = nur, bloß (betont geringe Menge). 一変する = sich schlagartig ändern.",
+"ak": [
+"わずかすうねんで、けしきがいっぺんしました。",
+"わずかすうねんでとうきょうのけしきはいっぺんしました。",
+"たったすうねんでけしきがいっぺんした。"
+],
+"ar": [
+"Wazuka suu nen de, keshiki ga ippen shimashita.",
+"Wazuka suu nen de Tokyo no keshiki wa ippen shimashita.",
+"Tatta suu nen de keshiki ga ippen shita."
+]
+},
+{
+"p": "Darin steckte die Bedeutung, der Welt ein friedliches Japan zu zeigen.",
+"h": "〜という意味が込められている",
+"a": [
+"平和な日本を世界に示すという意味が込められていました。",
+"そこには平和な日本を世界に示すという意味が込められていました。"
+],
+"n": "そこには、平和な日本を世界に示すという意味が込められていました。",
+"x": "込める = hineinlegen; 意味が込められている = eine Bedeutung ist hineingelegt.",
+"ak": [
+"へいわなにほんをせかいにしめすといういみがこめられていました。",
+"そこにはへいわなにほんをせかいにしめすといういみがこめられていました。"
+],
+"ar": [
+"Heiwa na Nihon o sekai ni shimesu to iu imi ga komerarete imashita.",
+"Soko ni wa heiwa na Nihon o sekai ni shimesu to iu imi ga komerarete imashita."
+]
+}
+],
+"tk": "せんきゅうひゃくろくじゅうよんねんじゅうがつとおか、 アジアで はじめての オリンピックが とうきょうで かいまくしました。 せんそうに まけてから じゅうきゅうねん、 やけのはらから たちなおったにほん に とって、 オリンピックの かいさいこくに なることは くにの ひがんでした。 くにの いしんを かけたじゅんびは おおがかりで、 たいかいに まにあわせるため、 しゅとこうそくどうろや とうかいどうしんかんせんなどが とっかんこうじで つぎつぎと かんせいしました。 わずかすうねんで、 とうきょうの けしきは いっぺんしたのです。 かいかいしきで せいかの さいしゅうランナーを つとめたのは、 げんばくが おとされたひに ひろしまけんで うまれたじゅうきゅうさいの せいねんでした。 そこには、 へいわなくにと して うまれかわったにほん を せかいに しめすと いういみが こめられて いました。 たいかいでは、 「とうようの まじょ」と よばれたじょしバレーボールチームが きんメダルを かくとくし、 テレビの しちょうりつは ろくじゅうろくパーセントを こえました。 このせいこうは、 にほん がけいざいたいこくへと せいちょうするおおきなきっかけに なりました。 せんしゅたちの きはくと、 しごとと じゅんびを りょうりつするしみんの どりょくが、 きせきを ささえたのです。",
+"tr": "Sen kyuuhyaku rokujuu yon nen juugatsu tooka, Ajia de hajimete no orinpikku ga Tokyo de kaimaku shimashita. Sensou ni makete kara juu kyuu nen, yake nohara kara tachinaotta Nihon ni totte, orinpikku no kaisaikoku ni naru koto wa kuni no higan deshita. Kuni no ishin o kaketa junbi wa oogakari de, taikai ni maniawaseru tame, shuto kousoku douro ya Toukaidou shinkansen nado ga tokkan kouji de tsugitsugi to kansei shimashita. Wazuka suu nen de, Tokyo no keshiki wa ippen shita no desu. Kaikai shiki de seika no saishuu rannaa o tsutometa no wa, genbaku ga otosareta hi ni Hiroshima ken de umareta juu kyuusai no seinen deshita. Soko ni wa, heiwa na kuni to shite umarekawatta Nihon o sekai ni shimesu to iu imi ga komerarete imashita. Taikai de wa, \"touyou no majo\" to yobareta joshi bareebooru chiimu ga kin medaru o kakutoku shi, terebi no shichou ritsu wa rokujuu roku paasento o koemashita. Kono seikou wa, Nihon ga keizai taikoku e to seichou suru ookina kikkake ni narimashita. Senshutachi no kihaku to, shigoto to junbi o ryouritsu suru shimin no doryoku ga, kiseki o sasaeta no desu."
+},
+{
+"topic": "Wirtschaft",
+"title": "Overtourism – zu viele Gäste?",
+"v": [
+{
+"t": "訪日客",
+"m": "Besucher aus dem Ausland",
+"y": "Fachbegriff",
+"e": "訪日客が過去最多になりました。",
+"d": "Die Zahl der Auslandsbesucher erreichte einen Rekord.",
+"k": "ほうにちきゃく",
+"r": "hounichi kyaku",
+"et": "訪日客が 過去最多に なりました。",
+"ek2": "ほうにちきゃくが かこさいたに なりました。",
+"ek": "ほうにちきゃくが かこさいたに なりました。",
+"er": "Hounichi kyaku ga kako saita ni narimashita."
+},
+{
+"t": "恩恵",
+"m": "Nutzen, Segen",
+"y": "gehoben",
+"e": "観光の恩恵を受けています。",
+"d": "Man profitiert vom Tourismus.",
+"k": "おんけい",
+"r": "onkei",
+"et": "観光の 恩恵を 受けて います。",
+"ek2": "かんこうの おんけいを うけて います。",
+"ek": "かんこうの おんけいを うけて います。",
+"er": "Kankou no onkei o ukete imasu."
+},
+{
+"t": "観光公害",
+"m": "Overtourism",
+"y": "Fachbegriff",
+"e": "京都では観光公害が問題です。",
+"d": "In Kyoto ist Overtourism ein Problem.",
+"k": "かんこうこうがい",
+"r": "kankou kougai",
+"et": "京都では 観光公害が 問題です。",
+"ek2": "きょうとでは かんこうこうがいが もんだいです。",
+"ek": "きょうとでは かんこうこうがいが もんだいです。",
+"er": "Kyoto de wa kankou kougai ga mondai desu."
+},
+{
+"t": "分散させる",
+"m": "verteilen, entzerren",
+"y": "neutral",
+"e": "観光客を地方に分散させます。",
+"d": "Man verteilt Touristen auf die Regionen.",
+"k": "ぶんさんさせる",
+"r": "bunsan saseru",
+"et": "観光客を 地方に 分散させます。",
+"ek2": "かんこうきゃくを ちほうに ぶんさんさせます。",
+"ek": "かんこうきゃくを ちほうに ぶんさんさせます。",
+"er": "Kankou kyaku o chihou ni bunsan sasemasu."
+},
+{
+"t": "持続可能",
+"m": "nachhaltig",
+"y": "Fachbegriff",
+"e": "持続可能な観光を目指します。",
+"d": "Man strebt nachhaltigen Tourismus an.",
+"k": "じぞくかのう",
+"r": "jizoku kanou",
+"et": "持続可能な観光を 目指します。",
+"ek2": "じぞくかのうなかんこうを めざします。",
+"ek": "じぞくかのうなかんこうを めざします。",
+"er": "Jizoku kanou na kankou o mezashimasu."
+},
+{
+"t": "二重価格",
+"m": "doppelte Preise (für Ausländer)",
+"y": "Fachbegriff",
+"e": "二重価格には賛否があります。",
+"d": "Doppelte Preise sind umstritten.",
+"k": "にじゅうかかく",
+"r": "ni juu kakaku",
+"et": "二重価格には 賛否が あります。",
+"ek2": "にじゅうかかくには さんぴが あります。",
+"ek": "にじゅうかかくには さんぴが あります。",
+"er": "Ni juu kakaku ni wa sanpi ga arimasu."
+}
+],
+"text": "円安の影響もあり、日本を訪れる[[訪日客]]は年間三千万人を超え、過去最多を記録しています。ホテルや飲食店、土産物店は大きな[[恩恵]]を受け、地方の経済にも明るい光が差しています。しかし一方で、京都の祇園や富士山の周辺などでは、混雑やごみ、私有地への立ち入りといった「[[観光公害]]」が深刻になっています。地元の住民がバスに乗れない、という声まで上がっています。そこで、各地でさまざまな対策が始まりました。富士山では登山者から通行料を取り、人数を制限しています。また、有名な観光地だけでなく地方の魅力を発信し、観光客を[[分散させる]]取り組みも進んでいます。さらに、外国人観光客にだけ高い料金を設定する「[[二重価格]]」の導入も議論されていますが、これには{{賛否両論}}があります。地域の暮らしと観光を両立させ、[[持続可能]]な観光をどう実現するか。日本の{{理念}}である「おもてなし」の真価が問われています。旅の新しい{{価値を見出す}}ことも、旅行者に求められているのかもしれません。",
+"de": "Auch wegen des schwachen Yen übersteigt die Zahl der Auslandsbesucher in Japan 30 Millionen pro Jahr und erreicht Rekordwerte. Hotels, Restaurants und Souvenirläden profitieren stark, und auch auf die regionale Wirtschaft fällt helles Licht. Andererseits ist in Gegenden wie Gion in Kyoto oder rund um den Fuji „Overtourism“ mit Gedränge, Müll und dem Betreten von Privatgrundstücken ernst geworden. Es gibt sogar Stimmen von Einheimischen, die nicht mehr in den Bus kommen. Deshalb haben überall verschiedene Maßnahmen begonnen. Am Fuji verlangt man von Bergsteigern eine Gebühr und begrenzt ihre Zahl. Außerdem wird daran gearbeitet, nicht nur berühmte Ziele, sondern auch den Reiz der Regionen bekannt zu machen und die Touristen zu verteilen. Diskutiert wird auch die Einführung „doppelter Preise“, bei denen nur ausländische Touristen mehr zahlen – das ist allerdings umstritten. Wie lässt sich nachhaltiger Tourismus verwirklichen, der das Leben vor Ort und den Tourismus vereinbart? Der wahre Wert des Leitgedankens „Omotenashi“ steht auf dem Prüfstand. Vielleicht wird auch von Reisenden verlangt, neue Werte im Reisen zu entdecken.",
+"tasks": [
+{
+"q": 1,
+"p": "「観光公害」の例を二つ挙げてください。",
+"h": "Zwei Beispiele (混雑, ごみ, 私有地)",
+"kw": [
+"混雑/こんざつ|konzatsu",
+"ごみ/ゴミ|gomi",
+"私有地/しゆうち|shiyuuchi/shiyuchi",
+"バス/ばす|basu"
+],
+"n": "観光地の混雑と、ごみの問題です。私有地への立ち入りも問題になっています。",
+"x": "Romaji: Kankou chi no konzatsu to, gomi no mondai desu. Watashi arichi e no tachiiri mo mondai ni natte imasu. · 挙げる = anführen, nennen. 〜への立ち入り = das Betreten von …"
+},
+{
+"q": 1,
+"p": "観光公害に対して、どんな対策が取られていますか？",
+"h": "Welche Maßnahmen? (通行料, 制限, 分散)",
+"kw": [
+"通行料/つうこうりょう|tsuukouryou/tsukoryo",
+"制限/せいげん|seigen",
+"分散/ぶんさん|bunsan"
+],
+"n": "富士山で通行料を取って人数を制限したり、地方の魅力を発信して観光客を分散させたりしています。",
+"x": "Romaji: Fujisan de tsuukouryou o totte ninzuu o seigen shitari, chihou no miryoku o hasshin shite kankou kyaku o bunsan sasetari shite imasu. · 〜たり〜たりする = Beispiele aufzählen. 対策を取る = Maßnahmen ergreifen."
+},
+{
+"q": 1,
+"p": "「二重価格」について、あなたは賛成ですか、反対ですか？理由も述べてください。",
+"h": "Pro oder contra mit Begründung (賛成/反対, なぜなら)",
+"kw": [
+"賛成/さんせい|sansei|反対/はんたい|hantai",
+"理由/りゆう|riyuu|から|kara|ため|tame"
+],
+"n": "条件付きで賛成です。地元の人の生活を守るための費用を観光客にも負担してもらうのは公平だと思います。ただ、差別にならないよう、説明が必要です。",
+"x": "Romaji: Joukentsuki de sansei desu. Jimoto no hito no seikatsu o mamoru tame no hiyou o kankou kyaku ni mo futan shite morau no wa kouhei da to omoimasu. Tada, sabetsu ni naranai you, setsumei ga hitsuyou desu. · 条件付きで = unter Bedingungen. 〜てもらう = jemanden etwas tun lassen (Gefallen). 〜ないよう = damit nicht."
+}
+],
+"tk": "えんやすの えいきょうも あり、 にほん を おとずれるほうにちきゃくは ねんかんさんぜんまんにんを こえ、 かこさいたを きろくして います。 ホテルや いんしょくてん、 みやげものてんは おおきなおんけいを うけ、 ちほうの けいざいにも あかるいひかりが さして います。 しかしいっぽうで、 きょうとの ぎおんや ふじさん の しゅうへんなどでは、 こんざつや ごみ、 わたし ありちへの たちいりと いった「かんこうこうがい」が しんこくになって います。 じもとの じゅうみんが バスに のれない、 と いうこえまで あがって います。 そこで、 かくちで さまざまなたいさくが はじまりました。 ふじさん では とざんしゃから つうこうりょうを とり、 にんずうを せいげんして います。 また、 ゆうめいなかんこうちだけでなくちほうの みりょくを はっしんし、 かんこうきゃくを ぶんさんさせるとりくみも すすんで います。 さらに、 がいこくにんかんこうきゃくにだけ たかいりょうきんを せっていする「にじゅうかかく」の どうにゅうも ぎろんされて いますが、 これには さんぴりょうろんが あります。 ちいきの くらしと かんこうを りょうりつさせ、 じぞくかのうなかんこうを どうじつげんするか。 にほん の りねんである「おもてなし」の しんかが とわれて います。 たびの あたらしいかちを みだすことも、 りょこうしゃに もとめられて いるのかも しれません。",
+"tr": "En'yasu no eikyou mo ari, Nihon o otozureru hounichi kyaku wa nenkan sanzen mannin o koe, kako saita o kiroku shite imasu. Hoteru ya inshokuten, miyagemonoten wa ookina onkei o uke, chihou no keizai ni mo akarui hikari ga sashite imasu. Shikashi ippou de, Kyoto no Gion ya Fujisan no shuuhen nado de wa, konzatsu ya gomi, watashi arichi e no tachiiri to itta \"kankou kougai\"ga shinkoku ni natte imasu. Jimoto no juumin ga basu ni norenai, to iu koe made agatte imasu. Soko de, kakuchi de samazama na taisaku ga hajimarimashita. Fujisan de wa tozansha kara tsuukouryou o tori, ninzuu o seigen shite imasu. Mata, yuumei na kankou chi dake de naku chihou no miryoku o hasshin shi, kankou kyaku o bunsan saseru torikumi mo susunde imasu. Sarani, gaikokunin kankou kyaku ni dake takai ryoukin o settei suru\"ni juu kakaku\"no dounyuu mo giron sarete imasu ga, kore ni wa sanpi ryouron ga arimasu. Chiiki no kurashi to kankou o ryouritsu sase, jizoku kanou na kankou o dou jitsugen suru ka. Nihon no rinen de aru\"omotenashi\" no shinka ga towarete imasu. Tabi no atarashii kachi o mi dasu koto mo, ryokousha ni motomerarete iru no ka mo shiremasen."
+},
+{
+"topic": "Reisen",
+"title": "Auf Bashos Spuren – Oku no Hosomichi",
+"v": [
+{
+"t": "俳句",
+"m": "Haiku",
+"y": "neutral",
+"e": "旅先で俳句を作りました。",
+"d": "Auf der Reise schrieb ich ein Haiku.",
+"k": "はいく",
+"r": "haiku",
+"et": "旅先で 俳句を 作りました。",
+"ek2": "たびさきで はいくを つくりました。",
+"ek": "たびさきで はいくを つくりました。",
+"er": "Tabisaki de haiku o tsukurimashita."
+},
+{
+"t": "紀行",
+"m": "Reisebericht",
+"y": "Fachbegriff",
+"e": "これは江戸時代の紀行文です。",
+"d": "Das ist ein Reisebericht aus der Edo-Zeit.",
+"k": "きこう",
+"r": "kikou",
+"et": "これは 江戸時代の 紀行文です。",
+"ek2": "これは えどじだいの きこうぶんです。",
+"ek": "これは えどじだいの きこうぶんです。",
+"er": "Kore wa Edo jidai no kikou bun desu."
+},
+{
+"t": "旅立つ",
+"m": "aufbrechen (zu einer Reise)",
+"y": "gehoben",
+"e": "春に江戸から旅立ちました。",
+"d": "Im Frühling brach er von Edo auf.",
+"k": "たびだつ",
+"r": "tabidatsu",
+"et": "春に 江戸から 旅立ちました。",
+"ek2": "はるに えどから たびだちました。",
+"ek": "はるに えどから たびだちました。",
+"er": "Haru ni Edo kara tabidachimashita."
+},
+{
+"t": "詠む",
+"m": "(Gedicht) verfassen",
+"y": "gehoben",
+"e": "芭蕉はここで句を詠みました。",
+"d": "Basho verfasste hier ein Gedicht.",
+"k": "よむ",
+"r": "yomu",
+"et": "芭蕉は ここで 句を 詠みました。",
+"ek2": "ばしょうは ここで くを よみました。",
+"ek": "ばしょうは ここで くを よみました。",
+"er": "Bashou wa koko de ku o yomimashita."
+},
+{
+"t": "無常",
+"m": "Vergänglichkeit",
+"y": "gehoben",
+"e": "桜は無常の象徴です。",
+"d": "Kirschblüten sind ein Symbol der Vergänglichkeit.",
+"k": "むじょう",
+"r": "mujou",
+"et": "桜は 無常の 象徴です。",
+"ek2": "さくらは むじょうの しょうちょうです。",
+"ek": "さくらは むじょうの しょうちょうです。",
+"er": "Sakura wa mujou no shouchou desu."
+},
+{
+"t": "足跡をたどる",
+"m": "jemandes Spuren folgen",
+"y": "gehoben",
+"e": "芭蕉の足跡をたどる旅をしました。",
+"d": "Ich reiste auf Bashos Spuren.",
+"k": "あしあとをたどる",
+"r": "ashiato o tadoru",
+"et": "芭蕉の 足跡を たどる旅を しました。",
+"ek2": "ばしょうの あしあとを たどるたびを しました。",
+"ek": "ばしょうの あしあとを たどるたびを しました。",
+"er": "Bashou no ashiato o tadoru tabi o shimashita."
+}
+],
+"text": "千六百八十九年の春、[[俳句]]の名人・松尾芭蕉は、弟子の曾良とともに江戸から東北へと[[旅立ちました]]。約百五十日、二千四百キロにも及ぶこの旅をもとに書かれた[[紀行]]文が『おくのほそ道』です。冒頭の「月日は百代の過客にして」という一文は、時間そのものを旅人にたとえ、人生は旅であるという考えを表しています。旅の途中、芭蕉は平泉で、かつて栄えた藤原氏の館の跡が草むらになっているのを見て、「夏草や兵どもが夢の跡」と[[詠みました]]。そこには、どんな栄光もいつかは消えるという[[無常]]の思いが込められています。また、山形の立石寺では、岩にしみ入るような蝉の声に深い静けさを感じ、名句を残しました。現在、芭蕉の[[足跡をたどる]]旅は、日本人にも外国人にも人気があります。三百年以上前の{{発想}}が今も心に響くのは、芭蕉が時代を{{先取りした}}詩人だったからかもしれません。時代の変化に流されない言葉の力を感じてみてください。",
+"de": "Im Frühling 1689 brach der Haiku-Meister Matsuo Basho mit seinem Schüler Sora von Edo nach Tohoku auf. Der Reisebericht, der auf dieser etwa 150 Tage und 2.400 Kilometer langen Reise beruht, ist „Oku no Hosomichi“. Der Anfangssatz „Monde und Tage sind Wanderer von hundert Generationen“ vergleicht die Zeit selbst mit einem Reisenden und drückt den Gedanken aus, dass das Leben eine Reise ist. Unterwegs sah Basho in Hiraizumi, dass die Reste der Residenz der einst blühenden Fujiwara zu Grasland geworden waren, und dichtete: „Sommergras – von den Träumen der Krieger die Spuren“. Darin steckt das Gefühl der Vergänglichkeit: Jeder Ruhm vergeht irgendwann. Im Tempel Risshakuji in Yamagata empfand er im Zirpen der Zikaden, das gleichsam in den Felsen einsickert, eine tiefe Stille und hinterließ ein berühmtes Gedicht. Heute sind Reisen auf Bashos Spuren bei Japanern wie Ausländern beliebt. Dass Ideen von vor über 300 Jahren noch heute im Herzen nachhallen, liegt vielleicht daran, dass Basho ein Dichter war, der seiner Zeit voraus war. Spüren Sie die Kraft von Worten, die sich vom Wandel der Zeit nicht mitreißen lassen.",
+"tasks": [
+{
+"p": "Er verglich die Zeit mit einem Reisenden.",
+"h": "〜を〜にたとえる",
+"a": [
+"時間を旅人にたとえました。",
+"彼は時間を旅人にたとえました。",
+"時間そのものを旅人にたとえた。"
+],
+"n": "彼は時間を旅人にたとえました。",
+"x": "AをBにたとえる = A mit B vergleichen (bildlich).",
+"ak": [
+"じかんをたびびとにたとえました。",
+"かれはじかんをたびびとにたとえました。",
+"じかんそのものをたびびとにたとえた。"
+],
+"ar": [
+"Jikan o tabibito ni tatoemashita.",
+"Kare wa jikan o tabibito ni tatoemashita.",
+"Jikan sono mono o tabibito ni tatoeta."
+]
+},
+{
+"p": "Jeder Ruhm vergeht irgendwann.",
+"h": "どんな〜も; いつかは消える",
+"a": [
+"どんな栄光もいつかは消えます。",
+"どんな栄光でもいつかは消える。",
+"どんな栄光もいつか消えます。"
+],
+"n": "どんな栄光もいつかは消えます。",
+"x": "どんな〜も = jedes/jeglicher … auch. いつかは betont: früher oder später.",
+"ak": [
+"どんなえいこうもいつかはきえます。",
+"どんなえいこうでもいつかはきえる。",
+"どんなえいこうもいつかきえます。"
+],
+"ar": [
+"Donna eikou mo itsu ka wa kiemasu.",
+"Donna eikou de mo itsu ka wa kieru.",
+"Donna eikou mo itsu ka kiemasu."
+]
+},
+{
+"p": "Die Reise auf Bashos Spuren ist beliebt.",
+"h": "足跡をたどる旅; 人気がある",
+"a": [
+"芭蕉の足跡をたどる旅は人気があります。",
+"芭蕉の足跡をたどる旅が人気です。",
+"芭蕉の足跡をたどる旅は人気だ。"
+],
+"n": "芭蕉の足跡をたどる旅は人気があります。",
+"x": "Relativsatz vor dem Nomen: 足跡をたどる旅 = die Reise, die den Spuren folgt.",
+"ak": [
+"ばしょうのあしあとをたどるたびはにんきがあります。",
+"ばしょうのあしあとをたどるたびがにんきです。",
+"ばしょうのあしあとをたどるたびはにんきだ。"
+],
+"ar": [
+"Bashou no ashiato o tadoru tabi wa ninki ga arimasu.",
+"Bashou no ashiato o tadoru tabi ga ninki desu.",
+"Bashou no ashiato o tadoru tabi wa ninki da."
+]
+}
+],
+"tk": "せんろっぴゃくはちじゅうきゅうねんの はる、 はいくの めいじん・まつおばしょうは、 でしの そらと ともに えどから とうほくへと たびだちました。 やくひゃく ごじゅうにち、 にせんよんひゃくキロにも およぶこのたびを もとに かかれたきこうぶんが『おくの ほそみち』です。 ぼうとうの「つきひは はくたい の かかくに して」と いういちぶんは、 じかんそのものを たびびとに たとえ、 じんせいは たびであると いうかんがえを あらわして います。 たびの とちゅう、 ばしょうは ひらいずみで、 かつてさかえたふじわらしの やかたの あとが くさむらに なって いるのを みて、 「なつくさや つわものども が ゆめの あと」と よみました。 そこには、 どんなえいこうも いつかは きえると いうむじょうの おもいが こめられて います。 また、 やまがたの りっしゃくじでは、 いわに しみいるようなせみの こえに ふかいしずけさを かんじ、 めいくを のこしました。 げんざい、 ばしょうの あしあとを たどるたびは、 にほん ひとにも がいこくにんにも にんきが あります。 さんびゃくねんいじょうまえの はっそうが いまも こころに ひびくのは、 ばしょうが じだいを さきどりしたしじんだったからかも しれません。 じだいの へんかに ながされないことばの ちからを かんじて みて ください。",
+"tr": "Sen roppyaku hachijuu kyuu nen no haru, haiku no meijin Matsuo Bashou wa, deshi no Sora to tomo ni Edo kara Touhoku e to tabidachimashita. Yaku hyaku gojuu nichi, nisen yonhyaku kiro ni mo oyobu kono tabi o moto ni kakareta kikou bun ga \"oku no hosomichi\"desu. Boutou no\"tsukihi wa hakutai no kakaku ni shite\"to iu ichi bun wa, jikan sono mono o tabibito ni tatoe, jinsei wa tabi de aru to iu kangae o arawashite imasu. Tabi no tochuu, Bashou wa Hiraizumi de, katsute sakaeta Fujiwarashi no yakata no ato ga kusamura ni natte iru no o mite,\" natsukusa ya tsuwamonodomo ga yume no ato\" to yomimashita. Soko ni wa, donna eikou mo itsu ka wa kieru to iu mujou no omoi ga komerarete imasu. Mata, Yamagata no Risshakuji de wa, iwa ni shimiiru you na semi no koe ni fukai shizukesa o kanji, meiku o nokoshimashita. Genzai, Bashou no ashiato o tadoru tabi wa, Nihon hito ni mo gaikokunin ni mo ninki ga arimasu. Sanbyaku nen ijou mae no hassou ga ima mo kokoro ni hibiku no wa, Bashou ga jidai o sakidori shita shijin datta kara ka mo shiremasen. Jidai no henka ni nagasarenai kotoba no chikara o kanjite mite kudasai."
+},
+{
+"topic": "Sport",
+"title": "Was der Sport uns lehrt – Abschluss",
+"v": [
+{
+"t": "挫折",
+"m": "Rückschlag, Scheitern",
+"y": "neutral",
+"e": "大きな挫折を経験しました。",
+"d": "Ich habe einen großen Rückschlag erlebt.",
+"k": "ざせつ",
+"r": "zasetsu",
+"et": "大きな挫折を 経験しました。",
+"ek2": "おおきなざせつを けいけんしました。",
+"ek": "おおきなざせつを けいけんしました。",
+"er": "Ookina zasetsu o keiken shimashita."
+},
+{
+"t": "粘り強い",
+"m": "beharrlich, zäh",
+"y": "neutral",
+"e": "粘り強く練習を続けました。",
+"d": "Er trainierte beharrlich weiter.",
+"k": "ねばりづよい",
+"r": "nebarizuyoi",
+"et": "粘り強く練習を 続けました。",
+"ek2": "ねばりづよくれんしゅうを つづけました。",
+"ek": "ねばりづよくれんしゅうを つづけました。",
+"er": "Nebarizuyoku renshuu o tsuzukemashita."
+},
+{
+"t": "糧",
+"m": "Nahrung (übertragen), Kraftquelle",
+"y": "gehoben",
+"e": "失敗を成長の糧にします。",
+"d": "Ich mache Fehler zur Nahrung meines Wachstums.",
+"k": "かて",
+"r": "kate",
+"et": "失敗を 成長の 糧に します。",
+"ek2": "しっぱいを せいちょうの かてに します。",
+"ek": "しっぱいを せいちょうの かてに します。",
+"er": "Shippai o seichou no kate ni shimasu."
+},
+{
+"t": "積み重ね",
+"m": "Anhäufung, stetiges Aufbauen",
+"y": "neutral",
+"e": "毎日の積み重ねが大切です。",
+"d": "Das tägliche Dranbleiben ist wichtig.",
+"k": "つみかさね",
+"r": "tsumikasane",
+"et": "毎日の 積み重ねが 大切です。",
+"ek2": "まいにちの つみかさねが たいせつです。",
+"ek": "まいにちの つみかさねが たいせつです。",
+"er": "Mainichi no tsumikasane ga taisetsu desu."
+},
+{
+"t": "締めくくる",
+"m": "abschließen",
+"y": "gehoben",
+"e": "最後のレッスンを締めくくります。",
+"d": "Ich schließe die letzte Lektion ab.",
+"k": "しめくくる",
+"r": "shimekukuru",
+"et": "最後の レッスンを 締めくくります。",
+"ek2": "さいごの レッスンを しめくくります。",
+"ek": "さいごの レッスンを しめくくります。",
+"er": "Saigo no ressun o shimekukurimasu."
+},
+{
+"t": "一期一会",
+"m": "einmalige Begegnung",
+"y": "Redewendung",
+"e": "一期一会の出会いを大切にしましょう。",
+"d": "Schätzen wir jede einmalige Begegnung.",
+"k": "いちごいちえ",
+"r": "ichigo ichie",
+"et": "一期一会 の 出会いを 大切にしましょう。",
+"ek2": "いちごいちえ の であいを たいせつにしましょう。",
+"ek": "いちごいちえ の であいを たいせつにしましょう。",
+"er": "ichigo ichie no deai o taisetsu ni shimashou."
+}
+],
+"text": "百回目のレッスンを[[締めくくる]]にあたり、スポーツが私たちに教えてくれることを考えてみましょう。これまで紹介してきた選手たちには、共通点があります。それは、誰もが大きな[[挫折]]を経験していることです。けがで長い間試合に出られなかった選手、大事な決勝で負けて涙を流した選手もいました。それでも彼らは[[粘り強く]]練習を続け、失敗を成長の[[糧]]にしてきました。どんな偉業も、一日では生まれません。目立たない毎日の[[積み重ね]]が、ある日、大きな結果となって表れるのです。これは語学の勉強も同じです。単語を一つ覚え、文を一つ読む。その小さな一歩が、気づけば大きな{{道のり}}になっています。そして、試合も出会いも[[一期一会]]です。同じ瞬間は二度と来ないからこそ、今日の一回を大切にしたいものです。百回のレッスン、本当にお疲れさまでした。日本語の{{スキルを磨く}}旅は、ここからが本番です。これからも自分の{{限界に挑み}}、それぞれの{{悲願}}に向かって進んでください。心から応援しています。",
+"de": "Zum Abschluss der hundertsten Lektion wollen wir darüber nachdenken, was uns der Sport lehrt. Die Athleten, die wir bisher vorgestellt haben, haben etwas gemeinsam: Alle haben große Rückschläge erlebt. Es gab Athleten, die wegen Verletzungen lange nicht spielen konnten, und solche, die nach einer Niederlage im wichtigen Finale Tränen vergossen. Trotzdem haben sie beharrlich weitertrainiert und ihre Fehler zur Kraftquelle ihres Wachstums gemacht. Keine große Leistung entsteht an einem Tag. Das unscheinbare tägliche Dranbleiben zeigt sich eines Tages als großes Ergebnis. Beim Sprachenlernen ist es genauso: ein Wort lernen, einen Satz lesen. Diese kleinen Schritte sind, ehe man sich versieht, zu einem langen Weg geworden. Und jedes Spiel, jede Begegnung ist einmalig. Gerade weil derselbe Moment nie wiederkommt, möchte man das Heute schätzen. Hundert Lektionen – herzlichen Glückwunsch und vielen Dank für deine Ausdauer! Die Reise, deine Japanischkenntnisse zu verfeinern, fängt jetzt erst richtig an. Fordere weiter deine Grenzen heraus und geh auf deine Herzenswünsche zu. Ich drücke dir von Herzen die Daumen.",
+"tasks": [
+{
+"q": 1,
+"p": "本文で紹介された選手たちの共通点は何ですか？",
+"h": "Gemeinsamkeit? (挫折, 糧)",
+"kw": [
+"挫折/ざせつ|zasetsu",
+"糧/かて|kate",
+"練習/れんしゅう|renshuu/renshu"
+],
+"n": "誰もが大きな挫折を経験し、それでも粘り強く練習を続けて、失敗を成長の糧にしてきたことです。",
+"x": "Romaji: Dare mo ga ookina zasetsu o keiken shi, sore de mo nebarizuyoku renshuu o tsuzukete, shippai o seichou no kate ni shite kita koto desu. · 誰もが = jeder (ohne Ausnahme). それでも = trotzdem."
+},
+{
+"q": 1,
+"p": "「一期一会」とはどういう意味ですか？",
+"h": "Bedeutung (同じ瞬間, 二度と)",
+"kw": [
+"瞬間/しゅんかん|shunkan|出会い/であい|deai",
+"二度と/にどと|nido to/nidoto"
+],
+"n": "同じ瞬間や出会いは二度と来ないので、一回一回を大切にするという意味です。",
+"x": "Romaji: Onaji shunkan ya deai wa ni do to konai node, ichi kai ichi kai o taisetsu ni suru to iu imi desu. · 二度と〜ない = nie wieder."
+},
+{
+"q": 1,
+"p": "百回のレッスンを終えた今、これからの目標を日本語で書いてください。",
+"h": "Dein Ziel nach 100 Lektionen (〜たいと思っています; 〜ように)",
+"kw": [
+"目標/もくひょう|mokuhyou/mokuhyo",
+"たい|tai"
+],
+"n": "これからは、毎日少しずつ日本語のニュースを読み、来年は日本へ旅行して、現地の人と自然に話せるようになりたいと思っています。",
+"x": "Romaji: Kore kara wa, mainichi sukoshi zutsu Nihon go no nyuusu o yomi, rainen wa Nihon e ryokou shite, genchi no hito to shizen ni hanaseru you ni naritai to omotte imasu. · 〜ようになりたい = (allmählich) können wollen. Glückwunsch – du hast alle 100 Lektionen geschafft!"
+}
+],
+"tk": "ひゃくかいめの レッスンを しめくくるに あたり、 スポーツが わたし たちに おしえて くれることを かんがえて みましょう。 これまで しょうかいして きたせんしゅたちには、 きょうつうてんが あります。 それは、 だれもが おおきなざせつを けいけんして いることです。 けがで ながいあいだしあいに でられなかったせんしゅ、 だいじなけっしょうで まけて なみだを ながしたせんしゅも いました。 それでも かれらは ねばりづよくれんしゅうを つづけ、 しっぱいを せいちょうの かてに して きました。 どんないぎょうも、 ついたちでは うまれません。 めだたないまいにちの つみかさねが、 あるひ、 おおきなけっかと なって あらわれるのです。 これは ごがくの べんきょうも おなじです。 たんごを ひとつおぼえ、 ぶんを ひとつよむ。 そのちいさないっぽ が、 きづけば おおきなみちのりに なって います。 そして、 しあいも であいも いちごいちえ です。 おなじしゅんかんは にどと こないからこそ、 きょうの いちかいを たいせつにしたいものです。 ひゃくかいの レッスン、 ほんとうに おつかれさまでした。 にほん ごの スキルを みがくたびは、 ここからが ほんばんです。 これからも じぶんの げんかいに いどみ、 それぞれの ひがんに むかって すすんで ください。 こころから おうえんして います。",
+"tr": "Hyaku kaime no ressun o shimekukuru ni atari, supootsu ga watashi tachi ni oshiete kureru koto o kangaete mimashou. Kore made shoukai shite kita senshutachi ni wa, kyoutsuu ten ga arimasu. Sore wa, dare mo ga ookina zasetsu o keiken shite iru koto desu. Kega de nagai aida shiai ni derarenakatta senshu, daiji na kesshou de makete namida o nagashita senshu mo imashita. Sore de mo karera wa nebarizuyoku renshuu o tsuzuke, shippai o seichou no kate ni shite kimashita. Donna igyou mo, tsuitachi de wa umaremasen. Medatanai mainichi no tsumikasane ga, aru hi, ookina kekka to natte arawareru no desu. Kore wa gogaku no benkyou mo onaji desu. Tango o hitotsu oboe, bun o hitotsu yomu. Sono chiisana ippo ga, kizukeba ookina michinori ni natte imasu. Soshite, shiai mo deai mo ichigo ichie desu. Onaji shunkan wa ni do to konai kara koso, kyou no ichi kai o taisetsu ni shitai mono desu. Hyaku kai no ressun, hontou ni otsukaresama deshita. Nihon go no sukiru o migaku tabi wa, koko kara ga honban desu. Kore kara mo jibun no genkai ni idomi, sorezore no higan ni mukatte susunde kudasai. Kokoro kara ouen shite imasu."
+}
+]

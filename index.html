@@ -545,6 +545,8 @@ function renderStats(){const p=P(),acc=p.total?Math.round(p.correct/p.total*100)
  $("goals").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.goal=+b.dataset.g;save();renderAll()})}
 function renderGarden(){const T=totalXP();$("gardenHome").innerHTML=gardenSVG(false,T)+`<div class="gcap">${gardenCap(T)}</div>`;$("gardenBig").innerHTML=gardenSVG(true,T)+`<div class="gcap">${gardenCap(T)}</div>`;const full=Math.floor(T/XP_TREE);
  $("forestTxt").textContent=full===0?"Jedes XP in jeder Sprache lässt deinen Baum wachsen. Bei "+XP_TREE+" XP trägt er 12 Äpfel, und ein neuer Samen wird gepflanzt.":full+(full===1?" ausgewachsener Apfelbaum":" ausgewachsene Apfelbäume")+" – jeder steht für "+XP_TREE+" XP, egal in welcher Sprache."}
+// Lernen-Tab: Einheiten aus den 100 Lehrer-Lektionen (lessons/<sprache>-units.json) nachladen
+async function loadUnits(){for(const k of Object.keys(LANGS)){try{if(LANGS[k].units.some(u=>u.lx))continue;const r=await fetch("lessons/"+k+"-units.json");if(!r.ok)continue;const us=await r.json();us.forEach(u=>u.lx=1);LANGS[k].units=LANGS[k].units.concat(us)}catch(e){}}try{renderMap();renderEndless()}catch(e){}}
 function renderAll(){renderGarden();mini("homePip","happy");renderTop();renderMap();renderEndless();renderSounds();renderStats();renderTutor()}
 
 // ---------- Lehrer: Langzeit-Kurs ----------
@@ -836,7 +838,7 @@ function bindSetup(){$("tutSave").onclick=()=>{const k=$("tutKey").value.trim();
  fitnessKey().then(k=>{const w=$("tutFromFit");if(k&&w){w.hidden=false;w.querySelector("button").onclick=()=>{S.T.key=k;save();renderTutor()}}})}
 
 $("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("tabs").querySelectorAll("button").forEach(x=>x.setAttribute("aria-current",x===b));["learn","endless","sounds","tutor","stats"].forEach(v=>$("v-"+v).hidden=v!==b.dataset.v);scrollTo(0,0)});
-renderAll();save();
+renderAll();save();loadUnits();
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
